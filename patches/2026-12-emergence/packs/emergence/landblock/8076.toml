@@ -1,0 +1,8 @@
+[[placement]]
+# Shoushi life stone
+guid = 0x78076800
+class = 509
+cell = 0x80760039
+at = [183.0, 17.0, 57.83]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,8 @@
+[[placement]]
+# Keidelur life stone
+guid = 0x75A56800
+class = 509
+cell = 0x5A56003D
+at = [176.0, 117.0, 163.769]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,11 @@
+[[spell]]
+id = 3374
+name = "Kivik Lir's Scorn"
+source = 2
+destination = 2
+proportion = 0.99
+loss_percent = 0.0
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 6

@@ -1,0 +1,46 @@
+[[weenie]]
+class = 15879
+class_name = "spearstatue-monsteronly"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 27
+EncumbranceVal = 700
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 170
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 40
+DamageType = 2
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 9
+WeaponTime = 5
+CombatUse = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 1.5
+DamageVariance = 0.75
+WeaponDefense = 1.0
+DefaultScale = 2.5
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Bronze Spear"
+
+[weenie.did]
+Setup = 0x02000144
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000138
+Icon = 0x0600164D
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,50 @@
+[[weenie]]
+class = 38924
+class_name = "ace38924-tthuunclaw"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 135
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 50
+Bonded = -2
+Damage = 60
+DamageType = 3
+DefaultCombatStyle = 1
+AttackType = 1
+WeaponSkill = 45
+WeaponTime = 25
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 200
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 20
+WeaponType = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DamageVariance = 0.75
+WeaponDefense = 1.0
+DefaultScale = 1.3
+WeaponOffense = 1.2
+
+[weenie.string]
+Name = "T'thuun Claw"
+
+[weenie.did]
+Setup = 0x0200185E
+SoundTable = 0x20000014
+Icon = 0x06006966
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+4395 = 2.0
+4400 = 2.0
+4405 = 2.0
+4417 = 2.0

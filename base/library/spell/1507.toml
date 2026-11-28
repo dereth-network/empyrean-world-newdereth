@@ -1,0 +1,6 @@
+[[spell]]
+id = 1507
+name = "Bludgeon Lure III"
+stat_mod_type = 36872
+stat_mod_key = 15
+stat_mod_val = -0.5

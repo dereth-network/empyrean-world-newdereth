@@ -1,0 +1,31 @@
+[[weenie]]
+class = 41396
+class_name = "ace41396-handlemold"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 100
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitValue = 10000
+ItemUseable = 1
+Value = 10000
+PhysicsState = 1044
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Handle Mold"
+Use = "This item is used in Item Tinkering."
+LongDesc = "A mold used to form handles."
+
+[weenie.did]
+Setup = 0x020009E1
+SoundTable = 0x20000014
+Icon = 0x06006B23
+PhysicsEffectTable = 0x3400002B

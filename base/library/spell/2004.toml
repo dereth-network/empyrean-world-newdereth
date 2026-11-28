@@ -1,0 +1,6 @@
+[[spell]]
+id = 2004
+name = "Warrior's Vitality"
+stat_mod_type = 36866
+stat_mod_key = 1
+stat_mod_val = 10.0

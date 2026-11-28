@@ -1,0 +1,10 @@
+[[spell]]
+id = 5346
+name = "Nether Streak VI"
+e_type = 1024
+base_intensity = 42
+variance = 63
+wcid = 43231
+num_projectiles = 1
+spread_angle = 0.0
+last_modified = "2021-11-01 00:00:00"

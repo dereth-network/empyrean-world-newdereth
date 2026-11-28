@@ -1,0 +1,6 @@
+[[spell]]
+id = 2790
+name = "Weight of the World"
+stat_mod_type = 36865
+stat_mod_key = 1
+stat_mod_val = -800.0

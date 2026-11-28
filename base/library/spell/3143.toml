@@ -1,0 +1,11 @@
+[[spell]]
+id = 3143
+name = "Lair of Liazk Itzi"
+position_obj_cell_id = 0x624306C1
+position_origin_x = 250.0
+position_origin_y = -280.0
+position_origin_z = 0.0
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2011
+name = "Wizard's Lesser Intellect"
+stat_mod_type = 36866
+stat_mod_key = 5
+stat_mod_val = 10.0

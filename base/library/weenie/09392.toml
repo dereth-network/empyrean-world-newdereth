@@ -1,0 +1,49 @@
+[[weenie]]
+class = 9392
+class_name = "helmcrag"
+type = "Clothing"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 2
+ClothingPriority = 16384
+EncumbranceVal = 900
+Mass = 300
+ValidLocations = 1
+ItemUseable = 1
+Value = 2000
+ArmorType = 32
+ArmorLevel = 240
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+Dyable = true
+
+[weenie.float]
+Shade = 0.25
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.5
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.0
+ArmorModVsFire = 0.0
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.0
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Helm of the Crag"
+ShortDesc = "A large horned helm."
+LongDesc = "A large horned helm with the horns of a large mattekar."
+
+[weenie.did]
+Setup = 0x02000A0A
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100002B7
+Icon = 0x06000FD5
+PhysicsEffectTable = 0x3400002B

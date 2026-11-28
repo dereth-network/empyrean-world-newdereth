@@ -1,0 +1,26 @@
+[[placement]]
+# Cragstone life stone
+guid = 0x75D8D800
+class = 509
+cell = 0x5D8D0022
+at = [114.0, 38.0, 29.562]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone: portal to Carved Cave
+guid = 0x75D8D801
+class = 3630
+cell = 0x5D8D002A
+at = [122.0, 44.0, 29.562]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone: portal to Arwic
+guid = 0x75D8D802
+class = 2200015
+cell = 0x5D8D0022
+at = [114.0, 47.0, 29.562]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

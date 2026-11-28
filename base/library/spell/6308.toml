@@ -1,0 +1,7 @@
+[[spell]]
+id = 6308
+name = "Paragon's Damage Reduction III"
+stat_mod_type = 33591300
+stat_mod_key = 308
+stat_mod_val = 3.0
+last_modified = "2021-11-01 00:00:00"

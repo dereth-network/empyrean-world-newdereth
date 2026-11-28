@@ -1,0 +1,6 @@
+[[spell]]
+id = 1169
+name = "Harm Self IV"
+damage_type = 128
+boost = -16
+boost_variance = -14

@@ -1,0 +1,10 @@
+[[spell]]
+id = 5343
+name = "Destructive Curse V"
+stat_mod_type = 36868
+stat_mod_key = 330
+stat_mod_val = 27.0
+e_type = 1024
+base_intensity = 189
+dot_duration = 30.0
+last_modified = "2021-11-01 00:00:00"

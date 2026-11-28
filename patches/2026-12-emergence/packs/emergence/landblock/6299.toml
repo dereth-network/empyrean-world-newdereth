@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic Garwyn the Pioneer
+guid = 0x76299800
+class = 2012836
+cell = 0x6299003E
+at = [182.726, 143.886, 111.555]
+rotation = [0.9908, 0.0, 0.0, 0.1351]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

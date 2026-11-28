@@ -1,0 +1,6 @@
+[[spell]]
+id = 1458
+name = "Feeblemind Self II"
+stat_mod_type = 36865
+stat_mod_key = 6
+stat_mod_val = -15.0

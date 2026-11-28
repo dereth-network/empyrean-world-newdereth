@@ -1,0 +1,80 @@
+[[weenie]]
+class = 2300042
+class_name = "obeliskarwicemerald"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 32
+PhysicsState = 1048
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Emerald Obelisk"
+
+[weenie.did]
+Setup = 0x0200031D
+Icon = 0x060012D3
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "QuestObeliskSearchArwic"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "QuestObeliskSearchArwic"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ObeliskArwicEmerald"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "QuestObeliskSearchArwic"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "An old obelisk, worn smooth by the weather."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ObeliskArwicEmerald"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The obelisk stays quiet. It already knows your hand."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ObeliskArwicEmerald"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The emerald obelisk hums under your hand."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ObeliskArwicEmerald"

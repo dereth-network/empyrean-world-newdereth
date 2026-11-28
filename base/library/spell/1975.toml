@@ -1,0 +1,10 @@
+[[spell]]
+id = 1975
+name = "Devour Life Magic Other"
+min_power = 0
+max_power = 185
+power_variance = 1.0
+dispel_school = 2
+align = 2
+number = 6
+number_variance = 0.5

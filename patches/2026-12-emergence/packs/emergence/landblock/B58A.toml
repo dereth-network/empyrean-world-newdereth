@@ -1,0 +1,8 @@
+[[placement]]
+# Ankoro life stone
+guid = 0x7B58A800
+class = 509
+cell = 0xB58A0034
+at = [163.2, 93.2, 6.11]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

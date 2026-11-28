@@ -1,0 +1,78 @@
+[[weenie]]
+class = 47072
+class_name = "ace47072-arrow"
+type = "Ammunition"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 5
+ValidLocations = 8388608
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitValue = 1
+ItemUseable = 1
+Value = 1
+Bonded = -2
+Damage = 317
+DamageType = 2
+WeaponSkill = 0
+WeaponTime = -1
+AmmoType = 1
+CombatUse = 3
+PhysicsState = 132116
+HookType = 2
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.3
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Arrow"
+
+[weenie.did]
+Setup = 0x02000124
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x060010E6
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 48085
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 48239
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 44265
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 44264
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23735
+stack_size = 1
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 23685
+stack_size = 1

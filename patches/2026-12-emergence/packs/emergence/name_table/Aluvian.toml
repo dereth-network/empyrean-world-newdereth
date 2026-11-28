@@ -1,0 +1,17 @@
+# Aluvian names: a given name of two parts, then a family name of two.
+[[name_table]]
+heritage = "Aluvian"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: name tables" }
+
+[[name_table.slot]]
+parts = { Ald = 2, Bren = 3, Cal = 2, Dun = 1, Edd = 2, Fen = 1, Gar = 2, Hen = 2, Jor = 1, Kel = 2, Lor = 2, Mar = 3, Ned = 1, Per = 2, Rand = 1, Sel = 2, Tam = 2, Wil = 3, Wyn = 1 }
+
+[[name_table.slot]]
+parts = { "" = 3, a = 2, an = 2, ard = 1, el = 2, en = 2, ith = 1, mund = 1, ric = 2, wen = 2, wyn = 1 }
+
+[[name_table.slot]]
+word = true
+parts = { Ash = 2, Barrow = 1, Brack = 1, Cold = 1, Dale = 1, Elm = 2, Fair = 2, Hawk = 1, Moss = 1, Oak = 2, Reed = 2, Rook = 1, Stone = 2, Thorn = 2, Wold = 1, Wren = 1 }
+
+[[name_table.slot]]
+parts = { by = 1, croft = 2, ford = 3, ham = 1, ley = 3, mere = 1, more = 1, ridge = 2, well = 2, wood = 3 }

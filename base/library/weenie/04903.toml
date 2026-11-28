@@ -1,0 +1,32 @@
+[[weenie]]
+class = 4903
+class_name = "keyguardiancryptwest"
+type = "Key"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 50
+Mass = 20
+ItemUseable = 2097160
+Value = 90
+MaxStructure = 1
+Structure = 1
+PhysicsState = 1044
+TargetType = 640
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Key"
+KeyCode = "KeyGuardianCryptWest"
+Use = "Use this item on a locked door or chest to unlock it."
+ShortDesc = "This key is old and made of brass."
+LongDesc = "This key is old and made of brass."
+
+[weenie.did]
+Setup = 0x02000160
+SoundTable = 0x20000014
+Icon = 0x06001417
+PhysicsEffectTable = 0x3400002B

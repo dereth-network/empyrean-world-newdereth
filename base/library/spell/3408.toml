@@ -1,0 +1,6 @@
+[[spell]]
+id = 3408
+name = "Lesser Gift of the Fiazhat"
+stat_mod_type = 36866
+stat_mod_key = 5
+stat_mod_val = 5.0

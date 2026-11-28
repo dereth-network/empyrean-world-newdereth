@@ -1,0 +1,6 @@
+[[spell]]
+id = 578
+name = "Creature Enchantment Ineptitude Self IV"
+stat_mod_type = 36880
+stat_mod_key = 31
+stat_mod_val = -25.0

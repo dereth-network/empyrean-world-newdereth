@@ -1,0 +1,55 @@
+[[weenie]]
+class = 23746
+class_name = "lugianboulderhollowhigh"
+type = "Missile"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 500
+Mass = 500
+ValidLocations = 4194304
+MaxStackSize = 30
+StackSize = 1
+StackUnitEncumbrance = 500
+StackUnitMass = 500
+StackUnitValue = 1
+ItemUseable = 1
+Value = 1
+Bonded = -2
+ResistMagic = 9999
+Damage = 45
+DamageType = 4
+DefaultCombatStyle = 128
+WeaponSkill = 12
+WeaponTime = 20
+CombatUse = 2
+PhysicsState = 132116
+
+[weenie.bool]
+Stuck = true
+Inelastic = true
+DestroyOnSell = true
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+WeaponLength = 1.5
+DamageVariance = 0.5
+MaximumVelocity = 45.0
+RotationSpeed = 1.0
+WeaponDefense = 1.0
+DefaultScale = 1.0
+TimeToRot = 0.0
+WeaponOffense = 1.0
+Translucency = 0.7
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Rock"
+
+[weenie.did]
+Setup = 0x02000597
+SoundTable = 0x2000005B
+Icon = 0x0600106C
+PhysicsEffectTable = 0x3400002B

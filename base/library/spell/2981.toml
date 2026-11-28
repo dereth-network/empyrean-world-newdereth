@@ -1,0 +1,6 @@
+[[spell]]
+id = 2981
+name = "Fellowship Heal I"
+damage_type = 128
+boost = 8
+boost_variance = 7

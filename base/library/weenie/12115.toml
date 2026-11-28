@@ -1,0 +1,66 @@
+[[weenie]]
+class = 12115
+class_name = "tumerokdaggerpalenquallow-xp"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 135
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 1
+Value = 0
+Bonded = -2
+ResistMagic = 9999
+ResistItemAppraisal = 9999
+Damage = 28
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 4
+WeaponTime = 12
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 200
+ItemCurMana = 800
+ItemMaxMana = 800
+ItemDifficulty = 150
+Attuned = 1
+ItemSkillLevelLimit = 100
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.4
+DamageVariance = 0.75
+WeaponDefense = 1.05
+DefaultScale = 1.2
+WeaponOffense = 1.06
+
+[weenie.string]
+Name = "Palenqual's Okane"
+ShortDesc = "An okane fused to a triple totem."
+LongDesc = "An okane fused to a triple totem. It almost seems as if the totem's creatures are moving."
+
+[weenie.did]
+Setup = 0x02000AF2
+SoundTable = 0x20000014
+Icon = 0x06002220
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+ItemSkillLimit = 0x00000004
+
+[weenie.spell_book]
+2438 = 2.0
+2441 = 2.0
+2444 = 2.0
+2448 = 2.0
+2451 = 2.0
+2454 = 2.0
+2459 = 2.0
+2471 = 2.0
+2474 = 2.0

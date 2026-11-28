@@ -1,0 +1,50 @@
+[[treasure_wielded]]
+type = 402
+
+[[treasure_wielded.entry]]
+weenie_class_id = 15873
+probability = 0.67
+set_start = true
+has_sub_set = true
+
+[[treasure_wielded.entry]]
+weenie_class_id = 5306
+stack_size = 20
+stack_size_variance = 0.1
+probability = 0.16
+set_start = true
+
+[[treasure_wielded.entry]]
+weenie_class_id = 5308
+stack_size = 20
+stack_size_variance = 0.1
+probability = 0.16
+
+[[treasure_wielded.entry]]
+weenie_class_id = 5305
+stack_size = 20
+stack_size_variance = 0.1
+probability = 0.17
+
+[[treasure_wielded.entry]]
+weenie_class_id = 5307
+stack_size = 20
+stack_size_variance = 0.1
+probability = 0.17
+
+[[treasure_wielded.entry]]
+weenie_class_id = 5309
+stack_size = 20
+stack_size_variance = 0.1
+probability = 0.17
+
+[[treasure_wielded.entry]]
+weenie_class_id = 5312
+stack_size = 20
+stack_size_variance = 0.1
+probability = 0.17
+
+[[treasure_wielded.entry]]
+weenie_class_id = 15877
+probability = 1.0
+set_start = true

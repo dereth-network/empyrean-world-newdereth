@@ -1,0 +1,31 @@
+[[weenie]]
+class = 4753
+class_name = "beefside"
+type = "Food"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 460
+Mass = 230
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 460
+StackUnitMass = 230
+StackUnitValue = 15
+ItemUseable = 8
+Value = 15
+BoosterEnum = 4
+BoostValue = 1
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Side of Beef"
+Use = "Use this item to eat it."
+PluralName = "Sides of Beef"
+
+[weenie.did]
+Setup = 0x02000709
+SoundTable = 0x20000014
+Icon = 0x06001B66
+PhysicsEffectTable = 0x3400002B

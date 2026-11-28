@@ -1,0 +1,139 @@
+# Builds and publishes a release of this world from a tag (it refuses until the base has its rows and the
+# world builds): the packs of its written layers whose worlds
+# no earlier release holds, their world SQL, and manifest.json, which names every layer of the world with
+# its dataset id and the release and asset holding its pack.
+#
+# To release: set `version` and the converter's pins in release.toml (a commit of dereth-network/dereth
+# whose `empyrean-import world release` builds this world, its Cargo.lock's SHA-256 and the compiler),
+# run the release locally with that converter (`empyrean-import world release --world world.toml
+# --version <version> --out release [--previous <the last release's manifest.json>]`), set `[manifest]
+# sha256` to its manifest.json's, keep its manifest.json and SHA256SUMS in releases/v<version>/, write the
+# version's section of CHANGES.md, commit to main and push main; then tag `v<version>` on Forgejo and push
+# the tag there. The mirror carries it here, and this workflow does the rest. Tags always start on
+# Forgejo, so the mirror can't prune them. The workflow must already be on main when the tag arrives: a
+# push that first adds it starts no run. Nothing here pushes to any repository; it only makes the release.
+#
+# The previous release is the newest one published here, read before this one is made. It refuses to
+# publish when the manifest's hash differs from release.toml's, when what it built with isn't what
+# release.toml pins, or when a file the manifest names in this release isn't there with its hash. Running
+# it by hand on main is a dry run: the same builds and checks, the files kept as a workflow artifact for 7
+# days, nothing published. Old releases are never deleted: later manifests name their packs.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: build and check
+    # A forge that also reads this folder has no converter to build and nowhere to publish.
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      tag: ${{ steps.pin.outputs.tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Read release.toml, and the tag names its version
+        id: pin
+        run: python3 .github/workflows/release-check.py pin
+
+      - name: The tag is on main
+        if: github.ref_type == 'tag'
+        run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: dereth-network/dereth
+          ref: ${{ steps.pin.outputs.commit }}
+          path: converter
+          persist-credentials: false
+
+      - name: Build the converter
+        env:
+          TOOLCHAIN: ${{ steps.pin.outputs.toolchain }}
+        working-directory: converter
+        run: |
+          rustup toolchain install "$TOOLCHAIN" --profile minimal
+          cargo "+$TOOLCHAIN" build --release --locked -p empyrean-import
+
+      - name: Fetch the dumps the checkpoints pin
+        env:
+          DUMPS: ${{ steps.pin.outputs.dumps }}
+        run: |
+          mkdir -p dumps
+          for pin in $DUMPS; do
+            converter/target/release/empyrean-import fetch --world "${pin%@*}" --version "${pin#*@}" --dir dumps
+          done
+
+      - name: The manifest of the newest release, the one before this
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p previous
+          if gh release view --repo "$GITHUB_REPOSITORY" --json tagName > /dev/null 2>&1; then
+            gh release download --repo "$GITHUB_REPOSITORY" --pattern manifest.json --dir previous
+          fi
+
+      - name: Build the release
+        env:
+          VERSION: ${{ steps.pin.outputs.version }}
+        run: |
+          previous=()
+          if [ -f previous/manifest.json ]; then previous=(--previous previous/manifest.json); fi
+          converter/target/release/empyrean-import world release --world world.toml \
+            --version "$VERSION" --out release --dumps dumps "${previous[@]}"
+
+      - name: Refuse anything but what release.toml states
+        env:
+          TOOLCHAIN: ${{ steps.pin.outputs.toolchain }}
+        run: |
+          rustc_said=$(cd converter && rustc "+$TOOLCHAIN" -V)
+          python3 .github/workflows/release-check.py verify converter release "$rustc_said"
+          (cd release && sha256sum -c SHA256SUMS)
+
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: world-release
+          path: release
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: publish
+    needs: build
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8
+        with:
+          name: world-release
+          path: release
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.build.outputs.tag }}
+        run: |
+          # --verify-tag: never let the release make a tag here that the mirror would prune.
+          # Not a draft and not a prerelease: the next release reads the newest published one's manifest.
+          notes=release/release-notes.md
+          mv "$notes" notes.md
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --latest \
+            --title "$TAG" --notes-file notes.md release/*

@@ -1,0 +1,10 @@
+[[spell]]
+id = 5523
+name = "Acid Spit Vulnerability 2"
+stat_mod_type = 20488
+stat_mod_key = 69
+stat_mod_val = 3.1
+wcid = 7262
+num_projectiles = 1
+dot_duration = 235.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,12 @@
+[[spell]]
+id = 5163
+name = "Mhoire Castle Northwest Tower"
+position_obj_cell_id = 0x8C0307BD
+position_origin_x = 39.969
+position_origin_y = 0.004961
+position_origin_z = 24.005
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.707107
+last_modified = "2021-11-01 00:00:00"

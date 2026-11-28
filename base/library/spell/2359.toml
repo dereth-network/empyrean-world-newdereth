@@ -1,0 +1,11 @@
+[[spell]]
+id = 2359
+name = "Portal Sending"
+position_obj_cell_id = 0x01F402D2
+position_origin_x = 170.0
+position_origin_y = -180.0
+position_origin_z = 0.0
+position_angles_w = 0.92388
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.382684

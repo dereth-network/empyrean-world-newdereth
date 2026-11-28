@@ -1,0 +1,6 @@
+[[spell]]
+id = 1598
+name = "Turn Blade VI"
+stat_mod_type = 36872
+stat_mod_key = 62
+stat_mod_val = -0.15

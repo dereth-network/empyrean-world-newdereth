@@ -1,0 +1,6 @@
+[[spell]]
+id = 1136
+name = "Piercing Protection Self IV"
+stat_mod_type = 20488
+stat_mod_key = 65
+stat_mod_val = 0.57

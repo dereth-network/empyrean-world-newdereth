@@ -1,0 +1,7 @@
+[[spell]]
+id = 4949
+name = "Harm"
+damage_type = 128
+boost = -60
+boost_variance = -20
+last_modified = "2021-11-01 00:00:00"

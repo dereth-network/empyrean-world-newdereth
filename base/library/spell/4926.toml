@@ -1,0 +1,7 @@
+[[spell]]
+id = 4926
+name = "Smite"
+damage_type = 128
+boost = -400
+boost_variance = -400
+last_modified = "2021-11-01 00:00:00"

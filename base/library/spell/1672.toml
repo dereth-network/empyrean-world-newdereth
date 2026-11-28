@@ -1,0 +1,11 @@
+[[spell]]
+id = 1672
+name = "Stamina to Mana Other III"
+source = 4
+destination = 6
+proportion = 0.5
+loss_percent = -0.05
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 10

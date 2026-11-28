@@ -1,0 +1,61 @@
+[[weenie]]
+class = 22885
+class_name = "shieldbanditnew"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 39
+EncumbranceVal = 500
+ValidLocations = 2097152
+ItemUseable = 1
+UiEffects = 1
+Value = 320
+ArmorType = 2
+ArmorLevel = 150
+CombatUse = 4
+ShieldValue = 150
+PhysicsState = 1044
+ItemSpellcraft = 200
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 100
+HookPlacement = 103
+HookType = 2
+WieldRequirements = 7
+WieldSkillType = 1
+WieldDifficulty = 40
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.6
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.6
+DefaultScale = 1.0
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Bandit Shield"
+
+[weenie.did]
+Setup = 0x02000162
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000097
+Icon = 0x06002956
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+854 = 2.0
+926 = 2.0
+1093 = 2.0
+1485 = 2.0

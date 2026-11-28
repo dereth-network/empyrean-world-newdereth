@@ -1,0 +1,51 @@
+[[weenie]]
+class = 31391
+class_name = "ace31391-ravenbow"
+type = "MissileLauncher"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 29
+EncumbranceVal = 980
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 400
+Bonded = -2
+ResistItemAppraisal = 9999
+DefaultCombatStyle = 16
+WeaponSkill = 47
+AmmoType = 1
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+PhysicsState = 1044
+WeaponType = 8
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+Shade = 0.0
+WeaponLength = 0.0
+MaximumVelocity = 27.5
+WeaponDefense = 1.0
+DefaultScale = 1.1
+WeaponOffense = 1.0
+DamageMod = 2.6
+
+[weenie.string]
+Name = "Raven Bow"
+
+[weenie.did]
+Setup = 0x02001306
+SoundTable = 0x20000014
+PaletteBase = 0x04001A23
+ClothingBase = 0x1000060C
+Icon = 0x06005CCE
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x060030AD

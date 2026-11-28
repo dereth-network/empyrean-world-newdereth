@@ -1,0 +1,7 @@
+[[spell]]
+id = 6079
+name = "Legendary Storm Ward"
+stat_mod_type = 20488
+stat_mod_key = 70
+stat_mod_val = 0.75
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,7 @@
+[[spell]]
+id = 3874
+name = "Death's Aura"
+damage_type = 128
+boost = 8
+boost_variance = 7
+last_modified = "2021-11-01 00:00:00"

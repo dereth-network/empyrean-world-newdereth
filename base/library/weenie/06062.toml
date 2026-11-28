@@ -1,0 +1,56 @@
+[[weenie]]
+class = 6062
+class_name = "robesuckcreaturealuvian"
+type = "Clothing"
+
+[weenie.int]
+ItemType = 4
+PaletteTemplate = 18
+ClothingPriority = 81664
+EncumbranceVal = 200
+Mass = 150
+ValidLocations = 32512
+ItemUseable = 1
+UiEffects = 1
+Value = 1120
+ArmorType = 1
+ArmorLevel = 0
+PhysicsState = 1044
+ItemSpellcraft = 270
+ItemCurMana = 250
+ItemMaxMana = 250
+ItemDifficulty = 20
+ItemSkillLevelLimit = 70
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.015
+Shade = 1.0
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.2
+ArmorModVsFire = 0.2
+ArmorModVsAcid = 0.1
+ArmorModVsElectric = 0.2
+
+[weenie.string]
+Name = "Faran Creature Apprentice Robe"
+ShortDesc = "A finely tailored Aluvian robe for inexperienced mages."
+LongDesc = "A finely tailored Aluvian robe for inexperienced mages."
+ItemHeritageGroupRestriction = "Aluvian"
+
+[weenie.did]
+Setup = 0x020001A6
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000018D
+Icon = 0x06001B98
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x0000001F
+
+[weenie.spell_book]
+563 = 2.0
+1451 = 2.0

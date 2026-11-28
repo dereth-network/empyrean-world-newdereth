@@ -1,0 +1,37 @@
+[[weenie]]
+class = 43019
+class_name = "notelettergreetingsha"
+type = "Book"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 5
+Mass = 230
+ItemUseable = 8
+Value = 10
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Letter From Home"
+LongDesc = "Double-click this note to read it."
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x0600106F
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 1
+max_num_chars_per_page = 1000
+
+[[weenie.book_page]]
+author_id = 0xFFFFFFFF
+author_name = "Isin Dule"
+author_account = "prewritten"
+page_text = "By embracing Shadow now that we have mingled our energies with the Lightbringer's Magics and Life Stones, you have become something more than just Shadows.\n\nThe Umbrean and Penumbraen are the greatest evolution of ourselves as a people. Take the gifts you have been given, this new life, evolved from your last one, and use it to its fullest. Welcome to the Shadow Kingdom.\n\nBeware your older, more mindless cousins. They have fallen too far into the chaos, and will see you as they see all things outside of themselves. They are lost to us.\n"

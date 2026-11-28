@@ -1,0 +1,11 @@
+[[spell]]
+id = 1264
+name = "Drain Mana Other V"
+source = 6
+destination = 6
+proportion = 0.3
+loss_percent = 0.0
+source_loss = 0
+transfer_cap = 120
+max_boost_allowed = 0
+transfer_bitfield = 6

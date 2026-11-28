@@ -1,0 +1,43 @@
+[[weenie]]
+class = 46400
+class_name = "ace46400-tthuunbow"
+type = "MissileLauncher"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 980
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 400
+Bonded = -2
+DefaultCombatStyle = 16
+WeaponSkill = 47
+AmmoType = 1
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+PhysicsState = 1044
+WeaponType = 8
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 27.2
+WeaponDefense = 1.0
+DefaultScale = 1.5
+WeaponOffense = 1.0
+DamageMod = 1.25
+
+[weenie.string]
+Name = "T'thuun Bow"
+
+[weenie.did]
+Setup = 0x0200185D
+SoundTable = 0x20000014
+Icon = 0x06006965
+PhysicsEffectTable = 0x3400002B

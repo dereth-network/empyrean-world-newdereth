@@ -1,0 +1,59 @@
+[[weenie]]
+class = 1439
+class_name = "axeacid"
+type = "MeleeWeapon"
+last_modified = "2021-12-21 17:24:33"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 800
+Mass = 320
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 256
+Value = 2800
+Damage = 16
+DamageType = 32
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 44
+WeaponTime = 60
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 60
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 30
+HookPlacement = 103
+HookType = 2
+WeaponType = 3
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.75
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.05
+WeaponOffense = 1.05
+DamageMod = 1.0
+CriticalMultiplier = 2.5
+
+[weenie.string]
+Name = "Acid Axe"
+LongDesc = "A double-headed battle axe, dripping with vitriol. The handle appears to be made of ivory inlaid with tourmaline."
+
+[weenie.did]
+Setup = 0x020003D6
+Icon = 0x0600254C
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+49 = 2.0
+517 = 2.0
+1020 = 2.0
+1589 = 2.0
+1601 = 2.0
+1613 = 2.0

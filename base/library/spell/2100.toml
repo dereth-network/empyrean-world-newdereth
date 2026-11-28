@@ -1,0 +1,6 @@
+[[spell]]
+id = 2100
+name = "Tattercoat"
+stat_mod_type = 36868
+stat_mod_key = 28
+stat_mod_val = -220.0

@@ -1,0 +1,4061 @@
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 1
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 1
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+probability = 0.2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+probability = 0.2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+probability = 0.6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 1
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+probability = 0.2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+probability = 0.2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+probability = 0.6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 1
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+probability = 0.38
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+probability = 0.47
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 1
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+probability = 0.38
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+probability = 0.47
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 1
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 2
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 2
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+probability = 0.03
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+probability = 0.17
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+probability = 0.8
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 2
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+probability = 0.03
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+probability = 0.17
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+probability = 0.8
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 2
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+probability = 0.18
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+probability = 0.25
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+probability = 0.57
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 2
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+probability = 0.18
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+probability = 0.25
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+probability = 0.57
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 2
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 3
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 3
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+probability = 0.3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+probability = 0.1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+probability = 0.6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 3
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+probability = 0.3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+probability = 0.1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+probability = 0.6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 3
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+probability = 0.5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+probability = 0.35
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 3
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+probability = 0.5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+probability = 0.35
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 3
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 4
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 4
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 4
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 4
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 4
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+probability = 1.0
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 4
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+probability = 0.59
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+probability = 0.41
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 5
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+probability = 0.59
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+probability = 0.41
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 5
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+probability = 0.14
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+probability = 0.14
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+probability = 0.41
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+probability = 0.31
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 5
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+probability = 0.14
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+probability = 0.14
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+probability = 0.41
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+probability = 0.31
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 5
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+probability = 0.36
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+probability = 0.14
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+probability = 0.4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+probability = 0.1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 5
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+probability = 0.36
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+probability = 0.14
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+probability = 0.4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+probability = 0.1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 5
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+probability = 0.5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+probability = 0.5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 6
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+probability = 0.5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+probability = 0.5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 6
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+probability = 0.5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+probability = 0.5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 6
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+probability = 0.5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+probability = 0.5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 6
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+probability = 0.5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+probability = 0.5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 6
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+probability = 0.5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+probability = 0.5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 6
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+probability = 0.59
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+probability = 0.24
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+probability = 0.17
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 7
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+probability = 0.59
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+probability = 0.24
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+probability = 0.17
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 7
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+probability = 0.37
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+probability = 0.09
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+probability = 0.09
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+probability = 0.26
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+probability = 0.19
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 7
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+probability = 0.37
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+probability = 0.09
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+probability = 0.09
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+probability = 0.26
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+probability = 0.19
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 7
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+probability = 0.06
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+probability = 0.38
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+probability = 0.26
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+probability = 0.15
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 7
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+probability = 0.06
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+probability = 0.38
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+probability = 0.26
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+probability = 0.15
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 7
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+probability = 0.75
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+probability = 0.25
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 8
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+probability = 0.75
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+probability = 0.25
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 8
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+probability = 0.1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+probability = 0.5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+probability = 0.4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 8
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+probability = 0.1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+probability = 0.5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+probability = 0.4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 8
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+probability = 0.2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+probability = 0.4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+probability = 0.4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 8
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+probability = 0.2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+probability = 0.4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+probability = 0.4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 8
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+probability = 0.29
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 9
+tier = 1
+probability = 0.71
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+probability = 0.29
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 9
+tier = 2
+probability = 0.71
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+probability = 0.11
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+probability = 0.11
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+probability = 0.32
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 9
+tier = 3
+probability = 0.46
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+probability = 0.11
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+probability = 0.11
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+probability = 0.32
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 9
+tier = 4
+probability = 0.46
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+probability = 0.46
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+probability = 0.18
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+probability = 0.26
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 9
+tier = 5
+probability = 0.1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+probability = 0.46
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+probability = 0.18
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+probability = 0.26
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 9
+tier = 6
+probability = 0.1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+probability = 0.29
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 10
+tier = 1
+probability = 0.71
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+probability = 0.29
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 10
+tier = 2
+probability = 0.71
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+probability = 0.02
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+probability = 0.13
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+probability = 0.39
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 10
+tier = 3
+probability = 0.46
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+probability = 0.02
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+probability = 0.13
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+probability = 0.39
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 10
+tier = 4
+probability = 0.46
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+probability = 0.15
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+probability = 0.2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+probability = 0.45
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 10
+tier = 5
+probability = 0.2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+probability = 0.15
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+probability = 0.2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+probability = 0.45
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 10
+tier = 6
+probability = 0.2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+probability = 0.29
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 11
+tier = 1
+probability = 0.71
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+probability = 0.29
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 11
+tier = 2
+probability = 0.71
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+probability = 0.12
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+probability = 0.36
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 11
+tier = 3
+probability = 0.52
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+probability = 0.12
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+probability = 0.36
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 11
+tier = 4
+probability = 0.52
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+probability = 0.27
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+probability = 0.46
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 11
+tier = 5
+probability = 0.27
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+probability = 0.27
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+probability = 0.46
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 11
+tier = 6
+probability = 0.27
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 12
+tier = 1
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 12
+tier = 2
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+probability = 0.04
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+probability = 0.1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 12
+tier = 3
+probability = 0.86
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+probability = 0.04
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+probability = 0.1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 12
+tier = 4
+probability = 0.86
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+probability = 0.15
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 12
+tier = 5
+probability = 0.7
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+probability = 0.15
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+probability = 0.15
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 12
+tier = 6
+probability = 0.7
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 13
+tier = 1
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 13
+tier = 2
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 13
+tier = 3
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 13
+tier = 4
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 13
+tier = 5
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 13
+tier = 6
+probability = 1.0
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+probability = 1.0
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 14
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+probability = 1.0
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 14
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+probability = 1.0
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 14
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+probability = 1.0
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 14
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+probability = 1.0
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 14
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+probability = 1.0
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 14
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+probability = 0.75
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+probability = 0.25
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 15
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+probability = 0.75
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+probability = 0.25
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 15
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+probability = 0.5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+probability = 0.5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 15
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+probability = 0.5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+probability = 0.5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 15
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+probability = 0.5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+probability = 0.5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 15
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+probability = 0.5
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+probability = 0.5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 15
+tier = 6
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+probability = 1.0
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 16
+tier = 1
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+probability = 1.0
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 16
+tier = 2
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+probability = 1.0
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 16
+tier = 3
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+probability = 1.0
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 16
+tier = 4
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+probability = 1.0
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 16
+tier = 5
+material_id = 72
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 1
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+probability = 1.0
+material_id = 3
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 9
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 51
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 52
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 56
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 65
+
+[[treasure_material_base]]
+material_code = 16
+tier = 6
+material_id = 72

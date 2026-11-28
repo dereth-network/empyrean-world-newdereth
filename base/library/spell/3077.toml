@@ -1,0 +1,6 @@
+[[spell]]
+id = 3077
+name = "Flesh of Flint"
+stat_mod_type = 20488
+stat_mod_key = 67
+stat_mod_val = 2.0

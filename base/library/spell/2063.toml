@@ -1,0 +1,6 @@
+[[spell]]
+id = 2063
+name = "Enfeeble Self VII"
+damage_type = 256
+boost = -50
+boost_variance = -50

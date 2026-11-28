@@ -1,0 +1,30 @@
+[[weenie]]
+class = 9549
+class_name = "deed"
+type = "Deed"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 25
+Mass = 5
+ValidLocations = 16777216
+ItemUseable = 1
+Value = 10
+Bonded = 1
+PhysicsState = 1044
+Attuned = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 2.0
+
+[weenie.string]
+Name = "Deed"
+
+[weenie.did]
+Setup = 0x02000B8B
+SoundTable = 0x20000014
+Icon = 0x060020BF
+PhysicsEffectTable = 0x3400002B

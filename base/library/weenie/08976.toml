@@ -1,0 +1,48 @@
+[[weenie]]
+class = 8976
+class_name = "gemportalholtburg"
+type = "Gem"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 82
+EncumbranceVal = 10
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 25
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 10
+StackUnitValue = 500
+ItemUseable = 8
+UiEffects = 1
+Value = 500
+PhysicsState = 3092
+TargetType = 16
+ItemSpellcraft = 210
+ItemCurMana = 50
+ItemMaxMana = 50
+HookPlacement = 103
+HookType = 2
+SharedCooldown = 1000
+
+[weenie.bool]
+LightsStatus = true
+
+[weenie.float]
+CooldownDuration = 15.0
+
+[weenie.string]
+Name = "Holtburg Portal Gem"
+LongDesc = "Use this gem to summon a short-lived portal to Holtburg. This gem works best if used outside in a relatively flat area."
+
+[weenie.did]
+Setup = 0x02000921
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000010B
+Icon = 0x06002D29
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000009D
+LinkedPortalOne = 0x0000231D

@@ -1,0 +1,11 @@
+[[spell]]
+id = 4344
+name = "Incantation of Nullify Item Magic"
+min_power = 0
+max_power = 435
+power_variance = 1.0
+dispel_school = 3
+align = 0
+number = 6
+number_variance = 0.666
+last_modified = "2021-11-01 00:00:00"

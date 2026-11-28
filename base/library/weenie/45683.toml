@@ -1,0 +1,39 @@
+[[weenie]]
+class = 45683
+class_name = "ace45683-lefthandtether"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 10
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 10
+StackUnitValue = 10
+ItemUseable = 524296
+UiEffects = 1
+Value = 10
+Bonded = 1
+PhysicsState = 1044
+TargetType = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 0.8
+
+[weenie.string]
+Name = "Left-hand Tether"
+Use = "Use this tether on any one-handed weapon to set that weapon to wield in the offhand, for the purposes of Dual Wielding weapons."
+LongDesc = "An enchanted tether, created for Dual Wield fighters and designed to draw a weapon to the left hand when the weapon is wielded."
+
+[weenie.did]
+Setup = 0x020006FF
+SoundTable = 0x20000014
+PaletteBase = 0x04000BF8
+Icon = 0x06007187
+PhysicsEffectTable = 0x3400002B

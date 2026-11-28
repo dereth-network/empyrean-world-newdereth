@@ -1,0 +1,34 @@
+[[weenie]]
+class = 4586
+class_name = "arrowhead"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 0
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitMass = 10
+StackUnitValue = 25
+ItemUseable = 524296
+Value = 25
+PhysicsState = 1044
+TargetType = 134217728
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Bundle of Arrowheads"
+Use = "This item is used in fletching."
+PluralName = "Bundles of Arrowheads"
+
+[weenie.did]
+Setup = 0x020005F6
+SoundTable = 0x20000014
+Icon = 0x06001AFB
+PhysicsEffectTable = 0x3400002B

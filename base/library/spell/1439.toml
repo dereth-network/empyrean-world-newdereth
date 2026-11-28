@@ -1,0 +1,6 @@
+[[spell]]
+id = 1439
+name = "Bafflement Other I"
+stat_mod_type = 36865
+stat_mod_key = 5
+stat_mod_val = -10.0

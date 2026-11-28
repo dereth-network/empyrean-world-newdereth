@@ -1,0 +1,41 @@
+[[weenie]]
+class = 12748
+class_name = "wandtraining"
+type = "Caster"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 32768
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 16777216
+ItemUseable = 1
+Value = 25
+DefaultCombatStyle = 512
+PhysicsState = 1044
+TargetType = 16
+HookPlacement = 103
+HookType = 2
+WeaponType = 0
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponDefense = 1.0
+
+[weenie.string]
+Name = "Training Wand"
+Use = "Use Oil of Rendering on this weapon to create an Academy Wand."
+ShortDesc = "A basic wand forged in the Strathelar Training Academy. This item can be used on an item hook."
+
+[weenie.did]
+Setup = 0x02000ED7
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000442
+Icon = 0x06002A3C
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x400000E1
+MutateFilter = 0x0E000016

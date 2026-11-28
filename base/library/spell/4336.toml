@@ -1,0 +1,11 @@
+[[spell]]
+id = 4336
+name = "Incantation of Nullify Creature Magic Other"
+min_power = 0
+max_power = 435
+power_variance = 1.0
+dispel_school = 4
+align = 2
+number = 6
+number_variance = 0.5
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,6 @@
+[[spell]]
+id = 3041
+name = "Essence Dissolution"
+damage_type = 128
+boost = -175
+boost_variance = 0

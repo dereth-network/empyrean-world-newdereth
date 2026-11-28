@@ -1,0 +1,10 @@
+[[treasure_death]]
+type = 2004
+tier = 8
+loot_quality_mod = 0.3
+unknown_chances = 19
+magic_item_chance = 100
+magic_item_min_amount = 4
+magic_item_max_amount = 5
+magic_item_treasure_type_selection_chances = 1
+last_modified = "2021-11-01 00:00:00"

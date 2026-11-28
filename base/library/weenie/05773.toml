@@ -1,0 +1,640 @@
+[[weenie]]
+class = 5773
+class_name = "towncrieraluvianmale"
+type = "Creature"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 15
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 293
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+AiAcceptEverything = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+UseRadius = 3.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Town Crier"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Herald"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 105 }
+
+[weenie.skill]
+MeleeDefense = { sac = 2, init_level = 1, last_used_time = 439.95466991195207 }
+MissileDefense = { sac = 2, init_level = 1, last_used_time = 439.95466991195207 }
+UnarmedCombat = { sac = 2, init_level = 1, last_used_time = 439.95466991195207 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 121
+palette = 93
+shade = 0.8
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.02
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000090
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.07
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x1300008B
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.12
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000083
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.127
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x13000151
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.085
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Hey, money! I appreciate it. Your contributions are welcome."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.17
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I heard a secret, but it'll cost you more than that."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.265
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "So, Samuel in Eastham claims to have some sort of new wonder drink! He says it cured him of his nightmares. So, I went to the Singularity Caul, got some of those bits he makes the drink from, and gave them over... Can't say that it did much for me outside of clinging to my throat on the way down..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.355
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Have you found them yet? Those Singularity Caul reliquaries I keep hearing about? I hear people have found some strange items in them!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.445
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Lord Kresovus has put out a call for help. The Queen offered her aid, but he said he would rather seek assistance from independent adventurers. I wonder what that's all about?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.535
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Queen is looking for help in finding out how Carlo di Cenza found his way to Dereth. Talk to Antius Blackmoor in Yaraq if you wish to help!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.625
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Last month I found what I thought was the most powerful sword I have yet come across. But this month, I found an even better one! This a good time to be a hunter!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.715
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Has that 50,000 pyreal piece of armor been cluttering up your house chest for too long? Well, go to Shoushi, Yaraq, or Holtburg and sell it!"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.805
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "A friend of mine was hunting the Singularity Caul when he came across a powerful new creature. It was a tough fight, he said, but he got a nifty spear out of the deal."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.895
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "My good friend Loh-Gann Huhjj found a page from Carlo di Cenza's journal on the beach near the northern Beach Fort. It appears to be part of a much larger work. I sure hope he finds all the pieces. I am very interested in this Viamontian's past."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.985
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If you stand on the northern shores and listen closely enough, you can hear the screams of war. What madness makes its home up there? And when will it find its way to our lands?"
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.99
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Oh just like everyone else, my advice is only good enough for a paltry amount of pyreals! Well thank you, Mr. Pyrealbags this'll go a long way toward providing for my family. I'm sure that an egg will feed me, my three kids and my spouse."
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 2
+extent = 1.0
+motion = 0x1300007F
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Oh you just don't know..."
+
+[[weenie.emote]]
+category = "Give"
+probability = 0.995
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Need a vassal? I won't ask for much just some tinkered armor and maybe a tinkered weapon. Oh and maybe a few MMD trade notes, or maybe some golem hearts, wasp wings, armoredillo spines, lugian sinews, dark revenant thigh bones, full sturdy iron key rings, full singularity key rings, or anything else that you don't need."
+
+[[weenie.emote]]
+category = "Give"
+probability = 1.0
+weenie_class_id = 273
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "They say that Asheron went back home. I can't wait to see what he does, now that he's in control of the place."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.09
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Town criers are available in most major towns to tell you of the latest news and events. We'll also give you a piece of information for a bit of money."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.18
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Has it really been a year since poor Samuel was discharged from the Royal Guard? I would like to say Eastham was better for it, but... well... Sam hasn't done much outside of drink."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.27
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I can't wait to put this back together!"
+
+[[weenie.emote.action]]
+type = "DirectBroadcast"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "The Town Crier produces a handful of some blackened mineral."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 3
+delay = 1.0
+extent = 1.0
+message = "Wait, you can't have this! It's mine! If you want some for yourself, you'll have to get it on your own!"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.36
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "I was speaking with a Lugian friend of mine the other day when he mentioned something about a great disturbance. He refused to elaborate, though I plied him with enough ale to drop a horse."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.45
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Have you read Carlo di Cenza's journal? I've never heard of a place called Shadow Pass, though I suspect the world outside of Dereth is much larger than we suspect."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.54
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "If you're looking for some powerful weaponry, I recommend hunting some of Dereth's tougher creatures."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.63
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The vendors in Shoushi, Yaraq, and Holtburg must have benefited from those newly relocated casinos. They seem to have several more pyreals in their possession than usual."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.72
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "What's the story behind these Banished creatures? They sure sound scary to me."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.81
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "Who is this Sezzherei I keep hearing about? And what does he want with the Caul?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.9
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The Queen is greatly disturbed by the recent attack on the Royal Vaults. She fears we may not have heard the last of these mysterious Lugians."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.98
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+delay = 1.0
+extent = 1.0
+message = "The wind from the north grows cold. I fear a storm may be on the horizon."
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.985
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "Did you know that they moved us to a new pay schedule? We only get paid once a month, and only on the first day of the month. But I'm expected to be at my post the same amount of hours... Oh sure the town crier is here for you, but where's the love for us, huh?"
+
+[[weenie.emote]]
+category = "Use"
+probability = 0.99
+
+[[weenie.emote.action]]
+type = "TurnToTarget"
+extent = 1.0
+
+[[weenie.emote.action]]
+type = "Motion"
+order = 1
+extent = 1.0
+motion = 0x1300007D
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 2
+delay = 1.0
+extent = 1.0
+message = "So I'm sure you've noticed that I haven't left this spot in nearly four years. Yeah it's a tough life, standing here all day. Sure... sometimes people are nice enough to give me Shackles of Obedience. But I was wondering...Need a patron?"

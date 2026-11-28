@@ -1,0 +1,35 @@
+[[weenie]]
+class = 5088
+class_name = "stalebread"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 35
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 35
+StackUnitMass = 25
+StackUnitValue = 0
+ItemUseable = 8
+Value = 0
+BoosterEnum = 4
+BoostValue = 3
+PhysicsState = 1044
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Stale Bread"
+Use = "Use this item to eat it."
+ShortDesc = "This is edible but unappetizing food that no vendors will want to buy."
+PluralName = "Loaves of Stale Bread"
+
+[weenie.did]
+Setup = 0x02000176
+SoundTable = 0x20000014
+Icon = 0x0600103F
+PhysicsEffectTable = 0x3400002B

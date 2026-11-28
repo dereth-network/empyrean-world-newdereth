@@ -1,0 +1,7 @@
+[[spell]]
+id = 6153
+name = "Tryptophan Coma"
+stat_mod_type = 20481
+stat_mod_key = 3
+stat_mod_val = 0.01
+last_modified = "2021-11-01 00:00:00"

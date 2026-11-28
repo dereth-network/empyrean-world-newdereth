@@ -1,0 +1,53 @@
+[[weenie]]
+class = 27866
+class_name = "axegurukstone2"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 6400
+Mass = 2560
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 750
+ResistItemAppraisal = 9999
+Damage = 50
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 1
+WeaponTime = 60
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 250
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.5
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 0.3
+WeaponOffense = 1.0
+CriticalMultiplier = 2.5
+CriticalFrequency = 0.2
+IgnoreShield = 0.8
+
+[weenie.string]
+Name = "Stone Axe"
+
+[weenie.did]
+Setup = 0x02001102
+SoundTable = 0x20000014
+Icon = 0x060033E2
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+1615 = 2.0
+1626 = 2.0

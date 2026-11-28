@@ -1,0 +1,31 @@
+[[weenie]]
+class = 15296
+class_name = "atlatldartshaft"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 0
+Mass = 5
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitMass = 5
+StackUnitValue = 25
+Value = 25
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Bundle of Atlatl Dart Shafts"
+PluralName = "Bundles of Atlatl Dart Shafts"
+
+[weenie.did]
+Setup = 0x02000C63
+SoundTable = 0x20000014
+Icon = 0x06002457
+PhysicsEffectTable = 0x3400002B

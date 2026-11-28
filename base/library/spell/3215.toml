@@ -1,0 +1,6 @@
+[[spell]]
+id = 3215
+name = "Underfoot"
+stat_mod_type = 20481
+stat_mod_key = 3
+stat_mod_val = 0.85

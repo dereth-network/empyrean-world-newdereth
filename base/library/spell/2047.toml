@@ -1,0 +1,6 @@
+[[spell]]
+id = 2047
+name = "Demonskin"
+stat_mod_type = 41088
+stat_mod_key = 0
+stat_mod_val = 2000.0

@@ -1,0 +1,30 @@
+[[weenie]]
+class = 1449
+class_name = "cabbageroyal"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 100
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitMass = 50
+StackUnitValue = 48
+ItemUseable = 8
+UiEffects = 4
+Value = 48
+BoosterEnum = 2
+BoostValue = 6
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Royal Cabbage"
+Use = "Use this item to eat it."
+
+[weenie.did]
+Setup = 0x020000ED
+Icon = 0x06001040
+PhysicsEffectTable = 0x3400002B

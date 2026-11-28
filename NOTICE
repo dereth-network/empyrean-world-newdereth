@@ -1,0 +1,38 @@
+New Dereth
+
+This world database is licensed under the GNU Affero General Public License version 3 (LICENSE).
+Rows taken from other sources keep their own notices; see PROVENANCE.md.
+
+ACE-World-Database
+https://github.com/ACEmulator/ACE-World-16PY-Patches
+
+The base's library (base/library) is taken from ACE-World-Database v0.9.296, the ACEmulator project's
+world database of the end of retail, converted to rows and cut to what base/library.txt reaches, under
+the GNU Affero General Public License version 3. It is a modified copy; PROVENANCE.md says how it was
+made.
+
+ACE
+https://github.com/ACEmulator/ACE
+
+The rows are written in ACE's world schema (Database/Base/WorldBase.sql), the ACEmulator project's,
+under the GNU Affero General Public License version 3.
+
+ACE-World-16PY
+https://github.com/ACEmulator/ACE-World-16PY
+
+The weapon skills Emergence gives the library's weapons are taken from ACE-World-16PY v0.8.8, the
+ACEmulator project's world database of February 2005, under the GNU Affero General Public License
+version 3.
+
+yalain-world
+https://github.com/dereth-network/yalain-world
+
+Emergence places its people and camps where yalain-world v0.41.0 places AC2's. yalain-world's rows are
+dedicated to the public domain (CC0 1.0).
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Affero General Public License for more details.
+
+Asheron's Call, Asheron's Call 2 and their data files belong to their owners and are not part of this
+repository.

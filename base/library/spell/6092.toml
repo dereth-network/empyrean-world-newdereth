@@ -1,0 +1,7 @@
+[[spell]]
+id = 6092
+name = "Legendary Flame Bane"
+stat_mod_type = 36872
+stat_mod_key = 17
+stat_mod_val = 0.25
+last_modified = "2021-11-01 00:00:00"

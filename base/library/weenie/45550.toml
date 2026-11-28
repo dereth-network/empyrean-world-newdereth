@@ -1,0 +1,54 @@
+[[weenie]]
+class = 45550
+class_name = "stafftraininglight"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 4
+EncumbranceVal = 400
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 25
+Damage = 9
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 45
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WeaponType = 7
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 1.33
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 0.67
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Training Staff"
+Use = "Use Oil of Rendering on this weapon to create an Academy Staff"
+ShortDesc = "A basic staff forged in the Strathelar Training Academy. This item can be used on an item hook."
+
+[weenie.did]
+Setup = 0x0200013D
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000153
+Icon = 0x060016B1
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014

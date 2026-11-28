@@ -1,0 +1,12 @@
+[[spell]]
+id = 6147
+name = "Entrance to the Frozen Valley"
+position_obj_cell_id = 0x7AE80002
+position_origin_x = 18.433
+position_origin_y = 30.168
+position_origin_z = 120.006
+position_angles_w = -0.514956
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.857217
+last_modified = "2021-11-01 00:00:00"

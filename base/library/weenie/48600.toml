@@ -1,0 +1,46 @@
+[[weenie]]
+class = 48600
+class_name = "ace48600-frozendagger"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 135
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 40
+Bonded = -2
+Damage = 68
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 46
+WeaponTime = 20
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WeaponType = 6
+
+[weenie.bool]
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.5
+DamageVariance = 0.5
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Frozen Dagger"
+ShortDesc = "Ruschk Weapon Group T4"
+LongDesc = "The dagger glistens with destruction as if mirroring the will of the wielder."
+
+[weenie.did]
+Setup = 0x02001344
+SoundTable = 0x20000014
+Icon = 0x06005AF3
+PhysicsEffectTable = 0x3400002B

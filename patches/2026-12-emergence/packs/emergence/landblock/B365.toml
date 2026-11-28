@@ -1,0 +1,8 @@
+[[placement]]
+# Shinoko life stone
+guid = 0x7B365800
+class = 509
+cell = 0xB3650032
+at = [148.988, 30.46, 2.03]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

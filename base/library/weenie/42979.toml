@@ -1,0 +1,48 @@
+[[weenie]]
+class = 42979
+class_name = "gearcraftarmortool"
+type = "CraftTool"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2048
+ClothingPriority = 32768
+EncumbranceVal = 10
+MaxStackSize = 1
+StackSize = 1
+ItemUseable = 524296
+Value = 10
+ArmorLevel = 0
+Bonded = 1
+PhysicsState = 1044
+TargetType = 6
+Attuned = 0
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+ArmorModVsSlash = 1.3
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.4
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Core Plating Integrator"
+LongDesc = "This Aetherium core integrator forges Gear Plating using the materials and magical essence derived from armor and clothing. Use this item on armor and clothing to convert the item to Armor Plating."
+
+[weenie.did]
+Setup = 0x020004DD
+SoundTable = 0x20000014
+Icon = 0x06006AE7
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x06006D70

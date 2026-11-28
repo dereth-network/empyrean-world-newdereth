@@ -1,0 +1,11 @@
+[[spell]]
+id = 3096
+name = "Crypt of Ibrexi Jekti"
+position_obj_cell_id = 0x65450215
+position_origin_x = 160.0
+position_origin_y = -80.0
+position_origin_z = 0.0
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

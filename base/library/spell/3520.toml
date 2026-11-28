@@ -1,0 +1,6 @@
+[[spell]]
+id = 3520
+name = "Nuhmudira's Enlightenment I"
+stat_mod_type = 36880
+stat_mod_key = 40
+stat_mod_val = 10.0

@@ -1,0 +1,45 @@
+[[weenie]]
+class = 23765
+class_name = "lugianmorningstarhollowlow"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 11040
+Mass = 3680
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 850
+ResistMagic = 9999
+Damage = 20
+DamageType = 2
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 5
+WeaponTime = 140
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+WeaponLength = 1.8
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.0
+WeaponOffense = 1.0
+Translucency = 0.7
+
+[weenie.string]
+Name = "Lugian Morning Star"
+
+[weenie.did]
+Setup = 0x0200013C
+SoundTable = 0x20000014
+Icon = 0x060010D0
+PhysicsEffectTable = 0x3400002B

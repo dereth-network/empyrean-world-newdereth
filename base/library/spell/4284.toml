@@ -1,0 +1,7 @@
+[[spell]]
+id = 4284
+name = "Harm Self"
+damage_type = 128
+boost = -100000
+boost_variance = 0
+last_modified = "2021-11-01 00:00:00"

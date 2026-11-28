@@ -1,0 +1,6 @@
+[[spell]]
+id = 3268
+name = "Biting Bonds"
+stat_mod_type = 20482
+stat_mod_key = 1
+stat_mod_val = 0.6

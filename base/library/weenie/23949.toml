@@ -1,0 +1,68 @@
+[[weenie]]
+class = 23949
+class_name = "leggingsaurorblue"
+type = "Clothing"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 2
+ClothingPriority = 768
+EncumbranceVal = 300
+Mass = 400
+ValidLocations = 24576
+ItemUseable = 1
+UiEffects = 1
+Value = 6800
+ArmorType = 32
+ArmorLevel = 225
+ResistMagic = 9999
+PhysicsState = 1044
+ItemSpellcraft = 300
+ItemCurMana = 4000
+ItemMaxMana = 4000
+ItemDifficulty = 50
+WieldRequirements = 2
+WieldSkillType = 34
+WieldDifficulty = 315
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+ManaRate = -0.5
+Shade = 0.5
+ArmorModVsSlash = 0.75
+ArmorModVsPierce = 0.75
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 0.75
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.75
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Auroric Exarch Leggings"
+LongDesc = "A richly enchanted and ornate pair of leggings once worn by the Sentinels of Perfect Light, an order dedicated to aiding Lord Asheron against the darkness."
+
+[weenie.did]
+Setup = 0x020001A8
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000044E
+Icon = 0x06002A60
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+992 = 2.0
+1337 = 2.0
+2350 = 2.0
+2351 = 2.0
+2352 = 2.0
+2353 = 2.0
+2378 = 2.0
+2948 = 2.0
+2960 = 2.0
+2961 = 2.0
+2962 = 2.0

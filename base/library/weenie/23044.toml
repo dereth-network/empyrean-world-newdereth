@@ -1,0 +1,45 @@
+[[weenie]]
+class = 23044
+class_name = "booktinkeringivory"
+type = "Book"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 160
+Mass = 200
+ValidLocations = 0
+ItemUseable = 8
+Value = 90
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = false
+
+[weenie.float]
+DefaultScale = 1.22
+
+[weenie.string]
+Name = "On the Abilities of Salvaged Ivory"
+
+[weenie.did]
+Setup = 0x02000153
+SoundTable = 0x20000014
+Icon = 0x060012D5
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 2
+max_num_chars_per_page = 1000
+
+[[weenie.book_page]]
+author_id = 0xFFFFFFFF
+author_name = "Ciandra"
+author_account = "prewritten"
+page_text = "\nSome items in our world are especially attuned to the very first person who possesses them. Ivory, we have discovered, has the power to break this attunement -- or rather, to transform it into a much more complex relationship. While a simple attuned object cannot leave your person in most cases, a -- how shall we say? -- ivoried object can be stored, or given away, or otherwise removed from you. However, the item which has been so treated can no longer be used for its intended purpose by anyone other than the original possessor.\n"
+
+[[weenie.book_page]]
+page_id = 1
+author_id = 0xFFFFFFFF
+author_name = "Ciandra"
+author_account = "prewritten"
+page_text = "\nWe continue to research this phenomenon, but I include here several pertintent facts that we have discovered. \n\nFirstly, attuned items will only accept ivory from the hands of their possessor, but (luckily) a person of any skill level -- or no skill level -- can apply the salvaged material. \n\nSecondly, the object must be complete before it will accept the ivory. What 'complete' means varies with the items under consideration, but in general there must be no additional crafting that can possibly be done to the item.\n"

@@ -1,0 +1,6 @@
+[[spell]]
+id = 3314
+name = "Chained to the Wall"
+stat_mod_type = 20496
+stat_mod_key = 22
+stat_mod_val = 0.5

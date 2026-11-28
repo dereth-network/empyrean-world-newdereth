@@ -1,0 +1,6 @@
+[[spell]]
+id = 1520
+name = "Frost Lure IV"
+stat_mod_type = 36872
+stat_mod_key = 16
+stat_mod_val = -0.75

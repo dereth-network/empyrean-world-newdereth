@@ -1,0 +1,12 @@
+[[spell]]
+id = 4084
+name = "Bur Recall"
+position_obj_cell_id = 0x009C0247
+position_origin_x = 160.0
+position_origin_y = -70.0
+position_origin_z = -17.995
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107
+last_modified = "2021-11-01 00:00:00"

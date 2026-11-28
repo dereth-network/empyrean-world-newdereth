@@ -1,0 +1,11 @@
+[[spell]]
+id = 3415
+name = "Greater Arena of Kivik Lir"
+position_obj_cell_id = 0x0276027D
+position_origin_x = 100.0
+position_origin_y = -70.0
+position_origin_z = -5.995
+position_angles_w = -0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107

@@ -1,0 +1,7 @@
+[[spell]]
+id = 4117
+name = "Dark Shield"
+stat_mod_type = 20488
+stat_mod_key = 69
+stat_mod_val = 0.67
+last_modified = "2021-11-01 00:00:00"

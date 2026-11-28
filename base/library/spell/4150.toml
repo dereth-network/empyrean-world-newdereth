@@ -1,0 +1,12 @@
+[[spell]]
+id = 4150
+name = "Expulsion from Claude's Mind"
+position_obj_cell_id = 0x1CC2002A
+position_origin_x = 127.5
+position_origin_y = 38.0
+position_origin_z = 20.005
+position_angles_w = -0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.707107
+last_modified = "2021-11-17 16:56:08"

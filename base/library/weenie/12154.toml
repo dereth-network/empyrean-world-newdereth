@@ -1,0 +1,71 @@
+[[weenie]]
+class = 12154
+class_name = "shieldsimulacraimbued"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 5
+EncumbranceVal = 1000
+Mass = 500
+ValidLocations = 2097152
+ItemUseable = 1
+UiEffects = 1
+Value = 5000
+ArmorType = 2
+ArmorLevel = 150
+Bonded = 1
+CombatUse = 4
+PhysicsState = 1044
+ItemSpellcraft = 220
+ItemCurMana = 750
+ItemMaxMana = 750
+ItemDifficulty = 225
+Attuned = 1
+ItemSkillLevelLimit = 300
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+IsSellable = false
+Ivoryable = true
+
+[weenie.float]
+ManaRate = -0.05
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 0.6
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.25
+BulkMod = 1.0
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Imbued Shield of the Simulacra"
+LongDesc = "A shield imbued with the power of the Asteliary Gem."
+
+[weenie.did]
+Setup = 0x02000B64
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000097
+Icon = 0x06002287
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x00000030
+
+[weenie.spell_book]
+2053 = 2.0
+2059 = 2.0
+2087 = 2.0
+2108 = 2.0
+2592 = 2.0
+5849 = 2.0
+5873 = 2.0
+5892 = 2.0

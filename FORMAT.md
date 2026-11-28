@@ -1,0 +1,161 @@
+# The patch-layer format
+
+What `empyrean-world-db` reads: the shared pack format's lineage (dereth-pack), with Empyrean's rows for
+AC1, in ACE's world tables and names. Empyrean's Dereth world (empyrean-world) uses the same format;
+its FORMAT.md shows the rows in full.
+
+## Layers
+
+- **The base** (the packs `world.toml` lists in `packs`: here `base/library` alone) is a whole world: here,
+  the land and the library of AC1 rows beneath every layer. Its first pack is the snapshot the rest fold over;
+  the others set, unset and remove field by field, and a class they add takes one of the world's own ids. A
+  patch never edits it; it changes the world on top of it.
+- **A patch** (`patches/<yyyy-mm>-<name>/`) is a delta on the layer before it (`after` in its `patch.toml`).
+  Its folder is the month it is the game of, and its name in lowercase letters, digits and hyphens.
+- **The lineage** (`lineage` in `world.toml`) lists every patch, oldest first.
+
+The world at patch N is the base with each patch up to N folded in order, field by field. Each field keeps
+its own provenance and the layer that set it.
+
+```text
+world.toml                                packs = ["base/library"], lineage, [base] month, [ids] classes, [land]
+world.lock                                the world builder's ids for its records and cells, generated
+land/generations.tsv, land/vaults.txt     the land converter's ledger, and the AC2 dungeons it writes
+land/start.toml                           where the land's starting area goes: world meters east and north
+land/vista.toml                           the views behind character select, one picked each launch: cameras, as explore mode writes them
+base/library.txt                          what base/library copies from ACE's end-of-retail world
+base/<pack>/pack.toml                     a pack's header (the library's names its source)
+base/library/world-db.toml                the rows' format, era and stamp
+base/<pack>/<kind>/...                    its rows
+patches/<yyyy-mm>-<name>/patch.toml       id, title, date, after, packs, <dat>_iteration
+patches/<yyyy-mm>-<name>/NOTES.md         the patch notes, as a player reads them
+patches/<yyyy-mm>-<name>/packs/<pack>/    its packs of rows, in the order patch.toml lists them
+```
+
+A pack's rows live at its root, a folder per kind. A world builder (Lyceum) may keep its own folders
+beside them, `records/` (its records of the client's files), `edits/` (its edits of the land) and `art/`
+(its pictures); they hold no rows, and the server's tools pass over them. No other folder may.
+
+A pack's name is its own across the world, since the world builder names what it makes by its pack; a
+patch's pack is named for the patch (`patches/2027-01-fixes/packs/fixes/`). The ids the world builder gives
+its records and cells are in `world.lock`, beside `world.toml`, and are committed with them. Two branches
+that both gave ids conflict there: regenerate it, never by hand (`lyceum lock world.toml --dats <client
+folder>`), which keeps every id and numbers again what both gave one id, with the rows that name it.
+
+## The land
+
+The base is served on AC2's land, converted into a data overlay over acclient 00.00.11.6096's files. The
+overlay is made from a server owner's own installs and is never in this repository. `world.toml`'s `[land]`
+names it exactly, and `land/generations.tsv` is the converter's ledger:
+
+| Key | What it pins |
+|---|---|
+| `converter`, `converter_commit` | The tool, `dereth-art newdereth-world`, built from that dereth commit; it reads the rest of `[land]` |
+| `converter_args` | Its options, whose files are read from the repository's folder; every option left out is at its default |
+| `ledger` | Each content the converter has made, with its generation; a build of other content than `content_sha256` is refused unless it is a new land |
+| `ac1_cell_sha256`, `ac1_portal_sha256`, `ac1_local_sha256`, `ac1_highres_sha256` | The SHA-256 of AC1's `client_cell_1.dat`, `client_portal.dat`, `client_local_English.dat` and `client_highres.dat`: each one SHA-256, or a list of them where players hold the file in more than one layout (the English strings: the launcher's copy and another). The land lies over them, so Lyceum opens and publishes the world only over AC1 files that match |
+| `ac1_cell_records`, `ac1_portal_records`, `ac1_local_records`, `ac1_highres_records` | The records each of AC1's files holds, by their digest, the same in every layout of them: a copy whose SHA-256 is none of those pinned but whose records are these is the same file |
+| `ac2_cell_sha256`, `ac2_portal_sha256`, `ac2_local_sha256`, `ac2_highres_sha256` | AC2's `cell_1.dat`, `portal.dat`, `local_English.dat` and `highres.dat` |
+| `content_sha256` | The overlay's content digest: every record it holds (each record's id, its length, its bytes), whatever its iterations. The converter prints it in `stats.txt` (`overlay content ...`) |
+| `generation` | That content's line in the ledger |
+| `cell_iteration`, `portal_iteration` | The iterations the land's files read at through the overlay: the base files' and as many past them as the generation. Closure looks the base's records up in files of these iterations |
+| `cell_overlay_sha256`, `portal_overlay_sha256`, `places_sha256`, `rules_sha256` | The overlay folder's files: `overlay_cell.dat`, `overlay_portal.dat`, `places.tsv` (the map's towns and landmarks), `world.toml` (the land's rules for Empyrean) |
+
+- **The same inputs give the same bytes.** The converter builds deterministically, so a build whose inputs
+  and outputs match every hash here is this land, on any machine.
+- **Why the ledger is here.** A client keeps the land's records, and is sent them again only when the land
+  has newer iterations. The iterations come from the generation, and the generation from the ledger the
+  build is given. With this repository's ledger, every server's build numbers the same content alike. A
+  changed land, from a new converter or new arguments, is a new line in it: generation 2, iterations past the
+  last, so clients holding the old land take the new one.
+- **Changing the land** is a commit that changes `[land]` and the ledger together, with the new hashes.
+- **The ledger numbers what a server serves, too.** A server serves one overlay: the land with the world's
+  own records at a layer over it, built by `lyceum publish`. Its content takes a line in this ledger, past
+  every land's, so a client takes it as newer. Content the ledger lacks is refused to an operator: its author
+  publishes it once with `--number`, which adds the line, and commits the line with the change.
+- **The base's rows are AC1 positions on this land.** A cell a row names is a cell of the converted
+  landblocks, or one of AC1's dungeon rooms the conversion keeps under them.
+- **Closure on the land, today.** `--dats` with the AC1 install and the overlay folder finds the overlay's
+  two files as cell 983 and portal 2073. But it reads each as a file of its own, holding only what the land
+  changes, so an AC1 record the base names (a weenie's setup, a kept dungeon room) is reported missing there.
+  Until the check reads an overlay folder over its base files, those reports are not real.
+
+## Rows
+
+A file holds `[[<kind>]]` rows (`[[weenie]]`, `[[placement]]`, `[[encounter]]`, `[[quest]]`, ...). Each row
+sets one **item**, named from its stable key: `weenie <class>`, `spawn <guid>`, `quest <name>`, ... A
+weenie's property tables (`int`, `did`, `skill`, ...) merge by key, each key a field of its own
+(`int.ItemType`); every list (a create list, the emotes) is one field, replaced whole. Ids a dump numbers
+freely are never written; reading numbers them by one rule, so the same rows always build the same pack.
+
+A house players can buy is its own `[[weenie]]` (its class is its house id), its spawns `[[placement]]`
+rows, and where its house portals lead `[[house_portal]]` rows, each `house-portal <class> <cell>`.
+Lyceum writes a house dropped in a layer this way, and reads and writes `[[house_portal]]` rows as ACE's
+`house_portal` table.
+
+## What a patch's row can do
+
+```toml
+[[weenie]]
+class = 2000001
+int = { Value = 25 }                       # set one property; the rest stay as below
+remove_fields = ["int.ItemUseable"]        # unset fields
+prov = { from = "authored", by = "a-builder" }
+
+[[remove]]
+items = ["spawn 0x7A9B400A"]              # take items away
+```
+
+- **Add** an item with a new key: a weenie of this world's own takes one of its classes, `[ids] classes`
+  in `world.toml` (New Dereth's are 2,000,000 to 2,999,999).
+- **Change** an item: only the fields the row names.
+- **Remove** an item, or a field of one. A patch's `[[remove]]` rows are kept in one file of its pack,
+  `remove.toml`, so what a patch takes away is read in one place.
+
+## Checking and building
+
+```text
+empyrean-import world check --world world.toml [--dumps <folder>] [--dats <folder>]...
+empyrean-import world build --world world.toml [--layer <id>] --out world.pack [--sql <folder>] [--dumps <folder>] [--dats <folder>]...
+```
+
+- **`world check`** folds every layer and lists, layer by layer, what the fold finds (two packs setting a
+  field differently, a removal of what nothing sets, drift at a checkpoint, a change to the value already
+  below, an edit a later layer hides) and the references to nothing a layer makes: a placement, create
+  list, generator, emote or wielded treasure naming a class no weenie has, a cook book naming no recipe,
+  a spell no spell row has, a link to no placement, a creature's death treasure type in neither treasure
+  table. It fails on any error. A reference to nothing that a snapshot brings (the base's, a
+  checkpoint's) is its source's own: a warning, said once, where it comes in.
+- **The loot swap.** A world's loot is the source's (a `loot-policy` and `grouped-treasure` rows) or
+  ACE's (no `loot-policy`, `treasure_death` rows). The layer where it becomes ACE's does three things at
+  once: it removes `loot-policy` and every `grouped-treasure <type>`, and adds `[[treasure_death]]` rows
+  for the types its creatures name. Each part alone is an error, and so is a treasure type in both
+  tables. A checkpoint whose source's loot is ACE's, over a world whose loot was the source's, is the
+  swap: the check reports it there.
+- **Closure**, with `--dats`: every record a layer's world names (a weenie's setup, motion table, sound
+  table, icons, palettes, textures and parts; every cell a placement, an encounter, a position, a
+  generator or an emote names) is looked up in the data files that layer serves. A patch names them in
+  `patch.toml` (`portal_iteration`, `cell_iteration`, `highres_iteration`), and the base in `world.toml`'s
+  `[land]`. `--dats` names folders of data files, each file known by its header and its iteration, so a
+  folder of captures from many months serves every layer it holds files for. Give it only complete
+  files: a cell file a player's client saved holds only what that player visited. A record the layer's
+  files lack is an error where the layer's own rows name it or the files below it held it; a warning
+  where the world below named it and no files were checked for it there, and at a snapshot, its
+  source's own. A layer whose files aren't among those given says so in a line and isn't checked.
+- **`world build`** folds the world up to `--layer` (the last, when left out), refuses it when the check
+  finds an error in any layer up to it, and writes Empyrean's pack, the same bytes for the same rows.
+  `--sql` also writes the layer's world as ACE's SQL: `world.sql`, ACE's world schema (WorldBase.sql at
+  `47edade3`, an emote action's `motion` unsigned as ACE's world releases have it) with every row as ACE's
+  own writers write it; and `empyrean.sql`, applied after it, what stock ACE has no table for (recipes
+  with current-vital preconditions, source loot). Loaded into an empty database in that order they are
+  the world, and `empyrean-import --sql <an empty file> --patches world.sql --patches empyrean.sql` builds
+  the same pack from them.
+- **`--dumps`** names the folder a checkpoint's pinned dump is read from; without it, the folder
+  `EMPYREAN_WORLD_DUMPS` names, else the per-user cache `empyrean-import fetch` fills.
+
+## Per patch
+
+- `patch.toml`: its id, title, date, the layer before it, its packs and its client data's iterations.
+- `NOTES.md`: the patch notes, as a player reads them.
+- `packs/`: its rows.
+- `migrations/`, when a patch renames or removes things characters may hold: what becomes of them.

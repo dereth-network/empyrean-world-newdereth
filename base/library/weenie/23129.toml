@@ -1,0 +1,46 @@
+[[weenie]]
+class = 23129
+class_name = "clubthrowingfirevod"
+type = "Missile"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 23
+Mass = 15
+ValidLocations = 4194304
+MaxStackSize = 40
+StackSize = 1
+StackUnitEncumbrance = 23
+StackUnitMass = 15
+StackUnitValue = 20
+ItemUseable = 1
+UiEffects = 32
+Value = 20
+Damage = 48
+DamageType = 16
+DefaultCombatStyle = 128
+WeaponSkill = 12
+WeaponTime = 20
+CombatUse = 2
+PhysicsState = 132116
+
+[weenie.bool]
+Inelastic = true
+
+[weenie.float]
+WeaponLength = 0.54
+DamageVariance = 0.25
+RotationSpeed = 2.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Fire Throwing Club"
+
+[weenie.did]
+Setup = 0x020004F2
+SoundTable = 0x20000014
+Icon = 0x06001942
+PhysicsEffectTable = 0x3400002B

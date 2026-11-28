@@ -1,0 +1,6 @@
+[[spell]]
+id = 2995
+name = "Power of the Dragon"
+stat_mod_type = 36865
+stat_mod_key = 1
+stat_mod_val = 2.0

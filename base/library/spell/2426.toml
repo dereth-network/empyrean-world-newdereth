@@ -1,0 +1,6 @@
+[[spell]]
+id = 2426
+name = "Strong Pull"
+stat_mod_type = 36868
+stat_mod_key = 60
+stat_mod_val = 15.0

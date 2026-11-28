@@ -1,0 +1,6 @@
+[[spell]]
+id = 3039
+name = "Death's Feast"
+damage_type = 128
+boost = -150
+boost_variance = 0

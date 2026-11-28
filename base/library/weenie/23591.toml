@@ -1,0 +1,59 @@
+[[weenie]]
+class = 23591
+class_name = "crownenergynew"
+type = "Clothing"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 82
+ClothingPriority = 16384
+EncumbranceVal = 200
+Mass = 200
+ValidLocations = 1
+ItemUseable = 1
+UiEffects = 1
+Value = 3000
+ArmorType = 32
+ArmorLevel = 130
+PhysicsState = 1044
+ItemSpellcraft = 150
+ItemCurMana = 1320
+ItemMaxMana = 1320
+ItemDifficulty = 100
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+IgnoreCloIcons = true
+
+[weenie.float]
+ManaRate = -0.025
+Shade = 0.66
+ArmorModVsSlash = 1.3
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.4
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Energy Crown"
+LongDesc = "A crown made of some sort of solidified energy.  When you wear it, you feel revitalized and protected."
+
+[weenie.did]
+Setup = 0x02000B58
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000323
+Icon = 0x06002275
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+191 = 2.0
+277 = 2.0
+1069 = 2.0
+1484 = 2.0

@@ -1,0 +1,55 @@
+[[weenie]]
+class = 29980
+class_name = "axethrowingknightextreme"
+type = "Missile"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 23
+Mass = 15
+ValidLocations = 4194304
+MaxStackSize = 40
+StackSize = 1
+StackUnitEncumbrance = 23
+StackUnitMass = 15
+StackUnitValue = 4
+ItemUseable = 1
+Value = 4
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 45
+DamageType = 4
+DefaultCombatStyle = 128
+WeaponSkill = 47
+WeaponTime = 20
+CombatUse = 2
+PhysicsState = 132116
+WeaponType = 10
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Inelastic = true
+Attackable = true
+
+[weenie.float]
+WeaponLength = 0.54
+DamageVariance = 0.45
+MaximumVelocity = 27.2
+RotationSpeed = 2.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Throwing Axe"
+
+[weenie.did]
+Setup = 0x0200130A
+SoundTable = 0x20000014
+Icon = 0x06005AE8
+PhysicsEffectTable = 0x3400002B

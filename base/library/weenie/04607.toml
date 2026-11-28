@@ -1,0 +1,26 @@
+[[weenie]]
+class = 4607
+class_name = "servicequicknessother2"
+type = "Generic"
+
+[weenie.int]
+ItemType = 1048576
+EncumbranceVal = 0
+Mass = 0
+ValidLocations = 0
+ItemUseable = 1
+Value = 200
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = false
+VendorService = true
+
+[weenie.string]
+Name = "Quickness Other II"
+
+[weenie.did]
+Setup = 0x020000EB
+Icon = 0x06001386
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000057C

@@ -1,0 +1,11 @@
+[[spell]]
+id = 3631
+name = "Portal to the Renegade Fortress"
+position_obj_cell_id = 0x2D5B001E
+position_origin_x = 79.219
+position_origin_y = 132.168
+position_origin_z = 36.194
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

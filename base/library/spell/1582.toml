@@ -1,0 +1,6 @@
+[[spell]]
+id = 1582
+name = "Weaken Lock II"
+stat_mod_type = 36868
+stat_mod_key = 38
+stat_mod_val = -25.0

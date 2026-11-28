@@ -1,0 +1,65 @@
+[[weenie]]
+class = 9597
+class_name = "lobowquiddity"
+type = "MissileLauncher"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 550
+Mass = 140
+ValidLocations = 4194304
+ItemUseable = 1
+UiEffects = 1
+Value = 2000
+Damage = 0
+DefaultCombatStyle = 16
+WeaponSkill = 47
+WeaponTime = 50
+AmmoType = 1
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 200
+PhysicsState = 3092
+ItemSpellcraft = 400
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 50
+HookPlacement = 103
+HookType = 2
+WeaponType = 8
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 26.3
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 2.13
+
+[weenie.string]
+Name = "Bow of the Quiddity"
+ShortDesc = "A weapon made of a strange pulsating energy."
+LongDesc = "A weapon made of a strange pulsating energy."
+
+[weenie.did]
+Setup = 0x02000A77
+SoundTable = 0x20000014
+Icon = 0x060020CE
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+1603 = 2.0
+1615 = 2.0
+1625 = 2.0

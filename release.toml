@@ -1,0 +1,17 @@
+# The inputs of the next release (.github/workflows/release.yml). Change one and the release's bytes
+# change, so bump the version. The checkpoints' dumps are pinned by the checkpoints themselves.
+
+name = "empyrean-world-newdereth"
+version = ""
+
+[converter]
+# A commit of dereth-network/dereth whose `empyrean-import world release` builds this world.
+url = "https://github.com/dereth-network/dereth"
+commit = ""
+cargo_lock_sha256 = ""
+toolchain = ""
+
+[manifest]
+# What the release's manifest.json must hash to. A release whose manifest differs is refused: change
+# this only on purpose.
+sha256 = ""

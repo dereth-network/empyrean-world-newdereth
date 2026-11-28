@@ -1,0 +1,116 @@
+[[placement]]
+# Mount Esper camp c-2024
+guid = 0x74F92800
+class = 2103003
+cell = 0x4F920002
+at = [19.7, 41.9, 18.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-262
+guid = 0x74F92801
+class = 2103006
+cell = 0x4F92000A
+at = [31.9, 40.8, 16.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-4394
+guid = 0x74F92802
+class = 2103007
+cell = 0x4F920002
+at = [13.1, 42.1, 20.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-4395
+guid = 0x74F92803
+class = 2103008
+cell = 0x4F920005
+at = [12.4, 115.5, 26.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-506
+guid = 0x74F92804
+class = 2103009
+cell = 0x4F920006
+at = [14.3, 124.3, 26.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-871
+guid = 0x74F92805
+class = 2103009
+cell = 0x4F92000C
+at = [28.2, 87.8, 21.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-2023
+guid = 0x74F92806
+class = 2103012
+cell = 0x4F920013
+at = [67.3, 70.0, 16.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-507
+guid = 0x74F92807
+class = 2103009
+cell = 0x4F920025
+at = [106.8, 110.8, 16.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-873
+guid = 0x74F92808
+class = 2103009
+cell = 0x4F92001B
+at = [76.4, 63.0, 16.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-2022
+guid = 0x74F92809
+class = 2103003
+cell = 0x4F920010
+at = [46.8, 168.1, 17.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-4400
+guid = 0x74F9280A
+class = 2103013
+cell = 0x4F920010
+at = [38.2, 174.1, 19.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-505
+guid = 0x74F9280B
+class = 2103009
+cell = 0x4F920010
+at = [42.0, 179.6, 19.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-5074
+guid = 0x74F9280C
+class = 2103010
+cell = 0x4F92001E
+at = [87.3, 129.8, 16.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2581
+name = "Minor Focus"
+stat_mod_type = 36865
+stat_mod_key = 5
+stat_mod_val = 5.0

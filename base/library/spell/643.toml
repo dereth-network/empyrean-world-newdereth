@@ -1,0 +1,6 @@
+[[spell]]
+id = 643
+name = "War Magic Ineptitude Self III"
+stat_mod_type = 36880
+stat_mod_key = 34
+stat_mod_val = -20.0

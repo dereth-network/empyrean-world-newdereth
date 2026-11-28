@@ -1,0 +1,7 @@
+[[spell]]
+id = 4024
+name = "Asheron's Lesser Benediction"
+stat_mod_type = 20482
+stat_mod_key = 1
+stat_mod_val = 1.1
+last_modified = "2021-11-01 00:00:00"

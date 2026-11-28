@@ -1,0 +1,12 @@
+[[spell]]
+id = 4991
+name = "Jump Puzzle Bypass"
+position_obj_cell_id = 0x8802019C
+position_origin_x = 32.0
+position_origin_y = -30.0
+position_origin_z = -18.0
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.707107
+last_modified = "2024-05-26 19:09:10"

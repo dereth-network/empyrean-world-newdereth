@@ -1,0 +1,65 @@
+[[weenie]]
+class = 12121
+class_name = "tumerokspearpalenquallow-xp"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 500
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 1
+Value = 0
+Bonded = -2
+ResistMagic = 9999
+ResistItemAppraisal = 9999
+Damage = 34
+DamageType = 2
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 9
+WeaponTime = 12
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 200
+ItemCurMana = 800
+ItemMaxMana = 800
+ItemDifficulty = 150
+Attuned = 1
+ItemSkillLevelLimit = 100
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 1.5
+DamageVariance = 0.6
+WeaponDefense = 1.05
+WeaponOffense = 1.06
+
+[weenie.string]
+Name = "Palenqual's Taiaha"
+ShortDesc = "A taiaha fused to a triple totem."
+LongDesc = "A taiaha fused to a triple totem. It almost seems as if the totem's creatures are moving."
+
+[weenie.did]
+Setup = 0x02000AF4
+SoundTable = 0x20000014
+Icon = 0x06002222
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+ItemSkillLimit = 0x00000009
+
+[weenie.spell_book]
+2438 = 2.0
+2441 = 2.0
+2444 = 2.0
+2448 = 2.0
+2451 = 2.0
+2454 = 2.0
+2465 = 2.0
+2471 = 2.0
+2474 = 2.0

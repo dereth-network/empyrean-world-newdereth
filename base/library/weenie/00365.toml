@@ -1,0 +1,33 @@
+[[weenie]]
+class = 365
+class_name = "parchment"
+type = "Book"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 25
+Mass = 5
+ValidLocations = 0
+ItemUseable = 8
+Value = 10
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Parchment"
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x06001310
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 1
+max_num_chars_per_page = 1000

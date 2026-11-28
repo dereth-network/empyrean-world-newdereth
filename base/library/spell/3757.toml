@@ -1,0 +1,6 @@
+[[spell]]
+id = 3757
+name = "Master Salvager's Boon"
+stat_mod_type = 36880
+stat_mod_key = 40
+stat_mod_val = 45.0

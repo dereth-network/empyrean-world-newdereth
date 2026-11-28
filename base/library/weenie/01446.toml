@@ -1,0 +1,31 @@
+[[weenie]]
+class = 1446
+class_name = "meatfireauroch"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 100
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitMass = 50
+StackUnitValue = 20
+ItemUseable = 8
+UiEffects = 4
+Value = 20
+BoosterEnum = 2
+BoostValue = 4
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Fire Auroch Meat"
+Use = "Use this item to eat it."
+PluralName = "Fire Auroch Steaks"
+
+[weenie.did]
+Setup = 0x020000F6
+Icon = 0x06001048
+PhysicsEffectTable = 0x3400002B

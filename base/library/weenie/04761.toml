@@ -1,0 +1,30 @@
+[[weenie]]
+class = 4761
+class_name = "flour"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 50
+StackUnitMass = 25
+StackUnitValue = 3
+ItemUseable = 524296
+Value = 3
+PhysicsState = 1044
+TargetType = 4194336
+
+[weenie.string]
+Name = "Flour"
+Use = "This item is used in cooking."
+PluralName = "Bags of Flour"
+
+[weenie.did]
+Setup = 0x02000606
+SoundTable = 0x20000014
+Icon = 0x06001A07
+PhysicsEffectTable = 0x3400002B

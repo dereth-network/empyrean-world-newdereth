@@ -1,0 +1,7 @@
+[[spell]]
+id = 4056
+name = "Journeyman Cook's Inspiration"
+stat_mod_type = 36880
+stat_mod_key = 39
+stat_mod_val = 10.0
+last_modified = "2021-11-07 08:12:46"

@@ -1,0 +1,56 @@
+[[weenie]]
+class = 1438
+class_name = "spearfire"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 500
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 32
+Value = 1200
+Damage = 15
+DamageType = 16
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 45
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 15
+ItemCurMana = 900
+ItemMaxMana = 900
+ItemDifficulty = 50
+ItemSkillLevelLimit = 250
+HookPlacement = 103
+HookType = 2
+WeaponType = 5
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.06
+WeaponLength = 1.5
+DamageVariance = 0.6
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Fire Spear"
+LongDesc = "A flaming spear wrestled from the grasp of a treacherous banderling rogue."
+
+[weenie.did]
+Setup = 0x020003D4
+Icon = 0x060010D9
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x00000009
+
+[weenie.spell_book]
+1095 = 2.0
+1591 = 2.0
+1604 = 2.0
+1615 = 2.0
+1626 = 2.0

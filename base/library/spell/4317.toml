@@ -1,0 +1,8 @@
+[[spell]]
+id = 4317
+name = "Incantation of Mana Drain Self"
+stat_mod_val = 90.0
+damage_type = 512
+boost = -48
+boost_variance = -42
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,31 @@
+[[weenie]]
+class = 1445
+class_name = "fishfresh"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 100
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitMass = 50
+StackUnitValue = 15
+ItemUseable = 8
+UiEffects = 16
+Value = 15
+BoosterEnum = 4
+BoostValue = 18
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Fresh Fish"
+Use = "Use this item to eat it."
+PluralName = "Fresh Fish"
+
+[weenie.did]
+Setup = 0x020000F2
+Icon = 0x06001045
+PhysicsEffectTable = 0x3400002B

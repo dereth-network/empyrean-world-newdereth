@@ -1,0 +1,11 @@
+[[spell]]
+id = 1285
+name = "Mana to Health Other II"
+source = 6
+destination = 2
+proportion = 0.5
+loss_percent = 0.1
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 10

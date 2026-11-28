@@ -1,0 +1,11 @@
+[[spell]]
+id = 3624
+name = "Portal to Hills Citadel"
+position_obj_cell_id = 0xD3380005
+position_origin_x = 5.5
+position_origin_y = 109.8
+position_origin_z = 168.5
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

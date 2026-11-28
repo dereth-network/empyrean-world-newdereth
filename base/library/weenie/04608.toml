@@ -1,0 +1,26 @@
+[[weenie]]
+class = 4608
+class_name = "servicefocusother"
+type = "Generic"
+
+[weenie.int]
+ItemType = 1048576
+EncumbranceVal = 0
+Mass = 0
+ValidLocations = 0
+ItemUseable = 1
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = false
+VendorService = true
+
+[weenie.string]
+Name = "Focus Other I"
+
+[weenie.did]
+Setup = 0x020000EB
+Icon = 0x06001375
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000593

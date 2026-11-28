@@ -1,0 +1,8 @@
+[[placement]]
+# Lost Wish camp c-4974
+guid = 0x7779A800
+class = 2103026
+cell = 0x779A0006
+at = [3.9, 128.3, 36.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,6 @@
+[[quest]]
+name = "ObeliskArwicRuby"
+min_delta = 0
+max_solves = 1
+message = "Found the ruby obelisk"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

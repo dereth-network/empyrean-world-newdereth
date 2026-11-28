@@ -1,0 +1,6 @@
+[[spell]]
+id = 3269
+name = "Under The Lash"
+stat_mod_type = 41088
+stat_mod_key = 0
+stat_mod_val = -250.0

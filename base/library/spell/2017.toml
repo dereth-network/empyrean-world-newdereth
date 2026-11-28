@@ -1,0 +1,6 @@
+[[spell]]
+id = 2017
+name = "Bunny Smite"
+damage_type = 128
+boost = -1000
+boost_variance = -5000

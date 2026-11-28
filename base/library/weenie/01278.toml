@@ -1,0 +1,34 @@
+[[weenie]]
+class = 1278
+class_name = "keybanditprison"
+type = "Key"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 50
+Mass = 20
+ItemUseable = 2097160
+Value = 100
+MaxStructure = 15
+Structure = 15
+PhysicsState = 1044
+TargetType = 640
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Key"
+Inscription = "Property of the Bandit Castle Prison: Bridge Access"
+ScribeName = "Cragsworth"
+KeyCode = "keybanditprison"
+Use = "Use this item on a locked door or chest to unlock it."
+ShortDesc = "This key opens a prison cell in the Bandit Castle Prison."
+LongDesc = "This key opens a prison cell in the Bandit Castle Prison."
+
+[weenie.did]
+Setup = 0x02000160
+SoundTable = 0x20000014
+Icon = 0x06001413
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,11 @@
+[[spell]]
+id = 2331
+name = "Health to Mana Other VII"
+source = 2
+destination = 6
+proportion = 0.5
+loss_percent = -0.75
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 10

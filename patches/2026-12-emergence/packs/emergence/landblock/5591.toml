@@ -1,0 +1,53 @@
+[[placement]]
+# Millstone life stone
+guid = 0x75591800
+class = 509
+cell = 0x55910010
+at = [32.493, 176.48, 101.112]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Provisioner
+guid = 0x75591801
+class = 2013262
+cell = 0x55910008
+at = [22.051, 183.066, 100.554]
+rotation = [0.9239, 0.0, 0.0, -0.3827]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Healer
+guid = 0x75591802
+class = 2013268
+cell = 0x55910010
+at = [39.005, 185.441, 99.654]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone: portal to Dungeon Manor
+guid = 0x75591803
+class = 1123
+cell = 0x55910010
+at = [40.493, 182.48, 101.112]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone: portal to Shoushi Grotto
+guid = 0x75591804
+class = 1124
+cell = 0x55910010
+at = [24.493, 182.48, 101.112]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone: portal to Kehan
+guid = 0x75591805
+class = 2200013
+cell = 0x55910010
+at = [32.493, 185.48, 101.112]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

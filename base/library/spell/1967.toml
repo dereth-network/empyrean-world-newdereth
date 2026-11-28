@@ -1,0 +1,10 @@
+[[spell]]
+id = 1967
+name = "Cleanse Life Magic Other"
+min_power = 0
+max_power = 135
+power_variance = 1.0
+dispel_school = 2
+align = 0
+number = 3
+number_variance = 0.666

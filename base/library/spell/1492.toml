@@ -1,0 +1,6 @@
+[[spell]]
+id = 1492
+name = "Brittlemail VI"
+stat_mod_type = 36868
+stat_mod_key = 28
+stat_mod_val = -200.0

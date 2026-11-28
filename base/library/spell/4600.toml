@@ -1,0 +1,7 @@
+[[spell]]
+id = 4600
+name = "Incantation of Mana Conversion Ineptitude Self"
+stat_mod_type = 36880
+stat_mod_key = 16
+stat_mod_val = -45.0
+last_modified = "2021-11-01 00:00:00"

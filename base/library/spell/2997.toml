@@ -1,0 +1,6 @@
+[[spell]]
+id = 2997
+name = "Splendor of the Firebird"
+stat_mod_type = 36865
+stat_mod_key = 5
+stat_mod_val = 2.0

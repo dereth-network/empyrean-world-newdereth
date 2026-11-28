@@ -1,0 +1,6 @@
+[[spell]]
+id = 964
+name = "Faithlessness Other I"
+stat_mod_type = 36880
+stat_mod_key = 36
+stat_mod_val = -10.0

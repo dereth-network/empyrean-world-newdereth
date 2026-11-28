@@ -1,0 +1,8 @@
+[[placement]]
+# Rithwic life stone
+guid = 0x76E83800
+class = 509
+cell = 0x6E83003E
+at = [178.157, 138.514, 36.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

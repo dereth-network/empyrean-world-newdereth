@@ -1,0 +1,11 @@
+[[spell]]
+id = 3594
+name = "Underpassage of Hizk Ri's Temple"
+position_obj_cell_id = 0x00FD074E
+position_origin_x = 100.0
+position_origin_y = -50.0
+position_origin_z = 24.0
+position_angles_w = 0.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -1.0

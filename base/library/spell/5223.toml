@@ -1,0 +1,7 @@
+[[spell]]
+id = 5223
+name = "Sigil of Fury XV (Critical Damage)"
+stat_mod_type = 33591300
+stat_mod_key = 314
+stat_mod_val = 15.0
+last_modified = "2021-11-01 00:00:00"

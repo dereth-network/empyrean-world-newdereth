@@ -1,0 +1,12 @@
+[[spell]]
+id = 4954
+name = "Crystalline Portal"
+position_obj_cell_id = 0x316D003A
+position_origin_x = 170.867
+position_origin_y = 36.0659
+position_origin_z = 290.005
+position_angles_w = 0.999297
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.037491
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,17 @@
+# Viamontian names: a given name of two parts, then a family name of two.
+[[name_table]]
+heritage = "Viamontian"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: name tables" }
+
+[[name_table.slot]]
+parts = { Ar = 2, Bel = 2, Cas = 2, Dor = 1, El = 2, Fau = 1, Gil = 1, Lou = 2, Mar = 3, Ren = 2, Sev = 1, Val = 2 }
+
+[[name_table.slot]]
+parts = { "" = 1, ane = 2, ard = 1, ette = 2, iel = 2, ien = 2, ine = 3, os = 1 }
+
+[[name_table.slot]]
+word = true
+parts = { Bel = 2, Cour = 2, Fer = 1, Lis = 1, Mont = 3, Roch = 2, Sauv = 1, Val = 2 }
+
+[[name_table.slot]]
+parts = { ac = 1, ard = 2, elle = 1, enne = 2, ier = 3, ois = 2 }

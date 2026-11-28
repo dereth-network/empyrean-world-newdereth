@@ -1,0 +1,6 @@
+[[spell]]
+id = 1992
+name = "Camping Mastery"
+stat_mod_type = 36880
+stat_mod_key = 38
+stat_mod_val = 1.0

@@ -1,0 +1,7 @@
+[[spell]]
+id = 3817
+name = "Hunter's Ward"
+stat_mod_type = 41088
+stat_mod_key = 0
+stat_mod_val = 30.0
+last_modified = "2021-11-01 00:00:00"

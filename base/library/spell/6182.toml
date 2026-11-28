@@ -1,0 +1,7 @@
+[[spell]]
+id = 6182
+name = "Over-Exerted"
+stat_mod_type = 163856
+stat_mod_key = 0
+stat_mod_val = -500.0
+last_modified = "2025-05-11 01:41:51"

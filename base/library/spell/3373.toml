@@ -1,0 +1,7 @@
+[[spell]]
+id = 3373
+name = "Diseased Air"
+damage_type = 512
+boost = -5000
+boost_variance = 0
+last_modified = "2021-11-01 00:00:00"

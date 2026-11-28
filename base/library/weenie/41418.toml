@@ -1,0 +1,29 @@
+[[weenie]]
+class = 41418
+class_name = "ace41418-leatherstrap"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 10
+MaxStackSize = 10
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitValue = 100
+ItemUseable = 524296
+Value = 100
+PhysicsState = 1044
+TargetType = 67108864
+HookType = 9
+
+[weenie.string]
+Name = "Leather Strap"
+ShortDesc = "This item is used in Item Tinkering."
+LongDesc = " A leather strap."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+Icon = 0x06006A96
+PhysicsEffectTable = 0x3400002B

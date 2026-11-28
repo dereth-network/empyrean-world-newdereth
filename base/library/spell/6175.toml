@@ -1,0 +1,7 @@
+[[spell]]
+id = 6175
+name = "Increasing Pain"
+stat_mod_type = 33591300
+stat_mod_key = 307
+stat_mod_val = 10.0
+last_modified = "2025-05-11 01:41:51"

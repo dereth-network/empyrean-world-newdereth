@@ -1,0 +1,71 @@
+[[placement]]
+# Arwic Alda Woldmore
+guid = 0x76398800
+class = 2012390
+cell = 0x63980033
+at = [157.798, 60.244, 178.191]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Mara Elmwell
+guid = 0x76398801
+class = 2012394
+cell = 0x6398002B
+at = [138.879, 59.059, 176.054]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Lorel Mossley
+guid = 0x76398802
+class = 2012396
+cell = 0x63980034
+at = [166.367, 73.793, 179.054]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Sel the Overseer
+guid = 0x76398803
+class = 2012089
+cell = 0x63980020
+at = [89.317, 188.342, 152.248]
+rotation = [0.7049, 0.0, 0.0, 0.7093]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Provisioner
+guid = 0x76398804
+class = 2013262
+cell = 0x63980036
+at = [165.617, 142.764, 179.054]
+rotation = [0.9924, 0.0, 0.0, -0.1229]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Archmage
+guid = 0x76398805
+class = 2300010
+cell = 0x6398003E
+at = [168.617, 142.764, 179.054]
+rotation = [0.9924, 0.0, 0.0, -0.1229]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Bowyer
+guid = 0x76398806
+class = 2013266
+cell = 0x63980038
+at = [159.072, 168.4, 179.054]
+rotation = [0.9924, 0.0, 0.0, -0.1229]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Healer
+guid = 0x76398807
+class = 2013268
+cell = 0x6398003F
+at = [181.617, 164.717, 179.055]
+rotation = [0.6026, 0.0, 0.0, 0.798]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

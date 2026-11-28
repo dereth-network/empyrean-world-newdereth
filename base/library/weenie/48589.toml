@@ -1,0 +1,49 @@
+[[weenie]]
+class = 48589
+class_name = "ace48589-icyclub"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 5
+EncumbranceVal = 350
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 350
+Bonded = -2
+Damage = 45
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 45
+WeaponTime = 40
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+WeaponType = 4
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+CombatSpeed = 37.0
+WeaponLength = 1.5
+DamageVariance = 0.4
+MaximumVelocity = 0.0
+
+[weenie.string]
+Name = "Icy Club"
+ShortDesc = "Ruschk Weapon Group T2"
+LongDesc = "The club glistens with destruction as if mirroring the will of the wielder."
+
+[weenie.did]
+Setup = 0x02001343
+SoundTable = 0x20000014
+Icon = 0x06005AF1
+PhysicsEffectTable = 0x3400002B

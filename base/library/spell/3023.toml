@@ -1,0 +1,11 @@
+[[spell]]
+id = 3023
+name = "Greater Battle Dungeon Sending from Xarabydun"
+position_obj_cell_id = 0x6544020D
+position_origin_x = 30.0
+position_origin_y = -119.5
+position_origin_z = 24.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

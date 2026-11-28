@@ -1,0 +1,44 @@
+[[weenie]]
+class = 29971
+class_name = "spearknighthigh"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 700
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 425
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 48
+DamageType = 2
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 44
+WeaponTime = 0
+CombatUse = 1
+PhysicsState = 1044
+WeaponType = 5
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 1.5
+DamageVariance = 0.5
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Partizan"
+
+[weenie.did]
+Setup = 0x02001340
+SoundTable = 0x20000014
+Icon = 0x06005AEB
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014

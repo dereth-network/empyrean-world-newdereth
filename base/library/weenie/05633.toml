@@ -1,0 +1,30 @@
+[[weenie]]
+class = 5633
+class_name = "rabbitcarcass"
+type = "Food"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 300
+Mass = 230
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 300
+StackUnitMass = 230
+StackUnitValue = 10
+ItemUseable = 8
+Value = 10
+BoosterEnum = 4
+BoostValue = 1
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Rabbit Carcass"
+Use = "Use this item to eat it."
+
+[weenie.did]
+Setup = 0x020006F2
+SoundTable = 0x20000014
+Icon = 0x06001B3B
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,7 @@
+[[spell]]
+id = 4040
+name = "Master's Innervation"
+stat_mod_type = 20488
+stat_mod_key = 3
+stat_mod_val = 11.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,7 @@
+[[spell]]
+id = 4069
+name = "Mucor Jolt"
+damage_type = 128
+boost = 0
+boost_variance = -70
+last_modified = "2021-11-01 00:00:00"

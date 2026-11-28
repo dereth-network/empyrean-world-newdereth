@@ -1,0 +1,6 @@
+[[spell]]
+id = 1117
+name = "Blade Protection Other III"
+stat_mod_type = 20488
+stat_mod_key = 64
+stat_mod_val = 0.67

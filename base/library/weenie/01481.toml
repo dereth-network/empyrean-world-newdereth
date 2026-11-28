@@ -1,0 +1,59 @@
+[[weenie]]
+class = 1481
+class_name = "quarterstafffire"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 14
+EncumbranceVal = 200
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 32
+Value = 3000
+Damage = 14
+DamageType = 16
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 46
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 65
+ItemCurMana = 300
+ItemMaxMana = 300
+ItemDifficulty = 23
+HookPlacement = 103
+HookType = 2
+WeaponType = 7
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 1.33
+DamageVariance = 0.3
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 0.8
+WeaponOffense = 1.0
+DamageMod = 1.0
+CriticalFrequency = 0.33
+
+[weenie.string]
+Name = "Quarter Staff of Fire"
+LongDesc = "A flaming staff wrestled from the grasp of a treacherous banderling bandit."
+
+[weenie.did]
+Setup = 0x02000E32
+Icon = 0x060010D2
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+836 = 2.0
+1589 = 2.0
+1602 = 2.0
+1613 = 2.0
+1624 = 2.0

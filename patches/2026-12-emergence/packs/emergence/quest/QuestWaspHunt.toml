@@ -1,0 +1,6 @@
+[[quest]]
+name = "QuestWaspHunt"
+min_delta = 0
+max_solves = 10
+message = "Wasps killed for Mara Elmwell"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

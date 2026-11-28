@@ -1,0 +1,6 @@
+[[spell]]
+id = 2071
+name = "Harm Self VII"
+damage_type = 128
+boost = -40
+boost_variance = -35

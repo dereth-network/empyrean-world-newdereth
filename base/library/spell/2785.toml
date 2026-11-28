@@ -1,0 +1,6 @@
+[[spell]]
+id = 2785
+name = "Lesser Stasis Field"
+stat_mod_type = 40961
+stat_mod_key = 0
+stat_mod_val = -20.0

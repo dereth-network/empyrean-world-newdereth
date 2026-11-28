@@ -1,0 +1,6 @@
+[[spell]]
+id = 2083
+name = "Robustification"
+damage_type = 256
+boost = 100
+boost_variance = 100

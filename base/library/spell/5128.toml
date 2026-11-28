@@ -1,0 +1,7 @@
+[[spell]]
+id = 5128
+name = "Answer of Loyalty (Stamina) I"
+stat_mod_type = 36866
+stat_mod_key = 3
+stat_mod_val = 2.0
+last_modified = "2021-11-01 00:00:00"

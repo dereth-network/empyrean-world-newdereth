@@ -1,0 +1,8 @@
+[[placement]]
+# Cavendo life stone
+guid = 0x7887B800
+class = 509
+cell = 0x887B0034
+at = [147.865, 93.66, 17.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

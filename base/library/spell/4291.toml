@@ -1,0 +1,7 @@
+[[spell]]
+id = 4291
+name = "Incantation of Armor Self"
+stat_mod_type = 33595520
+stat_mod_key = 0
+stat_mod_val = 250.0
+last_modified = "2021-11-01 00:00:00"

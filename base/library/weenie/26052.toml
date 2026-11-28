@@ -1,0 +1,50 @@
+[[weenie]]
+class = 26052
+class_name = "swordburunboneextreme"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 450
+Mass = 180
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 1150
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 38
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 11
+WeaponTime = 40
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 250
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 0
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 1.1
+DamageVariance = 0.5
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Bone Sword"
+
+[weenie.did]
+Setup = 0x0200103A
+SoundTable = 0x20000014
+Icon = 0x060030B5
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+
+[weenie.spell_book]
+1616 = 2.0
+1627 = 2.0

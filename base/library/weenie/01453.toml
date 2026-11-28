@@ -1,0 +1,44 @@
+[[weenie]]
+class = 1453
+class_name = "bracersfire"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 14
+ClothingPriority = 8192
+EncumbranceVal = 270
+Mass = 90
+ValidLocations = 4096
+ItemUseable = 1
+UiEffects = 32
+Value = 60
+ArmorType = 2
+ArmorLevel = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+Shade = 0.66
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.3
+ArmorModVsFire = 1.3
+ArmorModVsAcid = 0.3
+ArmorModVsElectric = 0.6
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Fire Bracers"
+
+[weenie.did]
+Setup = 0x020000D1
+PaletteBase = 0x0400007E
+ClothingBase = 0x1000000C
+Icon = 0x06000FE4
+PhysicsEffectTable = 0x3400002B

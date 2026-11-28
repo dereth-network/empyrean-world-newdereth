@@ -1,0 +1,8 @@
+[[placement]]
+# Cragstone camp c-6240
+guid = 0x75A8F800
+class = 2103022
+cell = 0x5A8F0020
+at = [91.2, 172.4, 44.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

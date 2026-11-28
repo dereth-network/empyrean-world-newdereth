@@ -1,0 +1,7 @@
+[[spell]]
+id = 1614
+name = "Aura of Blood Drinker Self IV"
+stat_mod_type = 33591300
+stat_mod_key = 360
+stat_mod_val = 12.0
+last_modified = "2021-11-01 00:00:00"

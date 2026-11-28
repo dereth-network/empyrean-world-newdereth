@@ -1,0 +1,7 @@
+[[spell]]
+id = 4810
+name = "Journeyman Enchanter's Creature Aptitude"
+stat_mod_type = 33591312
+stat_mod_key = 31
+stat_mod_val = 10.0
+last_modified = "2021-11-01 00:00:00"

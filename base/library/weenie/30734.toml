@@ -1,0 +1,32 @@
+[[weenie]]
+class = 30734
+class_name = "blackeyedpeas"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 85
+Mass = 85
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 85
+StackUnitMass = 85
+StackUnitValue = 60
+ItemUseable = 8
+Value = 60
+BoosterEnum = 4
+BoostValue = 20
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Bowl of Black-Eyed Peas"
+Use = "Use this item to eat it."
+ShortDesc = "A hearty bowl of black-eyed peas, a food traditionally eaten by the tribes of Ispar's Pine Curtain Forest during the celebration of the new year."
+PluralName = "Bowls of Black-Eyed Peas"
+
+[weenie.did]
+Setup = 0x020012BA
+SoundTable = 0x20000014
+Icon = 0x0600371D
+PhysicsEffectTable = 0x3400002B

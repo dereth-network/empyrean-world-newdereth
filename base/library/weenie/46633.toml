@@ -1,0 +1,49 @@
+[[weenie]]
+class = 46633
+class_name = "ace46633-lightninglongbow"
+type = "MissileLauncher"
+last_modified = "2023-04-09 17:44:47"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 82
+EncumbranceVal = 980
+ValidLocations = 4194304
+ItemUseable = 1
+UiEffects = 64
+Value = 0
+Bonded = -2
+DamageType = 64
+DefaultCombatStyle = 16
+WeaponSkill = 47
+WeaponTime = -1
+AmmoType = 1
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+PhysicsState = 1044
+HookType = 2
+ElementalDamageBonus = 16
+WeaponType = 8
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = 0.0
+MaximumVelocity = 26.3
+WeaponDefense = 1.0
+DefaultScale = 1.1
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Lightning Longbow"
+
+[weenie.did]
+Setup = 0x020011F7
+SoundTable = 0x20000014
+PaletteBase = 0x0400196D
+ClothingBase = 0x10000589
+Icon = 0x060035FE
+PhysicsEffectTable = 0x3400002B

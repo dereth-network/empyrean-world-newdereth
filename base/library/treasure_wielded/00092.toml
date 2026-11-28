@@ -1,0 +1,23 @@
+[[treasure_wielded]]
+type = 92
+
+[[treasure_wielded.entry]]
+weenie_class_id = 43
+probability = 1.0
+set_start = true
+has_sub_set = true
+last_modified = "2022-01-08 18:29:57"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 353
+probability = 1.0
+set_start = true
+has_sub_set = true
+last_modified = "2022-01-08 18:29:57"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 38047
+probability = 1.0
+set_start = true
+continues_previous_set = true
+last_modified = "2022-01-08 18:29:57"

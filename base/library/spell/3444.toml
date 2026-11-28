@@ -1,0 +1,10 @@
+[[spell]]
+id = 3444
+name = "Justice of The Sleeping One"
+min_power = 0
+max_power = 350
+power_variance = 1.0
+dispel_school = 4
+align = 1
+number = 10
+number_variance = 0.5

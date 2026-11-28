@@ -1,0 +1,7 @@
+[[spell]]
+id = 4663
+name = "Epic Defender"
+stat_mod_type = 36872
+stat_mod_key = 169
+stat_mod_val = 0.07
+last_modified = "2021-11-01 00:00:00"

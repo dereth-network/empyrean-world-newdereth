@@ -1,0 +1,6 @@
+[[spell]]
+id = 3082
+name = "Exposed Flesh"
+stat_mod_type = 20488
+stat_mod_key = 69
+stat_mod_val = 2.9

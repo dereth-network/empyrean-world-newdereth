@@ -1,0 +1,32 @@
+[[weenie]]
+class = 1263
+class_name = "keygreenmirechest"
+type = "Key"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 50
+Mass = 20
+ItemUseable = 2097160
+Value = 100
+MaxStructure = 1
+Structure = 1
+PhysicsState = 1044
+TargetType = 640
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Key"
+KeyCode = "chestgreenmire3"
+Use = "Use this item on a locked door or chest to unlock it."
+ShortDesc = "This key was found in the Green Mire Grave."
+LongDesc = "This key unlocks a chest in the Green Mire Grave."
+
+[weenie.did]
+Setup = 0x02000160
+SoundTable = 0x20000014
+Icon = 0x06001415
+PhysicsEffectTable = 0x3400002B

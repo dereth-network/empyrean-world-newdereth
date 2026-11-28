@@ -1,0 +1,26 @@
+[[placement]]
+# Lost Wish camp c-2211
+guid = 0x7779E800
+class = 2103003
+cell = 0x779E0002
+at = [17.9, 37.0, 10.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-5133
+guid = 0x7779E801
+class = 2103010
+cell = 0x779E000E
+at = [25.1, 139.1, 12.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-5132
+guid = 0x7779E802
+class = 2103010
+cell = 0x779E0024
+at = [102.0, 88.5, 14.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

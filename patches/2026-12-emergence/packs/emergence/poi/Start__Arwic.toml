@@ -1,0 +1,4 @@
+[[poi]]
+name = "Start: Arwic"
+weenie_class_id = 2300001
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

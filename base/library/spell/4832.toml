@@ -1,0 +1,7 @@
+[[spell]]
+id = 4832
+name = "Novice Leaper's Jumping Aptitude"
+stat_mod_type = 33591312
+stat_mod_key = 22
+stat_mod_val = 3.0
+last_modified = "2021-11-01 00:00:00"

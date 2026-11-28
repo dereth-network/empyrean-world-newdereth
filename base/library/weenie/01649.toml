@@ -1,0 +1,30 @@
+[[weenie]]
+class = 1649
+class_name = "taperpink"
+type = "SpellComponent"
+
+[weenie.int]
+ItemType = 4096
+EncumbranceVal = 4
+Mass = 100
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 4
+StackUnitMass = 100
+StackUnitValue = 25
+ItemUseable = 1
+Value = 25
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Pink Taper"
+
+[weenie.did]
+Setup = 0x020003F5
+SoundTable = 0x20000014
+PaletteBase = 0x040009F2
+ClothingBase = 0x100000B7
+Icon = 0x060013A5
+PhysicsEffectTable = 0x3400002B
+SpellComponent = 0x00000040

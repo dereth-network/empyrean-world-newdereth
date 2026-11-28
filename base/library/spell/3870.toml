@@ -1,0 +1,10 @@
+[[spell]]
+id = 3870
+name = "Syphon Creature Essence"
+min_power = 0
+max_power = 135
+power_variance = 1.0
+align = 1
+number = 3
+number_variance = 0.666
+last_modified = "2021-11-01 00:00:00"

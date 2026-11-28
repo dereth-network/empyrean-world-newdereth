@@ -1,0 +1,7 @@
+[[spell]]
+id = 4774
+name = "Effective Frost Resistance"
+stat_mod_type = 33574920
+stat_mod_key = 68
+stat_mod_val = 0.9
+last_modified = "2021-11-01 00:00:00"

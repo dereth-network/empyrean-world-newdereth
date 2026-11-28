@@ -1,0 +1,7 @@
+[[spell]]
+id = 2062
+name = "Anemia"
+damage_type = 256
+boost = -52
+boost_variance = -53
+last_modified = "2021-11-01 00:00:00"

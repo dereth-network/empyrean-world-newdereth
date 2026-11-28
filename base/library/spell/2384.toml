@@ -1,0 +1,6 @@
+[[spell]]
+id = 2384
+name = "Arcane Restoration"
+stat_mod_type = 20488
+stat_mod_key = 5
+stat_mod_val = 2.0

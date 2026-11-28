@@ -1,0 +1,224 @@
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7800
+class = 2103072
+cell = 0x01F70101
+at = [46.8255, -87.6271, -35.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7801
+class = 2103072
+cell = 0x01F70103
+at = [23.9089, -31.2195, -29.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7802
+class = 2103072
+cell = 0x01F70109
+at = [19.914, -60.4288, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7803
+class = 2103072
+cell = 0x01F7010C
+at = [17.2725, -78.125, -29.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7804
+class = 2103072
+cell = 0x01F7010E
+at = [22.2606, -90.5585, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7805
+class = 2103072
+cell = 0x01F7010F
+at = [30.0, 0.0, -29.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7806
+class = 2103072
+cell = 0x01F70118
+at = [32.1781, -70.916, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7807
+class = 2103072
+cell = 0x01F7011F
+at = [40.1127, -10.239, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7808
+class = 2103072
+cell = 0x01F70123
+at = [37.6336, -34.9522, -29.4467]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7809
+class = 2103072
+cell = 0x01F7012A
+at = [49.0053, -19.9582, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F780A
+class = 2103072
+cell = 0x01F7012E
+at = [59.0067, -3.7571, -29.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F780B
+class = 2103072
+cell = 0x01F7013A
+at = [71.3472, -17.8771, -29.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F780C
+class = 2103072
+cell = 0x01F7013F
+at = [79.8614, -28.4219, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F780D
+class = 2103072
+cell = 0x01F70144
+at = [81.729, -50.0, -29.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F780E
+class = 2103072
+cell = 0x01F7014B
+at = [80.5633, -76.1911, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F780F
+class = 2103072
+cell = 0x01F7014F
+at = [90.3466, -61.6974, -29.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7810
+class = 2103072
+cell = 0x01F70152
+at = [104.881, -21.7202, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7811
+class = 2103072
+cell = 0x01F7015A
+at = [102.067, -81.2246, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7812
+class = 2103072
+cell = 0x01F70162
+at = [112.882, -38.0071, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7813
+class = 2103072
+cell = 0x01F70163
+at = [113.17, -50.0936, -29.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7814
+class = 2103072
+cell = 0x01F70169
+at = [121.247, -60.1247, -29.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7815
+class = 2103072
+cell = 0x01F7016C
+at = [120.0, -72.1771, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7816
+class = 2103072
+cell = 0x01F70175
+at = [139.38, -74.075, -29.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto spawns
+guid = 0x701F7817
+class = 2103072
+cell = 0x01F70178
+at = [141.418, -87.8734, -29.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Shoushi Grotto: way back to Millstone
+guid = 0x701F7818
+class = 2200004
+cell = 0x01F701E5
+at = [90.2224, -92.2508, -6.0]
+rotation = [0.0, 0.0, 0.0, -1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

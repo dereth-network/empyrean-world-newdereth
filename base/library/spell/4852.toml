@@ -1,0 +1,7 @@
+[[spell]]
+id = 4852
+name = "Journeyman Negator's Magic Resistance"
+stat_mod_type = 33591312
+stat_mod_key = 15
+stat_mod_val = 10.0
+last_modified = "2021-11-01 00:00:00"

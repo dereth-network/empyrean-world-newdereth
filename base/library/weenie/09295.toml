@@ -1,0 +1,42 @@
+[[weenie]]
+class = 9295
+class_name = "toolpyramidquest"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 8
+EncumbranceVal = 40
+Mass = 40
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 40
+StackUnitMass = 40
+StackUnitValue = 10000
+ItemUseable = 524296
+Value = 10000
+PhysicsState = 1044
+TargetType = 128
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.75
+
+[weenie.string]
+Name = "Intricate Carving Tool"
+Use = "Use to carve out keys."
+ShortDesc = "A multipurpose tool used to sculpt golem hearts."
+LongDesc = "A multipurpose tool used to sculpt golem hearts and virindi artifacts. "
+
+[weenie.did]
+Setup = 0x0200012E
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000146
+Icon = 0x06001FC4
+PhysicsEffectTable = 0x3400002B

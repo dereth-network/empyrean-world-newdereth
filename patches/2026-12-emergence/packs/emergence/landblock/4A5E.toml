@@ -1,0 +1,8 @@
+[[placement]]
+# Linvak Tukal life stone
+guid = 0x74A5E800
+class = 509
+cell = 0x4A5E0013
+at = [64.313, 55.737, 91.734]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

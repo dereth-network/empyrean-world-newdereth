@@ -1,0 +1,35 @@
+[[weenie]]
+class = 4757
+class_name = "carvingknife"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 50
+StackUnitMass = 25
+StackUnitValue = 25
+ItemUseable = 524296
+Value = 25
+PhysicsState = 1044
+TargetType = 71303584
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Carving Knife"
+Use = "This item is used in cooking and miscellaneous crafts"
+
+[weenie.did]
+Setup = 0x02000603
+SoundTable = 0x20000014
+Icon = 0x06001ADE
+PhysicsEffectTable = 0x3400002B

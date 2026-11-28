@@ -1,0 +1,65 @@
+[[weenie]]
+class = 1517
+class_name = "shieldfiery"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+EncumbranceVal = 650
+Mass = 200
+ValidLocations = 2097152
+ItemUseable = 1
+UiEffects = 32
+Value = 7500
+ArmorType = 2
+ArmorLevel = 100
+CombatUse = 4
+PhysicsState = 1044
+ItemSpellcraft = 162
+ItemCurMana = 248
+ItemMaxMana = 576
+ItemDifficulty = 71
+ItemSkillLevelLimit = 182
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.066
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.1
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 0.5
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.3
+ArmorModVsElectric = 0.6
+DefaultScale = 0.75
+BulkMod = 1.0
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Fiery Shield"
+ShortDesc = "A fiery shield."
+LongDesc = "A fiery shield that seems to give resistance against fire."
+
+[weenie.did]
+Setup = 0x020003D8
+PaletteBase = 0x04000A23
+ClothingBase = 0x1000009A
+Icon = 0x060014A6
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x00000007
+
+[weenie.spell_book]
+810 = 2.0
+1483 = 2.0
+1550 = 2.0

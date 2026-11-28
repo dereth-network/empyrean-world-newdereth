@@ -1,0 +1,6 @@
+[[spell]]
+id = 3048
+name = "Minor Benediction of Immortality"
+stat_mod_type = 36866
+stat_mod_key = 1
+stat_mod_val = 5.0

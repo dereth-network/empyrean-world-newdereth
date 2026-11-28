@@ -1,0 +1,4 @@
+[[add-dungeon]]
+name = "dungeon-01ce"
+template = 0x01CE
+from = "files"

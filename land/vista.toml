@@ -1,0 +1,18 @@
+# The views behind New Dereth's character select; each run of Dereth shows one of them, picked at
+# random. The converter copies this file into the overlay folder (`--vista land/vista.toml`), where
+# Dereth reads it. Each camera is in the form explore mode writes a location: block, meters east, north
+# and up from its south-west corner, then yaw and pitch in radians.
+
+version = 1
+
+# The Aulatah Colossus astride its river, seen from the north over the falls.
+[[vista]]
+camera = "0x9375 [186.0 146.0 114.7] yaw 3.1416 pitch -0.0208"
+
+# Arwic on its hill, from the southwest.
+[[vista]]
+camera = "0x6297 [37.0 41.0 245.3] yaw -0.7854 pitch -0.1185"
+
+# Cragstone from above, looking north-northeast over the town.
+[[vista]]
+camera = "0x5D8B [1.1 111.9 119.6] yaw -0.3491 pitch -0.2378"

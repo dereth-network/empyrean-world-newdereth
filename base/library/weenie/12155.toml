@@ -1,0 +1,66 @@
+[[weenie]]
+class = 12155
+class_name = "shieldsimulacra"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 5
+EncumbranceVal = 1000
+Mass = 500
+ValidLocations = 2097152
+ItemUseable = 1
+UiEffects = 1
+Value = 3000
+ArmorType = 2
+ArmorLevel = 120
+Bonded = 1
+CombatUse = 4
+PhysicsState = 1044
+ItemSpellcraft = 220
+ItemCurMana = 650
+ItemMaxMana = 650
+ItemDifficulty = 150
+Attuned = 1
+ItemSkillLevelLimit = 225
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+Ivoryable = true
+
+[weenie.float]
+ManaRate = -0.033
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 0.6
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+DefaultScale = 1.25
+BulkMod = 1.0
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Shield of the Simulacra"
+LongDesc = "A shield enchanted with powerful magic, taken from the Northern Infiltrator Keep dungeon."
+Quest = "ShieldSimulacra"
+
+[weenie.did]
+Setup = 0x02000162
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000097
+Icon = 0x06002288
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x00000030
+
+[weenie.spell_book]
+1332 = 2.0
+1378 = 2.0
+1486 = 2.0

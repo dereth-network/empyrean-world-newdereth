@@ -1,0 +1,6 @@
+[[spell]]
+id = 1642
+name = "Defenselessness Self V"
+stat_mod_type = 36880
+stat_mod_key = 7
+stat_mod_val = -30.0

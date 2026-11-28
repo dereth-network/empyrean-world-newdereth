@@ -1,0 +1,11 @@
+[[spell]]
+id = 2480
+name = "Free Trip to the Gharun'dim Casino"
+position_obj_cell_id = 0x7E64001D
+position_origin_x = 85.0
+position_origin_y = 108.0
+position_origin_z = 12.0
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107

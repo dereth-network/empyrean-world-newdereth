@@ -1,0 +1,12 @@
+[[spell]]
+id = 5018
+name = "Story of the Unknown Warrior"
+position_obj_cell_id = 0x7E0403F2
+position_origin_x = 189.785
+position_origin_y = -405.169
+position_origin_z = 0.01
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2023-03-23 00:00:00"

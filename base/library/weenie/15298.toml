@@ -1,0 +1,32 @@
+[[weenie]]
+class = 15298
+class_name = "wrappedatlatldartshaft"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 0
+Mass = 5
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitMass = 5
+StackUnitValue = 250
+Value = 250
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Wrapped Bundle of Atlatl Dartshafts"
+PluralName = "Wrapped Bundles of Atlatl Dartshafts"
+
+[weenie.did]
+Setup = 0x02000C64
+SoundTable = 0x20000014
+Icon = 0x06002463
+PhysicsEffectTable = 0x3400002B

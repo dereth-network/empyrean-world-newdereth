@@ -1,0 +1,205 @@
+[[weenie]]
+class = 223
+class_name = "reedsharkpup"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 16
+PaletteTemplate = 64
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 8
+CombatMode = 2
+TargetingTactic = 13
+PhysicsState = 1032
+ShowableOnRadar = 2
+XpOverride = 1000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.067
+StaminaRate = 5.0
+ManaRate = 2.0
+Shade = 0.5
+ArmorModVsSlash = 0.13
+ArmorModVsPierce = 0.3
+ArmorModVsBludgeon = 0.7
+ArmorModVsCold = 0.12
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.3
+VisualAwarenessRange = 22.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ResistSlash = 0.6
+ResistPierce = 0.75
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.66
+ResistAcid = 1.0
+ResistElectric = 0.75
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Reedshark Pup"
+
+[weenie.did]
+Setup = 0x02000039
+MotionTable = 0x0900001A
+SoundTable = 0x20000010
+CombatTable = 0x3000000A
+PaletteBase = 0x040001C1
+ClothingBase = 0x10000064
+Icon = 0x06001223
+PhysicsEffectTable = 0x34000024
+DeathTreasureType = 0x000001CB
+
+[weenie.attribute]
+Strength = { init_level = 65 }
+Endurance = { init_level = 80 }
+Quickness = { init_level = 70 }
+Coordination = { init_level = 65 }
+Focus = { init_level = 40 }
+Self = { init_level = 25 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1, current_level = 41 }
+MaxStamina = { init_level = 50, current_level = 130 }
+MaxMana = { current_level = 25 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 16 }
+MissileDefense = { sac = 3, init_level = 44 }
+MagicDefense = { sac = 3, init_level = 16 }
+Deception = { sac = 2, init_level = 35 }
+Jump = { sac = 2, init_level = 60 }
+Run = { sac = 2, init_level = 50 }
+LightWeapons = { sac = 3, init_level = 10 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 10, d_var = 0.75, base_armor = 40, armor_vs_slash = 5, armor_vs_pierce = 12, armor_vs_bludgeon = 28, armor_vs_cold = 5, armor_vs_fire = 28, armor_vs_acid = 24, armor_vs_electric = 12, bh = 2, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 2, d_val = 5, d_var = 0.5, base_armor = 30, armor_vs_slash = 4, armor_vs_pierce = 9, armor_vs_bludgeon = 21, armor_vs_cold = 4, armor_vs_fire = 21, armor_vs_acid = 18, armor_vs_electric = 9, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 2, d_val = 5, d_var = 0.5, base_armor = 30, armor_vs_slash = 4, armor_vs_pierce = 9, armor_vs_bludgeon = 21, armor_vs_cold = 4, armor_vs_fire = 21, armor_vs_acid = 18, armor_vs_electric = 9, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 35, armor_vs_slash = 5, armor_vs_pierce = 11, armor_vs_bludgeon = 25, armor_vs_cold = 4, armor_vs_fire = 25, armor_vs_acid = 21, armor_vs_electric = 11, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 4238
+shade = 0.08
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.92
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.075
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.125
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.15
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

@@ -1,0 +1,42 @@
+[[weenie]]
+class = 40266
+class_name = "ace40266-tthuunaegis"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+EncumbranceVal = 300
+ValidLocations = 2097152
+ItemUseable = 1
+Value = 0
+ArmorLevel = 50
+Bonded = -2
+CombatUse = 4
+PhysicsState = 1044
+Attuned = 1
+HookType = 2
+ImbuedEffect = 536870912
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.float]
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 0.9
+ArmorModVsBludgeon = 0.9
+ArmorModVsCold = 0.9
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 0.9
+DefaultScale = 1.2
+AbsorbMagicDamage = 0.25
+
+[weenie.string]
+Name = "T'thuun Aegis"
+
+[weenie.did]
+Setup = 0x02001880
+SoundTable = 0x20000014
+Icon = 0x06006970
+PhysicsEffectTable = 0x3400002B

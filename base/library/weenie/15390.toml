@@ -1,0 +1,47 @@
+[[weenie]]
+class = 15390
+class_name = "simizharalimstatue-monsteronly"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 27
+EncumbranceVal = 400
+Mass = 160
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 160
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 40
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 11
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 0.68
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 3.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Bronze Zharalim Simi"
+
+[weenie.did]
+Setup = 0x0200013F
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000136
+Icon = 0x06001643
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014

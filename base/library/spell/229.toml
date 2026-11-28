@@ -1,0 +1,6 @@
+[[spell]]
+id = 229
+name = "Mana Depletion Self VI"
+stat_mod_type = 20488
+stat_mod_key = 5
+stat_mod_val = 0.54

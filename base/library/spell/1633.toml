@@ -1,0 +1,6 @@
+[[spell]]
+id = 1633
+name = "Leaden Weapon VI"
+stat_mod_type = 36868
+stat_mod_key = 49
+stat_mod_val = 60.0

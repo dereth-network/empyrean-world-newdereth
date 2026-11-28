@@ -1,0 +1,6 @@
+[[spell]]
+id = 849
+name = "Fire Protection Other IV"
+stat_mod_type = 20488
+stat_mod_key = 67
+stat_mod_val = 0.57

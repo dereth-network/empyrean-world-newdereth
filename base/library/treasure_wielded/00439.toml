@@ -1,0 +1,38 @@
+[[treasure_wielded]]
+type = 439
+
+[[treasure_wielded.entry]]
+weenie_class_id = 23747
+stack_size = 1
+probability = 0.9
+set_start = true
+
+[[treasure_wielded.entry]]
+weenie_class_id = 7578
+stack_size = 1
+probability = 0.1
+
+[[treasure_wielded.entry]]
+weenie_class_id = 23741
+probability = 0.35
+set_start = true
+
+[[treasure_wielded.entry]]
+weenie_class_id = 23759
+probability = 0.2
+
+[[treasure_wielded.entry]]
+weenie_class_id = 23755
+probability = 0.2
+
+[[treasure_wielded.entry]]
+weenie_class_id = 23767
+probability = 0.15
+
+[[treasure_wielded.entry]]
+weenie_class_id = 7577
+probability = 0.05
+
+[[treasure_wielded.entry]]
+weenie_class_id = 23765
+probability = 0.05

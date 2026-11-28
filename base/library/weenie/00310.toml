@@ -1,0 +1,47 @@
+[[weenie]]
+class = 310
+class_name = "clubthrowing"
+type = "Missile"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 15
+Mass = 15
+ValidLocations = 4194304
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 15
+StackUnitMass = 15
+StackUnitValue = 4
+ItemUseable = 1
+Value = 4
+Damage = 10
+DamageType = 4
+DefaultCombatStyle = 128
+WeaponSkill = 12
+WeaponTime = 20
+CombatUse = 2
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inelastic = true
+
+[weenie.float]
+WeaponLength = 0.54
+DamageVariance = 0.25
+RotationSpeed = 2.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Throwing Club"
+
+[weenie.did]
+Setup = 0x0200012B
+SoundTable = 0x20000014
+Icon = 0x06001942
+PhysicsEffectTable = 0x3400002B

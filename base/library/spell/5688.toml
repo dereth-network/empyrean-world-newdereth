@@ -1,0 +1,7 @@
+[[spell]]
+id = 5688
+name = "Weave of Mana Conversion I"
+stat_mod_type = 33591312
+stat_mod_key = 16
+stat_mod_val = 2.0
+last_modified = "2021-11-01 00:00:00"

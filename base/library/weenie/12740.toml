@@ -1,0 +1,54 @@
+[[weenie]]
+class = 12740
+class_name = "axetraining"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 4
+EncumbranceVal = 200
+Mass = 180
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 25
+Damage = 10
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 44
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WeaponType = 3
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 1.2
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Training Battle Axe"
+Use = "Use Oil of Rendering on this weapon to create an Academy Battle Axe."
+ShortDesc = "A basic battle axe forged in the Strathelar Training Academy. This item can be used on an item hook."
+
+[weenie.did]
+Setup = 0x02000125
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06001642
+PhysicsEffectTable = 0x3400002B

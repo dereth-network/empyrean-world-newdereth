@@ -1,0 +1,11 @@
+[[spell]]
+id = 2952
+name = "Courtyard of Knorr"
+position_obj_cell_id = 0x6344010F
+position_origin_x = 10.0
+position_origin_y = -60.0
+position_origin_z = 0.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

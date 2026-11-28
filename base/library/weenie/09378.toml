@@ -1,0 +1,32 @@
+[[weenie]]
+class = 9378
+class_name = "wrappedquarrelshaft"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 0
+Mass = 5
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitMass = 5
+StackUnitValue = 250
+Value = 250
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Wrapped Bundle of Quarrelshafts"
+PluralName = "Wrapped Bundles of Quarrelshafts"
+
+[weenie.did]
+Setup = 0x02000A28
+SoundTable = 0x20000014
+Icon = 0x06002079
+PhysicsEffectTable = 0x3400002B

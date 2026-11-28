@@ -1,0 +1,6 @@
+[[spell]]
+id = 1194
+name = "Enfeeble Self VI"
+damage_type = 256
+boost = -38
+boost_variance = -37

@@ -1,0 +1,10 @@
+[[spell]]
+id = 5582
+name = "Nullify All Rares"
+min_power = 600
+max_power = 600
+power_variance = 0.0
+align = 0
+number = -1
+number_variance = 0.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,33 @@
+[[weenie]]
+class = 297
+class_name = "ring"
+type = "Generic"
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 21
+EncumbranceVal = 15
+Mass = 10
+ValidLocations = 786432
+ItemUseable = 1
+Value = 50
+PhysicsState = 1044
+TsysMutationData = 33685761
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.5
+
+[weenie.string]
+Name = "Ring"
+
+[weenie.did]
+Setup = 0x02000103
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000129
+Icon = 0x060014F6
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

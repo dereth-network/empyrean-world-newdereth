@@ -1,0 +1,6 @@
+[[spell]]
+id = 3036
+name = "Cold Grip of the Grave"
+damage_type = 256
+boost = -300
+boost_variance = 0

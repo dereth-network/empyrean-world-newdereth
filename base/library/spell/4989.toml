@@ -1,0 +1,12 @@
+[[spell]]
+id = 4989
+name = "Mysterious Portal"
+position_obj_cell_id = 0x880202F3
+position_origin_x = 390.0
+position_origin_y = -10.0
+position_origin_z = 0.005
+position_angles_w = -0.707
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707
+last_modified = "2024-05-26 19:09:10"

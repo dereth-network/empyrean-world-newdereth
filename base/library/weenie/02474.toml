@@ -1,0 +1,32 @@
+[[weenie]]
+class = 2474
+class_name = "keytumeroktwo"
+type = "Key"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 50
+Mass = 20
+ItemUseable = 2097160
+Value = 50
+MaxStructure = 3
+Structure = 3
+PhysicsState = 1044
+TargetType = 640
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Clumsy Tumerok Key"
+KeyCode = "keytumeroktwo"
+Use = "Use this item on a locked door or chest to unlock it."
+ShortDesc = "A Clumsy Tumerok Key."
+LongDesc = "A Clumsy Tumerok Key."
+
+[weenie.did]
+Setup = 0x02000160
+SoundTable = 0x20000014
+Icon = 0x0600105E
+PhysicsEffectTable = 0x3400002B

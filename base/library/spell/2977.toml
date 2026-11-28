@@ -1,0 +1,12 @@
+[[spell]]
+id = 2977
+name = "Portal spell to a hidden place"
+position_obj_cell_id = 0x536D0151
+position_origin_x = 20.0
+position_origin_y = -250.0
+position_origin_z = -35.995
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

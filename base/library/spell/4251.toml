@@ -1,0 +1,12 @@
+[[spell]]
+id = 4251
+name = "Jester's Boot"
+position_obj_cell_id = 0x482E0013
+position_origin_x = 60.1084
+position_origin_y = 60.2197
+position_origin_z = 200.0
+position_angles_w = -1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-29 06:19:28"

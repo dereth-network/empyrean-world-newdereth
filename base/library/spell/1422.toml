@@ -1,0 +1,6 @@
+[[spell]]
+id = 1422
+name = "Focus Self II"
+stat_mod_type = 36865
+stat_mod_key = 5
+stat_mod_val = 15.0

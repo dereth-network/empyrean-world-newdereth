@@ -1,0 +1,7 @@
+[[spell]]
+id = 2470
+name = "Greater Still Water"
+stat_mod_type = 36865
+stat_mod_key = 2
+stat_mod_val = 15.0
+last_modified = "2026-03-26 05:59:29"

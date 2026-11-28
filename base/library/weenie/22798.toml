@@ -1,0 +1,44 @@
+[[weenie]]
+class = 22798
+class_name = "yaojibandithigh"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 20
+EncumbranceVal = 350
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 220
+Bonded = -2
+Damage = 24
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 486
+WeaponSkill = 11
+WeaponTime = 1
+CombatUse = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.8
+DamageVariance = 0.5
+WeaponDefense = 1.125
+WeaponOffense = 1.125
+
+[weenie.string]
+Name = "Bandit Yaoji"
+
+[weenie.did]
+Setup = 0x0200014D
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000013F
+Icon = 0x06001693
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014

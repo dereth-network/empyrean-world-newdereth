@@ -1,0 +1,11 @@
+[[spell]]
+id = 2340
+name = "Mana to Stamina Other VII"
+source = 6
+destination = 4
+proportion = 0.5
+loss_percent = -0.75
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 10

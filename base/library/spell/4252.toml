@@ -1,0 +1,12 @@
+[[spell]]
+id = 4252
+name = "Entrance to the Jester's Cell"
+position_obj_cell_id = 0x00D701A2
+position_origin_x = 108.387
+position_origin_y = -89.9978
+position_origin_z = 6.005
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107
+last_modified = "2021-11-29 06:19:28"

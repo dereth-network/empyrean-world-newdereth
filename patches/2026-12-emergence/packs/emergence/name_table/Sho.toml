@@ -1,0 +1,14 @@
+# Sho names: a family name, then a given name of two parts.
+[[name_table]]
+heritage = "Sho"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: name tables" }
+
+[[name_table.slot]]
+parts = { Hano = 2, Kaen = 2, Kiro = 1, Lou = 2, Moru = 2, Sun = 3, Tanei = 2, Yoren = 1 }
+
+[[name_table.slot]]
+word = true
+parts = { Ha = 2, Ju = 1, Ki = 2, Ko = 3, Ma = 2, Na = 2, Ren = 1, Sa = 2, Shi = 1, To = 2, Yu = 2 }
+
+[[name_table.slot]]
+parts = { "" = 2, en = 2, ka = 2, mi = 2, ra = 3, ro = 1, shi = 1, to = 2 }

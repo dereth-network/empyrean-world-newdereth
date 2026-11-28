@@ -1,0 +1,6 @@
+[[spell]]
+id = 3652
+name = "Aerfalle's Touch"
+stat_mod_type = 40961
+stat_mod_key = 0
+stat_mod_val = -45.0

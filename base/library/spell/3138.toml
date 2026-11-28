@@ -1,0 +1,11 @@
+[[spell]]
+id = 3138
+name = "Antechamber of Liazk Itzi"
+position_obj_cell_id = 0x624306AD
+position_origin_x = 140.0
+position_origin_y = -100.0
+position_origin_z = 0.05
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

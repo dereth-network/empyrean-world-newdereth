@@ -1,0 +1,6 @@
+[[spell]]
+id = 2237
+name = "Lilitha's Blessing"
+stat_mod_type = 36880
+stat_mod_key = 37
+stat_mod_val = 40.0

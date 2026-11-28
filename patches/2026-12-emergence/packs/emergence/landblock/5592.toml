@@ -1,0 +1,62 @@
+[[placement]]
+# Millstone Perel the Warder
+guid = 0x75592800
+class = 2012201
+cell = 0x55920009
+at = [35.086, 14.71, 99.555]
+rotation = [0.866, 0.0, 0.0, 0.5]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Marwen the Explorer
+guid = 0x75592801
+class = 2012776
+cell = 0x5592000D
+at = [44.748, 99.135, 81.294]
+rotation = [-0.5, 0.0, 0.0, 0.866]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Wila the Pioneer
+guid = 0x75592802
+class = 2012854
+cell = 0x55920003
+at = [19.673, 57.251, 94.737]
+rotation = [0.9914, 0.0, 0.0, -0.1305]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Tama Wrenford
+guid = 0x75592803
+class = 2013128
+cell = 0x55920009
+at = [32.722, 7.698, 99.554]
+rotation = [0.866, 0.0, 0.0, 0.5]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Weaponsmith
+guid = 0x75592804
+class = 2013264
+cell = 0x5592000A
+at = [39.982, 26.343, 99.553]
+rotation = [0.9239, 0.0, 0.0, -0.3827]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Bowyer
+guid = 0x75592805
+class = 2013266
+cell = 0x55920002
+at = [18.859, 27.745, 99.362]
+rotation = [0.7071, 0.0, 0.0, -0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Millstone Nedric Woldley
+guid = 0x75592806
+class = 2012281
+cell = 0x5592002F
+at = [138.131, 149.642, 3.054]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

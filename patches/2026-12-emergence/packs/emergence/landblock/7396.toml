@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic sapphire obelisk
+guid = 0x77396800
+class = 2300041
+cell = 0x73960018
+at = [58.4, 173.6, 31.9]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

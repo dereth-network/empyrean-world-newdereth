@@ -1,0 +1,7 @@
+[[spell]]
+id = 4280
+name = "Deck of Hands Favor"
+stat_mod_type = 36865
+stat_mod_key = 4
+stat_mod_val = 15.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,6 @@
+[[spell]]
+id = 172
+name = "Fester Other II"
+stat_mod_type = 20488
+stat_mod_key = 3
+stat_mod_val = 0.8

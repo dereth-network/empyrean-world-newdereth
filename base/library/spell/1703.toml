@@ -1,0 +1,11 @@
+[[spell]]
+id = 1703
+name = "Health to Mana Self V"
+source = 2
+destination = 6
+proportion = 0.5
+loss_percent = -0.35
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 5

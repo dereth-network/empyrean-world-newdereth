@@ -1,0 +1,11 @@
+[[spell]]
+id = 2707
+name = "Elemental Pit"
+position_obj_cell_id = 0xCF950036
+position_origin_x = 159.9
+position_origin_y = 142.0
+position_origin_z = 20.0
+position_angles_w = 0.833886
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.551937

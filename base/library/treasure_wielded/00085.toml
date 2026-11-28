@@ -1,0 +1,27 @@
+[[treasure_wielded]]
+type = 85
+
+[[treasure_wielded.entry]]
+weenie_class_id = 362
+probability = 0.4
+set_start = true
+
+[[treasure_wielded.entry]]
+weenie_class_id = 353
+probability = 0.1
+
+[[treasure_wielded.entry]]
+weenie_class_id = 348
+probability = 0.2
+
+[[treasure_wielded.entry]]
+weenie_class_id = 340
+probability = 0.1
+
+[[treasure_wielded.entry]]
+weenie_class_id = 339
+probability = 0.1
+
+[[treasure_wielded.entry]]
+weenie_class_id = 308
+probability = 0.1

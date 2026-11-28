@@ -1,0 +1,11 @@
+[[spell]]
+id = 2479
+name = "Advance Camp Recall"
+position_obj_cell_id = 0x027B0200
+position_origin_x = 50.0
+position_origin_y = -30.0
+position_origin_z = 6.0
+position_angles_w = 0.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -1.0

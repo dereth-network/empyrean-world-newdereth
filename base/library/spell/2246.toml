@@ -1,0 +1,6 @@
+[[spell]]
+id = 2246
+name = "Wrath of Celcynd"
+stat_mod_type = 36880
+stat_mod_key = 32
+stat_mod_val = -40.0

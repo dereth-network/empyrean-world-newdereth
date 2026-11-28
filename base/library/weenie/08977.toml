@@ -1,0 +1,53 @@
+[[weenie]]
+class = 8977
+class_name = "gemportallytelthorpe"
+type = "Gem"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 82
+EncumbranceVal = 10
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 25
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 10
+StackUnitValue = 500
+ItemUseable = 8
+UiEffects = 1
+Value = 500
+PhysicsState = 3092
+TargetType = 16
+ItemSpellcraft = 210
+ItemCurMana = 50
+ItemMaxMana = 50
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookPlacement = 103
+HookType = 2
+SharedCooldown = 1000
+
+[weenie.bool]
+LightsStatus = true
+DestroyOnSell = true
+
+[weenie.float]
+CooldownDuration = 15.0
+
+[weenie.string]
+Name = "Lytelthorpe Portal Gem"
+ShortDesc = "This portal summoning gem works best if used outside in a relatively flat area."
+LongDesc = "This portal summoning gem works best if used outside in a relatively flat area."
+
+[weenie.did]
+Setup = 0x02000921
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000010B
+Icon = 0x06002D2B
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000009D
+LinkedPortalOne = 0x00002326
+MutateFilter = 0x0E000016

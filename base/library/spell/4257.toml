@@ -1,0 +1,12 @@
+[[spell]]
+id = 4257
+name = "Jester Recall 2"
+position_obj_cell_id = 0x00D70226
+position_origin_x = 129.415
+position_origin_y = -99.2835
+position_origin_z = 30.0552
+position_angles_w = 0.9363
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.351202
+last_modified = "2021-11-29 06:19:28"

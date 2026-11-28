@@ -1,0 +1,26 @@
+[[placement]]
+# Arwic camp c-4661
+guid = 0x76599800
+class = 2103040
+cell = 0x6599001E
+at = [72.7, 132.3, 62.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4662
+guid = 0x76599801
+class = 2103057
+cell = 0x65990018
+at = [62.4, 188.6, 43.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-5046
+guid = 0x76599802
+class = 2103010
+cell = 0x6599001F
+at = [72.9, 165.8, 50.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

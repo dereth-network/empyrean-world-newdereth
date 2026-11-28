@@ -1,0 +1,12 @@
+[[spell]]
+id = 4238
+name = "Aerbax Expulsion"
+position_obj_cell_id = 0x2F2E0030
+position_origin_x = 131.943
+position_origin_y = 184.23
+position_origin_z = 100.0
+position_angles_w = 0.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 1.0
+last_modified = "2021-11-01 00:00:00"

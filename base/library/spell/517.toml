@@ -1,0 +1,6 @@
+[[spell]]
+id = 517
+name = "Acid Protection Self III"
+stat_mod_type = 20488
+stat_mod_key = 69
+stat_mod_val = 0.67

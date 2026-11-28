@@ -1,0 +1,89 @@
+[[placement]]
+# Lost Wish camp c-4581
+guid = 0x7769B800
+class = 2103028
+cell = 0x769B000E
+at = [35.8, 127.8, 38.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4583
+guid = 0x7769B801
+class = 2103028
+cell = 0x769B0009
+at = [26.8, 13.0, 52.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4981
+guid = 0x7769B802
+class = 2103010
+cell = 0x769B000F
+at = [32.1, 144.0, 42.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4982
+guid = 0x7769B803
+class = 2103010
+cell = 0x769B000A
+at = [46.0, 29.5, 43.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4666
+guid = 0x7769B804
+class = 2103028
+cell = 0x769B002F
+at = [135.0, 147.8, 56.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4788
+guid = 0x7769B805
+class = 2103028
+cell = 0x769B0021
+at = [118.6, 13.6, 34.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4789
+guid = 0x7769B806
+class = 2103028
+cell = 0x769B001E
+at = [77.8, 132.1, 48.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4975
+guid = 0x7769B807
+class = 2103067
+cell = 0x769B0029
+at = [126.8, 14.5, 35.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4976
+guid = 0x7769B808
+class = 2103041
+cell = 0x769B0016
+at = [71.6, 127.6, 49.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Lost Wish camp c-4977
+guid = 0x7769B809
+class = 2103010
+cell = 0x769B002E
+at = [138.0, 137.4, 51.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

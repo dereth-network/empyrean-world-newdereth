@@ -1,0 +1,6 @@
+[[spell]]
+id = 3054
+name = "Soul Dissolution"
+damage_type = 128
+boost = -750
+boost_variance = -250

@@ -1,0 +1,80 @@
+[[placement]]
+# Arwic camp c-4664
+guid = 0x7679A800
+class = 2103040
+cell = 0x679A0005
+at = [22.6, 100.0, 20.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4778
+guid = 0x7679A801
+class = 2103040
+cell = 0x679A000F
+at = [24.7, 160.6, 27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4993
+guid = 0x7679A802
+class = 2103010
+cell = 0x679A0005
+at = [23.5, 99.4, 20.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4994
+guid = 0x7679A803
+class = 2103010
+cell = 0x679A000F
+at = [26.0, 158.7, 27.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4665
+guid = 0x7679A804
+class = 2103061
+cell = 0x679A001C
+at = [91.4, 81.6, 23.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4804
+guid = 0x7679A805
+class = 2103040
+cell = 0x679A001E
+at = [72.7, 124.9, 16.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4995
+guid = 0x7679A806
+class = 2103010
+cell = 0x679A001E
+at = [74.2, 128.9, 15.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4996
+guid = 0x7679A807
+class = 2103001
+cell = 0x679A001C
+at = [91.6, 86.1, 23.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic mine works
+guid = 0x7679A808
+class = 2103070
+cell = 0x679A0026
+at = [101.5, 142.4, 20.0]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

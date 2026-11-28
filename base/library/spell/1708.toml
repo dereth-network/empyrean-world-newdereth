@@ -1,0 +1,6 @@
+[[spell]]
+id = 1708
+name = "Wedding Bliss"
+damage_type = 128
+boost = 8
+boost_variance = 7

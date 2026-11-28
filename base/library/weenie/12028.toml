@@ -1,0 +1,55 @@
+[[weenie]]
+class = 12028
+class_name = "spearserpent"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 550
+Mass = 500
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 1
+Value = 7000
+Damage = 16
+DamageType = 2
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 9
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 55
+ItemCurMana = 500
+ItemMaxMana = 550
+ItemDifficulty = 130
+ItemSkillLevelLimit = 240
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.02
+WeaponLength = 1.3
+DamageVariance = 0.66
+WeaponDefense = 1.04
+WeaponOffense = 1.04
+
+[weenie.string]
+Name = "Serpent's Fang"
+ShortDesc = "A spear crafted in the semblance of a large snake."
+LongDesc = "A spear crafted in the semblance of a large snake.  The eyes seem to be crafted from some sort of gems, and the fangs are quite sharp."
+
+[weenie.did]
+Setup = 0x02000B59
+SoundTable = 0x20000014
+Icon = 0x06002277
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x00000009
+
+[weenie.spell_book]
+247 = 2.0
+1615 = 2.0
+2005 = 2.0

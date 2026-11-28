@@ -1,0 +1,254 @@
+[[weenie]]
+class = 1631
+class_name = "drudgelowslave"
+type = "Creature"
+last_modified = "2022-08-22 03:09:27"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 3
+PaletteTemplate = 49
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 15
+ArmorType = 0
+CombatMode = 2
+TargetingTactic = 9
+FriendType = 6
+PhysicsState = 1032
+AiAllowedCombatStyle = 131
+ShowableOnRadar = 4
+AiOptions = 1
+XpOverride = 2000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.3
+StaminaRate = 3.0
+ManaRate = 1.0
+Shade = 0.5
+ArmorModVsSlash = 0.2
+ArmorModVsPierce = 0.23
+ArmorModVsBludgeon = 0.05
+ArmorModVsCold = 0.6
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 0.23
+ArmorModVsElectric = 0.6
+VisualAwarenessRange = 17.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.95
+ResistSlash = 0.86
+ResistPierce = 0.85
+ResistBludgeon = 0.8
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 0.85
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Drudge Servant"
+
+[weenie.did]
+Setup = 0x020007DD
+MotionTable = 0x09000008
+SoundTable = 0x20000007
+CombatTable = 0x30000004
+PaletteBase = 0x04000F6C
+ClothingBase = 0x10000203
+Icon = 0x06001035
+PhysicsEffectTable = 0x3400001A
+WieldedTreasureType = 0x00000046
+DeathTreasureType = 0x000001C5
+
+[weenie.attribute]
+Strength = { init_level = 80 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 25 }
+Self = { init_level = 25 }
+
+[weenie.vital]
+MaxHealth = { init_level = 25, current_level = 60 }
+MaxStamina = { init_level = 55, current_level = 125 }
+MaxMana = { current_level = 25 }
+
+[weenie.skill]
+Axe = { sac = 3, init_level = 30 }
+Dagger = { sac = 3, init_level = 30 }
+MeleeDefense = { sac = 3, init_level = 35 }
+MissileDefense = { sac = 3, init_level = 45 }
+Sword = { sac = 3, init_level = 30 }
+MagicDefense = { sac = 3, init_level = 35 }
+Deception = { sac = 3, init_level = 50 }
+Run = { sac = 3, init_level = 50 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 20, armor_vs_slash = 4, armor_vs_pierce = 5, armor_vs_bludgeon = 1, armor_vs_cold = 12, armor_vs_fire = 12, armor_vs_acid = 5, armor_vs_electric = 12, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 20, armor_vs_slash = 4, armor_vs_pierce = 5, armor_vs_bludgeon = 1, armor_vs_cold = 12, armor_vs_fire = 12, armor_vs_acid = 5, armor_vs_electric = 12, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 20, armor_vs_slash = 4, armor_vs_pierce = 5, armor_vs_bludgeon = 1, armor_vs_cold = 12, armor_vs_fire = 12, armor_vs_acid = 5, armor_vs_electric = 12, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 15, armor_vs_slash = 3, armor_vs_pierce = 3, armor_vs_bludgeon = 1, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 3, armor_vs_electric = 9, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 15, armor_vs_slash = 3, armor_vs_pierce = 3, armor_vs_bludgeon = 1, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 3, armor_vs_electric = 9, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 10, d_var = 0.75, base_armor = 15, armor_vs_slash = 3, armor_vs_pierce = 3, armor_vs_bludgeon = 1, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 3, armor_vs_electric = 9, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 15, armor_vs_slash = 3, armor_vs_pierce = 3, armor_vs_bludgeon = 1, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 3, armor_vs_electric = 9, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 15, armor_vs_slash = 3, armor_vs_pierce = 3, armor_vs_bludgeon = 1, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 3, armor_vs_electric = 9, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 10, d_var = 0.75, base_armor = 15, armor_vs_slash = 3, armor_vs_pierce = 3, armor_vs_bludgeon = 1, armor_vs_cold = 9, armor_vs_fire = 9, armor_vs_acid = 3, armor_vs_electric = 9, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 3669
+shade = 0.08
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.92
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7825
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 13222
+shade = 0.05
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.95
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 20854
+shade = 0.03
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.97
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.07
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003C
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.05
+style = 0x8000003E
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.025
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000054
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.07
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000053
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.095
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000052
+
+[[weenie.emote]]
+category = "HeartBeat"
+probability = 0.1
+style = 0x8000003D
+substyle = 0x41000003
+
+[[weenie.emote.action]]
+type = "Motion"
+extent = 1.0
+motion = 0x10000051
+
+[[weenie.event_filter]]
+event = 94
+
+[[weenie.event_filter]]
+event = 414

@@ -1,0 +1,42 @@
+[[weenie]]
+class = 44074
+class_name = "ace44074-invitationtomasterfletchers"
+type = "Gem"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 10
+MaxStackSize = 25
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitValue = 20000
+ItemUseable = 8
+UiEffects = 1
+Value = 1000
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 210
+ItemCurMana = 50
+ItemMaxMana = 50
+HookType = 2
+SharedCooldown = 1000
+
+[weenie.bool]
+Stuck = false
+
+[weenie.float]
+CooldownDuration = 15.0
+
+[weenie.string]
+Name = "Invitation to Master Fletchers"
+Use = "This portal summoning invitation works best if used outside in a relatively flat area."
+LongDesc = "An elegantly written invitation addressed to those who have specialized in the skills of fletching."
+
+[weenie.did]
+Setup = 0x02000182
+SoundTable = 0x20000014
+Icon = 0x0600106F
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000009D
+LinkedPortalOne = 0x0000AD3F

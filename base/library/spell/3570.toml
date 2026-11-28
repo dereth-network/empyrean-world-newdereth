@@ -1,0 +1,6 @@
+[[spell]]
+id = 3570
+name = "Stamina Boost"
+stat_mod_type = 20482
+stat_mod_key = 3
+stat_mod_val = 1.1

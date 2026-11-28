@@ -1,0 +1,26 @@
+[[placement]]
+# Arwic Brenel Fairford
+guid = 0x76399800
+class = 2012392
+cell = 0x63990011
+at = [65.15, 12.882, 147.185]
+rotation = [0.7049, 0.0, 0.0, 0.7093]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Weaponsmith
+guid = 0x76399801
+class = 2013264
+cell = 0x63990031
+at = [161.108, 9.773, 179.055]
+rotation = [0.129, 0.0, 0.0, 0.9916]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic Ald Barrowwood
+guid = 0x76399802
+class = 2013132
+cell = 0x6399000F
+at = [33.38, 164.779, 111.555]
+rotation = [0.2499, 0.0, 0.0, 0.9683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

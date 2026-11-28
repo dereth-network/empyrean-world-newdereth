@@ -1,0 +1,6 @@
+[[spell]]
+id = 2372
+name = "Price of Immortality"
+stat_mod_type = 20488
+stat_mod_key = 3
+stat_mod_val = 0.000001

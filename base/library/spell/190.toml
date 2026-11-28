@@ -1,0 +1,6 @@
+[[spell]]
+id = 190
+name = "Rejuvenation Self III"
+stat_mod_type = 20488
+stat_mod_key = 4
+stat_mod_val = 1.4

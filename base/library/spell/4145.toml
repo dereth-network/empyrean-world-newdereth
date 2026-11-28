@@ -1,0 +1,12 @@
+[[spell]]
+id = 4145
+name = "Crossing the Threshold of Darkness"
+position_obj_cell_id = 0x00A3011A
+position_origin_x = 360.0
+position_origin_y = -180.0
+position_origin_z = -35.99
+position_angles_w = -0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.707107
+last_modified = "2021-11-17 16:56:08"

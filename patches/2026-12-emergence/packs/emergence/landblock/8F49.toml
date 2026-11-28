@@ -1,0 +1,8 @@
+[[placement]]
+# Caerlin Skyport life stone
+guid = 0x78F49800
+class = 509
+cell = 0x8F49001C
+at = [74.0, 74.0, 82.145]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

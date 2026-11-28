@@ -1,0 +1,7 @@
+[[spell]]
+id = 3266
+name = "Spirit Pacification"
+stat_mod_type = 36872
+stat_mod_key = 152
+stat_mod_val = -0.07
+last_modified = "2021-11-01 00:00:00"

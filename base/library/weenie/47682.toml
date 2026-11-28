@@ -1,0 +1,47 @@
+[[weenie]]
+class = 47682
+class_name = "ace47682-flamingtachi"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 450
+Mass = 180
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 32
+Value = 460
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 283
+DamageType = 16
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 44
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+Attuned = 1
+WeaponType = 2
+
+[weenie.bool]
+Ethereal = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 1.1
+DamageVariance = 0.5
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Flaming Tachi"
+
+[weenie.did]
+Setup = 0x02000514
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x060015F4
+PhysicsEffectTable = 0x3400002B

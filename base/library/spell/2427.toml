@@ -1,0 +1,6 @@
+[[spell]]
+id = 2427
+name = "Sugar Rush"
+stat_mod_type = 36865
+stat_mod_key = 4
+stat_mod_val = 50.0

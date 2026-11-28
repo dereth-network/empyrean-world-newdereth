@@ -1,0 +1,7 @@
+[[spell]]
+id = 3910
+name = "Brain Freeze"
+stat_mod_type = 24592
+stat_mod_key = 0
+stat_mod_val = 0.5
+last_modified = "2021-11-01 00:00:00"

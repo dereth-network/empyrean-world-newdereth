@@ -1,0 +1,8 @@
+[[placement]]
+# Ondekodo life stone
+guid = 0x74956800
+class = 509
+cell = 0x49560009
+at = [29.0, 23.0, 118.123]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

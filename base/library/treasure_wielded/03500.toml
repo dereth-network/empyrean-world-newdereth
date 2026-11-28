@@ -1,0 +1,91 @@
+[[treasure_wielded]]
+type = 3500
+
+[[treasure_wielded.entry]]
+weenie_class_id = 107
+palette_id = 93
+probability = 1.0
+set_start = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 6046
+palette_id = 39
+shade = 0.2254
+probability = 0.5
+set_start = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 6044
+palette_id = 39
+shade = 0.2254
+probability = 0.5
+has_sub_set = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 6048
+palette_id = 39
+shade = 0.2254
+probability = 1.0
+set_start = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 6047
+palette_id = 93
+shade = 0.2364
+probability = 0.5
+set_start = true
+continues_previous_set = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 6043
+palette_id = 39
+shade = 0.2254
+probability = 0.5
+has_sub_set = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 6045
+palette_id = 39
+shade = 0.2254
+probability = 1.0
+set_start = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31392
+probability = 0.33
+set_start = true
+continues_previous_set = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31386
+probability = 0.22
+set_start = true
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31387
+probability = 0.22
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31388
+probability = 0.22
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31389
+probability = 0.22
+last_modified = "2022-02-10 05:08:07"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31390
+probability = 0.22
+last_modified = "2022-02-10 05:08:07"

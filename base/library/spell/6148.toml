@@ -1,0 +1,12 @@
+[[spell]]
+id = 6148
+name = "Begone and Be Afraid"
+position_obj_cell_id = 0x30190033
+position_origin_x = 156.0
+position_origin_y = 60.0
+position_origin_z = 18.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

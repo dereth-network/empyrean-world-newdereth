@@ -1,0 +1,56 @@
+[[weenie]]
+class = 11914
+class_name = "tumerokspearshreth-creatureonly"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 600
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 2000
+Damage = 12
+DamageType = 2
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 9
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 3092
+ItemSpellcraft = 400
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 1
+ItemSkillLevelLimit = 200
+
+[weenie.bool]
+LightsStatus = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 1.5
+DamageVariance = 0.5
+WeaponDefense = 1.06
+WeaponOffense = 1.06
+
+[weenie.string]
+Name = "Lance of the Quiddity"
+ShortDesc = "A weapon made of a strange pulsating energy."
+LongDesc = "A weapon made of a strange pulsating energy."
+
+[weenie.did]
+Setup = 0x02000A74
+SoundTable = 0x20000014
+Icon = 0x060020D2
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+ItemSkillLimit = 0x00000009
+
+[weenie.spell_book]
+1591 = 2.0
+1603 = 2.0
+1614 = 2.0
+1625 = 2.0

@@ -1,0 +1,7 @@
+[[spell]]
+id = 4210
+name = "The Jitters"
+stat_mod_type = 36880
+stat_mod_key = 7
+stat_mod_val = 100.0
+last_modified = "2021-11-01 00:00:00"

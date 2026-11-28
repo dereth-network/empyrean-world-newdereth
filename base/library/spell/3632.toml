@@ -1,0 +1,11 @@
+[[spell]]
+id = 3632
+name = "Portal to Ridge Citadel"
+position_obj_cell_id = 0x9D270036
+position_origin_x = 155.0
+position_origin_y = 139.3
+position_origin_z = 250.4
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

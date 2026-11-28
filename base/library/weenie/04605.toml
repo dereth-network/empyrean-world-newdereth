@@ -1,0 +1,26 @@
+[[weenie]]
+class = 4605
+class_name = "servicecoordinationother2"
+type = "Generic"
+
+[weenie.int]
+ItemType = 1048576
+EncumbranceVal = 0
+Mass = 0
+ValidLocations = 0
+ItemUseable = 1
+Value = 200
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = false
+VendorService = true
+
+[weenie.string]
+Name = "Coordination Other II"
+
+[weenie.did]
+Setup = 0x020000EB
+Icon = 0x0600136C
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000564

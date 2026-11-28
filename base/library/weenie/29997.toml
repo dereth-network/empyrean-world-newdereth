@@ -1,0 +1,50 @@
+[[weenie]]
+class = 29997
+class_name = "clubruschkextreme"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 5200
+Mass = 2080
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 500
+ResistItemAppraisal = 9999
+Damage = 58
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 5
+WeaponTime = 40
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 250
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.24
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Stone Mace"
+
+[weenie.did]
+Setup = 0x0200103B
+SoundTable = 0x20000014
+Icon = 0x060030B4
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+1616 = 2.0
+1627 = 2.0

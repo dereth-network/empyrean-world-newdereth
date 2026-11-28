@@ -1,0 +1,16 @@
+[[spell]]
+id = 4455
+name = "Incantation of Shock Wave"
+stat_mod_val = 204.0
+e_type = 4
+base_intensity = 142
+variance = 62
+wcid = 1634
+num_projectiles = 1
+padding_origin_x = 1.0
+padding_origin_y = 1.0
+padding_origin_z = 1.0
+dims_origin_x = 1.0
+dims_origin_y = 1.0
+dims_origin_z = 1.0
+last_modified = "2021-11-01 00:00:00"

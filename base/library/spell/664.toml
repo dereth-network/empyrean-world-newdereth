@@ -1,0 +1,6 @@
+[[spell]]
+id = 664
+name = "Mana Conversion Mastery Other VI"
+stat_mod_type = 36880
+stat_mod_key = 16
+stat_mod_val = 35.0

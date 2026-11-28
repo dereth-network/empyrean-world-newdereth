@@ -1,0 +1,7 @@
+[[spell]]
+id = 5932
+name = "Weave of Shield V"
+stat_mod_type = 33591312
+stat_mod_key = 48
+stat_mod_val = 10.0
+last_modified = "2021-11-01 00:00:00"

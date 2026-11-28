@@ -1,0 +1,7 @@
+[[spell]]
+id = 3223
+name = "Cascade"
+stat_mod_type = 36880
+stat_mod_key = 16
+stat_mod_val = 12.0
+last_modified = "2026-03-26 05:59:29"

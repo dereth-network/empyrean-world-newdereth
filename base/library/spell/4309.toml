@@ -1,0 +1,8 @@
+[[spell]]
+id = 4309
+name = "Incantation of Harm Self"
+stat_mod_val = 90.0
+damage_type = 128
+boost = -48
+boost_variance = -42
+last_modified = "2021-11-01 00:00:00"

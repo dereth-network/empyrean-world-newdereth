@@ -1,0 +1,72 @@
+[[treasure_wielded]]
+type = 5920
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33080
+probability = 0.1
+set_start = true
+has_sub_set = true
+continues_previous_set = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33105
+probability = 1.0
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33081
+probability = 0.1
+set_start = true
+has_sub_set = true
+continues_previous_set = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33105
+probability = 1.0
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33082
+probability = 0.1
+set_start = true
+has_sub_set = true
+continues_previous_set = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33105
+probability = 1.0
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33083
+probability = 0.1
+set_start = true
+has_sub_set = true
+continues_previous_set = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33105
+probability = 1.0
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33084
+probability = 0.6
+set_start = true
+has_sub_set = true
+continues_previous_set = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 33105
+probability = 1.0
+set_start = true
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,16 @@
+[[spell]]
+id = 4452
+name = "Incantation of Lightning Streak"
+stat_mod_val = 94.0
+e_type = 64
+base_intensity = 47
+variance = 47
+wcid = 7266
+num_projectiles = 1
+padding_origin_x = 1.0
+padding_origin_y = 1.0
+padding_origin_z = 1.0
+dims_origin_x = 1.0
+dims_origin_y = 1.0
+dims_origin_z = 1.0
+last_modified = "2021-11-01 00:00:00"

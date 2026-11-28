@@ -1,0 +1,11 @@
+[[spell]]
+id = 3030
+name = "Lesser Battle Dungeon Sending from Qalabar"
+position_obj_cell_id = 0x65430226
+position_origin_x = 120.0
+position_origin_y = -19.5
+position_origin_z = 24.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

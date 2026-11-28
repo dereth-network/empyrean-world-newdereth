@@ -1,0 +1,6 @@
+[[spell]]
+id = 2434
+name = "Frost Ward"
+stat_mod_type = 20488
+stat_mod_key = 68
+stat_mod_val = 0.8

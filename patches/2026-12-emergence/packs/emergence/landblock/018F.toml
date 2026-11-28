@@ -1,0 +1,233 @@
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F800
+class = 2103071
+cell = 0x018F0101
+at = [9.0248, -33.2425, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F801
+class = 2103071
+cell = 0x018F0102
+at = [21.8647, -18.8092, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F802
+class = 2103071
+cell = 0x018F0107
+at = [30.3544, -49.7303, -29.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F803
+class = 2103071
+cell = 0x018F011D
+at = [40.0, -40.0, -17.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F804
+class = 2103071
+cell = 0x018F011E
+at = [38.3007, -53.6225, -17.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F805
+class = 2103071
+cell = 0x018F0121
+at = [50.0, -50.0, -17.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F806
+class = 2103071
+cell = 0x018F012E
+at = [89.5955, -129.644, -17.4975]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F807
+class = 2103071
+cell = 0x018F0149
+at = [113.726, -108.005, -17.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F808
+class = 2103071
+cell = 0x018F014E
+at = [110.0, -130.0, -17.4975]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F809
+class = 2103071
+cell = 0x018F0158
+at = [118.825, -121.572, -17.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F80A
+class = 2103071
+cell = 0x018F0167
+at = [50.0, -20.0, -11.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F80B
+class = 2103071
+cell = 0x018F0175
+at = [60.0, -40.0, -11.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F80C
+class = 2103071
+cell = 0x018F0177
+at = [73.5762, -20.24, -11.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F80D
+class = 2103071
+cell = 0x018F017F
+at = [88.7409, -117.875, -11.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F80E
+class = 2103071
+cell = 0x018F019C
+at = [0.8212, -22.7161, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F80F
+class = 2103071
+cell = 0x018F01AE
+at = [30.0, -40.0, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F810
+class = 2103071
+cell = 0x018F01B6
+at = [30.0, -70.0, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F811
+class = 2103071
+cell = 0x018F01C2
+at = [42.442, -70.4698, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F812
+class = 2103071
+cell = 0x018F01E3
+at = [78.6341, -131.397, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F813
+class = 2103071
+cell = 0x018F01F7
+at = [101.129, -141.978, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F814
+class = 2103071
+cell = 0x018F0203
+at = [110.0, -130.0, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F815
+class = 2103071
+cell = 0x018F0215
+at = [139.91, -106.328, -5.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F816
+class = 2103071
+cell = 0x018F021D
+at = [138.3, -131.929, -5.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave spawns
+guid = 0x7018F817
+class = 2103071
+cell = 0x018F0222
+at = [18.4316, -7.6008, 0.504]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave: way back to Cragstone
+guid = 0x7018F818
+class = 2200007
+cell = 0x018F0106
+at = [27.4399, -36.5529, -30.0]
+rotation = [-0.9755, 0.0, 0.0, -0.22]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Carved Cave: portal to the Halls of the Lost Light
+guid = 0x7018F819
+class = 1430
+cell = 0x018F010A
+at = [42.7571, -49.9446, -30.0]
+rotation = [0.7071, 0.0, 0.0, -0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2009
+name = "Warrior's Greater Vigor"
+stat_mod_type = 36866
+stat_mod_key = 3
+stat_mod_val = 30.0

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2579
+name = "Minor Coordination"
+stat_mod_type = 36865
+stat_mod_key = 4
+stat_mod_val = 5.0

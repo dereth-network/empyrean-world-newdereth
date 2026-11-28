@@ -1,0 +1,6 @@
+[[spell]]
+id = 3047
+name = "Matron's Barb"
+damage_type = 128
+boost = -250
+boost_variance = 0

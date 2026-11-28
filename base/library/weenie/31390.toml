@@ -1,0 +1,53 @@
+[[weenie]]
+class = 31390
+class_name = "ace31390-ravensabra"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 29
+EncumbranceVal = 350
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 1024
+Value = 220
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 105
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 486
+WeaponSkill = 46
+WeaponTime = 0
+CombatUse = 1
+PhysicsState = 1044
+Attuned = 1
+WeaponType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+Shade = 0.0
+WeaponLength = 1.0
+DamageVariance = 0.25
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Raven Sabra"
+
+[weenie.did]
+Setup = 0x02001319
+SoundTable = 0x20000014
+PaletteBase = 0x04001A25
+ClothingBase = 0x10000601
+Icon = 0x06005C5E
+PhysicsEffectTable = 0x3400002B

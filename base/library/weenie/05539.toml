@@ -1,0 +1,39 @@
+[[weenie]]
+class = 5539
+class_name = "wandaluvian"
+type = "Caster"
+
+[weenie.int]
+ItemType = 32768
+PaletteTemplate = 2
+EncumbranceVal = 125
+Mass = 50
+ValidLocations = 16777216
+ItemUseable = 6291460
+UiEffects = 1
+Value = 100
+DefaultCombatStyle = 512
+PhysicsState = 1044
+TargetType = 16
+ItemAllegianceRankLimit = 0
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponDefense = 1.0
+
+[weenie.string]
+Name = "Wand"
+
+[weenie.did]
+Setup = 0x0200017C
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000012E
+Icon = 0x06001075
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x400000E1
+MutateFilter = 0x0E000016

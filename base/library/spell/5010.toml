@@ -1,0 +1,12 @@
+[[spell]]
+id = 5010
+name = "Entering Aerfalle's Sanctum"
+position_obj_cell_id = 0xB5F003C3
+position_origin_x = 110.502
+position_origin_y = -112.401
+position_origin_z = -15.19
+position_angles_w = -0.466483
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.88453
+last_modified = "2021-11-07 08:12:46"

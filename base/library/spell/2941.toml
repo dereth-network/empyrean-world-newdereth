@@ -1,0 +1,12 @@
+[[spell]]
+id = 2941
+name = "Ulgrim's Recall"
+position_obj_cell_id = 0x1134001F
+position_origin_x = 84.01
+position_origin_y = 156.62
+position_origin_z = 56.09
+position_angles_w = 0.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -1.0
+last_modified = "2021-11-01 00:00:00"

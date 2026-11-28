@@ -1,0 +1,6 @@
+[[spell]]
+id = 584
+name = "Item Enchantment Mastery Self IV"
+stat_mod_type = 36880
+stat_mod_key = 32
+stat_mod_val = 25.0

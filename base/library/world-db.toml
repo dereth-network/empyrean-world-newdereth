@@ -1,0 +1,4 @@
+# The world's rows: their format, the era they're for, and the time a row carries when it names none.
+format = 1
+era = "newdereth"
+stamp = "2005-02-09 10:00:00"

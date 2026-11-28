@@ -1,0 +1,61 @@
+[[weenie]]
+class = 1436
+class_name = "hammerlightning"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 575
+Mass = 230
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 64
+Value = 3000
+Damage = 20
+DamageType = 64
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 44
+WeaponTime = 50
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 75
+ItemCurMana = 800
+ItemMaxMana = 800
+ItemDifficulty = 20
+HookPlacement = 103
+HookType = 2
+WeaponType = 3
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 0.6
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.05
+WeaponOffense = 1.05
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Hammer of Lightning"
+LongDesc = "A powerful hammer, coruscating with energy."
+
+[weenie.did]
+Setup = 0x020003D7
+Icon = 0x060010E3
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+1069 = 2.0
+1589 = 2.0
+1602 = 2.0
+1614 = 2.0
+1625 = 2.0

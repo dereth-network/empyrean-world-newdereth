@@ -1,0 +1,6 @@
+[[spell]]
+id = 2950
+name = "Maiden's Kiss"
+stat_mod_type = 36866
+stat_mod_key = 1
+stat_mod_val = 30.0

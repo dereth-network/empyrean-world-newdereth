@@ -1,0 +1,12 @@
+[[spell]]
+id = 3812
+name = "Tursh's Lair"
+position_obj_cell_id = 0x002F0100
+position_origin_x = 1.27267
+position_origin_y = -1.18879
+position_origin_z = 0.005
+position_angles_w = 0.373408
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.927667
+last_modified = "2021-11-01 00:00:00"

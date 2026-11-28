@@ -1,0 +1,6 @@
+[[spell]]
+id = 2050
+name = "Young Love"
+damage_type = 128
+boost = 8
+boost_variance = 7

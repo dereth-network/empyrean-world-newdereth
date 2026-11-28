@@ -1,0 +1,6 @@
+[[spell]]
+id = 222
+name = "Mana Depletion Other V"
+stat_mod_type = 20488
+stat_mod_key = 5
+stat_mod_val = 0.59

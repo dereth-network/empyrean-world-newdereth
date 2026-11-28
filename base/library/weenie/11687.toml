@@ -1,0 +1,29 @@
+[[weenie]]
+class = 11687
+class_name = "seedsmall"
+type = "Generic"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 5
+Mass = 50
+ValidLocations = 0
+ItemUseable = 1
+Value = 50
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.6
+
+[weenie.string]
+Name = "Little Green Seeds"
+ShortDesc = "A few small seeds, found on a Shreth. They do not seem to have any apparent use."
+
+[weenie.did]
+Setup = 0x02000A8A
+SoundTable = 0x20000014
+Icon = 0x060020D8
+PhysicsEffectTable = 0x3400002B

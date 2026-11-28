@@ -1,0 +1,6 @@
+[[spell]]
+id = 2300
+name = "Saladur's Boon"
+stat_mod_type = 36880
+stat_mod_key = 24
+stat_mod_val = 40.0

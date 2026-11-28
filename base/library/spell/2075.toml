@@ -1,0 +1,6 @@
+[[spell]]
+id = 2075
+name = "Imperil Self VII"
+stat_mod_type = 41088
+stat_mod_key = 0
+stat_mod_val = -225.0

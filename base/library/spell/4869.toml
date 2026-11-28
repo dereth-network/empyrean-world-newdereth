@@ -1,0 +1,7 @@
+[[spell]]
+id = 4869
+name = "Apprentice Soldier's Light Weapon Aptitude"
+stat_mod_type = 33591312
+stat_mod_key = 45
+stat_mod_val = 5.0
+last_modified = "2021-11-01 00:00:00"

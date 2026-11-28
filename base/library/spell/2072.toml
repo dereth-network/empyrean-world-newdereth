@@ -1,0 +1,6 @@
+[[spell]]
+id = 2072
+name = "Adja's Gift"
+damage_type = 128
+boost = 80
+boost_variance = 70

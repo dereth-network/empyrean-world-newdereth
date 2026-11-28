@@ -1,0 +1,7 @@
+[[spell]]
+id = 5003
+name = "Arena Blade Protection Other"
+stat_mod_type = 20488
+stat_mod_key = 64
+stat_mod_val = 0.57
+last_modified = "2021-11-01 00:00:00"

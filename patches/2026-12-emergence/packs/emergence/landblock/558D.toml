@@ -1,0 +1,17 @@
+[[placement]]
+# Mount Esper camp c-2960
+guid = 0x7558D800
+class = 2103016
+cell = 0x558D0038
+at = [155.0, 171.6, 14.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-6127
+guid = 0x7558D801
+class = 2103023
+cell = 0x558D0037
+at = [148.8, 147.3, 12.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

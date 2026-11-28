@@ -1,0 +1,50 @@
+[[weenie]]
+class = 41512
+class_name = "twohandedtraining"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 550
+ValidLocations = 33554432
+ItemUseable = 1
+Value = 340
+Damage = 8
+DamageType = 1
+DefaultCombatStyle = 8
+AttackType = 4
+WeaponSkill = 41
+WeaponTime = 50
+CombatUse = 5
+PhysicsState = 1044
+HookType = 2
+Cleaving = 2
+WeaponType = 11
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.6
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Training Spadone"
+Use = "Use Oil of Rendering on this weapon to create an Academy Spadone."
+ShortDesc = "A basic two handed spadone forged in the Strathelar Training Academy. This item can be used on an item hook."
+
+[weenie.did]
+Setup = 0x0200130B
+SoundTable = 0x20000014
+PaletteBase = 0x04001A25
+Icon = 0x06006B80
+PhysicsEffectTable = 0x3400002B

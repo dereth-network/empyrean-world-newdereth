@@ -1,0 +1,14 @@
+[[weenie]]
+class = 2300003
+class_name = "poi-millstone"
+type = "Portal"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[weenie.string]
+Name = "Millstone"
+
+[weenie.did]
+Setup = 0x020001B3
+
+[weenie.position]
+Destination = { cell = 0x55910010, at = [32.493, 171.48, 101.612], rotation = [1.0, 0.0, 0.0, 0.0] }

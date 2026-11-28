@@ -1,0 +1,9 @@
+[[spell]]
+id = 4646
+name = "Incantation of Health to Mana Other"
+source = 2
+destination = 6
+proportion = 0.5
+loss_percent = -1.0
+transfer_bitfield = 10
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,7 @@
+[[spell]]
+id = 1173
+name = "Harm Other III"
+damage_type = 128
+boost = -10
+boost_variance = -9
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,12 @@
+[[spell]]
+id = 3813
+name = "Free Ride to Shoushi"
+position_obj_cell_id = 0xDA55001D
+position_origin_x = 84.8
+position_origin_y = 99.0
+position_origin_z = 20.0
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

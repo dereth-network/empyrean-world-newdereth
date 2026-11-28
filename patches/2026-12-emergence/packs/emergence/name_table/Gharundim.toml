@@ -1,0 +1,23 @@
+# Gharu'ndim names: a given name of three parts, then a family name after "al-".
+[[name_table]]
+heritage = "Gharundim"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: name tables" }
+
+[[name_table.slot]]
+parts = { Fa = 2, Ha = 3, Ja = 2, Ka = 3, Ma = 2, Na = 2, Qa = 1, Ra = 2, Sa = 3, Ta = 2, Za = 1 }
+
+[[name_table.slot]]
+parts = { d = 2, h = 1, l = 2, m = 2, r = 3, sh = 2, z = 1 }
+
+[[name_table.slot]]
+parts = { ad = 2, ah = 2, an = 2, el = 1, id = 2, im = 3, ir = 2, ur = 1 }
+
+[[name_table.slot]]
+word = true
+parts = { "al-" = 1 }
+
+[[name_table.slot]]
+parts = { Dur = 1, Fen = 1, Kaz = 2, Mar = 2, Nim = 1, Qar = 1, Sef = 2, Tah = 2, Yus = 1 }
+
+[[name_table.slot]]
+parts = { ani = 3, ari = 2, ez = 1, im = 1, uri = 2 }

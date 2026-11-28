@@ -1,0 +1,7 @@
+[[spell]]
+id = 3687
+name = "Prodigal Blade Protection"
+stat_mod_type = 20488
+stat_mod_key = 64
+stat_mod_val = 0.001
+last_modified = "2022-10-19 15:43:32"

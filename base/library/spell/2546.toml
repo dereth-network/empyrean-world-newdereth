@@ -1,0 +1,6 @@
+[[spell]]
+id = 2546
+name = "Minor Fealty"
+stat_mod_type = 36880
+stat_mod_key = 36
+stat_mod_val = 5.0

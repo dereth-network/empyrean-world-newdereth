@@ -1,0 +1,16 @@
+[[treasure_death]]
+type = 123
+tier = 3
+unknown_chances = 19
+item_chance = 67
+item_min_amount = 1
+item_max_amount = 2
+item_treasure_type_selection_chances = 10
+magic_item_chance = 60
+magic_item_min_amount = 1
+magic_item_max_amount = 1
+magic_item_treasure_type_selection_chances = 2
+mundane_item_chance = 60
+mundane_item_min_amount = 1
+mundane_item_max_amount = 1
+mundane_item_type_selection_chances = 7

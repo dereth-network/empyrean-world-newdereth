@@ -1,0 +1,12 @@
+[[spell]]
+id = 6185
+name = "Return to the Stronghold"
+position_obj_cell_id = 0x808F0014
+position_origin_x = 55.8115
+position_origin_y = 83.3191
+position_origin_z = 124.005
+position_angles_w = 0.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -1.0
+last_modified = "2022-03-31 06:02:40"

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2641
+name = "Force to Arms"
+stat_mod_type = 36866
+stat_mod_key = 5
+stat_mod_val = -100.0

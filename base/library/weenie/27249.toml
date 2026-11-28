@@ -1,0 +1,29 @@
+[[weenie]]
+class = 27249
+class_name = "tokentitlespringcleaner"
+type = "Generic"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 25
+Mass = 10
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+
+[weenie.string]
+Name = "Spring Cleaner Title Token"
+ShortDesc = "Give this token to an Agent of the Arcanum, and they will grant you the title of \"Spring Cleaner\". "
+
+[weenie.did]
+Setup = 0x02000E67
+SoundTable = 0x20000014
+Icon = 0x0600107E
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,9 @@
+[[spell]]
+id = 4648
+name = "Incantation of Health to Stamina Other"
+source = 2
+destination = 4
+proportion = 0.5
+loss_percent = -1.0
+transfer_bitfield = 10
+last_modified = "2021-11-01 00:00:00"

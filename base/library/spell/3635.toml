@@ -1,0 +1,11 @@
+[[spell]]
+id = 3635
+name = "Portal to Wilderness Citadel"
+position_obj_cell_id = 0xCD2A0024
+position_origin_x = 103.3
+position_origin_y = 77.4
+position_origin_z = 146.6
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

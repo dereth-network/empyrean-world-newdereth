@@ -1,0 +1,12 @@
+[[spell]]
+id = 4162
+name = "Exploring the Past"
+position_obj_cell_id = 0x00D501D3
+position_origin_x = 240.0
+position_origin_y = -130.015
+position_origin_z = -11.9194
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-17 16:56:08"

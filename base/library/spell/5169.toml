@@ -1,0 +1,12 @@
+[[spell]]
+id = 5169
+name = "a descent into the Mhoire catacombs"
+position_obj_cell_id = 0x8C03036E
+position_origin_x = 100.009
+position_origin_y = -9.99687
+position_origin_z = 0.005
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.707107
+last_modified = "2022-08-22 03:09:27"

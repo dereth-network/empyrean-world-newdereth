@@ -1,0 +1,6 @@
+[[spell]]
+id = 1130
+name = "Blade Vulnerability Other IV"
+stat_mod_type = 20488
+stat_mod_key = 64
+stat_mod_val = 1.75

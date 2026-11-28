@@ -1,0 +1,11 @@
+[[spell]]
+id = 3614
+name = "Underpassage of Kivik Lir's Temple"
+position_obj_cell_id = 0x01F202B0
+position_origin_x = 10.0
+position_origin_y = -20.0
+position_origin_z = 0.005
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107

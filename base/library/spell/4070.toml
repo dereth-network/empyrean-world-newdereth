@@ -1,0 +1,7 @@
+[[spell]]
+id = 4070
+name = "Empyrean Mana Absorbtion"
+stat_mod_type = 36866
+stat_mod_key = 5
+stat_mod_val = 100.0
+last_modified = "2021-11-01 00:00:00"

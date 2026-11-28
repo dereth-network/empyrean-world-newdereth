@@ -1,0 +1,10 @@
+[[spell]]
+id = 1865
+name = "Devour All Magic Other"
+min_power = 0
+max_power = 185
+power_variance = 1.0
+dispel_school = 0
+align = 0
+number = -1
+number_variance = 1.0

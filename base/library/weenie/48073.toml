@@ -1,0 +1,47 @@
+[[weenie]]
+class = 48073
+class_name = "ace48073-lightningnekode"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 135
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 64
+Value = 155
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 203
+DamageType = 64
+DefaultCombatStyle = 1
+AttackType = 1
+WeaponSkill = 44
+WeaponTime = 20
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+WeaponType = 1
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Lightning Nekode"
+
+[weenie.did]
+Setup = 0x02000617
+SoundTable = 0x20000014
+Icon = 0x06001A4B
+PhysicsEffectTable = 0x3400002B

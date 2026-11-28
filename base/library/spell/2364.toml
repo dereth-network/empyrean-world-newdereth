@@ -1,0 +1,11 @@
+[[spell]]
+id = 2364
+name = "Egress"
+position_obj_cell_id = 0x1579003F
+position_origin_x = 180.0
+position_origin_y = 156.0
+position_origin_z = 300.0
+position_angles_w = -0.382683
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.92388

@@ -1,0 +1,12 @@
+[[spell]]
+id = 3843
+name = "Fire Island Access"
+position_obj_cell_id = 0x2DAF000E
+position_origin_x = 38.42
+position_origin_y = 132.8
+position_origin_z = 48.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

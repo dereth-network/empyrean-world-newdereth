@@ -1,0 +1,30 @@
+[[weenie]]
+class = 260
+class_name = "cabbage"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 100
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitMass = 50
+StackUnitValue = 12
+ItemUseable = 8
+Value = 12
+BoosterEnum = 4
+BoostValue = 6
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Cabbage"
+Use = "Use this item to eat it."
+
+[weenie.did]
+Setup = 0x020000ED
+SoundTable = 0x20000014
+Icon = 0x06001040
+PhysicsEffectTable = 0x3400002B

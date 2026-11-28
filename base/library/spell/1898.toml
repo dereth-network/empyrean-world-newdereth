@@ -1,0 +1,10 @@
+[[spell]]
+id = 1898
+name = "Cleanse Creature Magic Self"
+min_power = 0
+max_power = 135
+power_variance = 1.0
+dispel_school = 4
+align = 0
+number = 3
+number_variance = 0.666

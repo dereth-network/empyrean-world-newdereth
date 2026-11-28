@@ -1,0 +1,6 @@
+[[spell]]
+id = 1172
+name = "Harm Other II"
+damage_type = 128
+boost = -7
+boost_variance = -5

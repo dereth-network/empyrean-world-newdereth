@@ -1,0 +1,12 @@
+[[spell]]
+id = 4992
+name = "Direct Assassin Access"
+position_obj_cell_id = 0x48230031
+position_origin_x = 166.5
+position_origin_y = 3.0
+position_origin_z = 64.005
+position_angles_w = -0.707
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707
+last_modified = "2024-05-26 19:09:10"

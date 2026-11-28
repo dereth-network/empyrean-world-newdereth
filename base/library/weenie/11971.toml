@@ -1,0 +1,43 @@
+[[weenie]]
+class = 11971
+class_name = "shieldtumerokdrummonsteronly"
+type = "Generic"
+
+[weenie.int]
+ItemType = 2
+EncumbranceVal = 690
+Mass = 230
+ValidLocations = 2097152
+ItemUseable = 1
+Value = 120
+ArmorType = 2
+ArmorLevel = 100
+Bonded = -2
+ResistItemAppraisal = 9999
+CombatUse = 4
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.5
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 0.5
+ArmorModVsElectric = 2.0
+DefaultScale = 0.9
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Buadren"
+
+[weenie.did]
+Setup = 0x02000B04
+SoundTable = 0x20000014
+Icon = 0x0600223B
+PhysicsEffectTable = 0x3400002B

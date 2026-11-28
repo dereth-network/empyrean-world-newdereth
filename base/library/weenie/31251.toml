@@ -1,0 +1,54 @@
+[[weenie]]
+class = 31251
+class_name = "ace31251-lugianmace"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 5200
+Mass = 2080
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 500
+ResistItemAppraisal = 9999
+Damage = 90
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 5
+WeaponTime = 80
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 250
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+WeaponLength = 1.24
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.0
+WeaponOffense = 1.0
+Translucency = 0.7
+
+[weenie.string]
+Name = "Lugian Mace"
+
+[weenie.did]
+Setup = 0x0200013B
+SoundTable = 0x20000014
+Icon = 0x060010C4
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+2096 = 2.0
+2116 = 2.0

@@ -1,0 +1,7 @@
+[[spell]]
+id = 3258
+name = "Aura of Spirit Drinker Self VI"
+stat_mod_type = 33591304
+stat_mod_key = 170
+stat_mod_val = 0.06
+last_modified = "2021-11-01 00:00:00"

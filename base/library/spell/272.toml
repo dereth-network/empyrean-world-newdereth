@@ -1,0 +1,6 @@
+[[spell]]
+id = 272
+name = "Magic Resistance Other V"
+stat_mod_type = 36880
+stat_mod_key = 15
+stat_mod_val = 30.0

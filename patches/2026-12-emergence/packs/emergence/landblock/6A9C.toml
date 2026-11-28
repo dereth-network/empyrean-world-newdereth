@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic ruby obelisk
+guid = 0x76A9C800
+class = 2300040
+cell = 0x6A9C0001
+at = [19.3, 16.4, 119.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,170 @@
+[[placement]]
+# Arwic camp c-4660
+guid = 0x76499800
+class = 2103040
+cell = 0x64990030
+at = [120.1, 180.6, 54.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4663
+guid = 0x76499801
+class = 2103040
+cell = 0x64990036
+at = [156.9, 141.7, 68.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-5178
+guid = 0x76499802
+class = 2103010
+cell = 0x64990037
+at = [153.8, 155.5, 64.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-6203
+guid = 0x76499803
+class = 2103022
+cell = 0x64990036
+at = [157.8, 142.0, 67.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-2004
+guid = 0x76499804
+class = 2103060
+cell = 0x6499003C
+at = [184.9, 82.7, 78.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant
+guid = 0x76499900
+class = 2400000
+cell = 0x64990019
+at = [91.70, 16.12, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant (look 2)
+guid = 0x76499901
+class = 2400001
+cell = 0x64990019
+at = [91.70, 23.62, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant (look 3)
+guid = 0x76499902
+class = 2400002
+cell = 0x6499001A
+at = [91.70, 31.12, 141.31]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant (look 4)
+guid = 0x76499903
+class = 2400003
+cell = 0x6499001A
+at = [91.70, 38.62, 141.16]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant (look 5)
+guid = 0x76499904
+class = 2400004
+cell = 0x6499001A
+at = [91.70, 46.12, 141.16]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant (look 6)
+guid = 0x76499905
+class = 2400005
+cell = 0x6499001B
+at = [91.70, 53.62, 141.40]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Tyrant (look 7)
+guid = 0x76499906
+class = 2400006
+cell = 0x6499001B
+at = [91.70, 61.12, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Gigurath
+guid = 0x76499907
+class = 2400027
+cell = 0x64990023
+at = [104.00, 62.00, 141.47]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Gigurath (look 2)
+guid = 0x76499908
+class = 2400028
+cell = 0x64990024
+at = [104.00, 76.00, 140.37]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Gigurath (look 3)
+guid = 0x76499909
+class = 2400029
+cell = 0x64990024
+at = [104.00, 90.00, 140.37]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mucor
+guid = 0x7649990A
+class = 2400038
+cell = 0x64990024
+at = [118.00, 82.00, 140.37]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mucor (look 2)
+guid = 0x7649990B
+class = 2400039
+cell = 0x64990024
+at = [118.00, 90.00, 140.37]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mucor (look 3)
+guid = 0x7649990C
+class = 2400040
+cell = 0x64990025
+at = [118.00, 98.00, 140.37]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mucor (look 4)
+guid = 0x7649990D
+class = 2400041
+cell = 0x64990025
+at = [118.00, 106.00, 140.37]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

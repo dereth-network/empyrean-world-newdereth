@@ -1,0 +1,12 @@
+[[spell]]
+id = 3840
+name = "Dazzling Access"
+position_obj_cell_id = 0x003B0309
+position_origin_x = 40.0
+position_origin_y = -217.86
+position_origin_z = -5.995
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

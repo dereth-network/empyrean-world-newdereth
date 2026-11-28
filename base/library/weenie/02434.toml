@@ -1,0 +1,30 @@
+[[weenie]]
+class = 2434
+class_name = "manastonelesser"
+type = "ManaStone"
+
+[weenie.int]
+ItemType = 524288
+EncumbranceVal = 50
+Mass = 50
+ValidLocations = 0
+ItemUseable = 655368
+Value = 500
+PhysicsState = 1044
+TargetType = 35103
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ItemEfficiency = 0.25
+ManaStoneDestroyChance = 0.05
+
+[weenie.string]
+Name = "Lesser Mana Stone"
+
+[weenie.did]
+Setup = 0x020004B7
+Icon = 0x060032CF

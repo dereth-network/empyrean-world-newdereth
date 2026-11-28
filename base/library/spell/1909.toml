@@ -1,0 +1,10 @@
+[[spell]]
+id = 1909
+name = "Purge Creature Magic Other"
+min_power = 0
+max_power = 235
+power_variance = 1.0
+dispel_school = 4
+align = 2
+number = 6
+number_variance = 0.5

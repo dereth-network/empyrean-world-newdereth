@@ -1,0 +1,37 @@
+[[weenie]]
+class = 43018
+class_name = "notelettergreetinggear"
+type = "Book"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 5
+Mass = 230
+ItemUseable = 8
+Value = 10
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Letter From Home"
+LongDesc = "Double-click this note to read it."
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x0600106F
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 1
+max_num_chars_per_page = 1000
+
+[[weenie.book_page]]
+author_id = 0xFFFFFFFF
+author_name = "Primus Atamarr"
+author_account = "prewritten"
+page_text = "You have been selected for a very important task. Of those of our people who were willing to see the truth in this world, you had the rare gifts necessary to excel outside the structure of the Houses. Use those gifts, and the skills I have added to your core, to interact and join with the diverse peoples of this world. Only through intergation and alliance can we thrive here, where we are cut off from our world by the insane Iron Blade Primus. Remember the honor of our people, and make them proud to call you both friend and ally.\n"

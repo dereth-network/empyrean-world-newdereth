@@ -1,0 +1,67 @@
+[[weenie]]
+class = 24202
+class_name = "daggerisparianperfectweeping"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 120
+Mass = 100
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 1
+Value = 8000
+Bonded = 1
+ResistMagic = 9999
+Damage = 59
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 45
+WeaponTime = 1
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 300
+ItemCurMana = 800
+ItemMaxMana = 800
+ItemDifficulty = 50
+Attuned = 1
+HookPlacement = 103
+HookType = 2
+WieldRequirements = 2
+WieldSkillType = 45
+WieldDifficulty = 325
+SlayerCreatureType = 31
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+Ivoryable = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 0.4
+DamageVariance = 0.3
+MaximumVelocity = 0.0
+WeaponDefense = 1.21
+DefaultScale = 1.0
+WeaponOffense = 1.2
+DamageMod = 1.0
+SlayerDamageBonus = 3.4
+IgnoreShield = 1.0
+IgnoreArmor = 1.0
+
+[weenie.string]
+Name = "Weeping Dagger"
+ShortDesc = "A dagger infused with the Heart of the Innocent.The weapon appears to be guided by a preternatural force seeking flesh and blood with great tenacity."
+
+[weenie.did]
+Setup = 0x02000F15
+SoundTable = 0x20000014
+Icon = 0x06002ADB
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+
+[weenie.spell_book]
+2686 = 2.0

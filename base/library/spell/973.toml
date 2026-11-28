@@ -1,0 +1,6 @@
+[[spell]]
+id = 973
+name = "Jumping Mastery Self IV"
+stat_mod_type = 36880
+stat_mod_key = 22
+stat_mod_val = 25.0

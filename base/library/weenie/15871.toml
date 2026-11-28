@@ -1,0 +1,47 @@
+[[weenie]]
+class = 15871
+class_name = "axebattlestatue-monsteronly"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 27
+EncumbranceVal = 800
+Mass = 320
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 360
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 35
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 1
+WeaponTime = 5
+CombatUse = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 0.75
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.5
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Bronze Battle Axe"
+
+[weenie.did]
+Setup = 0x02000125
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000143
+Icon = 0x06001639
+PhysicsEffectTable = 0x3400002B
+PhysicsScript = 0x00000058

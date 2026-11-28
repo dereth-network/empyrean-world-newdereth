@@ -1,0 +1,12 @@
+[[spell]]
+id = 3842
+name = "Northeast Coast Portal Sending"
+position_obj_cell_id = 0xD1D7000B
+position_origin_x = 46.304
+position_origin_y = 56.1
+position_origin_z = -0.095
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

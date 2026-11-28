@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic emerald obelisk
+guid = 0x7688E800
+class = 2300042
+cell = 0x688E000D
+at = [36.3, 119.2, 32.2]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

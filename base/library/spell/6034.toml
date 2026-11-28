@@ -1,0 +1,12 @@
+[[spell]]
+id = 6034
+name = "Proving Grounds Rolling Death"
+position_obj_cell_id = 0x585201A6
+position_origin_x = 40.0
+position_origin_y = -184.0
+position_origin_z = 0.5
+position_angles_w = 0.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -1.0
+last_modified = "2023-03-23 00:00:00"

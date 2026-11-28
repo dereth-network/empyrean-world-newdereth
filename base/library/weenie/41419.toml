@@ -1,0 +1,32 @@
+[[weenie]]
+class = 41419
+class_name = "ace41419-sheetmetalform"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 500
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 500
+StackUnitValue = 10000
+ItemUseable = 524296
+Value = 10000
+PhysicsState = 1044
+TargetType = 3013615
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Sheet Metal Form"
+Use = "This item is used in Item Tinkering."
+LongDesc = "A form used to create sheets of metal."
+
+[weenie.did]
+Setup = 0x02000604
+SoundTable = 0x20000014
+Icon = 0x06006A83
+PhysicsEffectTable = 0x3400002B

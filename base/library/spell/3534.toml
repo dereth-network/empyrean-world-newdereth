@@ -1,0 +1,12 @@
+[[spell]]
+id = 3534
+name = "Free Ride to the K'nath Lair"
+position_obj_cell_id = 0x01930151
+position_origin_x = 40.0
+position_origin_y = -10.0
+position_origin_z = 0.005
+position_angles_w = 0.027346
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.999626
+last_modified = "2024-07-15 02:34:18"

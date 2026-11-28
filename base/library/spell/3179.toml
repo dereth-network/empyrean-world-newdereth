@@ -1,0 +1,10 @@
+[[spell]]
+id = 3179
+name = "Eradicate All Magic Other"
+min_power = 0
+max_power = 335
+power_variance = 1.0
+dispel_school = 0
+align = 2
+number = -1
+number_variance = 1.0

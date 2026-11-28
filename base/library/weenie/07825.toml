@@ -1,0 +1,35 @@
+[[weenie]]
+class = 7825
+class_name = "cacaobeans"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 20
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 20
+StackUnitMass = 10
+StackUnitValue = 20
+ItemUseable = 524296
+Value = 20
+PhysicsState = 1044
+TargetType = 4194336
+
+[weenie.float]
+DefaultScale = 1.0
+
+[weenie.string]
+Name = "Brown Beans"
+Use = "This item is used in cooking."
+ShortDesc = "A heap of brown beans."
+LongDesc = "A heap of brown beans, smelling somewhat fermented."
+PluralName = "Heaps of Brown Beans"
+
+[weenie.did]
+Setup = 0x020008C6
+SoundTable = 0x20000014
+Icon = 0x06001D84
+PhysicsEffectTable = 0x3400002B

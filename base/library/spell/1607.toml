@@ -1,0 +1,6 @@
+[[spell]]
+id = 1607
+name = "Lure Blade II"
+stat_mod_type = 36872
+stat_mod_key = 29
+stat_mod_val = -0.05

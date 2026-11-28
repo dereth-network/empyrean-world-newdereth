@@ -1,0 +1,10 @@
+[[spell]]
+id = 4644
+name = "Incantation of Drain Mana Other"
+source = 6
+destination = 6
+proportion = 0.6
+loss_percent = 0.0
+transfer_cap = 200
+transfer_bitfield = 6
+last_modified = "2021-11-01 00:00:00"

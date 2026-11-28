@@ -1,0 +1,6 @@
+[[spell]]
+id = 1159
+name = "Heal Self IV"
+damage_type = 128
+boost = 30
+boost_variance = 30

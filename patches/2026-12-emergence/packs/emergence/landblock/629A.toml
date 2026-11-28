@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic Selwen the Explorer
+guid = 0x7629A800
+class = 2012774
+cell = 0x629A0031
+at = [158.94, 3.725, 96.716]
+rotation = [0.7049, 0.0, 0.0, 0.7093]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

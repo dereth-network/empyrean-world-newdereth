@@ -1,0 +1,6 @@
+[[spell]]
+id = 1208
+name = "Mana Boost Other II"
+damage_type = 512
+boost = 11
+boost_variance = 9

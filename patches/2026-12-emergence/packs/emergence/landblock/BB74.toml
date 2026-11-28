@@ -1,0 +1,8 @@
+[[placement]]
+# Hakata life stone
+guid = 0x7BB74800
+class = 509
+cell = 0xBB740022
+at = [114.628, 31.227, 16.689]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

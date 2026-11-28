@@ -1,0 +1,40 @@
+[[weenie]]
+class = 43173
+class_name = "packvoidessence"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 13
+EncumbranceVal = 400
+Mass = 200
+ValidLocations = 0
+ItemUseable = 56
+Value = 500
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+IsSellable = false
+RequiresBackpackSlot = true
+IgnoreCloIcons = true
+
+[weenie.float]
+DefaultScale = 1.75
+
+[weenie.string]
+Name = "Foci of Shadow"
+ShortDesc = "A foci used to cast spells from the School of the Shadow."
+
+[weenie.did]
+Setup = 0x02000151
+SoundTable = 0x20000014
+PaletteBase = 0x04000BF7
+ClothingBase = 0x1000019B
+Icon = 0x06001F64
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x06006E7A

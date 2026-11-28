@@ -1,0 +1,224 @@
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8800
+class = 2103072
+cell = 0x01E80102
+at = [70.0, -40.0, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8801
+class = 2103072
+cell = 0x01E80103
+at = [77.5925, -16.9906, -29.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8802
+class = 2103072
+cell = 0x01E80106
+at = [83.9969, -28.9568, -29.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8803
+class = 2103072
+cell = 0x01E80108
+at = [80.0, -50.0, -29.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8804
+class = 2103072
+cell = 0x01E80122
+at = [99.0638, -50.7356, -17.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8805
+class = 2103072
+cell = 0x01E8012E
+at = [38.3073, -68.231, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8806
+class = 2103072
+cell = 0x01E80133
+at = [47.6435, -83.8175, -11.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8807
+class = 2103072
+cell = 0x01E80138
+at = [60.9496, -50.6153, -11.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8808
+class = 2103072
+cell = 0x01E8014D
+at = [90.6898, -33.4872, -11.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8809
+class = 2103072
+cell = 0x01E80153
+at = [91.9661, -72.9291, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E880A
+class = 2103072
+cell = 0x01E8016A
+at = [0.0, -40.0, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E880B
+class = 2103072
+cell = 0x01E80173
+at = [51.7388, -41.0031, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E880C
+class = 2103072
+cell = 0x01E8017B
+at = [56.7711, -58.7725, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E880D
+class = 2103072
+cell = 0x01E8017D
+at = [61.7388, -71.9126, 0.511]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E880E
+class = 2103072
+cell = 0x01E80199
+at = [80.3611, -42.2738, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E880F
+class = 2103072
+cell = 0x01E8019B
+at = [79.4266, -81.07, 0.5042]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8810
+class = 2103072
+cell = 0x01E8019C
+at = [86.395, -29.066, 0.513]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8811
+class = 2103072
+cell = 0x01E801A0
+at = [92.8087, -52.7686, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8812
+class = 2103072
+cell = 0x01E801A4
+at = [88.6625, -70.1605, 0.511]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8813
+class = 2103072
+cell = 0x01E801A6
+at = [97.6751, -7.7948, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8814
+class = 2103072
+cell = 0x01E801A8
+at = [102.495, -27.9064, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8815
+class = 2103072
+cell = 0x01E801AE
+at = [102.735, -78.1087, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8816
+class = 2103072
+cell = 0x01E801B1
+at = [110.776, -10.3745, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor spawns
+guid = 0x701E8817
+class = 2103072
+cell = 0x01E801BB
+at = [20.3822, -27.6957, 6.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Dungeon Manor: way back to Millstone
+guid = 0x701E8818
+class = 2200003
+cell = 0x01E8016D
+at = [6.716, -53.3796, 0.0004]
+rotation = [0.9642, 0.0, 0.0, -0.2652]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

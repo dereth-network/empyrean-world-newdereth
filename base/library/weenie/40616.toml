@@ -1,0 +1,54 @@
+[[weenie]]
+class = 40616
+class_name = "ace40616-firespadone"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 21
+EncumbranceVal = 450
+ValidLocations = 33554432
+ItemUseable = 1
+UiEffects = 32
+Value = 1150
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 60
+DamageType = 16
+DefaultCombatStyle = 8
+AttackType = 4
+WeaponSkill = 41
+WeaponTime = 0
+CombatUse = 5
+PhysicsState = 1044
+WieldSkillType = 41
+Cleaving = 2
+WeaponType = 11
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 1.1
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Fire Spadone"
+
+[weenie.did]
+Setup = 0x0200188F
+SoundTable = 0x20000014
+PaletteBase = 0x04001A25
+ClothingBase = 0x10000764
+Icon = 0x06006B77
+PhysicsEffectTable = 0x3400002B

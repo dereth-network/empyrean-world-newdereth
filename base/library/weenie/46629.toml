@@ -1,0 +1,53 @@
+[[weenie]]
+class = 46629
+class_name = "ace46629-greaterdeadlylightningarrow"
+type = "Ammunition"
+last_modified = "2023-04-09 17:44:47"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 82
+EncumbranceVal = 5
+Mass = 2
+ValidLocations = 8388608
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 2
+StackUnitValue = 11
+ItemUseable = 1
+UiEffects = 64
+Value = 11
+Damage = 400
+DamageType = 64
+AmmoType = 1
+CombatUse = 3
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 2
+WieldRequirements = 2
+WieldSkillType = 47
+WieldDifficulty = 230
+
+[weenie.bool]
+Inelastic = true
+IsSellable = false
+
+[weenie.float]
+DamageVariance = 0.3
+WeaponDefense = 1.0
+DefaultScale = 1.1
+Translucency = 0.8
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Greater Deadly Lightning Arrow"
+
+[weenie.did]
+Setup = 0x020004FD
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000034F
+Icon = 0x0600249A
+PhysicsEffectTable = 0x3400002B

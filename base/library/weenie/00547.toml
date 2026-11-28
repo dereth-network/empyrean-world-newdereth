@@ -1,0 +1,30 @@
+[[weenie]]
+class = 547
+class_name = "mushroom"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 50
+StackUnitMass = 25
+StackUnitValue = 6
+ItemUseable = 8
+Value = 6
+BoosterEnum = 4
+BoostValue = 4
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Brimstone-cap Mushroom"
+Use = "Use this item to eat it."
+
+[weenie.did]
+Setup = 0x02000175
+SoundTable = 0x20000014
+Icon = 0x060012D4
+PhysicsEffectTable = 0x3400002B

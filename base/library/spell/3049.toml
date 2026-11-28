@@ -1,0 +1,6 @@
+[[spell]]
+id = 3049
+name = "Minor Closing of the Great Divide"
+stat_mod_type = 36880
+stat_mod_key = 32
+stat_mod_val = 2.0

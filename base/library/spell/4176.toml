@@ -1,0 +1,12 @@
+[[spell]]
+id = 4176
+name = "Prodigal Harbinger's Lair"
+position_obj_cell_id = 0x00BC0105
+position_origin_x = 20.0
+position_origin_y = -30.0
+position_origin_z = -35.995
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2022-01-08 18:29:57"

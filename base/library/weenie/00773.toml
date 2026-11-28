@@ -1,0 +1,35 @@
+[[weenie]]
+class = 773
+class_name = "henbane"
+type = "SpellComponent"
+
+[weenie.int]
+ItemType = 4096
+PaletteTemplate = 2
+EncumbranceVal = 4
+Mass = 100
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 4
+StackUnitMass = 100
+StackUnitValue = 10
+ItemUseable = 1
+Value = 10
+PhysicsState = 1044
+
+[weenie.float]
+DefaultScale = 0.4
+
+[weenie.string]
+Name = "Henbane"
+PluralName = "Sacks of Henbane"
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000108
+Icon = 0x06001409
+PhysicsEffectTable = 0x3400002B
+SpellComponent = 0x00000016

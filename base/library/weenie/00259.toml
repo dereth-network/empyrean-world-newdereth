@@ -1,0 +1,34 @@
+[[weenie]]
+class = 259
+class_name = "bread"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 35
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 35
+StackUnitMass = 25
+StackUnitValue = 5
+ItemUseable = 8
+Value = 5
+BoosterEnum = 4
+BoostValue = 6
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Bread"
+Use = "Use this item to eat it."
+PluralName = "Loaves of Bread"
+
+[weenie.did]
+Setup = 0x02000176
+SoundTable = 0x20000014
+Icon = 0x0600103F
+PhysicsEffectTable = 0x3400002B

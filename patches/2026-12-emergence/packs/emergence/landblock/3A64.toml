@@ -1,0 +1,8 @@
+[[placement]]
+# Arhovas life stone
+guid = 0x73A64800
+class = 509
+cell = 0x3A64003D
+at = [177.99, 118.696, 44.544]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

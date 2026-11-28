@@ -1,0 +1,6 @@
+[[spell]]
+id = 3236
+name = "Restorative Draught"
+damage_type = 128
+boost = 60
+boost_variance = 20

@@ -1,0 +1,10 @@
+[[spell]]
+id = 5351
+name = "Nether Bolt III"
+e_type = 1024
+base_intensity = 63
+variance = 52
+wcid = 43230
+num_projectiles = 1
+spread_angle = 0.0
+last_modified = "2021-11-01 00:00:00"

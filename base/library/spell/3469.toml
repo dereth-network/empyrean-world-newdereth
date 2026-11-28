@@ -1,0 +1,6 @@
+[[spell]]
+id = 3469
+name = "Parasitic Affliction"
+stat_mod_type = 36872
+stat_mod_key = 3
+stat_mod_val = -2.0

@@ -1,0 +1,11 @@
+[[treasure_death]]
+type = 351
+tier = 6
+loot_quality_mod = 0.2
+unknown_chances = 15
+item_treasure_type_selection_chances = 1
+magic_item_chance = 100
+magic_item_min_amount = 10
+magic_item_max_amount = 15
+magic_item_treasure_type_selection_chances = 10
+mundane_item_type_selection_chances = 1

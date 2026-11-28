@@ -1,0 +1,50 @@
+[[weenie]]
+class = 26033
+class_name = "dirkburunbonelow"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 135
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 40
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 6
+DamageType = 32
+DefaultCombatStyle = 2
+AttackType = 486
+WeaponSkill = 4
+WeaponTime = 1
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 250
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 0
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.4
+DamageVariance = 0.75
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Bone Dagger"
+
+[weenie.did]
+Setup = 0x02001038
+SoundTable = 0x20000014
+Icon = 0x060030B6
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+
+[weenie.spell_book]
+1613 = 2.0
+1624 = 2.0

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2642
+name = "Consumption"
+stat_mod_type = 36866
+stat_mod_key = 5
+stat_mod_val = -20.0

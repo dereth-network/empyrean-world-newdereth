@@ -1,0 +1,48 @@
+[[weenie]]
+class = 48598
+class_name = "ace48598-glacialblade"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 450
+Mass = 180
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 240
+Bonded = -2
+Damage = 55
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 44
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WeaponType = 2
+
+[weenie.bool]
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.95
+DamageVariance = 0.45
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Glacial Blade"
+ShortDesc = "Ruschk Weapon Group T3"
+LongDesc = "The sword glistens with destruction as if mirroring the will of the wielder."
+
+[weenie.did]
+Setup = 0x02001342
+SoundTable = 0x20000014
+Icon = 0x06005AEF
+PhysicsEffectTable = 0x3400002B

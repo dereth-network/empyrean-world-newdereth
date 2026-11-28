@@ -1,0 +1,37 @@
+[[weenie]]
+class = 30988
+class_name = "notelettergreetingalu"
+type = "Book"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 5
+Mass = 230
+ItemUseable = 8
+Value = 10
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.float]
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Letter From Home"
+LongDesc = "Double-click this note to read it."
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x0600106F
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 1
+max_num_chars_per_page = 1000
+
+[[weenie.book_page]]
+author_id = 0xFFFFFFFF
+author_name = "  "
+author_account = "prewritten"
+page_text = "The situation in Aluvia grows worse by the day. Our armies do what they can to hold our western border, but the armies of Viamont persist. We have both taken heavy losses, but their ranks seem to grow ever larger while ours grow noticeably weaker. I fear the days of our realm grow short. \n\nI know not what lies beyond the portal you have chosen to take. Perhaps a life of joy and peace; perhaps not. Whatever lies out there, I wish you luck. This old world is too full of death and pain. You deserve better than that."

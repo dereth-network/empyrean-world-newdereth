@@ -1,0 +1,12 @@
+[[spell]]
+id = 5164
+name = "Mhoire Castle Southeast Tower"
+position_obj_cell_id = 0x8C0307C7
+position_origin_x = 179.977
+position_origin_y = -220.008
+position_origin_z = 24.005
+position_angles_w = -0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.707107
+last_modified = "2021-11-01 00:00:00"

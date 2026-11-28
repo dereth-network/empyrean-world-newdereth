@@ -1,0 +1,6 @@
+[[spell]]
+id = 1218
+name = "Mana Drain Self VI"
+damage_type = 512
+boost = -31
+boost_variance = -29

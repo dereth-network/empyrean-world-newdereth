@@ -1,0 +1,6 @@
+[[spell]]
+id = 3248
+name = "Adja's Grace"
+stat_mod_type = 20488
+stat_mod_key = 5
+stat_mod_val = 1.5

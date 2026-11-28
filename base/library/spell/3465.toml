@@ -1,0 +1,6 @@
+[[spell]]
+id = 3465
+name = "Blood Affliction"
+stat_mod_type = 36872
+stat_mod_key = 3
+stat_mod_val = -5.0

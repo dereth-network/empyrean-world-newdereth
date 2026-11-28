@@ -1,0 +1,48 @@
+[[weenie]]
+class = 3605
+class_name = "boltfrogcrotch"
+type = "Ammunition"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 77
+EncumbranceVal = 5
+Mass = 2
+ValidLocations = 8388608
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 2
+StackUnitValue = 4
+ItemUseable = 1
+Value = 4
+Damage = 14
+DamageType = 1
+AmmoType = 2
+CombatUse = 3
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inelastic = true
+IsSellable = false
+
+[weenie.float]
+DamageVariance = 0.2
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Frog Crotch Quarrel"
+
+[weenie.did]
+Setup = 0x0200012A
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000352
+Icon = 0x06001B1E
+PhysicsEffectTable = 0x3400002B

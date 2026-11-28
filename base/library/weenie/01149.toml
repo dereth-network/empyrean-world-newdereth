@@ -1,0 +1,18 @@
+[[weenie]]
+class = 1149
+class_name = "allegiance"
+type = "Allegiance"
+
+[weenie.int]
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = true
+Visibility = true
+
+[weenie.string]
+Name = "Allegiance"
+
+[weenie.did]
+Setup = 0x02000271
+Icon = 0x06001066

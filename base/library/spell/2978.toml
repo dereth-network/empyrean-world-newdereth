@@ -1,0 +1,11 @@
+[[spell]]
+id = 2978
+name = "Nullify All Magic Other"
+min_power = 0
+max_power = 335
+power_variance = 0.0
+dispel_school = 0
+align = 0
+number = 99
+number_variance = 0.0
+last_modified = "2021-11-29 06:19:28"

@@ -1,0 +1,12 @@
+[[spell]]
+id = 5160
+name = "Mhoire Castle"
+position_obj_cell_id = 0x452D0038
+position_origin_x = 158.787
+position_origin_y = 170.966
+position_origin_z = 68.005
+position_angles_w = -0.92388
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.382683
+last_modified = "2021-11-01 00:00:00"

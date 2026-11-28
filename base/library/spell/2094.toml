@@ -1,0 +1,6 @@
+[[spell]]
+id = 2094
+name = "Swordsman's Bane"
+stat_mod_type = 36872
+stat_mod_key = 13
+stat_mod_val = 1.7

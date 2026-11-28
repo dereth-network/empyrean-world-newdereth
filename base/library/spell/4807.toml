@@ -1,0 +1,7 @@
+[[spell]]
+id = 4807
+name = "Master Chef's Cooking Aptitude"
+stat_mod_type = 33591312
+stat_mod_key = 39
+stat_mod_val = 20.0
+last_modified = "2021-11-01 00:00:00"

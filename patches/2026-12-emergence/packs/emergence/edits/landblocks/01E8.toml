@@ -1,0 +1,4 @@
+[[add-dungeon]]
+name = "dungeon-01e8"
+template = 0x01E8
+from = "files"

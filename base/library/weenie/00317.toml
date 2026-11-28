@@ -1,0 +1,42 @@
+[[weenie]]
+class = 317
+class_name = "djarid"
+type = "Missile"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 15
+Mass = 20
+ValidLocations = 4194304
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 15
+StackUnitMass = 20
+StackUnitValue = 4
+ItemUseable = 1
+Value = 4
+Damage = 10
+DamageType = 2
+DefaultCombatStyle = 128
+WeaponSkill = 12
+WeaponTime = 20
+CombatUse = 2
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.float]
+DamageVariance = 0.25
+RotationSpeed = 0.0
+WeaponDefense = 1.0
+DefaultScale = 1.1
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Djarid"
+
+[weenie.did]
+Setup = 0x02000132
+SoundTable = 0x20000014
+Icon = 0x060010C9
+PhysicsEffectTable = 0x3400002B

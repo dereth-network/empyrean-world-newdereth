@@ -1,0 +1,6 @@
+[[spell]]
+id = 2288
+name = "Topheron's Boon"
+stat_mod_type = 36880
+stat_mod_key = 27
+stat_mod_val = 40.0

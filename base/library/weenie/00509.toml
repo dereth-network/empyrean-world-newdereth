@@ -1,0 +1,29 @@
+[[weenie]]
+class = 509
+class_name = "lifestone"
+type = "LifeStone"
+
+[weenie.int]
+ItemType = 268435456
+ItemUseable = 32
+PhysicsState = 1040
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = false
+Ethereal = false
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Life Stone"
+Use = "Use this item to set your resurrection point."
+UseMessage = "You have attuned your spirit to this Lifestone. You will resurrect here after you die."
+
+[weenie.did]
+Setup = 0x020002EE
+MotionTable = 0x09000026
+SoundTable = 0x20000014
+Icon = 0x06001355

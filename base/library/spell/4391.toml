@@ -1,0 +1,7 @@
+[[spell]]
+id = 4391
+name = "Incantation of Acid Bane"
+stat_mod_type = 36872
+stat_mod_key = 18
+stat_mod_val = 2.0
+last_modified = "2021-11-01 00:00:00"

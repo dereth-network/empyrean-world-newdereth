@@ -1,0 +1,6 @@
+[[spell]]
+id = 3037
+name = "Death's Call"
+damage_type = 128
+boost = -40
+boost_variance = 0

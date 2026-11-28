@@ -1,0 +1,7 @@
+[[spell]]
+id = 3983
+name = "Rejuvenation Other Incantation"
+stat_mod_type = 20488
+stat_mod_key = 4
+stat_mod_val = 2.45
+last_modified = "2021-11-01 00:00:00"

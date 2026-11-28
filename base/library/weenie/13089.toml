@@ -1,0 +1,49 @@
+[[weenie]]
+class = 13089
+class_name = "waspwingcarpenternewbieacademy"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 76
+EncumbranceVal = 10
+Mass = 10
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.1
+
+[weenie.string]
+Name = "Carpenter Wasp Wing"
+Use = "Return this wing to the Academy Forman."
+LongDesc = "A wing from one of the Carpenter Wasps who have long plagued the Foreman's garden. Return this wing to the Academy Foreman."
+Quest = "CarpWing"
+
+[weenie.did]
+Setup = 0x02000FFC
+SoundTable = 0x20000014
+PaletteBase = 0x040001C0
+ClothingBase = 0x1000005A
+Icon = 0x06002376
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.emote]]
+category = "PickUp"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "PopUp"
+delay = 0.25
+extent = 1.0
+message = "You have acquired the Carpenter Wing. Return this item to the Academy Foreman."

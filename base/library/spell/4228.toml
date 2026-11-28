@@ -1,0 +1,12 @@
+[[spell]]
+id = 4228
+name = "Awakening"
+position_obj_cell_id = 0x00D6044F
+position_origin_x = 59.8775
+position_origin_y = -36.1773
+position_origin_z = 66.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

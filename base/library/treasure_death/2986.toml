@@ -1,0 +1,9 @@
+[[treasure_death]]
+type = 2986
+tier = 8
+unknown_chances = 23
+magic_item_chance = 100
+magic_item_min_amount = 2
+magic_item_max_amount = 2
+magic_item_treasure_type_selection_chances = 18
+last_modified = "2021-11-01 00:00:00"

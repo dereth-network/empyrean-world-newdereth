@@ -1,0 +1,46 @@
+[[weenie]]
+class = 31250
+class_name = "ace31250-lugianaxe"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 6400
+Mass = 2560
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 750
+ResistMagic = 9999
+Damage = 60
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 1
+WeaponTime = 80
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+
+[weenie.float]
+WeaponLength = 1.5
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.0
+WeaponOffense = 1.0
+Translucency = 0.7
+
+[weenie.string]
+Name = "Lugian Axe"
+
+[weenie.did]
+Setup = 0x02000126
+SoundTable = 0x20000014
+Icon = 0x060010BC
+PhysicsEffectTable = 0x3400002B

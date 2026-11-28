@@ -1,0 +1,141 @@
+# The AC1 classes and tables the base copies from ACE's end-of-retail world, and everything they
+# reach (their create lists, vendors' stock, generators, wielded treasure, spells and treasure types).
+# Written into base/library by:
+#   empyrean-world-db rows <ACE end-of-retail world.pack> base/library --only base/library.txt \
+#     --era newdereth --source ACE-World-Database --revision v0.9.296
+# and its pack.toml then given its name, license and authors (PROVENANCE.md).
+
+# Every spell, and ACE's treasure tables.
+spell all
+death-treasure all
+wielded-treasure all
+
+# What a new character is made from and given: the player, corpses, coins and starter gear.
+weenie 1
+weenie 21
+weenie 273
+weenie corpse
+weenie allegiance
+weenie parchment
+weenie deed
+weenie 12739
+weenie 12740
+weenie 12741
+weenie 12742
+weenie 12743
+weenie 12744
+weenie 12745
+weenie 12746
+weenie 12747
+weenie 12748
+weenie 12749
+weenie 15268
+weenie 15269
+weenie 15270
+weenie 15271
+weenie 15296
+weenie 166
+weenie 20631
+weenie 20646
+weenie 2414
+weenie 259
+weenie 30985
+weenie 30986
+weenie 30987
+weenie 30988
+weenie 31715
+weenie 31716
+weenie 31717
+weenie 33613
+weenie 41512
+weenie 42979
+weenie 43018
+weenie 43019
+weenie 43022
+weenie 43173
+weenie 45533
+weenie 45534
+weenie 45537
+weenie 45538
+weenie 45541
+weenie 45542
+weenie 45545
+weenie 45546
+weenie 45549
+weenie 45550
+weenie 45553
+weenie 45554
+weenie 45557
+weenie 45558
+weenie 4585
+weenie 4586
+weenie 4746
+weenie 4751
+weenie 4761
+weenie 48886
+weenie 5084
+weenie 511
+weenie 5339
+weenie 628
+weenie 691
+weenie 93
+
+# The life stone.
+weenie 509
+
+# People: the town crier bodies New Dereth's people are made from, with their clothes.
+weenie 5772
+weenie 5773
+
+# Vendors New Dereth's shops are made from, with their stock: provisioner, weaponsmith, bowyer,
+# healer, grocer, tailor, archmage.
+weenie 718
+weenie 712
+weenie 713
+weenie 715
+weenie 714
+weenie 719
+weenie 2304
+weenie 352
+
+# The creatures of the starter region's camps and the dungeons, levels 1 to 20 (AC1 species for
+# AC2's families).
+weenie 220
+weenie 219
+weenie 4132
+weenie 949
+weenie 1625
+weenie 2567
+weenie 4245
+weenie 10
+weenie 943
+weenie 178
+weenie 12704
+weenie 215
+weenie 216
+weenie 4108
+weenie 4109
+weenie 7
+weenie 193
+weenie 940
+weenie 192
+weenie 1631
+weenie 1632
+weenie 198
+weenie 202
+weenie 937
+weenie 938
+weenie 183
+weenie 223
+
+# Portals into AC1's dungeons: Hunter's Leap, the six Sword of Lost Light key dungeons, the Carved
+# Cave and the Halls of the Lost Light.
+weenie 2082
+weenie 1125
+weenie 1432
+weenie 1123
+weenie 1124
+weenie 1398
+weenie 1126
+weenie 3630
+weenie 1430

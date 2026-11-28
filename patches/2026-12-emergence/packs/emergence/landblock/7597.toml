@@ -1,0 +1,8 @@
+[[placement]]
+# Kehan Provisioner
+guid = 0x77597800
+class = 2013262
+cell = 0x75970039
+at = [186.195, 9.091, 58.554]
+rotation = [0.9924, 0.0, 0.0, -0.1229]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

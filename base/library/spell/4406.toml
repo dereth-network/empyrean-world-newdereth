@@ -1,0 +1,7 @@
+[[spell]]
+id = 4406
+name = "Incantation of Hermetic Void"
+stat_mod_type = 20488
+stat_mod_key = 144
+stat_mod_val = 0.2
+last_modified = "2021-11-01 00:00:00"

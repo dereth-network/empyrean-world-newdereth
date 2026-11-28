@@ -1,0 +1,11 @@
+# The library: the AC1 classes, spells and treasure tables the world copies from ACE's end-of-retail world.
+# Written by `empyrean-world-db rows` from base/library.txt; never edited by hand but for this header.
+format_version = 1
+name = "library"
+version = "0.1.0"
+game = "ac1"
+license = "AGPL-3.0-only"
+authors = ["ACEmulator", "Dereth Network"]
+description = "The AC1 classes, spells and treasure tables the world copies from ACE's end-of-retail world."
+# Where a row came from when it says nothing.
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296" }

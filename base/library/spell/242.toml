@@ -1,0 +1,6 @@
+[[spell]]
+id = 242
+name = "Invulnerability Other IV"
+stat_mod_type = 36880
+stat_mod_key = 6
+stat_mod_val = 25.0

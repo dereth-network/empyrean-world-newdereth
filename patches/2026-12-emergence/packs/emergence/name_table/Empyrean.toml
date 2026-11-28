@@ -1,0 +1,10 @@
+# Empyrean names: one name of two parts.
+[[name_table]]
+heritage = "Empyrean"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: name tables" }
+
+[[name_table.slot]]
+parts = { Ael = 2, Cy = 1, Ere = 2, Ila = 2, Lu = 2, Ny = 1, Sae = 2, Tha = 2, Vae = 2, Ys = 1 }
+
+[[name_table.slot]]
+parts = { lis = 2, mir = 2, nae = 2, then = 2, thar = 1, wen = 1, yr = 2 }

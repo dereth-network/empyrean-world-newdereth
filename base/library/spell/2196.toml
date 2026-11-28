@@ -1,0 +1,6 @@
+[[spell]]
+id = 2196
+name = "Jibril's Boon"
+stat_mod_type = 36880
+stat_mod_key = 29
+stat_mod_val = 40.0

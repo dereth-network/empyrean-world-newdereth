@@ -1,0 +1,53 @@
+[[weenie]]
+class = 48042
+class_name = "ace48042-acidnekode"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 20
+EncumbranceVal = 135
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 256
+Value = 155
+Damage = 150
+DamageType = 32
+DefaultCombatStyle = 1
+AttackType = 1
+WeaponSkill = 44
+WeaponTime = 20
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+TsysMutationData = 101254146
+WeaponType = 1
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.52
+DamageVariance = 0.75
+WeaponDefense = 1.05
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Acid Nekode"
+
+[weenie.did]
+Setup = 0x02000614
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000174
+Icon = 0x06001A4B
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E00001D
+TsysMutationFilter = 0x38000006

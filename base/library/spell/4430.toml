@@ -1,0 +1,9 @@
+[[spell]]
+id = 4430
+name = "Incantation of Martyr's Tenacity"
+e_type = 256
+wcid = 8603
+num_projectiles = 1
+drain_percentage = 0.25
+damage_ratio = 2.0
+last_modified = "2021-11-01 00:00:00"

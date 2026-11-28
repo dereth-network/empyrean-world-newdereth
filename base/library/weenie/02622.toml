@@ -1,0 +1,33 @@
+[[weenie]]
+class = 2622
+class_name = "tradenote500"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 262144
+EncumbranceVal = 1
+Mass = 1
+ValidLocations = 0
+MaxStackSize = 250
+StackSize = 1
+StackUnitEncumbrance = 1
+StackUnitMass = 1
+StackUnitValue = 500
+ItemUseable = 1
+Value = 500
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Trade Note (500)"
+PluralName = "Trade Notes (500)"
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x060016CD
+PhysicsEffectTable = 0x3400002B

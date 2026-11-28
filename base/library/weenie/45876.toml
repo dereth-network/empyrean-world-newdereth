@@ -1,0 +1,44 @@
+[[weenie]]
+class = 45876
+class_name = "ace45876-scarletredletter"
+type = "Book"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 10
+Mass = 200
+ValidLocations = 0
+ItemUseable = 8
+Value = 1
+Bonded = 0
+PhysicsState = 1044
+Attuned = 0
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = false
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.22
+
+[weenie.string]
+Name = "Scarlet Red Letter"
+ShortDesc = "A bright red piece of paper with some writing on it."
+
+[weenie.did]
+Setup = 0x020009B8
+SoundTable = 0x20000014
+Icon = 0x06001EF1
+PhysicsEffectTable = 0x3400002B
+
+[weenie.book]
+max_num_pages = 1
+max_num_chars_per_page = 1000
+
+[[weenie.book_page]]
+author_id = 0xFFFFFFFF
+author_account = "prewritten"
+page_text = "Once this Red Letter is stamped with a Town Stamp, it can be turned into an authorized Society Agent for a reward. Look in the Book of Quests for New Explorers to start on your way. Any of the Society Agents who are catering to new arrivals  in the nine Nexus towns maybe be contacted to obtain this guide.\n"

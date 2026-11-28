@@ -1,0 +1,60 @@
+[[weenie]]
+class = 11892
+class_name = "tumerokcrossbowgromnie-creatureonly"
+type = "MissileLauncher"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 650
+Mass = 640
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 2000
+Damage = 0
+DefaultCombatStyle = 32
+WeaponSkill = 47
+WeaponTime = 120
+AmmoType = 2
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 192
+PhysicsState = 3092
+ItemSpellcraft = 400
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 1
+ItemSkillLevelLimit = 200
+WeaponType = 9
+
+[weenie.bool]
+LightsStatus = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.025
+MaximumVelocity = 27.3
+WeaponDefense = 1.0
+DefaultScale = 1.25
+WeaponOffense = 1.0
+DamageMod = 2.5
+
+[weenie.string]
+Name = "Balister of the Quiddity"
+ShortDesc = "A weapon made of a strange pulsating energy."
+LongDesc = "A weapon made of a strange pulsating energy."
+
+[weenie.did]
+Setup = 0x02000A78
+SoundTable = 0x20000014
+Icon = 0x060020D5
+PhysicsEffectTable = 0x3400002B
+ItemSkillLimit = 0x00000003
+
+[weenie.spell_book]
+1590 = 2.0
+1603 = 2.0
+1615 = 2.0
+1625 = 2.0

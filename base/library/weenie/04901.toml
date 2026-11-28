@@ -1,0 +1,32 @@
+[[weenie]]
+class = 4901
+class_name = "keyguardiancryptsouth"
+type = "Key"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 50
+Mass = 20
+ItemUseable = 2097160
+Value = 100
+MaxStructure = 1
+Structure = 1
+PhysicsState = 1044
+TargetType = 640
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.string]
+Name = "Key"
+KeyCode = "KeyGuardianCryptSouth"
+Use = "Use this item on a locked door or chest to unlock it."
+ShortDesc = "This key is small and unblemished."
+LongDesc = "This key is small and unblemished."
+
+[weenie.did]
+Setup = 0x02000160
+SoundTable = 0x20000014
+Icon = 0x06001413
+PhysicsEffectTable = 0x3400002B

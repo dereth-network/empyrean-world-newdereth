@@ -1,0 +1,7 @@
+[[spell]]
+id = 5459
+name = "Queen's Piercing Protection"
+stat_mod_type = 20488
+stat_mod_key = 65
+stat_mod_val = 0.32
+last_modified = "2021-11-01 00:00:00"

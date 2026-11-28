@@ -1,0 +1,6 @@
+[[spell]]
+id = 1415
+name = "Slowness Other I"
+stat_mod_type = 36865
+stat_mod_key = 3
+stat_mod_val = -10.0

@@ -1,0 +1,12 @@
+[[spell]]
+id = 4725
+name = "The Pit of Heretics"
+position_obj_cell_id = 0x3A11012B
+position_origin_x = 84.0449
+position_origin_y = 108.378
+position_origin_z = 32.8139
+position_angles_w = 0.561677
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.827356
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,71 @@
+[[placement]]
+# Arwic camp c-5038
+guid = 0x7629B800
+class = 2103011
+cell = 0x629B0014
+at = [53.0, 92.9, 20.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-5040
+guid = 0x7629B801
+class = 2103010
+cell = 0x629B0007
+at = [8.9, 151.0, 20.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4657
+guid = 0x7629B802
+class = 2103057
+cell = 0x629B003C
+at = [171.0, 95.0, 18.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4772
+guid = 0x7629B803
+class = 2103040
+cell = 0x629B002C
+at = [127.7, 91.7, 28.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-5039
+guid = 0x7629B804
+class = 2103010
+cell = 0x629B0025
+at = [105.9, 105.0, 18.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-5041
+guid = 0x7629B805
+class = 2103010
+cell = 0x629B003C
+at = [175.0, 87.1, 19.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-4658
+guid = 0x7629B806
+class = 2103040
+cell = 0x629B0040
+at = [179.5, 171.0, 20.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic camp c-5105
+guid = 0x7629B807
+class = 2103010
+cell = 0x629B003F
+at = [186.2, 163.5, 18.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2112
+name = "Wi's Folly"
+stat_mod_type = 36872
+stat_mod_key = 29
+stat_mod_val = -0.17

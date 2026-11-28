@@ -1,0 +1,11 @@
+[[spell]]
+id = 3306
+name = "Prison"
+position_obj_cell_id = 0x5F51020A
+position_origin_x = 96.4714
+position_origin_y = -50.288
+position_origin_z = 0.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

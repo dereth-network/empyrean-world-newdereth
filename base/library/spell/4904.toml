@@ -1,0 +1,7 @@
+[[spell]]
+id = 4904
+name = "Society Master's Blessing"
+stat_mod_type = 33595393
+stat_mod_key = 0
+stat_mod_val = 15.0
+last_modified = "2021-11-01 00:00:00"

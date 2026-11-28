@@ -1,0 +1,7 @@
+[[spell]]
+id = 5449
+name = "Surging Strength"
+stat_mod_type = 36868
+stat_mod_key = 307
+stat_mod_val = 20.0
+last_modified = "2021-11-01 00:00:00"

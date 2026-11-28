@@ -1,0 +1,6 @@
+[[spell]]
+id = 854
+name = "Deception Mastery Self V"
+stat_mod_type = 36880
+stat_mod_key = 20
+stat_mod_val = 30.0

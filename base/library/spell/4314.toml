@@ -1,0 +1,8 @@
+[[spell]]
+id = 4314
+name = "Incantation of Mana Boost Other"
+stat_mod_val = 100.0
+damage_type = 512
+boost = 51
+boost_variance = 49
+last_modified = "2021-11-01 00:00:00"

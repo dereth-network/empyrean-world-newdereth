@@ -1,0 +1,6 @@
+[[spell]]
+id = 2575
+name = "Major Quickness"
+stat_mod_type = 36865
+stat_mod_key = 3
+stat_mod_val = 15.0

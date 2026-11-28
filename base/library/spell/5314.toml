@@ -1,0 +1,7 @@
+[[spell]]
+id = 5314
+name = "Blessing of Unity"
+stat_mod_type = 36868
+stat_mod_key = 312
+stat_mod_val = 10.0
+last_modified = "2022-05-10 03:49:02"

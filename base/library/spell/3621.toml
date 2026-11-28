@@ -1,0 +1,11 @@
+[[spell]]
+id = 3621
+name = "Portal to Black Spawn Den"
+position_obj_cell_id = 0x1338003E
+position_origin_x = 175.8
+position_origin_y = 136.1
+position_origin_z = 98.0
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107

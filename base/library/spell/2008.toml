@@ -1,0 +1,6 @@
+[[spell]]
+id = 2008
+name = "Warrior's Vigor"
+stat_mod_type = 36866
+stat_mod_key = 3
+stat_mod_val = 20.0

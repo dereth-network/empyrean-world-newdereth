@@ -1,0 +1,6 @@
+[[spell]]
+id = 3404
+name = "Evil Thirst"
+stat_mod_type = 36866
+stat_mod_key = 1
+stat_mod_val = -10.0

@@ -1,0 +1,12 @@
+[[spell]]
+id = 4237
+name = "Aerbax Recall West Platform"
+position_obj_cell_id = 0x2E2F0023
+position_origin_x = 107.666
+position_origin_y = 59.9899
+position_origin_z = 125.58
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107
+last_modified = "2021-11-01 00:00:00"

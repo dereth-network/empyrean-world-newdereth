@@ -1,0 +1,17 @@
+[[spell]]
+id = 4425
+name = "Incantation of Frost Arc"
+stat_mod_val = 204.0
+e_type = 8
+base_intensity = 142
+variance = 62
+wcid = 20976
+num_projectiles = 1
+non_tracking = true
+padding_origin_x = 1.0
+padding_origin_y = 1.0
+padding_origin_z = 1.0
+dims_origin_x = 1.0
+dims_origin_y = 1.0
+dims_origin_z = 1.0
+last_modified = "2021-11-01 00:00:00"

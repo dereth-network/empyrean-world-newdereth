@@ -1,0 +1,43 @@
+[[weenie]]
+class = 293
+class_name = "torch"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 10
+Mass = 5
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 10
+Damage = 2
+DamageType = 16
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 45
+WeaponTime = 40
+CombatUse = 1
+PhysicsState = 3092
+HookPlacement = 103
+HookType = 2
+WeaponType = 4
+
+[weenie.bool]
+LightsStatus = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.68
+DamageVariance = 0.5
+DefaultScale = 1.25
+TimeToRot = 0.0
+
+[weenie.string]
+Name = "Torch"
+
+[weenie.did]
+Setup = 0x020005AF
+SoundTable = 0x20000014
+Icon = 0x06001072
+PhysicsEffectTable = 0x3400002B

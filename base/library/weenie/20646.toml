@@ -1,0 +1,39 @@
+[[weenie]]
+class = 20646
+class_name = "tinkeringtool"
+type = "CraftTool"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 536870912
+EncumbranceVal = 10
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 10
+StackUnitValue = 10
+ItemUseable = 8
+Value = 10
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.string]
+Name = "Ust"
+Use = "Use to salvage materials from treasure items."
+ShortDesc = "A tool used to extract materials from treasure items."
+
+[weenie.did]
+Setup = 0x02000D5C
+SoundTable = 0x20000014
+Icon = 0x060026BA
+PhysicsEffectTable = 0x3400002B

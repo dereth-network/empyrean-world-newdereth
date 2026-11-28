@@ -1,0 +1,6 @@
+[[spell]]
+id = 928
+name = "Lockpick Mastery Other I"
+stat_mod_type = 36880
+stat_mod_key = 23
+stat_mod_val = 10.0

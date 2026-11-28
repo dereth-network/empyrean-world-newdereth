@@ -1,0 +1,6 @@
+[[spell]]
+id = 3058
+name = "Asphyiaxtion"
+stat_mod_type = 40961
+stat_mod_key = 0
+stat_mod_val = -40.0

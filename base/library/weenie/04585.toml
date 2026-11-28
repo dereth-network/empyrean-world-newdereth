@@ -1,0 +1,31 @@
+[[weenie]]
+class = 4585
+class_name = "arrowshaft"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 0
+Mass = 5
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitMass = 5
+StackUnitValue = 25
+Value = 25
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Bundle of Arrowshafts"
+PluralName = "Bundles of Arrowshafts"
+
+[weenie.did]
+Setup = 0x020005F7
+SoundTable = 0x20000014
+Icon = 0x06001A3F
+PhysicsEffectTable = 0x3400002B

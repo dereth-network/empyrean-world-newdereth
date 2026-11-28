@@ -1,0 +1,11 @@
+[[spell]]
+id = 1225
+name = "Infuse Health Other I"
+source = 2
+destination = 2
+proportion = 0.25
+loss_percent = 0.25
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 9

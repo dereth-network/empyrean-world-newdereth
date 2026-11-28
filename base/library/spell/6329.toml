@@ -1,0 +1,7 @@
+[[spell]]
+id = 6329
+name = "Gauntlet Critical Damage Boost II"
+stat_mod_type = 33591300
+stat_mod_key = 314
+stat_mod_val = 2.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,6 @@
+[[quest]]
+name = "QuestBeetleHunt"
+min_delta = 0
+max_solves = 10
+message = "Mites killed for Brenel Fairford"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

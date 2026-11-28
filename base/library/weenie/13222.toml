@@ -1,0 +1,33 @@
+[[weenie]]
+class = 13222
+class_name = "peppermintstick"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 15
+Mass = 15
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 15
+StackUnitMass = 15
+StackUnitValue = 14
+ItemUseable = 524296
+Value = 14
+PhysicsState = 1044
+TargetType = 4194464
+HookPlacement = 103
+HookType = 9
+
+[weenie.string]
+Name = "Peppermint Stick"
+Use = "This item is used in cooking."
+ShortDesc = "A small stick of peppermint candy."
+PluralName = "Peppermint Sticks"
+
+[weenie.did]
+Setup = 0x02000BC2
+SoundTable = 0x20000014
+Icon = 0x0600239F
+PhysicsEffectTable = 0x3400002B

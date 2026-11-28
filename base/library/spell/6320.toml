@@ -1,0 +1,10 @@
+[[spell]]
+id = 6320
+name = "Ring of Skulls II"
+e_type = 1024
+base_intensity = 109
+variance = 63
+wcid = 43344
+num_projectiles = 9
+spread_angle = 360.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,7 @@
+[[spell]]
+id = 4088
+name = "Withering Poison"
+stat_mod_type = 20488
+stat_mod_key = 3
+stat_mod_val = 0.25
+last_modified = "2021-11-01 00:00:00"

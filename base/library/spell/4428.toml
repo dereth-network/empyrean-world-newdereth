@@ -1,0 +1,9 @@
+[[spell]]
+id = 4428
+name = "Incantation of Martyr's Hecatomb"
+e_type = 128
+wcid = 8607
+num_projectiles = 1
+drain_percentage = 0.25
+damage_ratio = 2.0
+last_modified = "2021-11-01 00:00:00"

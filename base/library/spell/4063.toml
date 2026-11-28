@@ -1,0 +1,12 @@
+[[spell]]
+id = 4063
+name = "Exit the Upper Catacomb"
+position_obj_cell_id = 0x00D40610
+position_origin_x = 226.418
+position_origin_y = -86.9499
+position_origin_z = -11.995
+position_angles_w = 0.722196
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.691688
+last_modified = "2021-11-01 00:00:00"

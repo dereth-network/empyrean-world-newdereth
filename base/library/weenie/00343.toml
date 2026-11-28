@@ -1,0 +1,47 @@
+[[weenie]]
+class = 343
+class_name = "shuriken"
+type = "Missile"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 5
+Mass = 7
+ValidLocations = 4194304
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 7
+StackUnitValue = 2
+ItemUseable = 1
+Value = 2
+Damage = 6
+DamageType = 2
+DefaultCombatStyle = 128
+WeaponSkill = 12
+WeaponTime = 10
+CombatUse = 2
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inelastic = true
+
+[weenie.float]
+DamageVariance = 0.25
+RotationSpeed = 2.0
+WeaponDefense = 1.0
+DefaultScale = 1.5
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Shouken"
+
+[weenie.did]
+Setup = 0x02000140
+SoundTable = 0x20000014
+Icon = 0x060010D5
+PhysicsEffectTable = 0x3400002B

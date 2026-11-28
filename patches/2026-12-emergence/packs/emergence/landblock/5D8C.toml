@@ -1,0 +1,8 @@
+[[placement]]
+# Cragstone Selan the Furrier
+guid = 0x75D8C800
+class = 2012948
+cell = 0x5D8C0032
+at = [145.908, 34.451, 49.555]
+rotation = [0.6961, 0.0, 0.0, 0.7179]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

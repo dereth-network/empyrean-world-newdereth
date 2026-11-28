@@ -1,0 +1,8 @@
+[[placement]]
+# Mount Esper camp c-300
+guid = 0x75595800
+class = 2103009
+cell = 0x55950039
+at = [191.5, 5.8, 4.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

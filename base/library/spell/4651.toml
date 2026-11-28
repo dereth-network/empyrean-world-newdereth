@@ -1,0 +1,9 @@
+[[spell]]
+id = 4651
+name = "Incantation of Infuse Mana Other"
+source = 6
+destination = 6
+proportion = 0.25
+loss_percent = -1.0
+transfer_bitfield = 9
+last_modified = "2021-11-01 00:00:00"

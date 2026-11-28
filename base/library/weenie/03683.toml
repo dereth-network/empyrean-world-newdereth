@@ -1,0 +1,39 @@
+[[weenie]]
+class = 3683
+class_name = "rattailgrey"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 9
+EncumbranceVal = 30
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 30
+StackUnitMass = 10
+StackUnitValue = 2
+ItemUseable = 524296
+Value = 2
+PhysicsState = 1044
+TargetType = 4194304
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 0.4
+
+[weenie.string]
+Name = "Grey Rat Tail"
+Use = "This has no apparent use."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000178
+Icon = 0x06001A71
+PhysicsEffectTable = 0x3400002B

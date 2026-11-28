@@ -1,0 +1,6 @@
+[[spell]]
+id = 2961
+name = "Greater Piercing Durance"
+stat_mod_type = 36872
+stat_mod_key = 14
+stat_mod_val = 1.0

@@ -1,0 +1,82 @@
+# New Dereth, Emergence: the era's world, as ordered patch layers (see FORMAT.md).
+format_version = 1
+key = "empyrean-world-newdereth"
+game = "ac1"
+era = "newdereth"
+title = "New Dereth, Emergence"
+
+# The base is the land (`[land]`) and the places' statics it carries, with the library of AC1 classes,
+# spells and treasure tables copied from ACE's end-of-retail world (base/library, written from
+# base/library.txt). The library places nothing; the patches do.
+packs = ["base/library"]
+
+# The patches, oldest first, each `<yyyy-mm>-<name>`. The world at a patch is the base plus every patch up
+# to it, folded field by field. The first, Emergence, is the prototype of day one: its people, camps,
+# quests, portals, dungeons and starts.
+lineage = ["2026-12-emergence"]
+
+[base]
+# The month the world opens. The calendar's first day (Leafcull 1, 498 P.Y.) is anchored at that moment.
+month = "2026-12"
+
+[ids]
+# The classes a weenie of this world's own takes.
+classes = [2000000, 2999999]
+
+[calendar]
+# AC1's calendar, kept as the client reads it from its own data: Leafcull begins on day 210 of 360.
+table = "ac1"
+first_day = { year = 498, season = "Leafcull", day = 1 }
+# The moment game time starts, in UTC: when the world opens.
+starts_at = "2026-12-01T00:00:00Z"
+
+[land]
+# The land is AC2's, converted into a data overlay over AC1's files by `dereth-art newdereth-world` from the server
+# owner's own installs. This repository never carries those files or the overlay, only what names them.
+# README.md says how to build it; FORMAT.md says what each key means.
+
+# The converter: dereth-art at this dereth commit. `dereth-art newdereth-world --world world.toml` reads
+# these arguments and the ledger from here, and the files they name from this repository; otherwise its
+# defaults (--table fitted --levels 1 --names on --frills on --sky ac2). Every AC2 dungeon is written;
+# --vaults puts those land/vaults.txt names where it says: Arwic's vault, under its entrance.
+# --start puts the creation table's starting area near the point land/start.toml gives.
+# --vista copies land/vista.toml, the views behind character select, into the overlay folder.
+converter = "dereth-art newdereth-world"
+converter_commit = "ee106b5d154e8c1028d37098e4c68ef9d92df4b7"
+converter_args = ["--vaults", "land/vaults.txt", "--start", "land/start.toml", "--vista", "land/vista.toml"]
+# The ledger the build numbers the overlay's iterations from, kept here so every build numbers them alike.
+ledger = "land/generations.tsv"
+
+# The inputs, by SHA-256: every file the converter reads. AC1: acclient 00.00.11.6096's files. Lyceum
+# opens and publishes this world only over AC1 files that match.
+ac1_cell_sha256 = "6db0abf00fbceed62c3f1ee842ee7c1f423d732bed77a5b7c102ee89a52ab99e"
+ac1_portal_sha256 = "dc6e500ba22e6b186db7171e3f3345238b6444c85d798adc85e550973b8d12e4"
+# The English strings come in two layouts of the same records: the launcher's, and another.
+ac1_local_sha256 = [
+  "e85c820280c88fac7df6c8043f5e24596e9c8774193af4123d756546f78fb2bb",
+  "667c8119238b6a586c061d1730b2453aedb3de499affb9ef10df30d639e108ba",
+]
+ac1_highres_sha256 = "503e0828d14f2f9ccbc31431e1055ac188464bf4b499de37f4c3d5b2d9f3e727"
+# The records each AC1 file holds, however it is laid out: a copy laid out otherwise is the same file.
+ac1_cell_records = "91c96e7cea652377df72b200b0ef4d0427de1fead9202d7aa5e6344b5bfe5364"
+ac1_portal_records = "2a92f1f908191dcef2b21c68fbda891179feb902db5749b770f9bf3a9cd6f062"
+ac1_local_records = "5c4f4aeb9e59a51455296c7ec0e520f2b1c26e7f1b1cf7af632516dacb061851"
+ac1_highres_records = "5a0cb5f97babb9ff710e3f710432222c74bc53e94a060caba67aa773b920b4cc"
+# AC2: the end-of-retail files, as the AC Community Preservation Project's archive and Dereth's launcher
+# have them.
+ac2_cell_sha256 = "49aa87ab218153b38acd763cf8beea5adef171db2836a1a5623c1f32331bf5fa"
+ac2_portal_sha256 = "d2161c83e662f8009a1733ebb9cb5004f4079dc4feeec0211963178eb6999c7c"
+ac2_local_sha256 = "821851e8995a046780b7eab1b9b212fe774a51ade0a4d1fcc23d69a5f607b2b3"
+ac2_highres_sha256 = "ff74aab435bed14e746fe133f0a1efdd571834aa1deb04c0e3e84c5a446bec42"
+
+# The output. The content digest covers every record the overlay holds, whatever its iterations; the
+# generation is that content's line in the ledger, and the iterations follow from it.
+content_sha256 = "f2c2e7b30a08594a27cc0e68cc3447a46179f63d260c271df282a88e81265e01"
+generation = 22
+cell_iteration = 1004
+portal_iteration = 2094
+# The overlay folder's four files.
+cell_overlay_sha256 = "1b9fd019ad84ab789e1369b93af90907f9c47cf4456447cd3172ecad87283e77"
+portal_overlay_sha256 = "dbafad3e8e2adfa2a373872b4c70d503281a84dfdfd12776bdbeda775a19b164"
+places_sha256 = "ff74063f7379ca894b9ddcbe3f051dac73472555d3679b6053a3593945e8f476"
+rules_sha256 = "327e60c6da85a8ecafebc6724c2ce0399d6a2806278903d5f8459f8f7e32af52"

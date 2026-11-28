@@ -1,0 +1,10 @@
+[[spell]]
+id = 1926
+name = "Extinguish Item Magic"
+min_power = 0
+max_power = 85
+power_variance = 1.0
+dispel_school = 3
+align = 1
+number = 2
+number_variance = 0.5

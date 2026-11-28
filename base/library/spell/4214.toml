@@ -1,0 +1,12 @@
+[[spell]]
+id = 4214
+name = "Return to the Keep"
+position_obj_cell_id = 0x2B120029
+position_origin_x = 120.64
+position_origin_y = 1.55
+position_origin_z = 48.005
+position_angles_w = 0.087156
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.996195
+last_modified = "2021-11-01 00:00:00"

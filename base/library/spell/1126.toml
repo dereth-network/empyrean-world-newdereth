@@ -1,0 +1,6 @@
+[[spell]]
+id = 1126
+name = "Blade Vulnerability Self VI"
+stat_mod_type = 20488
+stat_mod_key = 64
+stat_mod_val = 2.5

@@ -1,0 +1,6 @@
+[[spell]]
+id = 559
+name = "Creature Enchantment Mastery Self III"
+stat_mod_type = 36880
+stat_mod_key = 31
+stat_mod_val = 20.0

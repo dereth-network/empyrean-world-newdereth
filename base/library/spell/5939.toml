@@ -1,0 +1,8 @@
+[[spell]]
+id = 5939
+name = "Bleeding Assault"
+stat_mod_type = 36868
+stat_mod_key = 318
+stat_mod_val = 24.0
+dot_duration = 20.0
+last_modified = "2021-11-01 00:00:00"

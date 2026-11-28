@@ -1,0 +1,5 @@
+# Build output and retail data never go in this repository.
+/build/
+/releases/*/scratch/
+*.dat
+*.zip

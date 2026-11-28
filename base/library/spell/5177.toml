@@ -1,0 +1,12 @@
+[[spell]]
+id = 5177
+name = "Radiant Blood Basement"
+position_obj_cell_id = 0x8A030212
+position_origin_x = 220.046
+position_origin_y = -421.131
+position_origin_z = 0.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,8 @@
+id = "2026-12-emergence"
+title = "Emergence"
+date = "2026-12-01"
+after = ""
+# The prototype of New Dereth's first day, over the base's land and library: its people, camps, quests,
+# portals, dungeons and starts.
+packs = ["emergence"]
+status = "written"

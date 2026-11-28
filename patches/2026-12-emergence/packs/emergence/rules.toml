@@ -1,0 +1,8 @@
+# New Dereth's own rules, over the era's (Empyrean's `[era] profile = "newdereth"`); an operator's
+# `[era]` keys still win. Each field left out is the era's.
+[[rules]]
+# New characters start at the world's starting areas: its points of interest named "Start: <name>".
+start = "world"
+# The peoples of Emergence.
+heritages = ["Aluvian", "Gharundim", "Sho", "Viamontian", "Empyrean"]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: starts and peoples" }

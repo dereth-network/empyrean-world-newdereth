@@ -1,0 +1,11 @@
+[[spell]]
+id = 3628
+name = "Portal to the Northern Landbridge"
+position_obj_cell_id = 0x40920004
+position_origin_x = 14.433
+position_origin_y = 93.33
+position_origin_z = -0.095
+position_angles_w = -0.562307
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.826929

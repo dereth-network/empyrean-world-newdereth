@@ -1,0 +1,8 @@
+[[placement]]
+# Yaosenji life stone
+guid = 0x79044800
+class = 509
+cell = 0x9044001F
+at = [82.0, 154.0, 22.59]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,28 @@
+[[treasure_wielded]]
+type = 3507
+
+[[treasure_wielded.entry]]
+weenie_class_id = 34344
+probability = 0.345
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 34343
+probability = 0.345
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 34345
+probability = 0.345
+set_start = true
+has_sub_set = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 15431
+stack_size = 100
+probability = 1.0
+set_start = true
+last_modified = "2021-11-01 00:00:00"

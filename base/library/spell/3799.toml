@@ -1,0 +1,6 @@
+[[spell]]
+id = 3799
+name = "Black Marrow Bliss"
+damage_type = 512
+boost = -5000
+boost_variance = -1

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2073
+name = "Adja's Intervention"
+damage_type = 128
+boost = 80
+boost_variance = 70

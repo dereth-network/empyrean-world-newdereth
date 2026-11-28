@@ -1,0 +1,6 @@
+[[spell]]
+id = 869
+name = "Deception Ineptitude Other II"
+stat_mod_type = 36880
+stat_mod_key = 20
+stat_mod_val = -15.0

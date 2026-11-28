@@ -1,0 +1,7 @@
+[[spell]]
+id = 357
+name = "Light Weapon Ineptitude Other VI"
+stat_mod_type = 36880
+stat_mod_key = 45
+stat_mod_val = -35.0
+last_modified = "2021-11-01 00:00:00"

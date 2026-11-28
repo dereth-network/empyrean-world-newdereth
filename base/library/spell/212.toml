@@ -1,0 +1,6 @@
+[[spell]]
+id = 212
+name = "Mana Renewal Self I"
+stat_mod_type = 20488
+stat_mod_key = 5
+stat_mod_val = 1.1

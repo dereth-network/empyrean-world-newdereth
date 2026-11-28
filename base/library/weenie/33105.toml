@@ -1,0 +1,43 @@
+[[weenie]]
+class = 33105
+class_name = "ace33105-shieldofisindule"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+EncumbranceVal = 300
+ValidLocations = 2097152
+ItemUseable = 1
+Value = 23000
+ArmorLevel = 190
+Bonded = -2
+CombatUse = 4
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+IsSellable = false
+
+[weenie.float]
+ManaRate = -0.03
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.8
+ArmorModVsBludgeon = 1.8
+ArmorModVsCold = 2.0
+ArmorModVsFire = 0.8
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.8
+AbsorbMagicDamage = 0.1
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Shield of Isin Dule"
+
+[weenie.did]
+Setup = 0x02001573
+SoundTable = 0x20000014
+Icon = 0x06006417
+PhysicsEffectTable = 0x3400002B

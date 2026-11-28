@@ -1,0 +1,7 @@
+[[spell]]
+id = 2029
+name = "Stamina Blight"
+damage_type = 256
+boost = -5000
+boost_variance = 0
+last_modified = "2021-11-01 00:00:00"

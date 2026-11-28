@@ -1,0 +1,53 @@
+[[weenie]]
+class = 29969
+class_name = "maceknightuber"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 21
+EncumbranceVal = 5200
+Mass = 2080
+ValidLocations = 33554432
+ItemUseable = 1
+Value = 500
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 90
+DamageType = 4
+DefaultCombatStyle = 8
+AttackType = 4
+WeaponSkill = 41
+WeaponTime = 0
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+Cleaving = 2
+WeaponType = 11
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.24
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 1.1
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Quadrelle"
+
+[weenie.did]
+Setup = 0x0200133F
+SoundTable = 0x20000014
+PaletteBase = 0x04001F21
+ClothingBase = 0x10000765
+Icon = 0x06006B59
+PhysicsEffectTable = 0x3400002B

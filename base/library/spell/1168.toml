@@ -1,0 +1,6 @@
+[[spell]]
+id = 1168
+name = "Harm Self III"
+damage_type = 128
+boost = -10
+boost_variance = -8

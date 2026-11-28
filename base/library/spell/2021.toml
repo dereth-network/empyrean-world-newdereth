@@ -1,0 +1,11 @@
+[[spell]]
+id = 2021
+name = "Thaumaturgic Shroud"
+source = 6
+destination = 6
+proportion = 0.5
+loss_percent = -1.0
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 6

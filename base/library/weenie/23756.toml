@@ -1,0 +1,41 @@
+[[weenie]]
+class = 23756
+class_name = "lugianhammermid"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 4600
+Mass = 1840
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 450
+Damage = 28
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 1
+WeaponTime = 100
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.2
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Lugian Hammer"
+
+[weenie.did]
+Setup = 0x0200014E
+SoundTable = 0x20000014
+Icon = 0x060010E3
+PhysicsEffectTable = 0x3400002B

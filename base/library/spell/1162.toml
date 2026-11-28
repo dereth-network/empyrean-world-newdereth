@@ -1,0 +1,6 @@
+[[spell]]
+id = 1162
+name = "Heal Other II"
+damage_type = 128
+boost = 15
+boost_variance = 20

@@ -1,0 +1,28 @@
+[[treasure_wielded]]
+type = 2015
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31386
+probability = 0.2
+set_start = true
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31387
+probability = 0.2
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31388
+probability = 0.2
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31389
+probability = 0.2
+last_modified = "2021-11-01 00:00:00"
+
+[[treasure_wielded.entry]]
+weenie_class_id = 31390
+probability = 0.2
+last_modified = "2021-11-01 00:00:00"

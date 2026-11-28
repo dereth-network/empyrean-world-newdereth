@@ -1,0 +1,6 @@
+[[spell]]
+id = 1204
+name = "Mana Boost Self IV"
+damage_type = 512
+boost = 26
+boost_variance = 24

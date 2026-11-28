@@ -1,0 +1,6 @@
+[[spell]]
+id = 2349
+name = "Hieromancer's Ward"
+stat_mod_type = 36868
+stat_mod_key = 28
+stat_mod_val = 170.0

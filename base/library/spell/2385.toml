@@ -1,0 +1,6 @@
+[[spell]]
+id = 2385
+name = "Vigilance"
+stat_mod_type = 20488
+stat_mod_key = 4
+stat_mod_val = 2.0

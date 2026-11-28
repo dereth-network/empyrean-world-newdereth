@@ -1,0 +1,6 @@
+[[spell]]
+id = 672
+name = "Mana Conversion Ineptitude Other I"
+stat_mod_type = 36880
+stat_mod_key = 16
+stat_mod_val = -10.0

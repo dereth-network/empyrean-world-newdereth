@@ -1,0 +1,42 @@
+[[weenie]]
+class = 33081
+class_name = "ace33081-shadowblade"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 350
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 1
+Value = 220
+Bonded = -2
+ResistItemAppraisal = 999
+Damage = 50
+DamageType = 32
+DefaultCombatStyle = 2
+AttackType = 160
+WeaponSkill = 46
+CombatUse = 1
+PhysicsState = 1044
+WeaponType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DamageVariance = 0.45
+MaximumVelocity = 0.0
+WeaponDefense = 1.23
+WeaponOffense = 1.68
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Shadow Blade"
+
+[weenie.did]
+Setup = 0x0200155F
+SoundTable = 0x20000014
+Icon = 0x06006408
+PhysicsEffectTable = 0x3400002B

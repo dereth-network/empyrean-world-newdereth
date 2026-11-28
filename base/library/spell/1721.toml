@@ -1,0 +1,6 @@
+[[spell]]
+id = 1721
+name = "Cooking Ineptitude Other I"
+stat_mod_type = 36880
+stat_mod_key = 39
+stat_mod_val = -10.0

@@ -1,0 +1,7 @@
+[[spell]]
+id = 3980
+name = "Impenetrability Incantation"
+stat_mod_type = 36868
+stat_mod_key = 28
+stat_mod_val = 240.0
+last_modified = "2023-08-16 16:16:56"

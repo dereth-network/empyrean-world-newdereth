@@ -1,0 +1,107 @@
+[[placement]]
+# Arwic's vault: entrance hall to the landing
+guid = 0x76E8F800
+class = 2200009
+cell = 0x6E8F0100
+at = [187.0, 163.87, 63.23]
+rotation = [0.7071, 0.0, 0.0, 0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault: landing back to the hall
+guid = 0x76E8F801
+class = 2200010
+cell = 0x6E8F017C
+at = [188.3, 55.94, 18.455]
+rotation = [0.7071, 0.0, 0.0, 0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F802
+class = 2103073
+cell = 0x6E8F0127
+at = [29.80, 199.75, -15.54]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F803
+class = 2103073
+cell = 0x6E8F0126
+at = [29.80, 180.75, -15.56]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F804
+class = 2103073
+cell = 0x6E8F0128
+at = [22.80, 162.25, -15.63]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F805
+class = 2103073
+cell = 0x6E8F0124
+at = [37.05, 162.00, -15.63]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F806
+class = 2103073
+cell = 0x6E8F011A
+at = [32.80, 148.00, -15.61]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F807
+class = 2103073
+cell = 0x6E8F0111
+at = [48.30, 142.50, -15.60]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F808
+class = 2103073
+cell = 0x6E8F0117
+at = [42.80, 128.00, -15.61]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F809
+class = 2103073
+cell = 0x6E8F0115
+at = [42.80, 108.00, -15.61]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F80A
+class = 2103073
+cell = 0x6E8F010F
+at = [67.05, 142.00, -15.63]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic's vault spawns
+guid = 0x76E8F80B
+class = 2103073
+cell = 0x6E8F0107
+at = [56.80, 128.00, -15.61]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

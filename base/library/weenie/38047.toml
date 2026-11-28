@@ -1,0 +1,36 @@
+[[weenie]]
+class = 38047
+class_name = "ace38047-greenmireyari"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 600
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+IsSellable = false
+Ivoryable = false
+
+[weenie.string]
+Name = "Green Mire Yari"
+Use = "Take this to Hiro Ishigame in Shoushi to be repaired."
+LongDesc = "An old and timeworn Yari, that once belonged to the famous Green Mire Warrior."
+Quest = "GreenMireYariQuest"
+
+[weenie.did]
+Setup = 0x02000188
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x060016A0
+PhysicsEffectTable = 0x3400002B

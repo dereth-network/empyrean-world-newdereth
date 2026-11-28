@@ -1,0 +1,12 @@
+[[spell]]
+id = 4177
+name = "Prodigal Harbinger's Antechamber"
+position_obj_cell_id = 0x00BC012D
+position_origin_x = 0.0
+position_origin_y = -20.0
+position_origin_z = 0.005
+position_angles_w = 0.707107
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.707107
+last_modified = "2022-01-08 18:29:57"

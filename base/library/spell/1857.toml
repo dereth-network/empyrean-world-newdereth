@@ -1,0 +1,10 @@
+[[spell]]
+id = 1857
+name = "Extinguish All Magic Self"
+min_power = 0
+max_power = 85
+power_variance = 1.0
+dispel_school = 0
+align = 1
+number = -1
+number_variance = 1.0

@@ -1,0 +1,8 @@
+[[spell]]
+id = 4300
+name = "Incantation of Enfeeble Other"
+stat_mod_val = 131.0
+damage_type = 256
+boost = -66
+boost_variance = -65
+last_modified = "2021-11-01 00:00:00"

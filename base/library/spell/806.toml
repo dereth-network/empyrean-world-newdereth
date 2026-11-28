@@ -1,0 +1,6 @@
+[[spell]]
+id = 806
+name = "Monster Attunement Other III"
+stat_mod_type = 36880
+stat_mod_key = 27
+stat_mod_val = 20.0

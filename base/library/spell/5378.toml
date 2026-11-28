@@ -1,0 +1,9 @@
+[[spell]]
+id = 5378
+name = "Incantation of Festering Curse"
+stat_mod_type = 36868
+stat_mod_key = 317
+stat_mod_val = 45.0
+e_type = 1024
+base_intensity = 0
+last_modified = "2021-11-01 00:00:00"

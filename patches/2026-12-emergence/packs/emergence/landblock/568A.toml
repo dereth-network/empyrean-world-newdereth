@@ -1,0 +1,26 @@
+[[placement]]
+# Cragstone camp c-3081
+guid = 0x7568A800
+class = 2103016
+cell = 0x568A002C
+at = [123.1, 75.1, 28.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-3082
+guid = 0x7568A801
+class = 2103016
+cell = 0x568A0027
+at = [116.9, 147.9, 25.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Mount Esper camp c-6216
+guid = 0x7568A802
+class = 2103022
+cell = 0x568A0028
+at = [104.7, 188.9, 42.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

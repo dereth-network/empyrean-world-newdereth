@@ -1,0 +1,6 @@
+[[spell]]
+id = 1205
+name = "Mana Boost Self V"
+damage_type = 512
+boost = 38
+boost_variance = 37

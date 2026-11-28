@@ -1,0 +1,30 @@
+[[weenie]]
+class = 258
+class_name = "apple"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 50
+StackUnitMass = 25
+StackUnitValue = 7
+ItemUseable = 8
+Value = 7
+BoosterEnum = 4
+BoostValue = 4
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Apple"
+Use = "Use this item to eat it."
+
+[weenie.did]
+Setup = 0x020000EB
+SoundTable = 0x20000014
+Icon = 0x06001049
+PhysicsEffectTable = 0x3400002B

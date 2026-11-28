@@ -1,0 +1,4 @@
+[[poi]]
+name = "Cragstone"
+weenie_class_id = 2300005
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

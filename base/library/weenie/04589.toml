@@ -1,0 +1,26 @@
+[[weenie]]
+class = 4589
+class_name = "servicerevitalizeother"
+type = "Generic"
+
+[weenie.int]
+ItemType = 1048576
+EncumbranceVal = 0
+Mass = 0
+ValidLocations = 0
+ItemUseable = 1
+Value = 17
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = false
+VendorService = true
+
+[weenie.string]
+Name = "Revitalize Other I"
+
+[weenie.did]
+Setup = 0x020000EB
+Icon = 0x0600138B
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000049F

@@ -1,0 +1,70 @@
+[[weenie]]
+class = 2103073
+class_name = "emergencegen2103073"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[weenie.int]
+MaxGeneratedObjects = 2
+InitGeneratedObjects = 2
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 300.0
+GeneratorRadius = 1.25
+
+[weenie.string]
+Name = "Vault Camp"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.generator]]
+probability = 0.25
+weenie_class_id = 7
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.5
+weenie_class_id = 193
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.75
+weenie_class_id = 4245
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 10
+delay = 300.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0

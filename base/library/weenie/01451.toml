@@ -1,0 +1,31 @@
+[[weenie]]
+class = 1451
+class_name = "cheesespecial"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 100
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitMass = 50
+StackUnitValue = 28
+ItemUseable = 8
+UiEffects = 4
+Value = 28
+BoosterEnum = 2
+BoostValue = 10
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Special Cheese"
+Use = "Use this item to eat it."
+PluralName = "Pieces of Special Cheese"
+
+[weenie.did]
+Setup = 0x020000F0
+Icon = 0x06001042
+PhysicsEffectTable = 0x3400002B

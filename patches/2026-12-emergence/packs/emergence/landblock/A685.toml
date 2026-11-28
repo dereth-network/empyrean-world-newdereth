@@ -1,0 +1,8 @@
+[[placement]]
+# Rakani life stone
+guid = 0x7A685800
+class = 509
+cell = 0xA685002F
+at = [125.5, 155.6, 55.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

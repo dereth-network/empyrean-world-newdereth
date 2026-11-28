@@ -1,0 +1,8 @@
+[[spell]]
+id = 4321
+name = "Incantation of Revitalize Self"
+stat_mod_val = 250.0
+damage_type = 256
+boost = 125
+boost_variance = 125
+last_modified = "2021-11-01 00:00:00"

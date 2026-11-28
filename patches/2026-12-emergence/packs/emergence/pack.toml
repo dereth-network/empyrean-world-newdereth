@@ -1,0 +1,9 @@
+# Emergence: New Dereth's own rows for its first day, over the library of AC1 rows.
+format_version = 1
+name = "emergence"
+version = "0.1.0"
+game = "ac1"
+license = "AGPL-3.0-only"
+authors = ["Dereth Network"]
+description = "New Dereth's own rows for its first day: its people, camps, quests, portals, life stones and starts."
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,7 @@
+[[spell]]
+id = 3959
+name = "Redirect Motives"
+damage_type = 128
+boost = -50
+boost_variance = -50
+last_modified = "2021-11-01 00:00:00"

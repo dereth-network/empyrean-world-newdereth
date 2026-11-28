@@ -1,0 +1,9 @@
+[[spell]]
+id = 4429
+name = "Incantation of Martyr's Blight"
+e_type = 512
+wcid = 8604
+num_projectiles = 1
+drain_percentage = 0.25
+damage_ratio = 2.0
+last_modified = "2021-11-01 00:00:00"

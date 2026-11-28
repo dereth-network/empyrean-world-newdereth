@@ -1,0 +1,7 @@
+[[spell]]
+id = 1198
+name = "Enfeeble Other IV"
+damage_type = 256
+boost = -24
+boost_variance = -23
+last_modified = "2021-11-01 00:00:00"

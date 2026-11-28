@@ -1,0 +1,52 @@
+[[weenie]]
+class = 5305
+class_name = "arrowgreaterfire"
+type = "Ammunition"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 14
+EncumbranceVal = 5
+Mass = 2
+ValidLocations = 8388608
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 2
+StackUnitValue = 11
+ItemUseable = 1
+UiEffects = 32
+Value = 11
+Damage = 14
+DamageType = 16
+AmmoType = 1
+CombatUse = 3
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inelastic = true
+IsSellable = false
+
+[weenie.float]
+DamageVariance = 0.25
+WeaponDefense = 1.0
+DefaultScale = 1.1
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Greater Fire Arrow"
+ShortDesc = "A flaming arrow."
+LongDesc = "A flaming arrow that appears to do fire damage."
+
+[weenie.did]
+Setup = 0x020003CE
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000034F
+Icon = 0x06001AD6
+PhysicsEffectTable = 0x3400002B

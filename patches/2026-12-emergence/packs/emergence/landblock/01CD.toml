@@ -1,0 +1,170 @@
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD800
+class = 2103072
+cell = 0x01CD0100
+at = [33.7199, -30.7014, -5.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD801
+class = 2103072
+cell = 0x01CD010F
+at = [36.5689, -61.9244, -5.4925]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD802
+class = 2103072
+cell = 0x01CD0112
+at = [50.0, -30.0, -5.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD803
+class = 2103072
+cell = 0x01CD0117
+at = [48.8421, -49.8473, -5.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD804
+class = 2103072
+cell = 0x01CD011C
+at = [0.4893, -18.8545, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD805
+class = 2103072
+cell = 0x01CD011E
+at = [0.971, -45.9781, 0.512]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD806
+class = 2103072
+cell = 0x01CD0125
+at = [7.0693, -29.8027, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD807
+class = 2103072
+cell = 0x01CD012C
+at = [17.4616, -11.8987, 0.511]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD808
+class = 2103072
+cell = 0x01CD0130
+at = [20.5288, -51.0293, 0.511]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD809
+class = 2103072
+cell = 0x01CD013C
+at = [38.9333, -3.7327, 0.511]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD80A
+class = 2103072
+cell = 0x01CD0155
+at = [59.9338, -48.446, 0.512]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD80B
+class = 2103072
+cell = 0x01CD015C
+at = [68.7721, -26.9143, 0.511]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD80C
+class = 2103072
+cell = 0x01CD0167
+at = [79.7213, -57.6869, 0.512]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD80D
+class = 2103072
+cell = 0x01CD0144
+at = [36.3716, -49.918, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD80E
+class = 2103072
+cell = 0x01CD011A
+at = [0.0, 0.0, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD80F
+class = 2103072
+cell = 0x01CD011F
+at = [0.0, -60.0, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD810
+class = 2103072
+cell = 0x01CD0151
+at = [60.0, -10.0, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt spawns
+guid = 0x701CD811
+class = 2103072
+cell = 0x01CD0165
+at = [80.0, -40.0, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Rithwic Crypt: way back to Arwic
+guid = 0x701CD812
+class = 2200002
+cell = 0x01CD0145
+at = [40.0, -63.0, 0.0]
+rotation = [0.0, 0.0, 0.0, -1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

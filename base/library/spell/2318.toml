@@ -1,0 +1,6 @@
+[[spell]]
+id = 2318
+name = "Gravity Well"
+stat_mod_type = 36880
+stat_mod_key = 6
+stat_mod_val = -40.0

@@ -1,0 +1,12 @@
+[[spell]]
+id = 3925
+name = "Harbinger's Lair"
+position_obj_cell_id = 0x0070011D
+position_origin_x = 10.0
+position_origin_y = -10.0
+position_origin_z = -5.50289
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

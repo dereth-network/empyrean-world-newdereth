@@ -1,0 +1,67 @@
+[[weenie]]
+class = 24199
+class_name = "bowisparianperfectweeping"
+type = "MissileLauncher"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 950
+Mass = 140
+ValidLocations = 4194304
+ItemUseable = 1
+UiEffects = 1
+Value = 8000
+Bonded = 1
+ResistMagic = 9999
+Damage = 26
+DefaultCombatStyle = 16
+WeaponSkill = 47
+WeaponTime = 10
+AmmoType = 1
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 175
+PhysicsState = 1044
+ItemSpellcraft = 300
+ItemCurMana = 800
+ItemMaxMana = 800
+ItemDifficulty = 50
+Attuned = 1
+HookPlacement = 103
+HookType = 2
+WieldRequirements = 2
+WieldSkillType = 47
+WieldDifficulty = 290
+SlayerCreatureType = 31
+
+[weenie.bool]
+Inscribable = true
+IsSellable = false
+Ivoryable = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 50.0
+WeaponDefense = 1.18
+WeaponOffense = 1.0
+DamageMod = 2.18
+SlayerDamageBonus = 2.9
+IgnoreShield = 1.0
+IgnoreArmor = 1.0
+
+[weenie.string]
+Name = "Weeping Bow"
+ShortDesc = "A bow infused with the Heart of the Innocent.The weapon appears to be guided by a preternatural force seeking flesh and blood with great tenacity."
+
+[weenie.did]
+Setup = 0x02000F14
+SoundTable = 0x20000014
+Icon = 0x06002AE0
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+2687 = 2.0

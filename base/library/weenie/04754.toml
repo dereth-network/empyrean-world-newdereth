@@ -1,0 +1,34 @@
+[[weenie]]
+class = 4754
+class_name = "bakingpan"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 150
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 150
+StackUnitMass = 50
+StackUnitValue = 50
+ItemUseable = 524296
+Value = 50
+PhysicsState = 1044
+TargetType = 4194336
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Baking Pan"
+Use = "This item is used in cooking."
+
+[weenie.did]
+Setup = 0x02000601
+SoundTable = 0x20000014
+Icon = 0x06001A29
+PhysicsEffectTable = 0x3400002B

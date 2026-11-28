@@ -1,0 +1,143 @@
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0800
+class = 2103072
+cell = 0x01D00100
+at = [2.7962, -42.1341, 0.5042]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0801
+class = 2103072
+cell = 0x01D00104
+at = [9.852, -19.678, 0.5042]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0802
+class = 2103072
+cell = 0x01D0010A
+at = [12.8947, -53.254, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0803
+class = 2103072
+cell = 0x01D00112
+at = [23.8224, -59.6314, 0.5042]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0804
+class = 2103072
+cell = 0x01D00114
+at = [20.0296, -73.5893, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0805
+class = 2103072
+cell = 0x01D0011B
+at = [40.0, 0.0, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0806
+class = 2103072
+cell = 0x01D0011F
+at = [37.4466, -26.7374, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0807
+class = 2103072
+cell = 0x01D00131
+at = [59.4109, -27.8458, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0808
+class = 2103072
+cell = 0x01D0013B
+at = [70.0, -40.0, 0.5042]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D0809
+class = 2103072
+cell = 0x01D0013E
+at = [66.2565, -64.0009, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D080A
+class = 2103072
+cell = 0x01D0013F
+at = [78.3779, -9.3425, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D080B
+class = 2103072
+cell = 0x01D00144
+at = [80.0, -50.0, 0.5033]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D080C
+class = 2103072
+cell = 0x01D00145
+at = [80.914, -62.5458, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D080D
+class = 2103072
+cell = 0x01D0012D
+at = [49.3187, -49.7781, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel spawns
+guid = 0x701D080E
+class = 2103072
+cell = 0x01D00146
+at = [91.356, -27.9607, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yanshi Tunnel: way back to Kehan
+guid = 0x701D080F
+class = 2200005
+cell = 0x01D00124
+at = [52.5637, -0.0124, 0.0]
+rotation = [-0.7071, 0.0, 0.0, -0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

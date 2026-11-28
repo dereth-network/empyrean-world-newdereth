@@ -1,0 +1,6 @@
+[[spell]]
+id = 1215
+name = "Mana Drain Self III"
+damage_type = 512
+boost = -10
+boost_variance = -8

@@ -1,0 +1,6 @@
+[[spell]]
+id = 2374
+name = "Enervation of the Limb"
+stat_mod_type = 36866
+stat_mod_key = 3
+stat_mod_val = -50.0

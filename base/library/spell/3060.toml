@@ -1,0 +1,6 @@
+[[spell]]
+id = 3060
+name = "Poison Blood"
+stat_mod_type = 20482
+stat_mod_key = 1
+stat_mod_val = 0.7

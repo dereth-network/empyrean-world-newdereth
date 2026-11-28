@@ -1,0 +1,6 @@
+[[spell]]
+id = 3376
+name = "Lesser Vision Beyond the Grave"
+stat_mod_type = 36865
+stat_mod_key = 6
+stat_mod_val = 1.0

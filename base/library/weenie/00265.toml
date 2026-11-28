@@ -1,0 +1,31 @@
+[[weenie]]
+class = 265
+class_name = "meat"
+type = "Food"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 100
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 100
+StackUnitMass = 50
+StackUnitValue = 20
+ItemUseable = 8
+Value = 20
+BoosterEnum = 4
+BoostValue = 10
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Meat"
+Use = "Use this item to eat it."
+PluralName = "Slabs of Meat"
+
+[weenie.did]
+Setup = 0x020000F6
+SoundTable = 0x20000014
+Icon = 0x06001048
+PhysicsEffectTable = 0x3400002B

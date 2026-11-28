@@ -1,0 +1,12 @@
+[[spell]]
+id = 3887
+name = "Entering the Hatch"
+position_obj_cell_id = 0x005C0110
+position_origin_x = 29.8745
+position_origin_y = -41.0598
+position_origin_z = 0.005
+position_angles_w = 0.999803
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.019843
+last_modified = "2021-11-01 00:00:00"

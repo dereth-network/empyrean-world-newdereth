@@ -1,0 +1,7 @@
+[[spell]]
+id = 5295
+name = "Sigil of Vigor XII (Mana)"
+stat_mod_type = 33591298
+stat_mod_key = 5
+stat_mod_val = 60.0
+last_modified = "2021-11-01 00:00:00"

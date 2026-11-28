@@ -1,0 +1,33 @@
+[[weenie]]
+class = 4751
+class_name = "mortarandpestle"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+MaxStackSize = 2
+StackSize = 1
+StackUnitEncumbrance = 50
+StackUnitMass = 25
+StackUnitValue = 10
+ItemUseable = 524296
+Value = 10
+PhysicsState = 1044
+TargetType = 4201088
+HookPlacement = 103
+HookType = 9
+
+[weenie.string]
+Name = "Mortar and Pestle"
+Use = "This item is used in alchemy."
+LongDesc = "A tool employed by fine alchemists."
+PluralName = "Sets of Mortar and Pestle"
+
+[weenie.did]
+Setup = 0x020005FE
+SoundTable = 0x20000014
+Icon = 0x06001AA4
+PhysicsEffectTable = 0x3400002B

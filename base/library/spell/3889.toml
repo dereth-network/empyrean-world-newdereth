@@ -1,0 +1,12 @@
+[[spell]]
+id = 3889
+name = "Inner Burial Chamber Portal Sending"
+position_obj_cell_id = 0x00E20104
+position_origin_x = 409.818
+position_origin_y = -444.339
+position_origin_z = -29.995
+position_angles_w = 0.999947
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.010313
+last_modified = "2021-11-01 00:00:00"

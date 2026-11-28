@@ -1,0 +1,7 @@
+[[spell]]
+id = 4681
+name = "Epic Mana Gain"
+stat_mod_type = 20488
+stat_mod_key = 5
+stat_mod_val = 1.45
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,4 @@
+[[add-dungeon]]
+name = "dungeon-01fb"
+template = 0x01FB
+from = "files"

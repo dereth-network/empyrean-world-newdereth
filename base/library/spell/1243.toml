@@ -1,0 +1,11 @@
+[[spell]]
+id = 1243
+name = "Infuse Stamina Other I"
+source = 4
+destination = 4
+proportion = 0.25
+loss_percent = 0.25
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 9

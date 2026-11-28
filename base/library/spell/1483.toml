@@ -1,0 +1,6 @@
+[[spell]]
+id = 1483
+name = "Impenetrability III"
+stat_mod_type = 36868
+stat_mod_key = 28
+stat_mod_val = 75.0

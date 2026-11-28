@@ -1,0 +1,12 @@
+[[spell]]
+id = 4041
+name = "The Path to Bur"
+position_obj_cell_id = 0x009C032C
+position_origin_x = 40.0
+position_origin_y = -360.0
+position_origin_z = 0.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

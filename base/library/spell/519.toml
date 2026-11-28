@@ -1,0 +1,6 @@
+[[spell]]
+id = 519
+name = "Acid Protection Self V"
+stat_mod_type = 20488
+stat_mod_key = 69
+stat_mod_val = 0.5

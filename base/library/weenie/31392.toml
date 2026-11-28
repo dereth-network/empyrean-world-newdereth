@@ -1,0 +1,50 @@
+[[weenie]]
+class = 31392
+class_name = "ace31392-ravenhandaegis"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 9
+EncumbranceVal = 600
+ValidLocations = 2097152
+ItemUseable = 1
+UiEffects = 32
+Value = 0
+ArmorLevel = 0
+Bonded = -2
+ResistMagic = 9999
+ResistItemAppraisal = 9999
+CombatUse = 4
+PhysicsState = 1044
+HookType = 2
+ImbuedEffect = 536870912
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+IsSellable = false
+
+[weenie.float]
+ArmorModVsSlash = 0.0
+ArmorModVsPierce = 0.0
+ArmorModVsBludgeon = 0.0
+ArmorModVsCold = 0.0
+ArmorModVsFire = 0.0
+ArmorModVsAcid = 0.0
+ArmorModVsElectric = 0.0
+AbsorbMagicDamage = 0.25
+
+[weenie.string]
+Name = "Raven Hand Aegis"
+
+[weenie.did]
+Setup = 0x02001441
+SoundTable = 0x20000014
+ClothingBase = 0x10000817
+Icon = 0x06006056
+PhysicsEffectTable = 0x3400002B

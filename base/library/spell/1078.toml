@@ -1,0 +1,6 @@
+[[spell]]
+id = 1078
+name = "Lightning Vulnerability Self I"
+stat_mod_type = 20488
+stat_mod_key = 70
+stat_mod_val = 1.1

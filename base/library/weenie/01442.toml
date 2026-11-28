@@ -1,0 +1,26 @@
+[[weenie]]
+class = 1442
+class_name = "gemfine"
+type = "Generic"
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 5
+Mass = 25
+ValidLocations = 0
+ItemUseable = 1
+Value = 300
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Fine Gem"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+Icon = 0x0600105A
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

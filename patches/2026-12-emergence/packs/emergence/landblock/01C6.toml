@@ -1,0 +1,161 @@
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6800
+class = 2103071
+cell = 0x01C6017D
+at = [13.9092, -3.8086, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6801
+class = 2103071
+cell = 0x01C60111
+at = [23.7577, -52.1482, -5.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6802
+class = 2103071
+cell = 0x01C6010D
+at = [16.0254, -38.4964, -5.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6803
+class = 2103071
+cell = 0x01C601D7
+at = [-0.2585, -23.852, 6.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6804
+class = 2103071
+cell = 0x01C60105
+at = [7.5214, -48.5703, -5.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6805
+class = 2103071
+cell = 0x01C6011D
+at = [50.0, -40.0, -5.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6806
+class = 2103071
+cell = 0x01C6013B
+at = [70.0, -10.0, -5.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6807
+class = 2103071
+cell = 0x01C60159
+at = [70.0, -60.0, -5.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6808
+class = 2103071
+cell = 0x01C60170
+at = [77.3315, -39.4113, -5.495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6809
+class = 2103071
+cell = 0x01C601A0
+at = [39.8164, -51.032, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C680A
+class = 2103071
+cell = 0x01C601A7
+at = [49.5008, -23.4207, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C680B
+class = 2103071
+cell = 0x01C601A8
+at = [53.2143, -50.1687, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C680C
+class = 2103071
+cell = 0x01C601AA
+at = [47.2428, -71.3174, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C680D
+class = 2103071
+cell = 0x01C601C0
+at = [77.8423, 1.9195, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C680E
+class = 2103071
+cell = 0x01C601C5
+at = [78.4214, -27.9158, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C680F
+class = 2103071
+cell = 0x01C601CC
+at = [82.1999, -70.021, 0.505]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap spawns
+guid = 0x701C6810
+class = 2103071
+cell = 0x01C601DD
+at = [11.2613, -18.9622, 6.5075]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Hunter's Leap: way back to Arwic
+guid = 0x701C6811
+class = 2200000
+cell = 0x01C6017D
+at = [6.8682, 0.0732, 0.0]
+rotation = [0.7071, 0.0, 0.0, -0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

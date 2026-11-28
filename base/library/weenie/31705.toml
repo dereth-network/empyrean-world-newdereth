@@ -1,0 +1,67 @@
+[[weenie]]
+class = 31705
+class_name = "ace31705-phantombow"
+type = "MissileLauncher"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 82
+EncumbranceVal = 450
+Mass = 140
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 4000
+Bonded = -2
+ResistMagic = 9999
+ResistItemAppraisal = 9999
+Damage = 0
+DefaultCombatStyle = 16
+WeaponSkill = 47
+WeaponTime = 50
+AmmoType = 64
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 175
+PhysicsState = 3092
+Attuned = 1
+HookPlacement = 103
+HookType = 2
+WieldRequirements = 2
+WieldSkillType = 47
+ImbuedEffect = -2147483648
+WeaponType = 8
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+Ivoryable = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 50.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+DamageMod = 0.3
+Translucency = 0.7
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "Phantom Bow"
+
+[weenie.did]
+Setup = 0x02000128
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000012F
+Icon = 0x0600158F
+ActivationAnimation = 0x00000058
+PhysicsEffectTable = 0x3400002B
+PhysicsScript = 0x00000057

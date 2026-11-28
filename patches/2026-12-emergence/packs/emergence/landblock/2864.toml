@@ -1,0 +1,8 @@
+[[placement]]
+# Palisade life stone
+guid = 0x72864800
+class = 509
+cell = 0x2864001E
+at = [77.5, 126.8, 38.98]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

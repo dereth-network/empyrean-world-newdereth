@@ -1,0 +1,6 @@
+[[spell]]
+id = 1149
+name = "Piercing Vulnerability Self V"
+stat_mod_type = 20488
+stat_mod_key = 65
+stat_mod_val = 2.0

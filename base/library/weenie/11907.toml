@@ -1,0 +1,56 @@
+[[weenie]]
+class = 11907
+class_name = "tumerokmacegromnie-creatureonly"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 700
+Mass = 360
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 2000
+Damage = 18
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 5
+WeaponTime = 40
+CombatUse = 1
+PhysicsState = 3092
+ItemSpellcraft = 400
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 1
+ItemSkillLevelLimit = 200
+
+[weenie.bool]
+LightsStatus = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 0.62
+DamageVariance = 0.5
+WeaponDefense = 1.08
+WeaponOffense = 1.04
+
+[weenie.string]
+Name = "Mace of the Quiddity"
+ShortDesc = "A weapon made of a strange pulsating energy."
+LongDesc = "A weapon made of a strange pulsating energy."
+
+[weenie.did]
+Setup = 0x02000A76
+SoundTable = 0x20000014
+Icon = 0x060020D1
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000014
+ItemSkillLimit = 0x00000005
+
+[weenie.spell_book]
+1590 = 2.0
+1603 = 2.0
+1614 = 2.0
+1626 = 2.0

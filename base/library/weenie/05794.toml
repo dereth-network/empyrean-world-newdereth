@@ -1,0 +1,31 @@
+[[weenie]]
+class = 5794
+class_name = "hotpepper"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 10
+Mass = 10
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 10
+StackUnitValue = 5
+ItemUseable = 524296
+Value = 5
+PhysicsState = 1044
+TargetType = 4194336
+
+[weenie.string]
+Name = "Hot Pepper"
+Use = "This item is used in cooking."
+ShortDesc = "A rounded red hot pepper."
+PluralName = "Hot Peppers"
+
+[weenie.did]
+Setup = 0x0200070A
+SoundTable = 0x20000014
+Icon = 0x06001B5F
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,10 @@
+[[spell]]
+id = 4330
+name = "Incantation of Nullify All Magic Other"
+min_power = 0
+max_power = 435
+power_variance = 1.0
+align = 2
+number = -1
+number_variance = 0.0
+last_modified = "2021-11-01 00:00:00"

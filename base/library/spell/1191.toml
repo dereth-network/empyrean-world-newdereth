@@ -1,0 +1,6 @@
+[[spell]]
+id = 1191
+name = "Enfeeble Self III"
+damage_type = 256
+boost = -16
+boost_variance = -14

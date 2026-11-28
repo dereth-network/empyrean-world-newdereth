@@ -1,0 +1,45 @@
+[[weenie]]
+class = 122
+class_name = "glovessoftleather"
+type = "Clothing"
+
+[weenie.int]
+ItemType = 4
+PaletteTemplate = 4
+ClothingPriority = 32768
+EncumbranceVal = 180
+Mass = 90
+ValidLocations = 32
+ItemUseable = 1
+Value = 26
+ArmorType = 1
+ArmorLevel = 10
+Damage = 0
+DamageType = 4
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+Shade = 0.8
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.5
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 0.3
+ArmorModVsElectric = 0.6
+DamageVariance = 0.75
+
+[weenie.string]
+Name = "Soft Leather Gloves"
+
+[weenie.did]
+Setup = 0x020000D8
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000008
+Icon = 0x06000FB7
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

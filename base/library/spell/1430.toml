@@ -1,0 +1,6 @@
+[[spell]]
+id = 1430
+name = "Focus Other IV"
+stat_mod_type = 36865
+stat_mod_key = 5
+stat_mod_val = 25.0

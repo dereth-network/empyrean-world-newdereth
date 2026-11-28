@@ -1,0 +1,7 @@
+[[spell]]
+id = 4982
+name = "Nimble Fingers - Lockpick"
+stat_mod_type = 36880
+stat_mod_key = 23
+stat_mod_val = 5.0
+last_modified = "2023-09-08 17:32:38"

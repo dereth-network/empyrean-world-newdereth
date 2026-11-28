@@ -1,0 +1,8 @@
+[[placement]]
+# Zu life stone
+guid = 0x7B67A800
+class = 509
+cell = 0xB67A001A
+at = [93.7, 44.0, 8.88]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

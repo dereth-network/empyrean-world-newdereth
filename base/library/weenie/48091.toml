@@ -1,0 +1,46 @@
+[[weenie]]
+class = 48091
+class_name = "ace48091-lightningsilifi"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 850
+Mass = 340
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 64
+Value = 1150
+Bonded = -2
+Damage = 300
+DamageType = 64
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 44
+WeaponTime = 70
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WieldSkillType = 44
+WeaponType = 3
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.95
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 1.25
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Lightning Silifi"
+
+[weenie.did]
+Setup = 0x02000545
+SoundTable = 0x20000014
+Icon = 0x0600163A
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,80 @@
+[[placement]]
+# Kehan life stone
+guid = 0x77697800
+class = 509
+cell = 0x76970030
+at = [121.712, 169.537, 37.466]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan Alda the Miller
+guid = 0x77697801
+class = 2012220
+cell = 0x7697000C
+at = [25.432, 93.673, 58.555]
+rotation = [0.7943, 0.0, 0.0, -0.6075]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan Weaponsmith
+guid = 0x77697802
+class = 2013264
+cell = 0x76970009
+at = [37.014, 0.083, 58.555]
+rotation = [0.7867, 0.0, 0.0, 0.6173]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan Bowyer
+guid = 0x77697803
+class = 2013266
+cell = 0x76970001
+at = [21.739, 1.259, 58.554]
+rotation = [0.9233, 0.0, 0.0, 0.3841]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan Healer
+guid = 0x77697804
+class = 2013268
+cell = 0x7697000A
+at = [32.934, 24.746, 58.555]
+rotation = [0.5, 0.0, 0.0, 0.866]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan Aldwen Fairwood
+guid = 0x77697805
+class = 2013135
+cell = 0x76970030
+at = [129.886, 191.355, 36.555]
+rotation = [0.9635, 0.0, 0.0, 0.2677]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan: portal to Yanshi Tunnel
+guid = 0x77697806
+class = 1398
+cell = 0x76970030
+at = [129.712, 175.537, 37.466]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan: portal to Yaraq Tunnels
+guid = 0x77697807
+class = 1126
+cell = 0x76970028
+at = [113.712, 175.537, 37.466]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan: portal to Cragstone
+guid = 0x77697808
+class = 2200014
+cell = 0x76970030
+at = [121.712, 178.537, 37.466]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

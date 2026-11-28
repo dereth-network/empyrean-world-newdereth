@@ -1,0 +1,48 @@
+[[weenie]]
+class = 15870
+class_name = "atlatlstatue-monsteronly"
+type = "MissileLauncher"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 27
+EncumbranceVal = 500
+Mass = 15
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 200
+Bonded = -2
+ResistItemAppraisal = 9999
+Damage = 5
+DefaultCombatStyle = 1024
+WeaponSkill = 47
+WeaponTime = 10
+AmmoType = 4
+CombatUse = 2
+WeaponRange = 120
+PhysicsState = 1044
+Attuned = 1
+WeaponType = 10
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+MaximumVelocity = 24.9
+WeaponDefense = 1.0
+DefaultScale = 2.5
+WeaponOffense = 1.0
+DamageMod = 2.5
+
+[weenie.string]
+Name = "Bronze Atlatl"
+
+[weenie.did]
+Setup = 0x02000BB9
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000350
+Icon = 0x06002374
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,7 @@
+[[spell]]
+id = 2488
+name = "Weapon Familiarity"
+stat_mod_type = 36872
+stat_mod_key = 169
+stat_mod_val = 0.08
+last_modified = "2021-11-01 00:00:00"

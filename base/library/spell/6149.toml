@@ -1,0 +1,12 @@
+[[spell]]
+id = 6149
+name = "Rynthid Vision"
+position_obj_cell_id = 0x587401E1
+position_origin_x = 180.015
+position_origin_y = -75.4271
+position_origin_z = 0.005
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-01 00:00:00"

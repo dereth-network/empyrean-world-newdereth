@@ -1,0 +1,17 @@
+[[placement]]
+# Kehan Dunel the Explorer
+guid = 0x77698800
+class = 2012778
+cell = 0x76980021
+at = [102.046, 6.674, 36.555]
+rotation = [0.3555, 0.0, 0.0, 0.9347]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Kehan Marard the Pioneer
+guid = 0x77698801
+class = 2012848
+cell = 0x76980029
+at = [131.372, 2.952, 36.555]
+rotation = [0.5, 0.0, 0.0, 0.866]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

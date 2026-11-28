@@ -1,0 +1,11 @@
+[[spell]]
+id = 1277
+name = "Health to Stamina Self VI"
+source = 2
+destination = 4
+proportion = 0.5
+loss_percent = -0.5
+source_loss = 0
+transfer_cap = 0
+max_boost_allowed = 0
+transfer_bitfield = 5

@@ -1,0 +1,6 @@
+[[spell]]
+id = 198
+name = "Exhaustion Other V"
+stat_mod_type = 20488
+stat_mod_key = 4
+stat_mod_val = 0.59

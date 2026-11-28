@@ -1,0 +1,7 @@
+[[spell]]
+id = 4764
+name = "Incidental Bludgeoning Resistance"
+stat_mod_type = 33574920
+stat_mod_key = 66
+stat_mod_val = 0.98
+last_modified = "2021-11-01 00:00:00"

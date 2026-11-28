@@ -1,0 +1,7 @@
+[[spell]]
+id = 3835
+name = "Leviathan's Curse"
+damage_type = 128
+boost = -150
+boost_variance = -250
+last_modified = "2021-11-01 00:00:00"

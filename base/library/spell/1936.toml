@@ -1,0 +1,10 @@
+[[spell]]
+id = 1936
+name = "Cleanse Item Magic"
+min_power = 0
+max_power = 135
+power_variance = 1.0
+dispel_school = 3
+align = 2
+number = 3
+number_variance = 0.666

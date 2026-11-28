@@ -1,0 +1,224 @@
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB800
+class = 2103072
+cell = 0x01FB0100
+at = [3.7573, -80.402, -11.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB801
+class = 2103072
+cell = 0x01FB0106
+at = [-2.375, -92.375, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB802
+class = 2103072
+cell = 0x01FB0118
+at = [9.3389, -105.571, -11.4416]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB803
+class = 2103072
+cell = 0x01FB0119
+at = [19.465, -72.8988, -11.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB804
+class = 2103072
+cell = 0x01FB0131
+at = [34.7615, -110.521, -11.446]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB805
+class = 2103072
+cell = 0x01FB0132
+at = [36.8016, -69.838, -11.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB806
+class = 2103072
+cell = 0x01FB0142
+at = [49.994, -62.9946, -11.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB807
+class = 2103072
+cell = 0x01FB0145
+at = [50.963, -114.904, -11.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB808
+class = 2103072
+cell = 0x01FB0149
+at = [52.25, -142.17, -11.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB809
+class = 2103072
+cell = 0x01FB0158
+at = [64.0002, -139.544, -11.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB80A
+class = 2103072
+cell = 0x01FB015A
+at = [60.642, -159.585, -11.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB80B
+class = 2103072
+cell = 0x01FB015B
+at = [67.231, -70.032, -11.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB80C
+class = 2103072
+cell = 0x01FB0161
+at = [65.6025, -109.963, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB80D
+class = 2103072
+cell = 0x01FB0164
+at = [72.8284, -129.747, -11.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB80E
+class = 2103072
+cell = 0x01FB0168
+at = [82.6974, -69.0905, -11.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB80F
+class = 2103072
+cell = 0x01FB016E
+at = [80.0, -100.0, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB810
+class = 2103072
+cell = 0x01FB0186
+at = [93.5009, -109.86, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB811
+class = 2103072
+cell = 0x01FB0189
+at = [87.6617, -131.007, -11.488]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB812
+class = 2103072
+cell = 0x01FB018D
+at = [97.6461, -58.6224, -11.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB813
+class = 2103072
+cell = 0x01FB019A
+at = [103.405, -131.209, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB814
+class = 2103072
+cell = 0x01FB019D
+at = [100.0, -160.0, -11.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB815
+class = 2103072
+cell = 0x01FB019F
+at = [112.755, -67.2982, -11.4958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB816
+class = 2103072
+cell = 0x01FB01A9
+at = [110.0, -150.0, -11.489]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels spawns
+guid = 0x701FB817
+class = 2103072
+cell = 0x01FB01AC
+at = [32.831, -80.9095, -5.4967]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Yaraq Tunnels: way back to Kehan
+guid = 0x701FB818
+class = 2200006
+cell = 0x01FB0206
+at = [87.2314, -19.8663, 0.0004]
+rotation = [0.7071, 0.0, 0.0, -0.7071]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

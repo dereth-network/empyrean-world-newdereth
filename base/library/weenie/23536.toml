@@ -1,0 +1,63 @@
+[[weenie]]
+class = 23536
+class_name = "dirkreedsharkboss"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 8
+EncumbranceVal = 150
+Mass = 360
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 256
+Value = 1000
+Damage = 32
+DamageType = 32
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 44
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 200
+ItemCurMana = 1000
+ItemMaxMana = 1000
+HookPlacement = 103
+HookType = 2
+WeaponType = 6
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.025
+WeaponLength = 0.62
+DamageVariance = 0.75
+MaximumVelocity = 0.0
+WeaponDefense = 1.05
+WeaponOffense = 1.05
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Fetid Dirk"
+LongDesc = "A dirk fashioned from the fetid tooth of a reedshark."
+
+[weenie.did]
+Setup = 0x02000EA8
+SoundTable = 0x20000014
+PaletteBase = 0x040014AC
+Icon = 0x060029EF
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+1135 = 2.0
+1589 = 2.0
+1602 = 2.0
+1614 = 2.0
+1624 = 2.0

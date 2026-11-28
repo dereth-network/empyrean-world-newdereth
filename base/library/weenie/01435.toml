@@ -1,0 +1,61 @@
+[[weenie]]
+class = 1435
+class_name = "tachiice"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 20
+EncumbranceVal = 450
+Mass = 180
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 128
+Value = 1300
+Damage = 16
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 44
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 15
+ItemCurMana = 1000
+ItemMaxMana = 1000
+ItemDifficulty = 20
+HookPlacement = 103
+HookType = 2
+WeaponType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.022
+WeaponLength = 1.1
+DamageVariance = 0.5
+WeaponDefense = 1.05
+WeaponOffense = 1.05
+DamageMod = 1.0
+CriticalFrequency = 0.18
+
+[weenie.string]
+Name = "Ice Tachi"
+ShortDesc = "An icy sword, its hilt inlaid with ivory and lapis lazuli."
+
+[weenie.did]
+Setup = 0x0200052A
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000014C
+Icon = 0x0600121E
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+49 = 2.0
+1032 = 2.0
+1588 = 2.0
+1601 = 2.0
+1612 = 2.0

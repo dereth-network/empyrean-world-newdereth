@@ -1,0 +1,12 @@
+[[spell]]
+id = 4724
+name = "Gateway to Nyr'leha"
+position_obj_cell_id = 0x3E0D000C
+position_origin_x = 31.7
+position_origin_y = 80.76
+position_origin_z = 9.58046
+position_angles_w = -0.459062
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.888404
+last_modified = "2021-11-01 00:00:00"

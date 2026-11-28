@@ -1,0 +1,26 @@
+[[weenie]]
+class = 273
+class_name = "coinstack"
+type = "Coin"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 64
+EncumbranceVal = 0
+Mass = 0
+MaxStackSize = 25000
+StackSize = 1
+StackUnitEncumbrance = 0
+StackUnitMass = 0
+StackUnitValue = 1
+ItemUseable = 1
+Value = 1
+CoinValue = 1
+PhysicsState = 1044
+
+[weenie.string]
+Name = "Pyreal"
+
+[weenie.did]
+Setup = 0x02000B77
+Icon = 0x0600229F

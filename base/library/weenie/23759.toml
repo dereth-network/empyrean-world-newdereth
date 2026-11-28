@@ -1,0 +1,41 @@
+[[weenie]]
+class = 23759
+class_name = "lugianmacelow"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 5200
+Mass = 2080
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 500
+Damage = 18
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 5
+WeaponTime = 80
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.24
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 2.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Lugian Mace"
+
+[weenie.did]
+Setup = 0x0200013B
+SoundTable = 0x20000014
+Icon = 0x060010C4
+PhysicsEffectTable = 0x3400002B

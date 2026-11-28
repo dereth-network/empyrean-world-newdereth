@@ -1,0 +1,35 @@
+[[weenie]]
+class = 785
+class_name = "bloodstone"
+type = "SpellComponent"
+
+[weenie.int]
+ItemType = 4096
+PaletteTemplate = 81
+EncumbranceVal = 4
+Mass = 100
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 4
+StackUnitMass = 100
+StackUnitValue = 5
+ItemUseable = 1
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Powdered Bloodstone"
+PluralName = "Powdered Bloodstones"
+
+[weenie.did]
+Setup = 0x02000308
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000142
+Icon = 0x060013DB
+PhysicsEffectTable = 0x3400002B
+SpellComponent = 0x0000001C

@@ -1,0 +1,467 @@
+[[placement]]
+# Arwic life stone
+guid = 0x76498800
+class = 509
+cell = 0x6498002C
+at = [122.593, 81.659, 127.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic: portal to Hunter's Leap
+guid = 0x76498801
+class = 2082
+cell = 0x6498002C
+at = [130.593, 87.659, 127.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic: portal to Holtburg Dungeon
+guid = 0x76498802
+class = 1125
+cell = 0x64980024
+at = [114.593, 87.659, 127.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic: portal to Rithwic Crypt
+guid = 0x76498803
+class = 1432
+cell = 0x6498002B
+at = [130.593, 69.659, 127.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic: portal to the vault's entrance hall
+guid = 0x76498804
+class = 2200011
+cell = 0x64980023
+at = [114.593, 69.659, 127.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Arwic: portal to Millstone
+guid = 0x76498805
+class = 2200012
+cell = 0x6498002C
+at = [122.593, 90.659, 127.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Vermin
+guid = 0x76498900
+class = 2400054
+cell = 0x6498002D
+at = [128.45, 103.52, 131.45]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Vermin (look 2)
+guid = 0x76498901
+class = 2400055
+cell = 0x6498002D
+at = [126.32, 105.64, 132.25]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Vermin (look 3)
+guid = 0x76498902
+class = 2400056
+cell = 0x6498002D
+at = [124.20, 107.76, 133.05]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Vermin (look 4)
+guid = 0x76498903
+class = 2400057
+cell = 0x6498002D
+at = [122.08, 109.88, 133.81]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Vermin (look 5)
+guid = 0x76498904
+class = 2400058
+cell = 0x64980025
+at = [119.96, 112.00, 134.57]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Vermin (look 6)
+guid = 0x76498905
+class = 2400059
+cell = 0x64980025
+at = [117.84, 114.12, 134.97]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle
+guid = 0x76498906
+class = 2400007
+cell = 0x64980025
+at = [115.86, 116.39, 135.40]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle (look 2)
+guid = 0x76498907
+class = 2400008
+cell = 0x64980025
+at = [113.74, 118.51, 135.80]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle (look 3)
+guid = 0x76498908
+class = 2400009
+cell = 0x64980026
+at = [111.62, 120.63, 136.27]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle (look 4)
+guid = 0x76498909
+class = 2400010
+cell = 0x64980026
+at = [109.50, 122.75, 137.06]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle (look 5)
+guid = 0x7649890A
+class = 2400011
+cell = 0x64980026
+at = [107.37, 124.87, 137.57]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle (look 6)
+guid = 0x7649890B
+class = 2400012
+cell = 0x64980026
+at = [105.25, 126.99, 137.57]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Beetle (look 7)
+guid = 0x7649890C
+class = 2400013
+cell = 0x64980026
+at = [103.13, 129.11, 138.11]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Thornling
+guid = 0x7649890D
+class = 2400049
+cell = 0x64980025
+at = [118.85, 96.75, 133.34]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Thornling (look 2)
+guid = 0x7649890E
+class = 2400050
+cell = 0x64980025
+at = [116.38, 99.22, 133.78]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Thornling (look 3)
+guid = 0x7649890F
+class = 2400051
+cell = 0x64980025
+at = [113.90, 101.70, 134.23]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Thornling (look 4)
+guid = 0x76498910
+class = 2400052
+cell = 0x64980025
+at = [111.43, 104.17, 134.68]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Thornling (look 5)
+guid = 0x76498911
+class = 2400053
+cell = 0x64980025
+at = [108.95, 106.65, 135.15]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Crone
+guid = 0x76498912
+class = 2400014
+cell = 0x6498001E
+at = [95.60, 136.43, 140.44]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Crone (look 2)
+guid = 0x76498913
+class = 2400015
+cell = 0x6498001E
+at = [95.60, 139.93, 140.44]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Crone (look 3)
+guid = 0x76498914
+class = 2400016
+cell = 0x6498001E
+at = [95.60, 143.43, 140.44]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Crone (look 4)
+guid = 0x76498915
+class = 2400017
+cell = 0x6498001F
+at = [95.60, 146.93, 140.98]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Crone (look 5)
+guid = 0x76498916
+class = 2400018
+cell = 0x6498001F
+at = [95.60, 150.43, 141.62]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Crone (look 6)
+guid = 0x76498917
+class = 2400019
+cell = 0x6498001F
+at = [95.60, 153.93, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Darkenfowl
+guid = 0x76498918
+class = 2400020
+cell = 0x6498001F
+at = [93.64, 157.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Darkenfowl (look 2)
+guid = 0x76498919
+class = 2400021
+cell = 0x6498001F
+at = [93.64, 161.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Darkenfowl (look 3)
+guid = 0x7649891A
+class = 2400022
+cell = 0x6498001F
+at = [93.64, 165.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Darkenfowl (look 4)
+guid = 0x7649891B
+class = 2400023
+cell = 0x64980020
+at = [93.64, 169.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven
+guid = 0x7649891C
+class = 2400042
+cell = 0x64980020
+at = [94.16, 173.43, 141.18]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven (look 2)
+guid = 0x7649891D
+class = 2400043
+cell = 0x64980020
+at = [94.16, 176.43, 140.71]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven (look 3)
+guid = 0x7649891E
+class = 2400044
+cell = 0x64980020
+at = [94.16, 179.43, 141.00]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven (look 4)
+guid = 0x7649891F
+class = 2400045
+cell = 0x64980020
+at = [94.16, 182.43, 141.54]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven (look 5)
+guid = 0x76498920
+class = 2400046
+cell = 0x64980020
+at = [94.16, 185.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven (look 6)
+guid = 0x76498921
+class = 2400047
+cell = 0x64980020
+at = [94.16, 188.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Scraven (look 7)
+guid = 0x76498922
+class = 2400048
+cell = 0x64980020
+at = [94.16, 191.43, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Grutt
+guid = 0x76498923
+class = 2400030
+cell = 0x6498001E
+at = [81.67, 142.93, 142.99]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Grutt (look 2)
+guid = 0x76498924
+class = 2400031
+cell = 0x6498001F
+at = [81.67, 147.43, 142.99]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Grutt (look 3)
+guid = 0x76498925
+class = 2400032
+cell = 0x6498001F
+at = [81.67, 151.93, 142.99]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Grutt (look 4)
+guid = 0x76498926
+class = 2400033
+cell = 0x6498001F
+at = [81.67, 156.43, 143.77]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Flayer
+guid = 0x76498927
+class = 2400024
+cell = 0x6498001F
+at = [82.50, 160.93, 143.81]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Flayer (look 2)
+guid = 0x76498928
+class = 2400025
+cell = 0x6498001F
+at = [82.50, 165.93, 143.20]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Flayer (look 3)
+guid = 0x76498929
+class = 2400026
+cell = 0x64980020
+at = [82.50, 170.93, 142.30]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mimbu
+guid = 0x7649892A
+class = 2400034
+cell = 0x64980020
+at = [81.26, 175.93, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mimbu (look 2)
+guid = 0x7649892B
+class = 2400035
+cell = 0x64980020
+at = [81.26, 180.93, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mimbu (look 3)
+guid = 0x7649892C
+class = 2400036
+cell = 0x64980020
+at = [81.26, 185.93, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Fledgling Mimbu (look 4)
+guid = 0x7649892D
+class = 2400037
+cell = 0x64980020
+at = [81.26, 190.93, 141.83]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

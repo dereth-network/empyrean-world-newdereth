@@ -1,0 +1,10 @@
+[[spell]]
+id = 1872
+name = "Purge All Magic Other"
+min_power = 0
+max_power = 235
+power_variance = 1.0
+dispel_school = 0
+align = 1
+number = -1
+number_variance = 1.0

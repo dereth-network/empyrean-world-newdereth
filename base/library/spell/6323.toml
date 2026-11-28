@@ -1,0 +1,7 @@
+[[spell]]
+id = 6323
+name = "Gauntlet Imperil Self"
+stat_mod_type = 41088
+stat_mod_key = 0
+stat_mod_val = -300.0
+last_modified = "2022-03-31 06:02:40"

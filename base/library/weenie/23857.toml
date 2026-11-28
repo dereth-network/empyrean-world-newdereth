@@ -1,0 +1,31 @@
+[[weenie]]
+class = 23857
+class_name = "spiketail"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 10
+Mass = 5
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 5
+StackUnitValue = 25
+Value = 25
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Bundle of Spiketails"
+PluralName = "Bundles of Spiketails"
+
+[weenie.did]
+Setup = 0x02000EB3
+SoundTable = 0x20000014
+Icon = 0x060029FC
+PhysicsEffectTable = 0x3400002B

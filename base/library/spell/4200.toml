@@ -1,0 +1,12 @@
+[[spell]]
+id = 4200
+name = "Into the Darkness"
+position_obj_cell_id = 0x013E010F
+position_origin_x = 110.0
+position_origin_y = -130.0
+position_origin_z = -30.0
+position_angles_w = 0.92388
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.382683
+last_modified = "2024-07-15 02:34:18"

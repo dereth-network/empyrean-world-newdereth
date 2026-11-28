@@ -1,0 +1,47 @@
+[[weenie]]
+class = 45534
+class_name = "axetraininglight"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 200
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 25
+Damage = 9
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 45
+WeaponTime = 0
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+WeaponType = 3
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 1.2
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Training Hand Axe"
+Use = "Use Oil of Rendering on this weapon to create an Academy Hand Axe."
+ShortDesc = "A basic hand axe forged in the Strathelar Training Academy. This item can be used on an item hook."
+
+[weenie.did]
+Setup = 0x02000127
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06001B11
+PhysicsEffectTable = 0x3400002B

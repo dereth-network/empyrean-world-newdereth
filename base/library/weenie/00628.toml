@@ -1,0 +1,31 @@
+[[weenie]]
+class = 628
+class_name = "healingkitcrude"
+type = "Healer"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+ItemUseable = 2228232
+Value = 10
+BoosterEnum = 2
+BoostValue = 50
+MaxStructure = 20
+Structure = 20
+PhysicsState = 1044
+TargetType = 16
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+HealkitMod = 1.0
+
+[weenie.string]
+Name = "Handy Healing Kit"
+
+[weenie.did]
+Setup = 0x020002FA
+Icon = 0x060032EF

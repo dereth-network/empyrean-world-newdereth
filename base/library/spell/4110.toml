@@ -1,0 +1,7 @@
+[[spell]]
+id = 4110
+name = "Poison"
+damage_type = 128
+boost = -40
+boost_variance = -40
+last_modified = "2021-11-01 00:00:00"

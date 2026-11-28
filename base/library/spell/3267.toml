@@ -1,0 +1,6 @@
+[[spell]]
+id = 3267
+name = "Bit Between Teeth"
+stat_mod_type = 20481
+stat_mod_key = 6
+stat_mod_val = 0.25

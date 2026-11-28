@@ -1,0 +1,6 @@
+[[spell]]
+id = 2927
+name = "Old School Fireworks"
+damage_type = 128
+boost = 8
+boost_variance = 7

@@ -1,0 +1,170 @@
+[[placement]]
+# Cragstone camp c-1828
+guid = 0x7608C800
+class = 2103046
+cell = 0x608C001D
+at = [75.6, 107.5, 42.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-1838
+guid = 0x7608C801
+class = 2103042
+cell = 0x608C0011
+at = [57.1, 7.9, 47.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-283
+guid = 0x7608C802
+class = 2103047
+cell = 0x608C001D
+at = [77.6, 104.7, 42.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-2913
+guid = 0x7608C803
+class = 2103048
+cell = 0x608C001D
+at = [74.4, 103.4, 44.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-2946
+guid = 0x7608C804
+class = 2103016
+cell = 0x608C0011
+at = [54.1, 7.2, 48.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-342
+guid = 0x7608C805
+class = 2103009
+cell = 0x608C002C
+at = [127.5, 85.0, 42.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-3670
+guid = 0x7608C806
+class = 2103049
+cell = 0x608C0015
+at = [70.9, 101.8, 43.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-4941
+guid = 0x7608C807
+class = 2103044
+cell = 0x608C001D
+at = [77.0, 100.0, 42.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-5183
+guid = 0x7608C808
+class = 2103021
+cell = 0x608C0011
+at = [60.2, 6.8, 46.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-7922
+guid = 0x7608C809
+class = 2103049
+cell = 0x608C0016
+at = [71.5, 125.1, 40.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-1842
+guid = 0x7608C80A
+class = 2103042
+cell = 0x608C0035
+at = [161.2, 116.0, 40.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-284
+guid = 0x7608C80B
+class = 2103009
+cell = 0x608C0035
+at = [162.6, 119.7, 40.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-2914
+guid = 0x7608C80C
+class = 2103016
+cell = 0x608C0035
+at = [161.6, 117.7, 41.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-3702
+guid = 0x7608C80D
+class = 2103049
+cell = 0x608C0036
+at = [161.1, 121.1, 40.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-4949
+guid = 0x7608C80E
+class = 2103021
+cell = 0x608C0036
+at = [159.7, 124.5, 40.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-1829
+guid = 0x7608C80F
+class = 2103003
+cell = 0x608C0040
+at = [177.9, 175.2, 43.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-285
+guid = 0x7608C810
+class = 2103009
+cell = 0x608C0040
+at = [178.2, 175.7, 43.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-3128
+guid = 0x7608C811
+class = 2103016
+cell = 0x608C0040
+at = [179.8, 173.7, 44.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+# Cragstone camp c-5094
+guid = 0x7608C812
+class = 2103021
+cell = 0x608C0040
+at = [188.0, 176.4, 43.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

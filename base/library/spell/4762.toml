@@ -1,0 +1,7 @@
+[[spell]]
+id = 4762
+name = "Effective Acid Resistance"
+stat_mod_type = 33574920
+stat_mod_key = 69
+stat_mod_val = 0.9
+last_modified = "2021-11-01 00:00:00"

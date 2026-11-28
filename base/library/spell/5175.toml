@@ -1,0 +1,12 @@
+[[spell]]
+id = 5175
+name = "Facility Hub Recall"
+position_obj_cell_id = 0x8A020212
+position_origin_x = 58.6391
+position_origin_y = -89.9231
+position_origin_z = 6.005
+position_angles_w = 0.995004
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.099833
+last_modified = "2021-11-01 00:00:00"

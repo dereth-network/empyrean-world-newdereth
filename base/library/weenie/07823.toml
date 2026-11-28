@@ -1,0 +1,35 @@
+[[weenie]]
+class = 7823
+class_name = "heavygrinder"
+type = "CraftTool"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 600
+Mass = 200
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 600
+StackUnitMass = 200
+StackUnitValue = 3500
+ItemUseable = 524296
+Value = 3500
+PhysicsState = 1044
+TargetType = 4194336
+HookPlacement = 103
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Heavy Grinder"
+Use = "This item is used in cooking."
+ShortDesc = "A simple, sturdy grinder for grinding certain foods."
+
+[weenie.did]
+Setup = 0x020008C7
+SoundTable = 0x20000014
+Icon = 0x06001D9E
+PhysicsEffectTable = 0x3400002B

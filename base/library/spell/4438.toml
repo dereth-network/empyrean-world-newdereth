@@ -1,0 +1,17 @@
+[[spell]]
+id = 4438
+name = "Incantation of Flame Blast"
+stat_mod_val = 94.0
+e_type = 16
+base_intensity = 47
+variance = 47
+wcid = 1499
+num_projectiles = 5
+spread_angle = 90.0
+padding_origin_x = 1.0
+padding_origin_y = 1.0
+padding_origin_z = 1.0
+dims_origin_x = 5.0
+dims_origin_y = 1.0
+dims_origin_z = 1.0
+last_modified = "2021-11-01 00:00:00"

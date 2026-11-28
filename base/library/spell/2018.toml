@@ -1,0 +1,6 @@
+[[spell]]
+id = 2018
+name = "Tormenter of Flesh"
+damage_type = 128
+boost = -1000
+boost_variance = -5000

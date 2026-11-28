@@ -1,0 +1,6 @@
+[[spell]]
+id = 3499
+name = "Arcanum Salvaging Self I"
+stat_mod_type = 36880
+stat_mod_key = 40
+stat_mod_val = 10.0

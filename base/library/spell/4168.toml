@@ -1,0 +1,12 @@
+[[spell]]
+id = 4168
+name = "Witnessing History"
+position_obj_cell_id = 0x00DB0110
+position_origin_x = 260.0
+position_origin_y = -180.0
+position_origin_z = -35.99
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0
+last_modified = "2021-11-17 16:56:08"

@@ -1,0 +1,46 @@
+[[weenie]]
+class = 2496
+class_name = "swordoverlord"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 61
+EncumbranceVal = 650
+Mass = 420
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 1550
+Damage = 23
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 44
+WeaponTime = 100
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WeaponType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.95
+DamageVariance = 0.5
+WeaponDefense = 1.0
+DefaultScale = 1.3
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Overlord's Sword"
+
+[weenie.did]
+Setup = 0x02000146
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000013A
+Icon = 0x060010DA
+PhysicsEffectTable = 0x3400002B

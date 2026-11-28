@@ -1,0 +1,51 @@
+[[weenie]]
+class = 45549
+class_name = "stafftrainingfinesse"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 100
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 25
+Damage = 9
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 46
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+WeaponType = 7
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 0.67
+WeaponOffense = 1.0
+DamageMod = 1.0
+
+[weenie.string]
+Name = "Training Bastone"
+Use = "Use Oil of Rendering on this weapon to create an Academy Bastone"
+ShortDesc = "A basic bastone forged in the Strathelar Training Academy. This item can be used on an item hook."
+
+[weenie.did]
+Setup = 0x020013C5
+SoundTable = 0x20000014
+PaletteBase = 0x04001D8C
+Icon = 0x06005CA8
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,49 @@
+[[weenie]]
+class = 23742
+class_name = "lugianaxemid"
+type = "MeleeWeapon"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 6400
+Mass = 2560
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 750
+Damage = 30
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 1
+WeaponTime = 120
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 250
+ItemCurMana = 500
+ItemMaxMana = 500
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.5
+DamageVariance = 0.5
+WeaponDefense = 0.8
+DefaultScale = 2.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Lugian Axe"
+
+[weenie.did]
+Setup = 0x02000126
+SoundTable = 0x20000014
+Icon = 0x060010BC
+PhysicsEffectTable = 0x3400002B
+
+[weenie.spell_book]
+1614 = 2.0
+1625 = 2.0

@@ -1,0 +1,12 @@
+[[spell]]
+id = 3838
+name = "Abandoned Mines Portal Sending"
+position_obj_cell_id = 0x003C022D
+position_origin_x = 70.0
+position_origin_y = -30.0
+position_origin_z = 0.005
+position_angles_w = 0.219893
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = -0.975524
+last_modified = "2021-11-01 00:00:00"

@@ -1,0 +1,34 @@
+[[weenie]]
+class = 8145
+class_name = "drudgehead"
+type = "Generic"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 200
+Mass = 600
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.0
+
+[weenie.string]
+Name = "Drudge Head"
+ShortDesc = "A foul smelling Drudge Head."
+LongDesc = "A stinking, smelling, decapitated Drudge head."
+
+[weenie.did]
+Setup = 0x02000957
+SoundTable = 0x20000014
+Icon = 0x06001E36
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

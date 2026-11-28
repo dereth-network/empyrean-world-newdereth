@@ -1,0 +1,6 @@
+[[spell]]
+id = 2076
+name = "Mana Boost Other VII"
+damage_type = 512
+boost = 51
+boost_variance = 49

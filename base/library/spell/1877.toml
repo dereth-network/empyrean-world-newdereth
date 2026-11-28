@@ -1,0 +1,10 @@
+[[spell]]
+id = 1877
+name = "Nullify All Magic Other"
+min_power = 0
+max_power = 999
+power_variance = 0.0
+dispel_school = 0
+align = 0
+number = 99
+number_variance = 0.0

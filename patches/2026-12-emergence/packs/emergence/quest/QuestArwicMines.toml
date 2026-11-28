@@ -1,0 +1,6 @@
+[[quest]]
+name = "QuestArwicMines"
+min_delta = 0
+max_solves = 1
+message = "Cleared the drudges from the Arwic mine works"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

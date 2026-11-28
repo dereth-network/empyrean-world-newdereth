@@ -1,0 +1,34 @@
+[[weenie]]
+class = 3699
+class_name = "waspwingblue"
+type = "Generic"
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 5
+EncumbranceVal = 25
+Mass = 10
+ValidLocations = 0
+ItemUseable = 1
+Value = 5
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.1
+
+[weenie.string]
+Name = "Blue Phyntos Wasp Wing"
+
+[weenie.did]
+Setup = 0x02000FFC
+SoundTable = 0x20000014
+PaletteBase = 0x040001C0
+ClothingBase = 0x1000005A
+Icon = 0x06001A6A
+PhysicsEffectTable = 0x3400002B

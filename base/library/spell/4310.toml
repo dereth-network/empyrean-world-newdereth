@@ -1,0 +1,8 @@
+[[spell]]
+id = 4310
+name = "Incantation of Heal Other"
+stat_mod_val = 180.0
+damage_type = 128
+boost = 90
+boost_variance = 90
+last_modified = "2021-11-01 00:00:00"

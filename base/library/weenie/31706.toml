@@ -1,0 +1,67 @@
+[[weenie]]
+class = 31706
+class_name = "ace31706-hollowcrossbow"
+type = "MissileLauncher"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 82
+EncumbranceVal = 980
+Mass = 640
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 4000
+Bonded = -2
+ResistMagic = 9999
+ResistItemAppraisal = 9999
+Damage = 0
+DefaultCombatStyle = 32
+WeaponSkill = 47
+WeaponTime = 170
+AmmoType = 128
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 192
+PhysicsState = 3092
+Attuned = 1
+HookPlacement = 103
+HookType = 2
+WeaponType = 9
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+LightsStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+IgnoreMagicResist = true
+IgnoreMagicArmor = true
+Ivoryable = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 27.5
+WeaponDefense = 1.0
+DefaultScale = 1.25
+WeaponOffense = 1.0
+DamageMod = 1.5
+Translucency = 0.5
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "Hollow Crossbow"
+
+[weenie.did]
+Setup = 0x02000E2A
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000132
+Icon = 0x060015A3
+ActivationAnimation = 0x00000058
+PhysicsEffectTable = 0x3400002B
+PhysicsScript = 0x00000057

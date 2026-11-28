@@ -1,0 +1,7 @@
+[[spell]]
+id = 3016
+name = "Raptor's Sight"
+stat_mod_type = 36880
+stat_mod_key = 47
+stat_mod_val = 8.0
+last_modified = "2026-10-08 05:04:01"

@@ -1,0 +1,6 @@
+[[spell]]
+id = 1185
+name = "Revitalize Other III"
+damage_type = 256
+boost = 30
+boost_variance = 30

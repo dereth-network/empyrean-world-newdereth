@@ -1,0 +1,47 @@
+[[weenie]]
+class = 48592
+class_name = "ace48592-frigidsplinter"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 700
+Mass = 140
+ValidLocations = 1048576
+ItemUseable = 1
+Value = 170
+Bonded = -2
+Damage = 45
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 2
+WeaponSkill = 45
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+WeaponType = 5
+
+[weenie.bool]
+Ethereal = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.35
+DamageVariance = 0.75
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Frigid Splinter"
+ShortDesc = "Ruschk Weapon Group T2"
+LongDesc = "The spear glistens with destruction as if mirroring the will of the wielder."
+
+[weenie.did]
+Setup = 0x02001308
+SoundTable = 0x20000014
+Icon = 0x06005AEE
+PhysicsEffectTable = 0x3400002B

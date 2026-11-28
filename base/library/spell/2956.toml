@@ -1,0 +1,11 @@
+[[spell]]
+id = 2956
+name = "Research Chambers Conveyance"
+position_obj_cell_id = 0x039D02DC
+position_origin_x = 120.0
+position_origin_y = -200.0
+position_origin_z = 0.0
+position_angles_w = 1.0
+position_angles_x = 0.0
+position_angles_y = 0.0
+position_angles_z = 0.0

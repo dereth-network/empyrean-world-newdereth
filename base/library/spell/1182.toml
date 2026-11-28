@@ -1,0 +1,6 @@
+[[spell]]
+id = 1182
+name = "Revitalize Self VI"
+damage_type = 256
+boost = 80
+boost_variance = 80

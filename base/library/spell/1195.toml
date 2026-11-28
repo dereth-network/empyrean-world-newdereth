@@ -1,0 +1,6 @@
+[[spell]]
+id = 1195
+name = "Enfeeble Other I"
+damage_type = 256
+boost = -7
+boost_variance = -5

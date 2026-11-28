@@ -1,0 +1,6 @@
+[[spell]]
+id = 2013
+name = "Wizard's Greater Intellect"
+stat_mod_type = 36866
+stat_mod_key = 5
+stat_mod_val = 20.0
