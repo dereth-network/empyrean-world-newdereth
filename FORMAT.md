@@ -20,7 +20,7 @@ its own provenance and the layer that set it.
 ```text
 world.toml                                packs = ["base/library"], lineage, [base] month, [ids] classes, [land]
 world.lock                                the world builder's ids for its records and cells, generated
-land/generations.tsv, land/vaults.txt     the land converter's ledger, and the AC2 dungeons it writes
+land/recipes.tsv, land/vaults.txt         the land's recipe ledger, and the AC2 dungeons it writes
 land/start.toml                           where the land's starting area goes: world meters east and north
 land/vista.toml                           the views behind character select, one picked each launch: cameras, as explore mode writes them
 base/library.txt                          what base/library copies from ACE's end-of-retail world
@@ -45,34 +45,32 @@ folder>`), which keeps every id and numbers again what both gave one id, with th
 ## The land
 
 The base is served on AC2's land, converted into a data overlay over acclient 00.00.11.6096's files. The
-overlay is made from a server owner's own installs and is never in this repository. `world.toml`'s `[land]`
-names it exactly, and `land/generations.tsv` is the converter's ledger:
+overlay is made from a server owner's own installs, or a player's, and is never in this repository. From source
+format 2 (`format_version = 2`), `world.toml`'s `[land]` names the land by what makes it, not by its bytes
+(docs/formats/51-converted-land.md in dereth has the whole of it):
 
-| Key | What it pins |
+| Key | What it names |
 |---|---|
-| `converter`, `converter_commit` | The tool, `dereth-art newdereth-world`, built from that dereth commit; it reads the rest of `[land]` |
-| `converter_args` | Its options, whose files are read from the repository's folder; every option left out is at its default |
-| `ledger` | Each content the converter has made, with its generation; a build of other content than `content_sha256` is refused unless it is a new land |
+| `land_format` | The land format the rows need: cell ids, where the dungeons lie, collision, floors. Any Dereth whose converter makes this format builds a land the world can be served on; another is refused, saying which side to update |
+| `converter`, `converter_args` | The tool, `dereth-art newdereth-world`, and its options, whose files are read from the repository's folder; every option left out is at its default |
+| `recipes` | The recipe ledger: each recipe the world has had (its arguments and the bytes of the files they name), with its generation |
 | `ac1_cell_sha256`, `ac1_portal_sha256`, `ac1_local_sha256`, `ac1_highres_sha256` | The SHA-256 of AC1's `client_cell_1.dat`, `client_portal.dat`, `client_local_English.dat` and `client_highres.dat`: each one SHA-256, or a list of them where players hold the file in more than one layout (the English strings: the launcher's copy and another). The land lies over them, so Lyceum opens and publishes the world only over AC1 files that match |
 | `ac1_cell_records`, `ac1_portal_records`, `ac1_local_records`, `ac1_highres_records` | The records each of AC1's files holds, by their digest, the same in every layout of them: a copy whose SHA-256 is none of those pinned but whose records are these is the same file |
 | `ac2_cell_sha256`, `ac2_portal_sha256`, `ac2_local_sha256`, `ac2_highres_sha256` | AC2's `cell_1.dat`, `portal.dat`, `local_English.dat` and `highres.dat` |
-| `content_sha256` | The overlay's content digest: every record it holds (each record's id, its length, its bytes), whatever its iterations. The converter prints it in `stats.txt` (`overlay content ...`) |
-| `generation` | That content's line in the ledger |
-| `cell_iteration`, `portal_iteration` | The iterations the land's files read at through the overlay: the base files' and as many past them as the generation. Closure looks the base's records up in files of these iterations |
-| `cell_overlay_sha256`, `portal_overlay_sha256`, `places_sha256`, `rules_sha256` | The overlay folder's files: `overlay_cell.dat`, `overlay_portal.dat`, `places.tsv` (the map's towns and landmarks), `world.toml` (the land's rules for Empyrean) |
+| `[land.authored]` | The land the world was written on, as its provenance: the converter's commit, the land's number (`land`), its content digest, iterations and files' SHA-256, and the ledger of format 1's lands (`land/generations.tsv`). Nothing checks it |
 
-- **The same inputs give the same bytes.** The converter builds deterministically, so a build whose inputs
-  and outputs match every hash here is this land, on any machine.
-- **Why the ledger is here.** A client keeps the land's records, and is sent them again only when the land
-  has newer iterations. The iterations come from the generation, and the generation from the ledger the
-  build is given. With this repository's ledger, every server's build numbers the same content alike. A
-  changed land, from a new converter or new arguments, is a new line in it: generation 2, iterations past the
-  last, so clients holding the old land take the new one.
-- **Changing the land** is a commit that changes `[land]` and the ledger together, with the new hashes.
-- **The ledger numbers what a server serves, too.** A server serves one overlay: the land with the world's
-  own records at a layer over it, built by `lyceum publish`. Its content takes a line in this ledger, past
-  every land's, so a client takes it as newer. Content the ledger lacks is refused to an operator: its author
-  publishes it once with `--number`, which adds the line, and commits the line with the change.
+- **A land's number.** The converter numbers a land by its own revision (which rises with any change to what it
+  makes) and the recipe's generation: `revision × 1000 + recipe`. The same converter makes the same bytes from
+  the same installs and recipe on every machine, so the same number is the same land everywhere. The land's
+  overlay names its world by it (`empyrean-world-newdereth land 1001`) and says what land it is in
+  `overlay/land.toml`.
+- **A player who built the land** (the launcher builds it from their own AC2 files) joins a server on the same
+  land over it, and is sent only the world's own records. One on another land is sent the server's land, or with
+  the server's patching off is refused, told which side is behind.
+- **Changing the recipe** (an argument, or a file it names) is a commit that changes `[land]`'s arguments or
+  files and adds the recipe's line, which its author's build with `--new-land` writes. A world has at most 999.
+- **What a server serves** is the land with the world's records at a layer over it, built by `lyceum publish`,
+  and numbered on that host alone, past the land's own iteration: nothing goes into this repository.
 - **The base's rows are AC1 positions on this land.** A cell a row names is a cell of the converted
   landblocks, or one of AC1's dungeon rooms the conversion keeps under them.
 - **Closure on the land, today.** `--dats` with the AC1 install and the overlay folder finds the overlay's

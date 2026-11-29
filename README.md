@@ -11,10 +11,11 @@ quests, shops and dungeons. It needs an Empyrean with the New Dereth era's rules
 ## What it is
 
 - **The land** is AC2's, converted by `dereth-art newdereth-world` from the server owner's own AC1 and AC2 installs
-  into a data overlay, which Empyrean serves and streams to every Dereth client that joins. This repository
-  never carries those files or the overlay. It carries the converter's version, the inputs' and outputs'
-  hashes and the converter's ledger (`world.toml` `[land]`, `land/generations.tsv`). "Serving the land" below
-  says how to build it.
+  into a data overlay, which Empyrean serves to every Dereth client that joins; a player's launcher can build
+  the same land from the player's own files. This repository never carries those files or the overlay. It
+  carries what makes the land: the land format its rows need, the converter's arguments and files, the inputs'
+  hashes and the recipe ledger (`world.toml` `[land]`, `land/recipes.tsv`). "Serving the land" below says how to
+  build it.
 - **The calendar** is AC1's: its seasons, its day length and "P.Y.". The era's first day is **Leafcull 1,
   498 P.Y.**, the year AC2's own client served, anchored at the moment the world launches.
 - **The content** is day one's in the first patch, Emergence, and grows patch by patch after: an interpretation of AC2's world
@@ -29,8 +30,9 @@ quests, shops and dungeons. It needs an Empyrean with the New Dereth era's rules
 | `world.toml` | The era, its calendar, the land's converter and hashes, the month it opens, the world's own ids, and the lineage: the patches, in order |
 | `land/start.toml` | Where the land's starting area goes, world meters east and north (the creation table's default; the world's own starting areas are its `Start:` points of interest) |
 | `land/vista.toml` | The views behind character select, one picked each launch: where each camera stands and which way it looks |
-| `land/generations.tsv`, `land/vaults.txt` | The converter's ledger, and the AC2 dungeons it writes under AC1 blocks: the land's content digest and its generation, which number the overlay's iterations |
-| `base/` | Layer 0: the land's pins live in `world.toml`; `base/library` is the AC1 rows beneath every layer (base/README.md) |
+| `land/recipes.tsv`, `land/vaults.txt`, `land/scenery-omit.tsv` | The recipe ledger (each recipe the land has been built from, numbered), the AC2 dungeons it writes under AC1 blocks, and the AC2 objects its scenery leaves out |
+| `land/generations.tsv` | The ledger of the lands the world pinned exactly, before source format 2: provenance |
+| `base/` | Layer 0: what makes the land lives in `world.toml`; `base/library` is the AC1 rows beneath every layer (base/README.md) |
 | `patches/<yyyy-mm>-<name>/` | One update: its `patch.toml`, its player-facing `NOTES.md`, and its packs of rows. The first, `2026-12-emergence`, is the prototype of day one |
 | `FORMAT.md` | The patch-layer format |
 | `PROVENANCE.md` | Where every source comes from and under what terms |
@@ -46,27 +48,27 @@ world SQL. FORMAT.md says what each does.
 
 ## Serving the land
 
-A server owner builds the land once, from their own files, and Empyrean serves it: every Dereth client that
-joins is sent it the first time. `world.toml`'s `[land]` names exactly what to build; FORMAT.md, "The land",
-says what each key means.
+A server owner builds the land from their own files, and Empyrean serves it: a Dereth client that joins is sent
+it the first time, unless its player built the same land themselves. `world.toml`'s `[land]` names what makes it
+(the land format, the converter's arguments and their files); FORMAT.md, "The land", says what each key means.
 
 You need:
 - **Asheron's Call:** acclient 00.00.11.6096's `client_cell_1.dat`, `client_portal.dat`,
   `client_local_English.dat` and `client_highres.dat`, the end-of-retail files Dereth's launcher fetches;
 - **Asheron's Call 2:** its end-of-retail `cell_1.dat`, `portal.dat`, `local_English.dat` and `highres.dat`,
   the files the AC Community Preservation Project archives and Dereth's launcher fetches for Auberean;
-- **`dereth-art`,** built from the dereth commit `converter_commit` names:
-  `cargo build --release -p dereth-art`.
+- **`dereth-art`** of any Dereth whose converter makes the land format `[land] land_format` names
+  (`dereth-art newdereth-world --version` says it), with `lyceum` and `empyrean-import` of the same release.
 
-Build it from a checkout of this repository, which gives the converter its arguments and its ledger:
+Build it from a checkout of this repository, which gives the converter its arguments and its recipe:
 
 ```text
 dereth-art newdereth-world --world world.toml --dats <AC1 install> --ac2-dats <AC2 install> --out <folder>/overlay
 ```
 
-It takes a few minutes, and refuses a land that isn't the one `[land]` pins, before it touches the ledger:
-your files or your converter aren't this land's, so don't serve it as New Dereth. Then check the four files
-in the overlay folder against `*_overlay_sha256`, `places_sha256` and `rules_sha256`.
+It takes a few minutes, and refuses to build when your converter makes another land format than the world
+needs (it says which side to update) or your files aren't the inputs `[land]` names. It says the land's number in
+`<folder>/overlay/land.toml`.
 
 Then publish the world over it, with `lyceum` and `empyrean-import` from the same dereth release:
 
@@ -74,10 +76,10 @@ Then publish the world over it, with `lyceum` and `empyrean-import` from the sam
 lyceum publish world.toml --dats <AC1 install> --on <folder>/overlay --out <served> --empyrean <folder holding empyrean-import>
 ```
 
-It checks the land against `[land]`, builds the overlay the server sends (the land with the world's records
-over it, numbered from the ledger) and the world pack, and writes `<served>/empyrean.toml` with what to take
-into your own `empyrean.toml`, and `<served>/README.txt` with every file's hash. It refuses a world the
-ledger has no line for: that build isn't the one this repository serves.
+It checks the land is of the world's format and recipe, builds the overlay the server sends (the land with the
+world's records over it, numbered on your server past the land's own) and the world pack, and writes
+`<served>/empyrean.toml` with what to take into your own `empyrean.toml`, and `<served>/README.txt` with every
+file's hash. Publish into the same folder each time: its numbering of what you serve is kept there.
 
 Serve it as Empyrean's SETUP.md says ("Serving a converted world").
 
@@ -88,8 +90,19 @@ Serve it as Empyrean's SETUP.md says ("Serving a converted world").
 
 ## Releases
 
-Each release, `v0.x.y`, is made from a tag by `.github/workflows/release.yml` with the converter
-`release.toml` pins (`empyrean-import world release`): the pack and the world SQL of each written layer whose
-world no earlier release holds, and `manifest.json`, which names every layer with its world's dataset id and
-the release and asset holding its pack. Old releases are never deleted. `releases/v<version>/` keeps each release's
-`manifest.json` and `SHA256SUMS` as built.
+Every push to `main` that changes a layer's world gets a release, `v<major>.<minor>.<patch>`. A maintainer
+checks the world, builds the release with the builder `release.toml` pins (`empyrean-import world release`),
+and makes its tag, its message naming the SHA-256 of the release's `manifest.json`, on the forge this
+repository is kept on. `.github/workflows/release.yml` builds the same release from the tag and publishes it
+only when its `manifest.json` is that one. A release carries the pack and the world SQL of each written layer
+(the base, the checkpoints, and any patch whose `patch.toml` says `status = "written"`) whose world no earlier
+release holds; `manifest.json`, which names every layer with its digest (what it is made of, the same whatever
+builds it), its version (the release it last changed in), its world's dataset id and era, and the release and
+asset holding its pack; and `SHA256SUMS`. One manifest, the newest, says where each layer's world is. Old
+releases are never deleted, since later manifests name their packs.
+
+The version moves by one rule from the release before: the world's `format_version` grew, the major number; a
+layer added, taken away, moved, or newly written or unwritten, the minor; any other change to a value in a
+layer's files (a comment alone changes nothing), or to the land's recipe, the patch. A release whose version
+isn't the rule's, or whose changed pack kept its version, is refused. Dereth's
+`docs/formats/51-world-release.md` is the manifest's format.

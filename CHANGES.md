@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- AC2's low ferns grow in the forests.
+- The land is checked by its format, so any Dereth that makes that format can build it.
+- The land's trees, rocks and plants grow where AC2 grew them.
 - Character select looks out on the Aulatah Colossus, Arwic or Cragstone, a different one each launch.
 - The era, its calendar, its land's converter, and the land as the base, opening December 2026.
 - Every building on the land can be walked into, the Olthoi hive mounds among them.

@@ -1,8 +1,10 @@
-# Where New Dereth's new characters start on the land: world meters east and north, by Cragstone, the
-# nearest of AC2's towns. The converter puts the starting area on the dry land cell nearest this point
+# Where New Dereth's new characters start on the land: world meters east and north, by Arwic, where the
+# emergence layer's `Start: Arwic` stands. The converter puts the starting area on the dry land cell
+# nearest this point and names it after the nearest of AC2's towns
 # (`dereth-art newdereth-world --start land/start.toml`); it is the creation table's default, and the world's
-# own starting areas (its `Start: <name>` points of interest) are where characters start.
+# own starting areas (its `Start: <name>` points of interest) are where characters start, and what the
+# creation table its server serves lists.
 
 version = 1
-east = 17840.0
-north = 27120.0
+east = 18824.848
+north = 29691.447

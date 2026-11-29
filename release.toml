@@ -1,17 +1,14 @@
-# The inputs of the next release (.github/workflows/release.yml). Change one and the release's bytes
-# change, so bump the version. The checkpoints' dumps are pinned by the checkpoints themselves.
+# The builder every release of this world is made with (.github/workflows/release.yml). The version and
+# the manifest's hash aren't here: the release script picks the version by the rule and puts both in the
+# tag. Move the builder only when the rows need a newer `empyrean-import`; the release refuses plainly
+# when they do. The checkpoints' dumps are pinned by the checkpoints themselves.
 
 name = "empyrean-world-newdereth"
-version = ""
 
-[converter]
-# A commit of dereth-network/dereth whose `empyrean-import world release` builds this world.
+[builder]
+# A commit of dereth-network/dereth the mirror holds, whose `empyrean-import world release` builds this
+# world; its Cargo.lock's SHA-256; and what `rustc -V` says for the compiler it is built with.
 url = "https://github.com/dereth-network/dereth"
-commit = ""
-cargo_lock_sha256 = ""
-toolchain = ""
-
-[manifest]
-# What the release's manifest.json must hash to. A release whose manifest differs is refused: change
-# this only on purpose.
-sha256 = ""
+commit = "d201a9a256f86fac0c8e69276813c5c42b00ad2c"
+cargo_lock_sha256 = "6780ccf8207646c5749ad5770e5c650daf7a2ffd3c03c47764c9a427ed4fb0fb"
+toolchain = "rustc 1.98.1 (48a229cea 2026-09-01)"

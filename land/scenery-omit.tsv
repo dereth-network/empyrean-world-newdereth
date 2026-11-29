@@ -1,0 +1,56 @@
+# AC2 objects New Dereth's land does not grow: one AC2 object a line, in hexadecimal, then a note.
+# The grass, which the owner's art pack draws better, and the frills that lie along the ground or
+# stand off or sink into the converted land.
+47000006	the low mat
+47000026	the tall clump
+040000FC	the tall clump's own setup
+4700000C	wild grass in seed
+0400000D	wild grass in seed, its own setup
+470000AC	the low tuft
+470000AA	the tall dense clump
+4700002B	red grass
+040000C1	red grass, its own setup
+47000274	tall golden grass
+470002EF	dry grass in seed
+470000D7	the fern-leaved plant with stalks
+47000310	dry leaf litter
+470000B2	dry leaf litter
+4700049D	dry twigs and litter
+4700049E	dry twigs and litter
+47000273	twisted roots and vines
+040002CF	twisted roots and vines, their own setup
+040000C5	mushrooms
+040000C6	mushrooms
+4700000B	the leafy green plant
+470002E5	a leafy plant
+47000403	a leafy flowering plant
+040001BF	a leafy flowering plant, its own setup
+040001BC	the pink-flowered plant
+040001BE	the red-leaved tropical plant
+470002E9	the low leafy shrub
+470002EA	a low leafy shrub
+470002F5	the orange-flowered bush
+4700048E	the low soft-leaved plant
+47000489	the low soft-leaved plant
+470000AB	cattails and reeds
+470002E6	bamboo
+470002E7	a bamboo-like bundle of stalks
+470002E8	a bamboo-like bundle of stalks
+4700001C	a tropical vine plant
+4700001D	a tropical vine plant
+47000401	the tropical sapling
+47000402	the spiky green plant
+47000007	buttercups
+04000005	buttercups, their own setup
+47000404	yellow flowers
+47000405	yellow flowers
+040003B6	yellow flowers, their own setup
+040003B7	yellow flowers, their own setup
+470001FE	pale dried flowers
+4700040F	lupins
+47000410	lupins
+47000417	a white flower clump
+47000418	a white flower clump
+47000406	red flowers
+47000407	red flowers
+47000408	red flowers

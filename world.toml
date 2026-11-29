@@ -1,5 +1,5 @@
 # New Dereth, Emergence: the era's world, as ordered patch layers (see FORMAT.md).
-format_version = 1
+format_version = 2
 key = "empyrean-world-newdereth"
 game = "ac1"
 era = "newdereth"
@@ -32,20 +32,25 @@ starts_at = "2026-12-01T00:00:00Z"
 
 [land]
 # The land is AC2's, converted into a data overlay over AC1's files by `dereth-art newdereth-world` from the server
-# owner's own installs. This repository never carries those files or the overlay, only what names them.
-# README.md says how to build it; FORMAT.md says what each key means.
+# owner's own installs, or a player's. This repository never carries those files or the overlay, only what makes
+# it. README.md says how to build it; FORMAT.md says what each key means.
 
-# The converter: dereth-art at this dereth commit. `dereth-art newdereth-world --world world.toml` reads
-# these arguments and the ledger from here, and the files they name from this repository; otherwise its
-# defaults (--table fitted --levels 1 --names on --frills on --sky ac2). Every AC2 dungeon is written;
+# The land format this world's rows need (cell ids, where the dungeons lie, collision, floors): any Dereth whose
+# converter makes this format builds a land this world can be served on.
+land_format = 1
+
+# The converter, and its arguments, whose files are read from this repository; otherwise its defaults (--table
+# fitted --levels 1 --names on --frills upright --scenery layer --sky ac2): the land grows AC2's own scenery as its
+# scenery layer. Every AC2 dungeon is written;
 # --vaults puts those land/vaults.txt names where it says: Arwic's vault, under its entrance.
 # --start puts the creation table's starting area near the point land/start.toml gives.
 # --vista copies land/vista.toml, the views behind character select, into the overlay folder.
+# --scenery-omit leaves out of the land's scenery the AC2 objects land/scenery-omit.tsv lists; every other
+# small plant grows.
 converter = "dereth-art newdereth-world"
-converter_commit = "ee106b5d154e8c1028d37098e4c68ef9d92df4b7"
-converter_args = ["--vaults", "land/vaults.txt", "--start", "land/start.toml", "--vista", "land/vista.toml"]
-# The ledger the build numbers the overlay's iterations from, kept here so every build numbers them alike.
-ledger = "land/generations.tsv"
+converter_args = ["--vaults", "land/vaults.txt", "--start", "land/start.toml", "--vista", "land/vista.toml", "--scenery-omit", "land/scenery-omit.tsv"]
+# The arguments and their files make the land's recipe; this ledger numbers each recipe the world has had.
+recipes = "land/recipes.tsv"
 
 # The inputs, by SHA-256: every file the converter reads. AC1: acclient 00.00.11.6096's files. Lyceum
 # opens and publishes this world only over AC1 files that match.
@@ -69,14 +74,16 @@ ac2_portal_sha256 = "d2161c83e662f8009a1733ebb9cb5004f4079dc4feeec0211963178eb69
 ac2_local_sha256 = "821851e8995a046780b7eab1b9b212fe774a51ade0a4d1fcc23d69a5f607b2b3"
 ac2_highres_sha256 = "ff74aab435bed14e746fe133f0a1efdd571834aa1deb04c0e3e84c5a446bec42"
 
-# The output. The content digest covers every record the overlay holds, whatever its iterations; the
-# generation is that content's line in the ledger, and the iterations follow from it.
-content_sha256 = "f2c2e7b30a08594a27cc0e68cc3447a46179f63d260c271df282a88e81265e01"
-generation = 22
-cell_iteration = 1004
-portal_iteration = 2094
-# The overlay folder's four files.
-cell_overlay_sha256 = "1b9fd019ad84ab789e1369b93af90907f9c47cf4456447cd3172ecad87283e77"
-portal_overlay_sha256 = "dbafad3e8e2adfa2a373872b4c70d503281a84dfdfd12776bdbeda775a19b164"
-places_sha256 = "ff74063f7379ca894b9ddcbe3f051dac73472555d3679b6053a3593945e8f476"
+[land.authored]
+# The land this world was written on, as its provenance: what the converter made at that dereth commit. Nothing
+# checks it; a host's land is checked by its format and recipe.
+converter_commit = "d201a9a256f86fac0c8e69276813c5c42b00ad2c"
+ledger = "land/generations.tsv"
+land = 1002
+content_sha256 = "c751c9a85a2d318644d299e294983ca54ab78202b2c69a6d0dc467239a379c09"
+cell_iteration = 983
+portal_iteration = 2073
+cell_overlay_sha256 = "48a6870e60b55507fcab380a643292e640a5d22cf72e004d6091ab44a3586093"
+portal_overlay_sha256 = "f0dde5e7493b6b11fdd2ca7edae12a89011098f4bb98b37645ee5cd8241dd0a9"
+places_sha256 = "7f18f08b75c1dc54076fc46f398ebea93f6ceace0dba8d46dae596266a1073f6"
 rules_sha256 = "327e60c6da85a8ecafebc6724c2ce0399d6a2806278903d5f8459f8f7e32af52"

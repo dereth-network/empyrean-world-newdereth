@@ -6,3 +6,304 @@ cell = 0x629A0031
 at = [158.94, 3.725, 96.716]
 rotation = [0.7049, 0.0, 0.0, 0.7093]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[placement]]
+guid = 0x7629A801
+at = [166.761, 15.983, 99.218]
+cell = 0x629A0031
+class = 2300003
+rotation = [0.991445, 0.0, 0.0, -0.130526]
+
+[[placement]]
+guid = 0x7629A802
+at = [65.678, 101.803, 51.547]
+cell = 0x629A0015
+class = 2400001
+rotation = [-0.725374, 0.0, 0.0, -0.688354]
+
+[[placement]]
+guid = 0x7629A803
+at = [62.248, 94.795, 51.547]
+cell = 0x629A0014
+class = 2400002
+rotation = [-0.782608, 0.0, 0.0, -0.622515]
+
+[[placement]]
+guid = 0x7629A804
+at = [57.963, 87.533, 51.547]
+cell = 0x629A0014
+class = 2400003
+rotation = [-0.833886, 0.0, 0.0, -0.551937]
+
+[[placement]]
+guid = 0x7629A805
+at = [54.35, 81.9, 51.547]
+cell = 0x629A0014
+class = 2400004
+rotation = [-0.878817, 0.0, 0.0, -0.477159]
+
+[[placement]]
+guid = 0x7629A806
+at = [51.424, 75.213, 51.547]
+cell = 0x629A0014
+class = 2400005
+rotation = [-0.91706, 0.0, 0.0, -0.398749]
+
+[[placement]]
+guid = 0x7629A807
+at = [45.56, 68.815, 51.547]
+cell = 0x629A000B
+class = 2400006
+rotation = [-0.948323, 0.0, 0.0, -0.317306]
+
+[[placement]]
+guid = 0x7629A80A
+at = [20.988, 108.068, 50.796]
+cell = 0x629A0005
+class = 2400054
+rotation = [-0.923879, 0.0, 0.0, -0.382684]
+
+[[placement]]
+guid = 0x7629A80B
+at = [21.098, 105.518, 50.996]
+cell = 0x629A0005
+class = 2400055
+rotation = [-0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A80C
+at = [21.299, 102.574, 51.211]
+cell = 0x629A0005
+class = 2400056
+rotation = [-0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A80D
+at = [21.146, 100.016, 51.192]
+cell = 0x629A0005
+class = 2400057
+rotation = [-0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A80E
+at = [21.158, 97.131, 51.406]
+cell = 0x629A0005
+class = 2400058
+rotation = [-0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A80F
+at = [21.547, 94.025, 51.695]
+cell = 0x629A0004
+class = 2400059
+rotation = [-0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A810
+at = [21.744, 89.301, 51.716]
+cell = 0x629A0004
+class = 2400030
+rotation = [-0.707107, 0.0, 0.0, -0.707107]
+
+[[placement]]
+guid = 0x7629A811
+at = [21.592, 85.137, 51.727]
+cell = 0x629A0004
+class = 2400031
+rotation = [-0.649448, 0.0, 0.0, -0.760406]
+
+[[placement]]
+guid = 0x7629A812
+at = [21.271, 81.211, 51.638]
+cell = 0x629A0004
+class = 2400032
+rotation = [-0.707107, 0.0, 0.0, -0.707107]
+
+[[placement]]
+guid = 0x7629A813
+at = [23.648, 77.496, 51.547]
+cell = 0x629A0004
+class = 2400033
+rotation = [-0.649448, 0.0, 0.0, -0.760406]
+
+[[placement]]
+guid = 0x7629A814
+at = [10.701, 104.668, 49.938]
+cell = 0x629A0005
+class = 2400034
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A815
+at = [10.877, 101.244, 50.382]
+cell = 0x629A0005
+class = 2400035
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A816
+at = [10.932, 98.037, 50.94]
+cell = 0x629A0005
+class = 2400036
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A817
+at = [10.992, 94.645, 51.435]
+cell = 0x629A0004
+class = 2400037
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A818
+at = [8.858, 87.885, 51.962]
+cell = 0x629A0004
+class = 2400038
+rotation = [0.793354, 0.0, 0.0, -0.608761]
+
+[[placement]]
+guid = 0x7629A819
+at = [10.068, 81.816, 51.638]
+cell = 0x629A0004
+class = 2400039
+rotation = [0.866026, 0.0, 0.0, -0.5]
+
+[[placement]]
+guid = 0x7629A81A
+at = [11.877, 76.537, 51.547]
+cell = 0x629A0004
+class = 2400040
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A81B
+at = [16.277, 71.701, 51.547]
+cell = 0x629A0003
+class = 2400041
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A81C
+at = [69.045, 135.037, 55.521]
+cell = 0x629A0016
+class = 2400014
+rotation = [0.0, 0.0, 0.0, -1.0]
+
+[[placement]]
+guid = 0x7629A81D
+at = [73.129, 134.727, 55.193]
+cell = 0x629A001E
+class = 2400015
+rotation = [0.0, 0.0, 0.0, -1.0]
+
+[[placement]]
+guid = 0x7629A81E
+at = [77.701, 134.732, 54.965]
+cell = 0x629A001E
+class = 2400016
+rotation = [-0.130526, 0.0, 0.0, -0.991445]
+
+[[placement]]
+guid = 0x7629A81F
+at = [82.496, 134.25, 54.423]
+cell = 0x629A001E
+class = 2400017
+rotation = [-0.258819, 0.0, 0.0, -0.965926]
+
+[[placement]]
+guid = 0x7629A820
+at = [88.123, 133.873, 53.898]
+cell = 0x629A001E
+class = 2400018
+rotation = [-0.382683, 0.0, 0.0, -0.92388]
+
+[[placement]]
+guid = 0x7629A821
+at = [94.182, 133.221, 53.637]
+cell = 0x629A001E
+class = 2400019
+rotation = [-0.382683, 0.0, 0.0, -0.92388]
+
+[[placement]]
+guid = 0x7629A822
+at = [100.732, 122.883, 51.547]
+cell = 0x629A0026
+class = 2400042
+rotation = [-0.707107, 0.0, 0.0, -0.707107]
+
+[[placement]]
+guid = 0x7629A823
+at = [100.539, 117.23, 51.547]
+cell = 0x629A0025
+class = 2400043
+rotation = [-0.866025, 0.0, 0.0, -0.500001]
+
+[[placement]]
+guid = 0x7629A824
+at = [101.322, 111.43, 51.547]
+cell = 0x629A0025
+class = 2400044
+rotation = [-0.866025, 0.0, 0.0, -0.500001]
+
+[[placement]]
+guid = 0x7629A825
+at = [95.361, 109.807, 51.547]
+cell = 0x629A001D
+class = 2400045
+rotation = [1.0, 0.0, 0.0, 0.0]
+
+[[placement]]
+guid = 0x7629A826
+at = [90.602, 107.043, 51.547]
+cell = 0x629A001D
+class = 2400046
+rotation = [1.0, 0.0, 0.0, 0.0]
+
+[[placement]]
+guid = 0x7629A827
+at = [85.023, 107.211, 51.547]
+cell = 0x629A001D
+class = 2400047
+rotation = [1.0, 0.0, 0.0, 0.0]
+
+[[placement]]
+guid = 0x7629A828
+at = [79.314, 107.441, 51.547]
+cell = 0x629A001D
+class = 2400048
+rotation = [1.0, 0.0, 0.0, 0.0]
+
+[[placement]]
+guid = 0x7629A829
+at = [20.795, 39.955, 55.98]
+cell = 0x629A0002
+class = 2400049
+rotation = [0.965926, 0.0, 0.0, -0.258819]
+
+[[placement]]
+guid = 0x7629A82A
+at = [17.807, 42.086, 54.898]
+cell = 0x629A0002
+class = 2400050
+rotation = [0.92388, 0.0, 0.0, -0.382683]
+
+[[placement]]
+guid = 0x7629A82B
+at = [15.564, 44.264, 54.006]
+cell = 0x629A0002
+class = 2400051
+rotation = [0.866026, 0.0, 0.0, -0.5]
+
+[[placement]]
+guid = 0x7629A82C
+at = [13.596, 46.412, 53.505]
+cell = 0x629A0002
+class = 2400052
+rotation = [0.92388, 0.0, 0.0, -0.382682]
+
+[[placement]]
+guid = 0x7629A82D
+at = [10.943, 49.15, 52.967]
+cell = 0x629A0003
+class = 2400053
+rotation = [0.92388, 0.0, 0.0, -0.382683]
