@@ -229,6 +229,37 @@ def notes_for(m, previous, changes_text=None, log=None):
     return "\n\n".join(parts) + "\n"
 
 
+def release_files(m, release):
+    """Every file the manifest `m` says this release holds is in the folder `release`, and nothing
+    else: each pack as the manifest hashes it, its SQL, and the land's recipe as the manifest hashes
+    it, when the release carries one."""
+    tag = m["release"]
+    expected = {"manifest.json", "SHA256SUMS"}
+
+    def hashed(asset, sha, what):
+        if not asset or "/" in asset or "\\" in asset:
+            refuse(f"the manifest names {what} {asset!r}")
+        path = release / asset
+        if not path.is_file():
+            refuse(f"the manifest names {asset} in {tag}, and it wasn't made")
+        if sha256_of(path) != sha:
+            refuse(f"{asset} isn't the {what} the manifest hashes")
+        expected.add(asset)
+
+    for layer in m["layers"]:
+        p = layer["pack"]
+        if p is None or p["release"] != tag:
+            continue
+        hashed(p["asset"], p["sha256"], "pack")
+        expected.update(p["sql"])
+    recipe = (m.get("land") or {}).get("recipe")
+    if recipe:
+        hashed(recipe["asset"], recipe["sha256"], "land recipe")
+    files = {p.name for p in release.iterdir() if p.is_file()}
+    if files != expected:
+        refuse(f"the release folder holds {sorted(files)}, the manifest names {sorted(expected)}")
+
+
 def verify(builder, release, rustc_said, manifest_sha=""):
     t, builder, release = pins(), Path(builder), Path(release)
     pinned = t["builder"]
@@ -257,22 +288,7 @@ def verify(builder, release, rustc_said, manifest_sha=""):
     if m.get("builder") != pinned["commit"]:
         refuse(f"the manifest says it was built by {m.get('builder')}, release.toml pins {pinned['commit']}")
 
-    # Every file the manifest says this release holds is here, each pack as the manifest hashes it.
-    expected = {"manifest.json", "SHA256SUMS"}
-    for layer in m["layers"]:
-        p = layer["pack"]
-        if p is None or p["release"] != tag:
-            continue
-        pack = release / p["asset"]
-        if not pack.is_file():
-            refuse(f"the manifest names {p['asset']} in {tag}, and it wasn't made")
-        if sha256_of(pack) != p["sha256"]:
-            refuse(f"{p['asset']} isn't the pack the manifest hashes")
-        expected.add(p["asset"])
-        expected.update(p["sql"])
-    files = {p.name for p in release.iterdir() if p.is_file()}
-    if files != expected:
-        refuse(f"the release folder holds {sorted(files)}, the manifest names {sorted(expected)}")
+    release_files(m, release)
 
     previous_path = Path("previous") / "manifest.json"
     previous = json.loads(previous_path.read_text(encoding="utf-8")) if previous_path.is_file() else None

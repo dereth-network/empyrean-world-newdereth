@@ -1,5 +1,5 @@
 """Tests of release-check.py: the version rule, a changed pack that must move its version, the tag's
-manifest line, and the notes.
+manifest line, the notes, and the files a release holds.
 
     python3 -B -m unittest discover -s .github/workflows
 """
@@ -127,6 +127,39 @@ class Notes(unittest.TestCase):
         self.assertIn("Layers changed: 2000-01-x.", text)
         self.assertIn("Packs in this release: 2000-01-x.pack.", text)
         self.assertIn("Changes:\n- rows: a door", text)
+
+
+class Files(unittest.TestCase):
+    """A release folder holds the files its manifest names, each as it hashes them: the packs, their
+    SQL and the land's recipe, and nothing else."""
+
+    def folder(self, files):
+        d = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, d)
+        for name, body in files.items():
+            (d / name).write_bytes(body)
+        return d
+
+    def refused(self, m, d):
+        with self.assertRaises(SystemExit):
+            rc.release_files(m, d)
+
+    def test_a_release_carrying_its_land_recipe_names_and_hashes_it(self):
+        sha = lambda b: __import__("hashlib").sha256(b).hexdigest()
+        files = {"manifest.json": b"{}", "SHA256SUMS": b"", "base.pack": b"p", "land-recipe.json": b"r"}
+        m = manifest("v0.1.1", [layer("base", "a", "0.1.1", True, pack("v0.1.1", "base.pack", sha(b"p")))],
+                     land={"digest": "l", "recipe": {"asset": "land-recipe.json", "sha256": sha(b"r")}})
+        rc.release_files(m, self.folder(files))
+        # The recipe changed after the manifest was made, or left out of the manifest: refused.
+        self.refused(m, self.folder({**files, "land-recipe.json": b"another"}))
+        bare = copy.deepcopy(m)
+        bare["land"] = {"digest": "l"}
+        self.refused(bare, self.folder(files))
+        # A manifest naming a recipe the release lacks, or one outside the folder: refused.
+        self.refused(m, self.folder({k: v for k, v in files.items() if k != "land-recipe.json"}))
+        outside = copy.deepcopy(m)
+        outside["land"]["recipe"]["asset"] = "../land-recipe.json"
+        self.refused(outside, self.folder(files))
 
 
 if __name__ == "__main__":
