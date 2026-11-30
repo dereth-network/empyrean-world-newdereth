@@ -1,0 +1,27 @@
+[[weenie]]
+class = 33864
+class_name = "ace33864-frostwave"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 1179700
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 8.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Frost Wave"
+
+[weenie.did]
+Setup = 0x020015F8
+SoundTable = 0x20000036
+Icon = 0x06001066
+Spell = 0x00000F6E

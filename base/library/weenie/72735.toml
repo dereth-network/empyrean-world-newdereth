@@ -1,0 +1,37 @@
+[[weenie]]
+class = 72735
+class_name = "ace72735-arcanepyramid"
+type = "ProjectileSpell"
+last_modified = "2021-11-29 06:19:28"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 134164
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+RotationSpeed = 1.0
+DefaultScale = 0.4
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Arcane Pyramid"
+
+[weenie.did]
+Setup = 0x020017D2
+SoundTable = 0x2000003C
+Icon = 0x060067B1
+PhysicsEffectTable = 0x34000008
+Spell = 0x000010A9
+PhysicsScript = 0x0000005A

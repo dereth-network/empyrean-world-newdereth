@@ -1,0 +1,30 @@
+[[weenie]]
+class = 52513
+class_name = "ace52513-whirlwind"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Whirlwind"
+
+[weenie.did]
+Setup = 0x02001C21
+SoundTable = 0x200000C5
+Icon = 0x06001CF0
+Spell = 0x00000F3F
+PhysicsScript = 0x0000005A

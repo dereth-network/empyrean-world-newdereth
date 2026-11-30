@@ -1,0 +1,32 @@
+[[weenie]]
+class = 73267
+class_name = "ace73267-pumpkin"
+type = "ProjectileSpell"
+last_modified = "2026-10-08 05:04:01"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 3.0
+DefaultScale = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Pumpkin"
+
+[weenie.did]
+Setup = 0x020014E0
+SoundTable = 0x200000C4
+Icon = 0x060016BC
+PhysicsEffectTable = 0x340000BD
+Spell = 0x00000F11
+PhysicsScript = 0x0000005A

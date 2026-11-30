@@ -1,0 +1,33 @@
+[[weenie]]
+class = 33498
+class_name = "ace33498-darkvortex"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 131912
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 1.8
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Dark Vortex"
+
+[weenie.did]
+Setup = 0x020015B2
+SoundTable = 0x200000C6
+Icon = 0x0600141A
+Spell = 0x00000F5B

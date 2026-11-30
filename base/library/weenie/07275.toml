@@ -1,0 +1,35 @@
+[[weenie]]
+class = 7275
+class_name = "whirlingbladering"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+DefaultScale = 0.5
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Whirling Blade"
+
+[weenie.did]
+Setup = 0x02000886
+SoundTable = 0x2000003C
+Icon = 0x06001066
+Spell = 0x0000005C
+PhysicsScript = 0x00000059

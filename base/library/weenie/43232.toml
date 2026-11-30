@@ -1,0 +1,36 @@
+[[weenie]]
+class = 43232
+class_name = "ace43232-netherarc"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 134164
+
+[weenie.bool]
+Stuck = true
+GravityStatus = true
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 40.0
+DefaultScale = 0.5
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Nether Arc"
+
+[weenie.did]
+Setup = 0x02001A28
+SoundTable = 0x200000D6
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000CC
+Spell = 0x000014F9
+PhysicsScript = 0x0000005A

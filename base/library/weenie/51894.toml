@@ -1,0 +1,33 @@
+[[weenie]]
+class = 51894
+class_name = "ace51894-boulder"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 6.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Boulder"
+
+[weenie.did]
+Setup = 0x02000597
+SoundTable = 0x2000003B
+Icon = 0x0600106C
+Spell = 0x00000040

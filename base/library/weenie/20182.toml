@@ -1,0 +1,34 @@
+[[weenie]]
+class = 20182
+class_name = "martinering2"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 8.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Lightning Bolt"
+
+[weenie.did]
+Setup = 0x02000D52
+SoundTable = 0x20000038
+Icon = 0x06001066
+Spell = 0x0000004B
+PhysicsScript = 0x00000059

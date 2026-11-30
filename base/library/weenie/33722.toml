@@ -1,0 +1,27 @@
+[[weenie]]
+class = 33722
+class_name = "ace33722-forcering"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Force Ring"
+
+[weenie.did]
+Setup = 0x020015E9
+SoundTable = 0x2000003B
+Icon = 0x06001066
+Spell = 0x00000F9B

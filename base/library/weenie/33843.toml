@@ -1,0 +1,31 @@
+[[weenie]]
+class = 33843
+class_name = "ace33843-rockfall"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 165704
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 0.0
+Translucency = 0.25
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Rock Fall"
+
+[weenie.did]
+Setup = 0x02001601
+SoundTable = 0x200000C7
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000BE
+Spell = 0x00000F92
+PhysicsScript = 0x0000005A

@@ -1,0 +1,31 @@
+[[weenie]]
+class = 35570
+class_name = "ace35570-flamegrenade"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166472
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Flame Grenade"
+
+[weenie.did]
+Setup = 0x020000AA
+SoundTable = 0x2000003B
+PaletteBase = 0x04000BEF
+Icon = 0x06001905
+PhysicsEffectTable = 0x3400000C
+Spell = 0x00000FFC
+PhysicsScript = 0x0000005A

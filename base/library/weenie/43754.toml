@@ -1,0 +1,31 @@
+[[weenie]]
+class = 43754
+class_name = "ace43754-stalactite"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 165704
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 0.1
+DefaultScale = 1.0
+PhysicsScriptIntensity = 1.0
+Friction = 0.5
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Stalactite"
+
+[weenie.did]
+Setup = 0x02001A46
+SoundTable = 0x2000003B
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000CE
+Spell = 0x00001594
+PhysicsScript = 0x0000005A

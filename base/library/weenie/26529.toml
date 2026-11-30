@@ -1,0 +1,38 @@
+[[weenie]]
+class = 26529
+class_name = "sacrificialedge"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+PaletteTemplate = 39
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 3.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Sacrificial Edge"
+
+[weenie.did]
+Setup = 0x02001062
+SoundTable = 0x2000003B
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000281
+Icon = 0x06001066
+PhysicsEffectTable = 0x34000013
+Spell = 0x00000C32
+PhysicsScript = 0x00000059

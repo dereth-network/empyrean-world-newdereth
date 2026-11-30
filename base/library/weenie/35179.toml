@@ -1,0 +1,34 @@
+[[weenie]]
+class = 35179
+class_name = "ace35179-egg"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133140
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+DefaultScale = 0.9
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Egg"
+
+[weenie.did]
+Setup = 0x020016CC
+SoundTable = 0x200000C9
+Icon = 0x06001044
+Spell = 0x00000FEE

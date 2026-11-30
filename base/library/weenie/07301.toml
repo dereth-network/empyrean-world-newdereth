@@ -1,0 +1,36 @@
+[[weenie]]
+class = 7301
+class_name = "acidstrike"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 18.0
+DefaultScale = 0.5
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Acid Stream"
+
+[weenie.did]
+Setup = 0x0200040D
+SoundTable = 0x20000039
+Icon = 0x06001066
+PhysicsEffectTable = 0x3400007A
+Spell = 0x0000003A
+PhysicsScript = 0x00000059

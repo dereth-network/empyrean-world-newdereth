@@ -1,0 +1,29 @@
+[[weenie]]
+class = 37376
+class_name = "ace37376-arcanedeath"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 131912
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Arcane Death"
+
+[weenie.did]
+Setup = 0x0200040D
+Icon = 0x060067B1
+PhysicsEffectTable = 0x34000008
+Spell = 0x000010A8
+PhysicsScript = 0x0000005A

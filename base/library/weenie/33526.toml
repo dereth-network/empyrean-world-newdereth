@@ -1,0 +1,30 @@
+[[weenie]]
+class = 33526
+class_name = "ace33526-burningearth"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 3.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Burning Earth"
+
+[weenie.did]
+Setup = 0x020015FC
+SoundTable = 0x20000037
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000BD
+Spell = 0x00000F67
+PhysicsScript = 0x0000005A

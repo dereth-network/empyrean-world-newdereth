@@ -1,0 +1,32 @@
+[[weenie]]
+class = 43812
+class_name = "ace43812-missile"
+type = "ProjectileSpell"
+last_modified = "2022-01-08 18:29:57"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Missile"
+
+[weenie.did]
+Setup = 0x02001A49
+SoundTable = 0x2000003B
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000D0
+Spell = 0x00001595
+PhysicsScript = 0x0000005A

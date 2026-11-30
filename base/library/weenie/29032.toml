@@ -1,0 +1,35 @@
+[[weenie]]
+class = 29032
+class_name = "sporecloudred"
+type = "ProjectileSpell"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133140
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+DefaultScale = 0.5
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Red Spore Cloud"
+
+[weenie.did]
+Setup = 0x0200040D
+SoundTable = 0x20000037
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000B0
+Spell = 0x0000001B
+PhysicsScript = 0x0000005A

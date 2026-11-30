@@ -1,0 +1,36 @@
+[[weenie]]
+class = 35461
+class_name = "ace35461-bigfire"
+type = "ProjectileSpell"
+last_modified = "2025-03-16 03:42:04"
+
+[weenie.int]
+ItemType = 0
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Big Fire"
+
+[weenie.did]
+Setup = 0x0200040D
+SoundTable = 0x20000037
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000C0
+Spell = 0x0000001B
+PhysicsScript = 0x0000005A

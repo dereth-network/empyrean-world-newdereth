@@ -1,0 +1,36 @@
+[[weenie]]
+class = 20976
+class_name = "frostboltgravity"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 167752
+
+[weenie.bool]
+Stuck = true
+GravityStatus = true
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 40.0
+DefaultScale = 0.4
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Frost Bolt"
+
+[weenie.did]
+Setup = 0x020003F4
+SoundTable = 0x20000036
+Icon = 0x06001066
+PhysicsEffectTable = 0x34000006
+Spell = 0x0000001C
+PhysicsScript = 0x00000059

@@ -1,0 +1,34 @@
+[[weenie]]
+class = 43233
+class_name = "ace43233-netherring"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Nether Ring"
+
+[weenie.did]
+Setup = 0x02001A27
+SoundTable = 0x20000038
+Icon = 0x06001066
+Spell = 0x000014F1
+PhysicsScript = 0x0000005A

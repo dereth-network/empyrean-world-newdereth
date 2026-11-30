@@ -1,0 +1,41 @@
+[[weenie]]
+class = 14570
+class_name = "invokingauntanua"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+PaletteTemplate = 14
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+IgnoreMagicResist = true
+
+[weenie.float]
+Shade = 0.5
+MaximumVelocity = 15.0
+Translucency = 0.5
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Spirit of Aun Tanua"
+
+[weenie.did]
+Setup = 0x02000BFE
+SoundTable = 0x20000088
+PaletteBase = 0x04001140
+ClothingBase = 0x100002E1
+Icon = 0x060023FC
+PhysicsEffectTable = 0x34000096
+Spell = 0x00000A4D
+PhysicsScript = 0x00000059

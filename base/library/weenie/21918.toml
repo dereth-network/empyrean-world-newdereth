@@ -1,0 +1,39 @@
+[[weenie]]
+class = 21918
+class_name = "rollingdeathfrost"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+PaletteTemplate = 2
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+DefaultScale = 2.25
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Rolling Death"
+
+[weenie.did]
+Setup = 0x02000DDE
+SoundTable = 0x20000037
+PaletteBase = 0x0400141E
+ClothingBase = 0x100003F4
+Icon = 0x06001066
+PhysicsEffectTable = 0x3400009E
+Spell = 0x00000AE9
+PhysicsScript = 0x00000059

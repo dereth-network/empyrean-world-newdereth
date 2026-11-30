@@ -1,0 +1,36 @@
+[[weenie]]
+class = 36454
+class_name = "ace36454-spectralflame"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 20.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Spectral Flame"
+
+[weenie.did]
+Setup = 0x02001743
+SoundTable = 0x20000036
+Icon = 0x0600670F
+ActivationAnimation = 0x0000005A
+PhysicsEffectTable = 0x34000006
+Spell = 0x00001070
+PhysicsScript = 0x0000005A

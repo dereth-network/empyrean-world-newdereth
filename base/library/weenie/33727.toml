@@ -1,0 +1,27 @@
+[[weenie]]
+class = 33727
+class_name = "ace33727-whirlingblade"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 1179700
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Whirling Blade"
+
+[weenie.did]
+Setup = 0x020015EE
+SoundTable = 0x2000003C
+Icon = 0x06001066
+Spell = 0x00000F5F

@@ -1,0 +1,35 @@
+[[weenie]]
+class = 2619
+class_name = "nullmissile"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 167752
+
+[weenie.bool]
+Stuck = true
+GravityStatus = true
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Missile"
+
+[weenie.did]
+Setup = 0x0200040D
+SoundTable = 0x2000003B
+Icon = 0x06001066
+PhysicsEffectTable = 0x3400000D
+Spell = 0x00000056
+PhysicsScript = 0x00000059

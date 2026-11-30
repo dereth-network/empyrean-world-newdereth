@@ -1,0 +1,38 @@
+[[weenie]]
+class = 88381
+class_name = "ace88381-rollingdeath"
+type = "ProjectileSpell"
+last_modified = "2022-10-19 15:43:32"
+
+[weenie.int]
+PaletteTemplate = 61
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 5.0
+DefaultScale = 2.25
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Rolling Death"
+
+[weenie.did]
+Setup = 0x02001B33
+SoundTable = 0x20000014
+PaletteBase = 0x04000BF8
+Icon = 0x06001066
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00001682
+PhysicsScript = 0x0000005A

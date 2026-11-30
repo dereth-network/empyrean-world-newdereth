@@ -1,0 +1,37 @@
+[[weenie]]
+class = 52621
+class_name = "ace52621-lightningbolt"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 167752
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Lightning Bolt"
+
+[weenie.did]
+Setup = 0x02001C24
+SoundTable = 0x20000038
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000D7
+Spell = 0x0000004B
+PhysicsScript = 0x0000005A

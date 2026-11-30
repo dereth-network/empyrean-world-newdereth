@@ -1,0 +1,28 @@
+[[weenie]]
+class = 33724
+class_name = "ace33724-healthringbolt"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 10.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Health Ring Bolt"
+
+[weenie.did]
+Setup = 0x020015EB
+SoundTable = 0x2000003B
+Icon = 0x06001066
+Spell = 0x00000056

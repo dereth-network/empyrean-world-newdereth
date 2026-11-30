@@ -1,0 +1,32 @@
+[[weenie]]
+class = 41980
+class_name = "ace41980-flamingskull"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+DefaultScale = 5.0
+Translucency = 0.5
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Flaming Skull"
+
+[weenie.did]
+Setup = 0x02001942
+SoundTable = 0x20000037
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000BA
+Spell = 0x0000142E
+PhysicsScript = 0x0000005A

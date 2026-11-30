@@ -1,0 +1,27 @@
+[[weenie]]
+class = 33865
+class_name = "ace33865-lightningwave"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 1179700
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 8.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Lightning Wave"
+
+[weenie.did]
+Setup = 0x020015FB
+SoundTable = 0x20000038
+Icon = 0x06001066
+Spell = 0x00000F6F

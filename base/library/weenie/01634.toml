@@ -1,0 +1,35 @@
+[[weenie]]
+class = 1634
+class_name = "shockwave"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+Mass = 25
+ValidLocations = 0
+CheckpointStatus = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+GravityStatus = false
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Shockwave"
+
+[weenie.did]
+Setup = 0x020003FA
+SoundTable = 0x2000003B
+Icon = 0x06001066
+PhysicsEffectTable = 0x34000009
+Spell = 0x00000040
+PhysicsScript = 0x00000059

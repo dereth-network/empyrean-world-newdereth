@@ -1,0 +1,31 @@
+[[weenie]]
+class = 43811
+class_name = "ace43811-acidstream"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+DefaultScale = 0.5
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Acid Stream"
+
+[weenie.did]
+Setup = 0x02001A48
+SoundTable = 0x20000039
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000CF
+Spell = 0x0000159F
+PhysicsScript = 0x0000005A

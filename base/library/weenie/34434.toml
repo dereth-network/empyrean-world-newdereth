@@ -1,0 +1,33 @@
+[[weenie]]
+class = 34434
+class_name = "ace34434-snowball"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166472
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+DefaultScale = 0.6
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Snowball"
+
+[weenie.did]
+Setup = 0x020006FF
+SoundTable = 0x20000036
+PaletteBase = 0x04000BF8
+ClothingBase = 0x10000181
+Icon = 0x06001B45
+PhysicsEffectTable = 0x34000006
+Spell = 0x00000FBC
+PhysicsScript = 0x0000005A

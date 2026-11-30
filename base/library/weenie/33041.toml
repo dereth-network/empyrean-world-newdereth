@@ -1,0 +1,27 @@
+[[weenie]]
+class = 33041
+class_name = "ace33041-whirlwind"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 133960
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 2.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Whirlwind"
+
+[weenie.did]
+Setup = 0x02001542
+SoundTable = 0x200000C5
+Icon = 0x06001CF0
+Spell = 0x00000F3F

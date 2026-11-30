@@ -1,0 +1,28 @@
+[[weenie]]
+class = 35960
+class_name = "ace35960-darknanner"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 133704
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 4.0
+DefaultScale = 2.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Dark Nanner"
+
+[weenie.did]
+Setup = 0x0200171D
+SoundTable = 0x200000CA
+Icon = 0x06002911
+Spell = 0x0000101C

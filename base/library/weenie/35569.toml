@@ -1,0 +1,30 @@
+[[weenie]]
+class = 35569
+class_name = "ace35569-spear"
+type = "ProjectileSpell"
+last_modified = "2025-08-05 05:31:31"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Spear"
+
+[weenie.did]
+Setup = 0x020016FF
+SoundTable = 0x2000003B
+Icon = 0x0600164D
+PhysicsEffectTable = 0x34000011
+Spell = 0x00000FFB
+PhysicsScript = 0x0000005A

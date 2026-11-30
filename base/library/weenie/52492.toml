@@ -1,0 +1,36 @@
+[[weenie]]
+class = 52492
+class_name = "ace52492-thornbolt"
+type = "ProjectileSpell"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 0
+PhysicsState = 166728
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+LightsStatus = true
+ScriptedCollision = true
+Inelastic = true
+Attackable = true
+UiHidden = true
+
+[weenie.float]
+MaximumVelocity = 15.0
+DefaultScale = 0.5
+PhysicsScriptIntensity = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Thorn Bolt"
+
+[weenie.did]
+Setup = 0x02001C1E
+SoundTable = 0x2000003B
+Icon = 0x06001066
+PhysicsEffectTable = 0x340000D5
+Spell = 0x00000056
+PhysicsScript = 0x0000005A
