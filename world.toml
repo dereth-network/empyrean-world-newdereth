@@ -77,7 +77,7 @@ ac2_highres_sha256 = "ff74aab435bed14e746fe133f0a1efdd571834aa1deb04c0e3e84c5a44
 [land.authored]
 # The land this world was written on, as its provenance: what the converter made at that dereth commit. Nothing
 # checks it; a host's land is checked by its format and recipe.
-converter_commit = "6b080023d7a5bd2973f844d88de6fed51d296488"
+converter_commit = "c3b3037bb4990973b4005755a0b10ed82f47cd61"
 ledger = "land/generations.tsv"
 land = 2002
 content_sha256 = "4d8f5275d7346ce52b06a0c321fb205848e677a802bb2f6f424848c8094a0bc8"

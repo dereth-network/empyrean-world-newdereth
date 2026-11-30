@@ -9,6 +9,6 @@ name = "empyrean-world-newdereth"
 # A commit of dereth-network/dereth the mirror holds, whose `empyrean-import world release` builds this
 # world; its Cargo.lock's SHA-256; and what `rustc -V` says for the compiler it is built with.
 url = "https://github.com/dereth-network/dereth"
-commit = "d201a9a256f86fac0c8e69276813c5c42b00ad2c"
-cargo_lock_sha256 = "6780ccf8207646c5749ad5770e5c650daf7a2ffd3c03c47764c9a427ed4fb0fb"
+commit = "c3b3037bb4990973b4005755a0b10ed82f47cd61"
+cargo_lock_sha256 = "dd63ebf1c1f7c361d92eff80312294ac626707beb304481f725f94925ffb8643"
 toolchain = "rustc 1.98.1 (48a229cea 2026-09-01)"
