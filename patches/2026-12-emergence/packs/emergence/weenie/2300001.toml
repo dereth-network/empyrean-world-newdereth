@@ -11,4 +11,4 @@ Name = "Start: Arwic"
 Setup = 0x020001B3
 
 [weenie.position]
-Destination = { at = [8.848, 123.447, 49.977], cell = 0x629A0006, rotation = [1.0, 0.0, 0.0, 0.0] }
+Destination = { at = [8.848, 123.447, 49.977], cell = 0x629A0006, rotation = [0.3826834, 0.0, 0.0, -0.9238795] }
