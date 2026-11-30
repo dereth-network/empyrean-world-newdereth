@@ -77,13 +77,12 @@ ac2_highres_sha256 = "ff74aab435bed14e746fe133f0a1efdd571834aa1deb04c0e3e84c5a44
 [land.authored]
 # The land this world was written on, as its provenance: what the converter made at that dereth commit. Nothing
 # checks it; a host's land is checked by its format and recipe.
-converter_commit = "d201a9a256f86fac0c8e69276813c5c42b00ad2c"
+converter_commit = "c1b5c651c45f83071052f01e8cc1f7c5cd0c73e2"
 ledger = "land/generations.tsv"
 land = 1002
-content_sha256 = "c751c9a85a2d318644d299e294983ca54ab78202b2c69a6d0dc467239a379c09"
+content_sha256 = "4d8f5275d7346ce52b06a0c321fb205848e677a802bb2f6f424848c8094a0bc8"
 cell_iteration = 983
 portal_iteration = 2073
-cell_overlay_sha256 = "48a6870e60b55507fcab380a643292e640a5d22cf72e004d6091ab44a3586093"
-portal_overlay_sha256 = "f0dde5e7493b6b11fdd2ca7edae12a89011098f4bb98b37645ee5cd8241dd0a9"
-places_sha256 = "7f18f08b75c1dc54076fc46f398ebea93f6ceace0dba8d46dae596266a1073f6"
+cell_overlay_sha256 = "e7eb9e82d487423604890912e5ab915c26a7336b0b1e82874bc59e151ad061c4"
+portal_overlay_sha256 = "709217073e292c582ea0c0f3a9e1a034982959c55114016e837ebe7fbcc20d4a"
 rules_sha256 = "327e60c6da85a8ecafebc6724c2ce0399d6a2806278903d5f8459f8f7e32af52"

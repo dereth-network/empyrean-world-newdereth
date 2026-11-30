@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Props in entrance halls show from inside; banners hang still; leaves are cut out.
+- Each release carries the land's recipe, so the Library builds the land without the repository.
+
+## 0.1.0
+
 - AC2's low ferns grow in the forests.
 - The land is checked by its format, so any Dereth that makes that format can build it.
 - The land's trees, rocks and plants grow where AC2 grew them.
