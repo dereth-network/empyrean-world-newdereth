@@ -59,11 +59,15 @@ format 2 (`format_version = 2`), `world.toml`'s `[land]` names the land by what 
 | `ac2_cell_sha256`, `ac2_portal_sha256`, `ac2_local_sha256`, `ac2_highres_sha256` | AC2's `cell_1.dat`, `portal.dat`, `local_English.dat` and `highres.dat` |
 | `[land.authored]` | The land the world was written on, as its provenance: the converter's commit, the land's number (`land`), its content digest, iterations and files' SHA-256, and the ledger of format 1's lands (`land/generations.tsv`). Nothing checks it |
 
-- **A land's number.** The converter numbers a land by its own revision (which rises with any change to what it
-  makes) and the recipe's generation: `revision × 1000 + recipe`. The same converter makes the same bytes from
-  the same installs and recipe on every machine, so the same number is the same land everywhere. The land's
-  overlay names its world by it (`empyrean-world-newdereth land 1001`) and says what land it is in
-  `overlay/land.toml`.
+- **A land's number and name.** The converter numbers a land by its own revision (which rises with any change to
+  what it makes) and the recipe's generation: `revision × 1000 + recipe`. The land's overlay names its world by
+  that number and by what the land holds, `<key> land <n> <content>`: the world's key, the land's number, and the
+  first sixteen hex digits of the land's content digest. The land this world was written on (`[land.authored]`)
+  is `empyrean-world-newdereth land 2002 4d8f5275d7346ce5`: the key `empyrean-world-newdereth`, land 2002
+  (revision 2, recipe 2), and the content `4d8f5275d7346ce5`, the start of its `content_sha256`. Two builds are
+  the same land exactly when their names agree, so a land built again holding other content is another world,
+  which a player who held the one before is sent. The overlay says what land it is in a record of its portal
+  file.
 - **A player who built the land** (the launcher builds it from their own AC2 files) joins a server on the same
   land over it, and is sent only the world's own records. One on another land is sent the server's land, or with
   the server's patching off is refused, told which side is behind.
