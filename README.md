@@ -67,8 +67,8 @@ dereth-art newdereth-world --world world.toml --dats <AC1 install> --ac2-dats <A
 ```
 
 It takes a few minutes, and refuses to build when your converter makes another land format than the world
-needs (it says which side to update) or your files aren't the inputs `[land]` names. It says the land's number in
-`<folder>/overlay/land.toml`.
+needs (it says which side to update) or your files aren't the inputs `[land]` names. The overlay says which land
+it is in a record of its portal file (see [FORMAT.md](FORMAT.md)).
 
 Then publish the world over it, with `lyceum` and `empyrean-import` from the same dereth release:
 
