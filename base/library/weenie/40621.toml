@@ -1,0 +1,45 @@
+[[weenie]]
+class = 40621
+class_name = "ace40621-flamingspadone"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 14
+EncumbranceVal = 550
+ValidLocations = 33554432
+ItemUseable = 1
+UiEffects = 32
+Value = 340
+Damage = 8
+DamageType = 16
+DefaultCombatStyle = 8
+AttackType = 4
+WeaponSkill = 41
+WeaponTime = 50
+CombatUse = 5
+PhysicsState = 1044
+TsysMutationData = 285804546
+Cleaving = 2
+WeaponType = 11
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 1.0
+DamageVariance = 0.6
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+
+[weenie.string]
+Name = "Flaming Spadone"
+
+[weenie.did]
+Setup = 0x0200188F
+SoundTable = 0x20000014
+PaletteBase = 0x04001A25
+ClothingBase = 0x10000764
+Icon = 0x06006B78
+PhysicsEffectTable = 0x3400002B

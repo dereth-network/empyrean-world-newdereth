@@ -1,0 +1,104 @@
+[[weenie]]
+class = 2938014
+class_name = "ndc-swarm-praetor-b8-14"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 20
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 275
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 4000000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 28.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.9
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 0.7
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 1.2
+ArmorModVsFire = 1.2
+ArmorModVsAcid = 1.2
+ArmorModVsElectric = 1.2
+ResistSlash = 0.4
+ResistPierce = 0.75
+ResistBludgeon = 0.7
+ResistFire = 0.4
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Swarm Praetor"
+KillQuest2 = "ndq_kill_olthoi_b8"
+
+[weenie.did]
+Setup = 0x02000C53
+MotionTable = 0x09000002
+SoundTable = 0x2000000D
+CombatTable = 0x3000001B
+PaletteBase = 0x04001114
+ClothingBase = 0x10000313
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000021
+DeathTreasureType = 0x00000A30
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 350 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 430 }
+Self = { init_level = 480 }
+
+[weenie.vital]
+MaxHealth = { init_level = 15180, current_level = 15360 }
+MaxStamina = { init_level = 3600, current_level = 3960 }
+MaxMana = { init_level = 3500, current_level = 3980 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 520 }
+MissileDefense = { sac = 3, init_level = 510 }
+MagicDefense = { sac = 3, init_level = 356 }
+Run = { sac = 3, init_level = 120 }
+UnarmedCombat = { sac = 3, init_level = 487 }
+HeavyWeapons = { sac = 3, init_level = 487 }
+LightWeapons = { sac = 3, init_level = 487 }
+FinesseWeapons = { sac = 3, init_level = 487 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 460, armor_vs_slash = 552, armor_vs_pierce = 322, armor_vs_bludgeon = 345, armor_vs_cold = 552, armor_vs_fire = 552, armor_vs_acid = 552, armor_vs_electric = 552, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, base_armor = 460, armor_vs_slash = 552, armor_vs_pierce = 322, armor_vs_bludgeon = 345, armor_vs_cold = 552, armor_vs_fire = 552, armor_vs_acid = 552, armor_vs_electric = 552, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 1, d_val = 190, d_var = 0.5, base_armor = 460, armor_vs_slash = 552, armor_vs_pierce = 322, armor_vs_bludgeon = 345, armor_vs_cold = 552, armor_vs_fire = 552, armor_vs_acid = 552, armor_vs_electric = 552, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, base_armor = 460, armor_vs_slash = 552, armor_vs_pierce = 322, armor_vs_bludgeon = 345, armor_vs_cold = 552, armor_vs_fire = 552, armor_vs_acid = 552, armor_vs_electric = 552, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 190, d_var = 0.75, base_armor = 460, armor_vs_slash = 552, armor_vs_pierce = 322, armor_vs_bludgeon = 345, armor_vs_cold = 552, armor_vs_fire = 552, armor_vs_acid = 552, armor_vs_electric = 552, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 220, d_var = 0.5, base_armor = 460 }

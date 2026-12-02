@@ -1,0 +1,44 @@
+[[placement]]
+# Arramora camp, band 6
+guid = 0x7408AD00
+class = 2540267
+cell = 0x408A0006
+at = [16.0, 131.5, 34.8375]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x7408AD01
+class = 2540304
+cell = 0x408A001A
+at = [80.6, 45.7, 33.965]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x7408AD02
+class = 2540267
+cell = 0x408A0035
+at = [163.2, 108.5, 37.2209]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 7
+guid = 0x7408AD03
+class = 2540335
+cell = 0x408A0017
+at = [58.4, 148.5, 32.6887]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 7
+guid = 0x7408AD04
+class = 2540335
+cell = 0x408A0028
+at = [117.5, 177.5, 34.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

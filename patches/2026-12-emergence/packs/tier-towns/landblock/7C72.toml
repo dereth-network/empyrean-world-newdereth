@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 life stone s-1
+guid = 0x77C72A00
+class = 509
+cell = 0x7C72000B
+at = [42.9201, 55.0473, 121.0430]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

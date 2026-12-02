@@ -1,0 +1,33 @@
+[[weenie]]
+class = 41484
+class_name = "ace41484-goggles"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 21
+EncumbranceVal = 100
+Mass = 60
+ValidLocations = 67108864
+ItemUseable = 1
+Value = 100
+PhysicsState = 1044
+TsysMutationData = 33687297
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.67
+
+[weenie.string]
+Name = "Goggles"
+
+[weenie.did]
+Setup = 0x020000F8
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000077C
+Icon = 0x06006AAC
+MutateFilter = 0x0E000016

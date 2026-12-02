@@ -1,0 +1,17 @@
+[[placement]]
+# The Burun Clutch: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FEADB00
+class = 2610002
+cell = 0xFEAD0175
+at = [241.176, 191.181, -36.026]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Burun Clutch: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FEADB01
+class = 2610002
+cell = 0xFEAD010A
+at = [-68.419, -78.727, 55.81]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

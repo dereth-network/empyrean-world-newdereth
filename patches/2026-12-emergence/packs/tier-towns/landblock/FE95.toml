@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal ld-vault-1-out@0491
+guid = 0x7FE95A00
+class = 2700334
+cell = 0xFE950143
+at = [260.2700, 31.0100, -80.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,9 @@
+[[placement]]
+# Jaro the Archmage, Yaosenji
+guid = 0x79144A00
+class = 2720115
+cell = 0x91440011
+at = [53.2500, 3.2500, 71.5440]
+rotation = [0.980785, 0.000000, 0.000000, -0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal s-49@06F8
+guid = 0x7FD06A00
+class = 2700133
+cell = 0xFD0601C9
+at = [-26.7034, -5.8886, -29.8650]
+rotation = [-0.343090, 0.000000, 0.000000, 0.939303]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal high-priest-exit@06F8
+guid = 0x7FD06A01
+class = 2700133
+cell = 0xFD06014C
+at = [137.4300, -398.5200, -109.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

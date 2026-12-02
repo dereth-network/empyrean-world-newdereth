@@ -1,0 +1,71 @@
+[[placement]]
+# Rings of Oriad camp, band 4
+guid = 0x76559D00
+class = 2520547
+cell = 0x65590013
+at = [53.8, 71.2, 11.048]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 4
+guid = 0x76559D01
+class = 2520547
+cell = 0x65590033
+at = [164.9, 62.7, 19.9732]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76559D02
+class = 2520764
+cell = 0x65590008
+at = [3.7, 184.8667, 11.4817]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76559D03
+class = 2520770
+cell = 0x65590013
+at = [52.25, 67.15, 11.048]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76559D04
+class = 2520772
+cell = 0x6559001E
+at = [84.4667, 133.2, 11.4497]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76559D05
+class = 2520695
+cell = 0x6559001D
+at = [84.7, 106.5, 6.8188]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76559D06
+class = 2520778
+cell = 0x65590029
+at = [141.35, 14.85, 7.245]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76559D07
+class = 2520780
+cell = 0x6559002C
+at = [140.0, 77.3, 14.5195]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

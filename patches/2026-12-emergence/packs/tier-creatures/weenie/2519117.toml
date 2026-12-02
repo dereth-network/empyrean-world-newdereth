@@ -1,0 +1,108 @@
+[[weenie]]
+class = 2519117
+class_name = "ndc-immature-grievver-tetrarch-b8-117"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 44
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 228
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 2800000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 28.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.6
+ArmorModVsSlash = 0.75
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 0.9
+ResistPierce = 0.5
+ResistBludgeon = 0.6
+ResistFire = 0.5
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.4
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.4
+ResistManaBoost = 1.0
+ResistHealthDrain = 0.4
+AiUseMagicDelay = 3.0
+
+[weenie.string]
+Name = "Immature Grievver Tetrarch"
+
+[weenie.did]
+Setup = 0x020008DA
+MotionTable = 0x0900009A
+SoundTable = 0x20000061
+CombatTable = 0x3000002B
+PaletteBase = 0x04000FDF
+ClothingBase = 0x10000488
+Icon = 0x06001DF0
+PhysicsEffectTable = 0x34000084
+DeathTreasureType = 0x00000A30
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 320 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 320 }
+Self = { init_level = 342 }
+
+[weenie.vital]
+MaxHealth = { init_level = 6540, current_level = 6720 }
+MaxStamina = { init_level = 2600, current_level = 2960 }
+MaxMana = { init_level = 2000, current_level = 2342 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 426 }
+MissileDefense = { sac = 3, init_level = 450 }
+MagicDefense = { sac = 3, init_level = 346 }
+Run = { sac = 3, init_level = 120 }
+UnarmedCombat = { sac = 3, init_level = 432 }
+HeavyWeapons = { sac = 3, init_level = 432 }
+LightWeapons = { sac = 3, init_level = 432 }
+FinesseWeapons = { sac = 3, init_level = 432 }
+WarMagic = { sac = 3, init_level = 285 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 450, armor_vs_slash = 338, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 450, armor_vs_fire = 495, armor_vs_acid = 450, armor_vs_electric = 450, bh = 1, hlf = 0.33, mlf = 0.23, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.1, mrb = 0.1 }
+Torso = { d_type = 4, base_armor = 450, armor_vs_slash = 338, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 450, armor_vs_fire = 495, armor_vs_acid = 450, armor_vs_electric = 450, bh = 2, hlf = 0.34, mlf = 0.34, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.5, lrb = 0.3 }
+Arm = { d_type = 2, d_val = 200, d_var = 0.5, base_armor = 450, armor_vs_slash = 338, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 450, armor_vs_fire = 495, armor_vs_acid = 450, armor_vs_electric = 450, bh = 2, hlf = 0.23, mlf = 0.33, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, llb = 0.1, lrb = 0.1 }
+Leg = { d_type = 2, base_armor = 450, armor_vs_slash = 338, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 450, armor_vs_fire = 495, armor_vs_acid = 450, armor_vs_electric = 450, bh = 3, llf = 0.35, hrf = 0.35, mrf = 0.35, lrf = 0.35, hlb = 0.45, mlb = 0.5, llb = 0.45, hrb = 0.5, mrb = 0.4, lrb = 0.6 }
+Claw = { d_type = 2, d_val = 200, d_var = 0.75, base_armor = 450, armor_vs_slash = 338, armor_vs_pierce = 450, armor_vs_bludgeon = 450, armor_vs_cold = 450, armor_vs_fire = 495, armor_vs_acid = 450, armor_vs_electric = 450, bh = 2, hlf = 0.1, mlf = 0.1, llf = 0.1, hrf = 0.1, mrf = 0.1, lrf = 0.1 }
+Breath = { d_type = 32, d_val = 167, d_var = 0.5, base_armor = 450 }
+
+[weenie.spell_book]
+63 = 2.4

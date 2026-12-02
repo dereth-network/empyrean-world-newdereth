@@ -1,0 +1,63 @@
+[[placement]]
+# AC2 portal desolation-storeroom-door@0AC4
+guid = 0x7FD6BA00
+class = 2700468
+cell = 0xFD6B017F
+at = [-209.1100, 175.2100, 10.8600]
+rotation = [-0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-storeroom-exit@0AC4
+guid = 0x7FD6BA01
+class = 2700469
+cell = 0xFD6B018F
+at = [222.4000, -184.0000, 29.4200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-maproom-door@0AC4
+guid = 0x7FD6BA02
+class = 2700470
+cell = 0xFD6B013E
+at = [-65.2000, -246.4000, 10.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-maproom-exit@0AC4
+guid = 0x7FD6BA03
+class = 2700471
+cell = 0xFD6B018B
+at = [16.0000, 220.0000, 29.4200]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-shop-door@0AC4
+guid = 0x7FD6BA04
+class = 2700472
+cell = 0xFD6B0155
+at = [-210.7100, -95.6100, 10.8700]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-shop-exit@0AC4
+guid = 0x7FD6BA05
+class = 2700473
+cell = 0xFD6B0190
+at = [196.0000, 191.7500, 29.4200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-tibri-exit@0AC4
+guid = 0x7FD6BA06
+class = 2700474
+cell = 0xFD6B0125
+at = [371.8100, -93.5900, 76.0000]
+rotation = [0.923880, 0.000000, 0.000000, 0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

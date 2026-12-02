@@ -1,0 +1,308 @@
+[[weenie]]
+class = 2830020
+class_name = "ndqyunasakai"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 20
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+UseRadius = 3.0
+ObviousRadarRange = 10.0
+
+[weenie.string]
+Name = "Yuna Sakai"
+Sex = "Female"
+HeritageGroup = "Sho"
+Template = "Townsperson"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x09000001
+SoundTable = 0x20000002
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 105 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2596
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2604
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 121
+palette = 93
+shade = 0.8
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b3_vents_done@use"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b3_vents_done@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "No new vents have opened. Good."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b3_vents_done@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b3_vents_started@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b3_vents_started@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Spore vents have opened in the river valley around Ikeras, and mucor crawl out of them."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Old pillars stand by three of the vents. Wake each one to close its vent, then destroy ten mucor."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ndq_b3_vents_started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "ndq_kill_mucor_b3"
+amount = 0
+
+[[weenie.emote.action]]
+type = "AddContract"
+order = 4
+extent = 1.0
+stat = 2833
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b3_vents_started@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b3_vents_mark1@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b3_vents_mark1@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A pillar still sleeps south of town."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b3_vents_mark1@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b3_vents_mark2@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b3_vents_mark2@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A pillar still sleeps north-west of town."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b3_vents_mark2@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b3_vents_mark3@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b3_vents_mark3@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A pillar still sleeps east of town."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b3_vents_mark3@use"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ndq_kill_mucor_b3@10"
+min = 10
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_kill_mucor_b3@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The valley breathes easier. Ikeras thanks you. Take this."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+percent = 0.75
+min_64 = 662025
+max_64 = 3953949
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 2400
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 3
+extent = 1.0
+wealth_rating = 3
+treasure_class = 5
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ndq_b3_vents_started"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ndq_b3_vents_mark1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "ndq_b3_vents_mark2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "ndq_b3_vents_mark3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "ndq_kill_mucor_b3"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "ndq_b3_vents_done"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_kill_mucor_b3@10"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The vents are sealed. Now ten mucor."

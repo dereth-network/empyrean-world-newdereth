@@ -57,24 +57,33 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x77697806
 class = 1398
 cell = 0x76970030
-at = [129.712, 175.537, 37.466]
-rotation = [1.0, 0.0, 0.0, 0.0]
-prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+at = [123.9203, 185.3839, 36.5530]
+rotation = [0.069174, 0.000000, 0.000000, 0.997605]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: moved to spread the town, owner #1507" }
 
 [[placement]]
 # Kehan: portal to Yaraq Tunnels
 guid = 0x77697807
 class = 1126
 cell = 0x76970028
-at = [113.712, 175.537, 37.466]
-rotation = [1.0, 0.0, 0.0, 0.0]
-prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+at = [116.9983, 184.8269, 36.5520]
+rotation = [0.148964, 0.000000, 0.000000, -0.988843]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: moved to spread the town, owner #1507" }
 
 [[placement]]
 # Kehan: portal to Cragstone
 guid = 0x77697808
 class = 2200014
 cell = 0x76970030
-at = [121.712, 178.537, 37.466]
-rotation = [1.0, 0.0, 0.0, 0.0]
-prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+at = [130.4262, 182.9557, 36.5780]
+rotation = [0.284015, 0.000000, 0.000000, 0.958820]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Kehan Bede the Guide, by the start
+guid = 0x776979F0
+class = 2310020
+cell = 0x7697002F
+at = [129.712, 162.537, 36.554]
+rotation = [0.3826834, 0.0, 0.0, -0.9238795]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: Kehan and Millstone starts" }

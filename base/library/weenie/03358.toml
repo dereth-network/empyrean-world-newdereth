@@ -1,0 +1,31 @@
+[[weenie]]
+class = 3358
+class_name = "scrollleadershipmasteryself2"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Leadership Mastery Self II"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell increases the caster's Leadership skill by 25%."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600335E
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000383

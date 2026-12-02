@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal forge@CE55
+guid = 0x7AC46A00
+class = 2700407
+cell = 0xAC460018
+at = [62.9000, 190.2000, 149.5710]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal warren-west-portal-2@06F4
+guid = 0x7FD02A00
+class = 2700651
+cell = 0xFD02019C
+at = [114.6800, 288.1200, 86.0500]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

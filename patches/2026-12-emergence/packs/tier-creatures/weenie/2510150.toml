@@ -1,0 +1,81 @@
+[[weenie]]
+class = 2510150
+class_name = "ndc-gen-2510150"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+MaxGeneratedObjects = 6
+InitGeneratedObjects = 6
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 180.0
+GeneratorRadius = 25.0
+
+[weenie.string]
+Name = "Crone Camp"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.generator]]
+probability = 0.4444
+weenie_class_id = 2523000
+delay = 180.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.6667
+weenie_class_id = 2523002
+delay = 180.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.7778
+weenie_class_id = 2519271
+delay = 180.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.8889
+weenie_class_id = 2923002
+delay = 180.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 2923004
+delay = 180.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0

@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal spawning-pit-portal@CBA7
+guid = 0x7A98BA00
+class = 2700593
+cell = 0xA98B0015
+at = [65.7200, 117.8600, 5.5560]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

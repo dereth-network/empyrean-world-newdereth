@@ -1,0 +1,8 @@
+[[placement]]
+# Mad Crone Vault Vestibule: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FE44B00
+class = 2610002
+cell = 0xFE440110
+at = [20.13, 9.702, -59.62]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

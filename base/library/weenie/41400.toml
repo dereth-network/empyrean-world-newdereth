@@ -1,0 +1,32 @@
+[[weenie]]
+class = 41400
+class_name = "ace41400-lappingplate"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 150
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 150
+StackUnitValue = 1000
+ItemUseable = 524296
+Value = 1000
+PhysicsState = 1044
+TargetType = 3013615
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Lapping Plate"
+Use = "This item is used in Item Tinkering."
+LongDesc = "A plate used in the cutting of gemstones."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+Icon = 0x06006A91
+PhysicsEffectTable = 0x3400002B

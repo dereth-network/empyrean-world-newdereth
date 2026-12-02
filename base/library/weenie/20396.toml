@@ -1,0 +1,30 @@
+[[weenie]]
+class = 20396
+class_name = "scrolldispellifeneutralself"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Evaporate Life Magic Self"
+ShortDesc = "When learned, this spell dispels 3-6 negative Life Magic enchantments of level 1 from the caster."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003547
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000007A8

@@ -1,0 +1,116 @@
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D00
+class = 2550485
+cell = 0xFD460104
+at = [16.600, 46.000, 29.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D01
+class = 2550485
+cell = 0xFD46010C
+at = [16.600, 56.000, 29.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D02
+class = 2550485
+cell = 0xFD460114
+at = [-43.400, 6.000, 29.710]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D03
+class = 2550485
+cell = 0xFD46011C
+at = [6.600, 56.000, 30.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D04
+class = 2550485
+cell = 0xFD460124
+at = [-33.400, 26.000, 30.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D05
+class = 2550485
+cell = 0xFD46012C
+at = [-3.400, 26.000, 30.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D06
+class = 2550485
+cell = 0xFD460134
+at = [-33.150, 66.433, 39.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D07
+class = 2550485
+cell = 0xFD46013C
+at = [-13.650, 5.567, 39.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D08
+class = 2550485
+cell = 0xFD460144
+at = [-43.783, 16.321, 39.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D09
+class = 2550485
+cell = 0xFD460147
+at = [-43.838, 47.135, 39.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D0A
+class = 2550485
+cell = 0xFD46013C
+at = [-15.099, 5.638, 39.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down, band 7
+guid = 0x7FD46D0B
+class = 2550485
+cell = 0xFD460137
+at = [-1.701, 66.362, 39.700]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Down boss, band 7
+guid = 0x7FD46D0C
+class = 2560105
+cell = 0xFD460114
+at = [-43.400, 6.000, 29.710]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

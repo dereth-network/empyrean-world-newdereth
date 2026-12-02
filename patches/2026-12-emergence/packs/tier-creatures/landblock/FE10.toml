@@ -1,0 +1,8 @@
+[[placement]]
+# Mount Malthabbor Vault Vestibule, band 5
+guid = 0x7FE10D00
+class = 2540773
+cell = 0xFE100104
+at = [18.7, -121.5, -40.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

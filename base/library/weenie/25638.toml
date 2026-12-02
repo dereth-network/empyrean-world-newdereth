@@ -1,0 +1,49 @@
+[[weenie]]
+class = 25638
+class_name = "breastplateleathernew"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 4
+ClothingPriority = 1024
+EncumbranceVal = 420
+Mass = 140
+ValidLocations = 512
+ItemUseable = 1
+Value = 80
+ArmorType = 2
+ArmorLevel = 90
+PhysicsState = 1044
+Version = 3
+TsysMutationData = 118163214
+
+[weenie.bool]
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+Shade = 0.66
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.5
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 0.3
+ArmorModVsElectric = 0.6
+BulkMod = 1.67
+SizeMod = 2.5
+
+[weenie.string]
+Name = "Leather Vest"
+
+[weenie.did]
+Setup = 0x020000D2
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100004EC
+Icon = 0x06002E33
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032

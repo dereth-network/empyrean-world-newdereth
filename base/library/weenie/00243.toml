@@ -1,0 +1,50 @@
+[[weenie]]
+class = 243
+class_name = "dinnerplate"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 21
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 100
+Damage = 20
+DamageType = 1
+DefaultCombatStyle = 128
+WeaponSkill = 47
+WeaponTime = 10
+CombatUse = 2
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 2
+TsysMutationData = 268633862
+
+[weenie.bool]
+Inelastic = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.34
+DamageVariance = 0.25
+RotationSpeed = 2.0
+WeaponDefense = 1.0
+DefaultScale = 1.5
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Dinner Plate"
+
+[weenie.did]
+Setup = 0x020001F0
+SoundTable = 0x20000064
+PaletteBase = 0x040008B4
+ClothingBase = 0x10000128
+Icon = 0x06001546
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

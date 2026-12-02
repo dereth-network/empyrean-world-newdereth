@@ -1,0 +1,76 @@
+[[weenie]]
+class = 30371
+class_name = "shieldraredreadmarauder"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 4
+EncumbranceVal = 550
+Mass = 90
+ValidLocations = 2097152
+ItemUseable = 1
+RareId = 271
+Value = 50000
+AccountRequirements = 1
+ArmorType = 2
+ArmorLevel = 480
+CombatUse = 4
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 3200
+ItemMaxMana = 3200
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+TsysMutationData = 118162702
+EquipmentSetId = 40
+ItemMaxLevel = 50
+ItemXpStyle = 1
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Retained = false
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.1
+ArmorModVsBludgeon = 0.9
+ArmorModVsCold = 1.4
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 1.3
+BulkMod = 1.67
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Dread Marauder Shield"
+LongDesc = "In all the lands around the Iron Sea, there was no band of mercenaries more feared than the Dread Marauders. They hail from the steppe-lands of the Souia-Vey, but they were cast out of that nomadic society for brutality and barbarism beyond even the standards of the mounted raiders. Fearless and without mercy, these cutthroats hired themselves out to anyone with enough coin. This shield bears the insignia of the Dread Marauders."
+
+[weenie.did]
+Setup = 0x0200137B
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+Icon = 0x06005BF6
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+3965 = 2.0
+4407 = 2.0
+4694 = 2.0

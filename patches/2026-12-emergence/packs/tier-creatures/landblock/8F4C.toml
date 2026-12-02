@@ -1,0 +1,35 @@
+[[placement]]
+# Knorr Wilds camp, band 4
+guid = 0x78F4CD00
+class = 2540358
+cell = 0x8F4C0002
+at = [2.7, 42.6, 57.0525]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Wilds camp, band 4
+guid = 0x78F4CD01
+class = 2540374
+cell = 0x8F4C002A
+at = [128.8, 38.5, 6.9549]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Wilds camp, band 5
+guid = 0x78F4CD02
+class = 2540386
+cell = 0x8F4C0002
+at = [2.7, 42.6, 57.0525]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Wilds camp, band 5
+guid = 0x78F4CD03
+class = 2540392
+cell = 0x8F4C0032
+at = [150.14, 47.34, 2.998]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

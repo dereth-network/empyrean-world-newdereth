@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal hakata-weapon-exit@FBFD
+guid = 0x7FD9CA00
+class = 2700693
+cell = 0xFD9C0100
+at = [-123.4490, 113.4540, -84.1090]
+rotation = [0.061050, 0.000000, 0.000000, 0.998130]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where the recorded room of its shape and town has it, owner #1531" }
+
+[[placement]]
+# Dalia the Weaponsmith, Hakata
+guid = 0x7FD9CA01
+class = 2720192
+cell = 0xFD9C0100
+at = [-127.1960, 98.5310, -86.9600]
+rotation = [0.555564, 0.000000, 0.000000, -0.831474]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

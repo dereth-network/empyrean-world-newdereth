@@ -1,0 +1,62 @@
+[[placement]]
+# Winterhollows Vault Dungeon, band 5
+guid = 0x7FE15D00
+class = 2540781
+cell = 0xFE150158
+at = [-10.1, 33.8, -50.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows Vault Dungeon, band 5
+guid = 0x7FE15D01
+class = 2540782
+cell = 0xFE150167
+at = [14.453, 69.133, -47.444]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows Vault Dungeon, band 5
+guid = 0x7FE15D02
+class = 2540774
+cell = 0xFE15012D
+at = [-8.7, 42.3, -63.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows Vault Dungeon, band 5
+guid = 0x7FE15D03
+class = 2540783
+cell = 0xFE15017F
+at = [10.5, 131.9, -46.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows Vault Dungeon, band 5
+guid = 0x7FE15D04
+class = 2540774
+cell = 0xFE150130
+at = [29.7, 47.6, -63.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows Vault Dungeon, band 5
+guid = 0x7FE15D05
+class = 2540776
+cell = 0xFE1501A6
+at = [8.800, 93.700, -63.574]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows Vault Dungeon boss, band 5
+guid = 0x7FE15D06
+class = 2540784
+cell = 0xFE15017F
+at = [10.5, 131.9, -46.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

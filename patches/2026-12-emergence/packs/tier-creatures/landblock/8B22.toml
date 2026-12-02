@@ -1,0 +1,8 @@
+[[placement]]
+# Knorr Desolation camp, band 8
+guid = 0x78B22D00
+class = 2540576
+cell = 0x8B220027
+at = [100.5, 159.4, 4.1015]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

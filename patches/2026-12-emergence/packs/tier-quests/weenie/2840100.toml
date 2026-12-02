@@ -1,0 +1,33 @@
+[[weenie]]
+class = 2840100
+class_name = "ndqskyironnugget"
+type = "Stackable"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 5
+Mass = 5
+ValidLocations = 0
+ItemUseable = 1
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 1
+Value = 1
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Skyiron Nugget"
+PluralName = "Skyiron Nuggets"
+ShortDesc = "Gathered near Yaosenji for Petra Holm."
+
+[weenie.did]
+Setup = 0x02000309
+SoundTable = 0x20000014
+Icon = 0x060013D5
+PhysicsEffectTable = 0x3400002B

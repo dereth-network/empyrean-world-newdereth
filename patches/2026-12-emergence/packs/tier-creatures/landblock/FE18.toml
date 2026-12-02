@@ -1,0 +1,107 @@
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D00
+class = 2540786
+cell = 0xFE180159
+at = [167.6, -259.5, -337.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D01
+class = 2540781
+cell = 0xFE180120
+at = [171.6, -74.8, -98.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D02
+class = 2540781
+cell = 0xFE18011B
+at = [163.4, 11.4, -98.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D03
+class = 2540781
+cell = 0xFE18012B
+at = [179.3, 76.2, -118.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D04
+class = 2540781
+cell = 0xFE180117
+at = [144.3, -25.3, -97.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D05
+class = 2540781
+cell = 0xFE1801B3
+at = [40.7, 29.9, -78.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D06
+class = 2540786
+cell = 0xFE1801B3
+at = [5.2, 16.2, -77.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D07
+class = 2540781
+cell = 0xFE1801B3
+at = [28.0, -19.2, -78.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D08
+class = 2540781
+cell = 0xFE180159
+at = [166.6, -216.4, -345.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D09
+class = 2540781
+cell = 0xFE18015A
+at = [120.1, -254.7, -337.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island, band 5
+guid = 0x7FE18D0A
+class = 2540781
+cell = 0xFE18018E
+at = [118.5, -317.5, -317.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Second Island boss, band 5
+guid = 0x7FE18D0B
+class = 2540787
+cell = 0xFE18018E
+at = [118.5, -317.5, -317.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

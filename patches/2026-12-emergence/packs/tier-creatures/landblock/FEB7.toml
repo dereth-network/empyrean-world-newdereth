@@ -1,0 +1,116 @@
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D00
+class = 2550164
+cell = 0xFEB70146
+at = [-120.1, 59.5, 29.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D01
+class = 2550165
+cell = 0xFEB70101
+at = [114.0, 63.5, 29.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D02
+class = 2550164
+cell = 0xFEB7014B
+at = [-119.1, 17.1, 29.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D03
+class = 2550166
+cell = 0xFEB70107
+at = [14.000, 136.100, 29.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D04
+class = 2550167
+cell = 0xFEB70101
+at = [100.300, 68.500, 29.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D05
+class = 2550167
+cell = 0xFEB7014B
+at = [-102.100, 33.500, 29.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D06
+class = 2550168
+cell = 0xFEB70108
+at = [11.700, 34.700, 29.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D07
+class = 2550167
+cell = 0xFEB70120
+at = [53.400, -7.500, 157.159]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D08
+class = 2550169
+cell = 0xFEB70145
+at = [60.400, -49.300, 29.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D09
+class = 2550170
+cell = 0xFEB70101
+at = [106.0, 80.7, 29.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D0A
+class = 2550171
+cell = 0xFEB7014B
+at = [-104.700, 36.900, 29.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal, band 7
+guid = 0x7FEB7D0B
+class = 2550172
+cell = 0xFEB70120
+at = [53.6, -8.0, 157.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dangerous Portal boss, band 7
+guid = 0x7FEB7D0C
+class = 2550041
+cell = 0xFEB7014B
+at = [-119.1, 17.1, 29.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

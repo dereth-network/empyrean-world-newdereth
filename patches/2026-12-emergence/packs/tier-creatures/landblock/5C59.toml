@@ -1,0 +1,26 @@
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x75C59D00
+class = 2520560
+cell = 0x5C59003D
+at = [189.9, 96.7, 168.6948]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stoneshadow Plains camp, band 5
+guid = 0x75C59D01
+class = 2530186
+cell = 0x5C590011
+at = [52.4, 19.9, 139.4568]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stoneshadow Plains camp, band 5
+guid = 0x75C59D02
+class = 2530317
+cell = 0x5C590014
+at = [67.4, 76.8, 145.3923]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

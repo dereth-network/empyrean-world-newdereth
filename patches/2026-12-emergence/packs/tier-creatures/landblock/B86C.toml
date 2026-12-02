@@ -1,0 +1,17 @@
+[[placement]]
+# Lumari Spill Isles camp, band 3
+guid = 0x7B86CD00
+class = 2510470
+cell = 0xB86C002C
+at = [138.8, 80.5, 9.244]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lumari Spill Isles camp, band 3
+guid = 0x7B86CD01
+class = 2510460
+cell = 0xB86C0031
+at = [167.5, 14.0, 20.5185]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

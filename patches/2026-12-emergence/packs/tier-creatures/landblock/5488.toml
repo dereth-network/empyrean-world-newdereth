@@ -1,0 +1,8 @@
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75488D00
+class = 2500121
+cell = 0x5488000B
+at = [46.8, 68.7, 7.3119]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

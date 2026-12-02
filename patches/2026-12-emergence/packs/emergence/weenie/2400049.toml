@@ -62,6 +62,7 @@ Name = "Fledgling Thornling"
 [weenie.did]
 Setup = 0x0200BA00
 MotionTable = 0x0900BA00
+SoundTable = 0x2000BA00
 CombatTable = 0x3000BA00
 Icon = 0x0600BAFF
 

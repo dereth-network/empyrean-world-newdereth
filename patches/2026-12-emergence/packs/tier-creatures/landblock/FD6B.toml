@@ -1,0 +1,35 @@
+[[placement]]
+# Olthoi Tunnels, band 8
+guid = 0x7FD6BD00
+class = 2550644
+cell = 0xFD6B010B
+at = [-14.0, 20.0, 11.07]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 8
+guid = 0x7FD6BD01
+class = 2550644
+cell = 0xFD6B017F
+at = [-190.0, 156.0, 11.11]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 8
+guid = 0x7FD6BD02
+class = 2550644
+cell = 0xFD6B013E
+at = [-63.0, -219.0, 11.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels boss, band 8
+guid = 0x7FD6BD03
+class = 2550645
+cell = 0xFD6B013E
+at = [-63.0, -219.0, 11.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

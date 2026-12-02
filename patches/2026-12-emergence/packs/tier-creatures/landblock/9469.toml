@@ -1,0 +1,35 @@
+[[placement]]
+# Kydi Delta camp, band 2
+guid = 0x79469D00
+class = 2510300
+cell = 0x9469000A
+at = [38.2, 37.85, 28.5217]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Delta camp, band 2
+guid = 0x79469D01
+class = 2510304
+cell = 0x94690022
+at = [110.4, 35.2, 14.2292]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Delta camp, band 3
+guid = 0x79469D02
+class = 2510383
+cell = 0x94690013
+at = [59.0, 56.2, 25.4806]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Delta camp, band 3
+guid = 0x79469D03
+class = 2510389
+cell = 0x94690021
+at = [118.7, 17.55, 12.9437]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

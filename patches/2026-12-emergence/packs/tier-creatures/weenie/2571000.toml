@@ -1,0 +1,241 @@
+[[weenie]]
+class = 2571000
+class_name = "ndc-young-mimbu-b1-0"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 109
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 9
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 900
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 14.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.11
+ResistCold = 1.25
+ResistAcid = 0.91
+ResistElectric = 0.71
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+
+[weenie.string]
+Name = "Young Mimbu"
+
+[weenie.did]
+Setup = 0x0200B700
+MotionTable = 0x0900B700
+SoundTable = 0x2000B700
+CombatTable = 0x3000B700
+Icon = 0x0600B7FF
+DeathTreasureType = 0x00000A29
+
+[weenie.attribute]
+Strength = { init_level = 57 }
+Endurance = { init_level = 57 }
+Quickness = { init_level = 67 }
+Coordination = { init_level = 67 }
+Focus = { init_level = 38 }
+Self = { init_level = 29 }
+
+[weenie.vital]
+MaxHealth = { init_level = 9, current_level = 37 }
+MaxStamina = { init_level = 37, current_level = 94 }
+MaxMana = { init_level = 0, current_level = 29 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 20 }
+MissileDefense = { sac = 3, init_level = 40 }
+MagicDefense = { sac = 3, init_level = 19 }
+Run = { sac = 3, init_level = 50 }
+UnarmedCombat = { sac = 3, init_level = 28 }
+HeavyWeapons = { sac = 3, init_level = 28 }
+LightWeapons = { sac = 3, init_level = 28 }
+FinesseWeapons = { sac = 3, init_level = 28 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 3, d_var = 0.5, base_armor = 19, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 19, armor_vs_cold = 15, armor_vs_fire = 17, armor_vs_acid = 21, armor_vs_electric = 27, bh = 1, hlf = 0.4, hrf = 0.4, hlb = 0.4, hrb = 0.4 }
+Chest = { d_type = 4, d_var = 0.5, base_armor = 19, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 19, armor_vs_cold = 15, armor_vs_fire = 17, armor_vs_acid = 21, armor_vs_electric = 27, bh = 2, hlf = 0.6, mlf = 0.5, hrf = 0.6, mrf = 0.5, hlb = 0.6, mlb = 0.5, hrb = 0.6, mrb = 0.5 }
+Abdomen = { d_type = 4, d_var = 0.5, base_armor = 19, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 19, armor_vs_cold = 15, armor_vs_fire = 17, armor_vs_acid = 21, armor_vs_electric = 27, bh = 3, mlf = 0.5, llf = 0.6, mrf = 0.5, lrf = 0.6, mlb = 0.5, llb = 0.6, mrb = 0.5, lrb = 0.6 }
+Claw = { d_type = 1, d_val = 5, d_var = 0.5, base_armor = 19, armor_vs_slash = 17, armor_vs_pierce = 17, armor_vs_bludgeon = 19, armor_vs_cold = 15, armor_vs_fire = 17, armor_vs_acid = 21, armor_vs_electric = 27, bh = 2, llf = 0.4, lrf = 0.4, llb = 0.4, lrb = 0.4 }
+
+[[weenie.texture_map]]
+index = 0
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 1
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 2
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 3
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 4
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 5
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 7
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 8
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 9
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 10
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 11
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 12
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 13
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 14
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 15
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 16
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 17
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 18
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 20
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 21
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 22
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 23
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 24
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 25
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 26
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 27
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 28
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 29
+old_id = 0x0500B702
+new_id = 0x0500B704
+
+[[weenie.texture_map]]
+index = 30
+old_id = 0x0500B702
+new_id = 0x0500B704

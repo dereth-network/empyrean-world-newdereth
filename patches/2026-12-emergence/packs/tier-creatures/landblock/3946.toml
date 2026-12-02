@@ -1,0 +1,71 @@
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73946D00
+class = 2530629
+cell = 0x3946000D
+at = [43.5333, 118.6, 89.1879]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73946D01
+class = 2530631
+cell = 0x39460018
+at = [64.0, 188.5, 95.334]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73946D02
+class = 2530643
+cell = 0x39460037
+at = [156.7333, 164.4333, 83.4173]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73946D03
+class = 2530644
+cell = 0x39460031
+at = [157.7, 7.1, 92.4079]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73946D04
+class = 2530646
+cell = 0x39460040
+at = [180.6, 171.7, 81.6617]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 6
+guid = 0x73946D05
+class = 2530686
+cell = 0x39460008
+at = [13.8, 180.0, 98.0961]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 6
+guid = 0x73946D06
+class = 2530687
+cell = 0x39460004
+at = [16.9, 87.6, 76.0295]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 6
+guid = 0x73946D07
+class = 2530686
+cell = 0x39460016
+at = [55.6, 138.6, 100.0783]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

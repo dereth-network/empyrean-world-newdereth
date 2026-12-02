@@ -1,0 +1,18 @@
+# Band 7 (levels 125-180): a chest's treasure, tier 7.
+[[treasure_death]]
+type = 2617
+tier = 7
+loot_quality_mod = 0.3
+unknown_chances = 19
+item_chance = 100
+item_max_amount = 1
+item_treasure_type_selection_chances = 1
+magic_item_chance = 100
+magic_item_min_amount = 3
+magic_item_max_amount = 5
+magic_item_treasure_type_selection_chances = 24
+mundane_item_chance = 100
+mundane_item_min_amount = 1
+mundane_item_max_amount = 2
+mundane_item_type_selection_chances = 7
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "end-of-retail type 1001, as New Dereth's band 7 chest treasure; one or two common items of every kind, not components alone" }

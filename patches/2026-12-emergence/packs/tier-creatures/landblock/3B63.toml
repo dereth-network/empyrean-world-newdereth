@@ -1,0 +1,35 @@
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x73B63D00
+class = 2530321
+cell = 0x3B630016
+at = [66.0, 142.7, 48.7147]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x73B63D01
+class = 2530330
+cell = 0x3B630020
+at = [94.9, 168.15, 44.2862]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x73B63D02
+class = 2500042
+cell = 0x3B630039
+at = [180.7, 8.3, 43.711]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 7
+guid = 0x73B63D03
+class = 2530395
+cell = 0x3B630033
+at = [149.6, 64.0, 41.4916]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

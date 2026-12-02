@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2134
+class_name = "scrollbludgeoningvolley3"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Bludgeoning Volley III"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell shoots three shock waves toward the target. Each wave does 8-15 points of bludgeoning damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003590
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000083

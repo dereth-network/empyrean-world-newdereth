@@ -1,0 +1,34 @@
+[[weenie]]
+class = 37326
+class_name = "ace37326-glyphofpersonappraisal"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 25
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 25
+StackUnitValue = 30000
+ItemUseable = 1
+Value = 30000
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.string]
+Name = "Glyph of Person Appraisal"
+PluralName = "Glyphs of Person Appraisal"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x0600690F
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x06005B28

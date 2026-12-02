@@ -1,0 +1,17 @@
+[[placement]]
+# Arramora camp, band 7
+guid = 0x73992D00
+class = 2530708
+cell = 0x39920013
+at = [50.7, 62.3, 7.1749]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 7
+guid = 0x73992D01
+class = 2540326
+cell = 0x3992002A
+at = [124.9, 31.7, 10.4333]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

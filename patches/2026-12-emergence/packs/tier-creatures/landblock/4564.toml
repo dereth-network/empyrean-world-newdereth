@@ -1,0 +1,71 @@
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x74564D00
+class = 2530359
+cell = 0x45640003
+at = [19.3, 49.1, 68.4376]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x74564D01
+class = 2530022
+cell = 0x45640017
+at = [49.0, 160.6, 78.905]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x74564D02
+class = 2530379
+cell = 0x4564001D
+at = [91.0, 110.9, 66.0484]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x74564D03
+class = 2530132
+cell = 0x45640028
+at = [111.0, 174.8, 71.5633]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x74564D04
+class = 2530376
+cell = 0x4564002A
+at = [127.7, 41.4, 75.0527]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 5
+guid = 0x74564D05
+class = 2530022
+cell = 0x4564003E
+at = [185.5, 128.5, 80.8136]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 6
+guid = 0x74564D06
+class = 2530391
+cell = 0x45640008
+at = [23.0, 180.2, 85.3641]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Winterhollows camp, band 6
+guid = 0x74564D07
+class = 2530391
+cell = 0x45640027
+at = [114.0, 167.1, 70.7285]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

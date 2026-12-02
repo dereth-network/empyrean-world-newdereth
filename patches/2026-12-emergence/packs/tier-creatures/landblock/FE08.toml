@@ -1,0 +1,17 @@
+[[placement]]
+# Esper Vault Vestibule, band 1
+guid = 0x7FE08D00
+class = 2540736
+cell = 0xFE08010B
+at = [4.4, 15.6, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Vault Vestibule boss, band 1
+guid = 0x7FE08D01
+class = 2540743
+cell = 0xFE08010B
+at = [4.4, 15.6, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

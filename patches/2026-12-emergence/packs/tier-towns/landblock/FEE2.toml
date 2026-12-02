@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal drudge-city-exit@05FA
+guid = 0x7FEE2A00
+class = 2700560
+cell = 0xFEE2016C
+at = [44.9020, 15.6350, -68.0080]
+rotation = [0.704000, 0.000000, 0.000000, 0.710200]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal drudge-city-north-exit@05FA
+guid = 0x7FEE2A01
+class = 2700560
+cell = 0xFEE20175
+at = [101.2600, 690.4800, -71.5500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

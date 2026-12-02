@@ -1,0 +1,8 @@
+[[placement]]
+# Basement Portal, band 4
+guid = 0x7FD73D00
+class = 2550672
+cell = 0xFD730102
+at = [15.600, 8.900, 30.290]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

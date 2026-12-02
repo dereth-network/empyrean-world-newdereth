@@ -1,0 +1,71 @@
+[[placement]]
+# Rings of Oriad camp, band 4
+guid = 0x7645AD00
+class = 2520547
+cell = 0x645A0004
+at = [3.0, 77.6, 15.0103]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD01
+class = 2520742
+cell = 0x645A0004
+at = [9.4, 75.0, 14.4246]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD02
+class = 2520743
+cell = 0x645A0008
+at = [23.1667, 174.8667, 11.048]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD03
+class = 2520745
+cell = 0x645A0009
+at = [29.1, 19.0, 13.0058]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD04
+class = 2520748
+cell = 0x645A0015
+at = [50.2, 98.0, 25.6392]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD05
+class = 2520752
+cell = 0x645A0018
+at = [65.4333, 175.4, 11.3585]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD06
+class = 2520757
+cell = 0x645A0030
+at = [121.2, 189.55, 11.048]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7645AD07
+class = 2520759
+cell = 0x645A0031
+at = [145.7, 8.8333, 11.0949]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

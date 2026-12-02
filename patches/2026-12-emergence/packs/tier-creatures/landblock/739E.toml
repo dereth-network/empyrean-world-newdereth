@@ -1,0 +1,17 @@
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x7739ED00
+class = 2500098
+cell = 0x739E002D
+at = [140.7, 106.5, 105.6431]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arwic Outlands camp, band 1
+guid = 0x7739ED01
+class = 2500149
+cell = 0x739E003B
+at = [174.6, 49.4, 106.9495]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

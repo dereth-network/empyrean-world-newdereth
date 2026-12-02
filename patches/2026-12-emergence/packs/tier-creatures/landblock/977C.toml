@@ -1,0 +1,17 @@
+[[placement]]
+# Kydi Delta camp, band 2
+guid = 0x7977CD00
+class = 2510257
+cell = 0x977C000D
+at = [46.2, 106.1, 2.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Delta camp, band 2
+guid = 0x7977CD01
+class = 2510218
+cell = 0x977C0021
+at = [112.2, 9.0, 13.5045]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

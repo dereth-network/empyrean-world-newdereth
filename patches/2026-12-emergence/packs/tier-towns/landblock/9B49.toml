@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal skyport-mine@BA58
+guid = 0x79B49A00
+class = 2700403
+cell = 0x9B49000E
+at = [36.9900, 121.3200, 15.5710]
+rotation = [0.965926, 0.000000, 0.000000, -0.258819]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,80 @@
+[[weenie]]
+class = 45436
+class_name = "ace45436-beardedaxeofsouiavey"
+type = "MeleeWeapon"
+last_modified = "2023-06-05 00:31:03"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 600
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+RareId = 195
+Value = 50000
+AccountRequirements = 1
+Damage = 62
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 45
+WeaponTime = 50
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 1800
+ItemMaxMana = 1800
+ItemDifficulty = 0
+Version = 2
+HookType = 2
+SlayerCreatureType = 31
+ImbuedEffect = 8
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 3
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.0
+DamageVariance = 0.4
+MaximumVelocity = 0.0
+WeaponDefense = 1.18
+DefaultScale = 1.1
+WeaponOffense = 1.18
+DamageMod = 1.0
+SlayerDamageBonus = 1.2
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Bearded Axe of Souia-Vey"
+LongDesc = "At the edge of the known world live the Souia-Vey, fierce warriors from the high steppes. Little is known of these people except that they were fierce and lethal warriors who sold their services as mercenaries and quick-striking raiders to the other nations of the Ironsea. Until recently it was widely believed that the Souia-Vey bartered or stole their weapons as they were thought to only possess rudimentary blacksmithing skills. The Bearded Axes of Souia-Vey, however, have been verified to have been smithed by the warriors of Souia-Vey themselves. Although the axes may appear primitive, they are of surprisingly sturdy construction and can easily penetrate the thickest of armors."
+
+[weenie.did]
+Setup = 0x0200136C
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000860
+Icon = 0x06005BC7
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+3965 = 2.0
+4325 = 2.0
+4395 = 2.0
+4661 = 2.0
+4686 = 2.0

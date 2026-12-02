@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal darkenfowl-pens-exit@06FC
+guid = 0x7FD0AA00
+class = 2700382
+cell = 0xFD0A019F
+at = [18.3300, -13.7900, -75.7100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal foultamer-exit@06FC
+guid = 0x7FD0AA01
+class = 2700382
+cell = 0xFD0A01D2
+at = [-66.0200, -104.7000, -119.9500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,9 @@
+# Lane L: loot.
+format_version = 1
+name = "tier-loot"
+version = "0.1.0"
+game = "ac1"
+license = "AGPL-3.0-only"
+authors = ["Dereth Network"]
+description = "Starting gear, death treasure and chest treasure by level band, and the chests placed."
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

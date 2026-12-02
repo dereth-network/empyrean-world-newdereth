@@ -1,0 +1,8 @@
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7BC80D00
+class = 2510780
+cell = 0xBC80002D
+at = [135.4, 113.9, 3.7463]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

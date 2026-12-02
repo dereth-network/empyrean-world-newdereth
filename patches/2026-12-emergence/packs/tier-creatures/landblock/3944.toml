@@ -1,0 +1,71 @@
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D00
+class = 2530628
+cell = 0x3944000E
+at = [40.475, 123.275, 86.3081]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D01
+class = 2530630
+cell = 0x39440011
+at = [55.7667, 7.2667, 85.0958]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D02
+class = 2530635
+cell = 0x3944001F
+at = [88.65, 164.525, 98.3088]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D03
+class = 2530636
+cell = 0x39440019
+at = [95.7667, 6.2667, 83.9729]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D04
+class = 2520992
+cell = 0x39440022
+at = [111.0, 47.2, 82.228]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D05
+class = 2530640
+cell = 0x3944002C
+at = [128.65, 73.45, 86.4827]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D06
+class = 2530645
+cell = 0x39440037
+at = [164.375, 152.75, 93.2134]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73944D07
+class = 2530647
+cell = 0x3944003A
+at = [176.9, 28.3, 139.496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

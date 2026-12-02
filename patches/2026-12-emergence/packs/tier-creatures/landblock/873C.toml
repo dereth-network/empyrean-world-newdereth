@@ -1,0 +1,35 @@
+[[placement]]
+# Knorr Ramparts camp, band 7
+guid = 0x7873CD00
+class = 2540548
+cell = 0x873C0004
+at = [17.1, 85.7, 2.86]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Ramparts camp, band 7
+guid = 0x7873CD01
+class = 2540691
+cell = 0x873C0014
+at = [62.1, 95.7, 3.2275]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Ramparts camp, band 7
+guid = 0x7873CD02
+class = 2540704
+cell = 0x873C0014
+at = [62.1, 95.7, 3.2275]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Ramparts camp, band 7
+guid = 0x7873CD03
+class = 2540711
+cell = 0x873C0014
+at = [62.1, 95.7, 3.2275]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

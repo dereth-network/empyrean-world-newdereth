@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal bi-omishan-exit@04A9
+guid = 0x7FEA9A00
+class = 2700571
+cell = 0xFEA90100
+at = [15.8000, 12.4000, 182.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

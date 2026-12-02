@@ -1,0 +1,8 @@
+[[placement]]
+# Gurog camp, Nepeth Strata: band 5 chest, at its spawn point
+guid = 0x7485BB00
+class = 2610005
+cell = 0x485B002C
+at = [122.0, 89.6, 114.9]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

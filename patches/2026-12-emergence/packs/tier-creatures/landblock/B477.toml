@@ -1,0 +1,62 @@
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B477D00
+class = 2520507
+cell = 0xB477000D
+at = [29.075, 118.25, 17.2704]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B477D01
+class = 2520508
+cell = 0xB4770009
+at = [28.0333, 15.9, 16.9124]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B477D02
+class = 2520459
+cell = 0xB477000A
+at = [42.4333, 47.3667, 22.1367]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B477D03
+class = 2510463
+cell = 0xB4770016
+at = [61.3, 130.0, 12.0538]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B477D04
+class = 2510463
+cell = 0xB477001A
+at = [90.0, 24.9, 24.5496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B477D05
+class = 2510668
+cell = 0xB477002C
+at = [141.4, 88.0, 15.7005]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 4
+guid = 0x7B477D06
+class = 2520534
+cell = 0xB477000B
+at = [42.1, 49.0, 22.6638]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

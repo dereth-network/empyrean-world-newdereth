@@ -1,0 +1,8 @@
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x78885D00
+class = 2500490
+cell = 0x88850025
+at = [107.6, 101.0, 158.7756]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

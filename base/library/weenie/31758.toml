@@ -1,0 +1,54 @@
+[[weenie]]
+class = 31758
+class_name = "ace31758-frostdericostblade"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 2
+EncumbranceVal = 550
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 128
+Value = 450
+Damage = 10
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 45
+WeaponTime = 30
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+TsysMutationData = 101254914
+WeaponType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.5
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 0.75
+WeaponOffense = 1.0
+DamageMod = 1.0
+WeaponMissileDefense = 1.0
+WeaponMagicDefense = 1.0
+
+[weenie.string]
+Name = "Frost Dericost Blade"
+
+[weenie.did]
+Setup = 0x02001452
+SoundTable = 0x20000014
+PaletteBase = 0x04001E9C
+ClothingBase = 0x10000629
+Icon = 0x06006086
+PhysicsEffectTable = 0x3400002B

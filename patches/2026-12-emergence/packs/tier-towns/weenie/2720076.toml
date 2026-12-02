@@ -1,0 +1,323 @@
+[[weenie]]
+class = 2720076
+class_name = "seldatheweaponsmith2720076"
+type = "Vendor"
+last_modified = "2021-11-01 00:00:00"
+
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 7
+ArmorType = 0
+MerchandiseItemTypes = 1074004227
+MerchandiseMinValue = 0
+MerchandiseMaxValue = 1000000
+PhysicsState = 2098200
+VendorHappyMean = 1000
+VendorHappyVariance = 500
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+XpOverride = 133
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+DealMagicalItems = true
+ReportCollisionsAsEnvironment = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+ResetInterval = 300.0
+ArmorModVsSlash = 0.9
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.6
+BuyPrice = 0.95
+SellPrice = 1.25
+UseRadius = 6.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ObviousRadarRange = 10.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Selda the Weaponsmith"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Blacksmith"
+
+TownName = "Rithwic"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 80 }
+Endurance = { init_level = 70 }
+Quickness = { init_level = 50 }
+Coordination = { init_level = 70 }
+Focus = { init_level = 30 }
+Self = { init_level = 30 }
+
+[weenie.vital]
+MaxHealth = { init_level = 60, current_level = 95 }
+MaxStamina = { init_level = 75, current_level = 145 }
+MaxMana = { init_level = 40, current_level = 70 }
+
+[weenie.body_part]
+Head = { d_type = 4, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 2, d_var = 0.75, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 2, d_var = 0.75, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 303
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 124
+palette = 8
+shade = 0.67
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 117
+palette = 8
+shade = 0.67
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 132
+palette = 7
+shade = 0.33
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 10696
+palette = 4
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 35
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 551
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 554
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 413
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 414
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 55
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 415
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2605
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 108
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 80
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 416
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 85
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 46
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 116
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 38
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 42
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 723
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 59
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 63
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 68
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 112
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 84
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 89
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 91
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 4190
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 314
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 316
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 303
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 331
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 22168
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 352
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 348
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 315
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2621
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2622
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 2623
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 45683
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 45684
+stack_size = -1

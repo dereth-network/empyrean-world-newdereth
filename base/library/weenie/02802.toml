@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2802
+class_name = "scrollbrittlemail2"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Brittlemail II"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell worsens a shield or piece of armor's armor value by 50 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003431
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000005D0

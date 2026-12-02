@@ -1,0 +1,33 @@
+[[weenie]]
+class = 2880100
+class_name = "ndqashcrystal"
+type = "Stackable"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 5
+Mass = 5
+ValidLocations = 0
+ItemUseable = 1
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 1
+Value = 1
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Ash Crystal"
+PluralName = "Ash Crystals"
+ShortDesc = "Gathered near The Aerie for Odile Marsh."
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+Icon = 0x0600105A
+PhysicsEffectTable = 0x3400002B

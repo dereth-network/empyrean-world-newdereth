@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal s-1@FEFA
+guid = 0x7FDA6A00
+class = 2700370
+cell = 0xFDA60100
+at = [8.9000, 22.2000, 29.0500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Calla the Archmage, Cragstone
+guid = 0x7FDA6A01
+class = 2720052
+cell = 0xFDA60100
+at = [12.8000, 19.5500, 29.2100]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal ikeras-weapon-exit@FCFD
+guid = 0x7FDA1A00
+class = 2700698
+cell = 0xFDA10100
+at = [-125.5720, 113.1810, -85.2680]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Kira the Weaponsmith, Ikeras
+guid = 0x7FDA1A01
+class = 2720160
+cell = 0xFDA10100
+at = [-121.5720, 109.0310, -85.0200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

@@ -1,0 +1,17 @@
+[[placement]]
+# Rithwic Crypt: band 1 chest, where retail kept a chest
+guid = 0x701CDB00
+class = 2610001
+cell = 0x01CD0117
+at = [46.3837, -53.7113, -5.995]
+rotation = [0.23898, 0.0, 0.0, 0.971025]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rithwic Crypt: band 1 chest, where retail kept a chest
+guid = 0x701CDB01
+class = 2610001
+cell = 0x01CD013C
+at = [40.1973, 2.93066, 0.0]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

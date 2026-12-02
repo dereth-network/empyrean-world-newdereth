@@ -1,0 +1,36 @@
+[[placement]]
+# AC2 portal hod-exit@06DE
+guid = 0x7FEF1A00
+class = 2700637
+cell = 0xFEF10101
+at = [18.0000, -4.0000, 30.9500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal hod-west@06DE
+guid = 0x7FEF1A01
+class = 2700638
+cell = 0xFEF1026C
+at = [-17.0000, -84.0000, 11.4500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal hod-south@06DE
+guid = 0x7FEF1A02
+class = 2700639
+cell = 0xFEF1026E
+at = [16.0000, -117.0000, 10.4500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal hod-east@06DE
+guid = 0x7FEF1A03
+class = 2700640
+cell = 0xFEF1026A
+at = [51.0000, -84.0000, 11.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

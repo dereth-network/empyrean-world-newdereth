@@ -1,0 +1,8 @@
+[[placement]]
+# Keidelur: Sten Halvor
+guid = 0x75A56C00
+class = 2850030
+cell = 0x5A56003F
+at = [185.2500, 144.2500, 165.5460]
+rotation = [1.000000, 0.000000, 0.000000, -0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

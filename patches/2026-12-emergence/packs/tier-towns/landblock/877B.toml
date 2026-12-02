@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal s-f@A394
+guid = 0x7877BA00
+class = 2700291
+cell = 0x877B0034
+at = [166.4910, 76.0002, 18.9100]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cavendo-armor-door@A294
+guid = 0x7877BA01
+class = 2700675
+cell = 0x877B0016
+at = [55.3500, 121.5200, 19.2570]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }

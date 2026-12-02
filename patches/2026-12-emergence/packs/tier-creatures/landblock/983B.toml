@@ -1,0 +1,17 @@
+[[placement]]
+# Knorr Ramparts camp, band 7
+guid = 0x7983BD00
+class = 2540574
+cell = 0x983B0020
+at = [91.412, 185.6, 9.3553]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Ramparts camp, band 8
+guid = 0x7983BD01
+class = 2540585
+cell = 0x983B001F
+at = [79.34, 160.6, 12.1044]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

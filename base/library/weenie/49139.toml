@@ -1,0 +1,70 @@
+[[weenie]]
+class = 49139
+class_name = "ace49139-wasp"
+type = "CombatPet"
+last_modified = "2022-12-04 19:04:52"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 9
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 125
+TargetingTactic = 64
+PhysicsState = 1036
+ShowableOnRadar = 1
+Lifespan = 43
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+VisualAwarenessRange = 25.0
+DefaultScale = 1.1
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "Wasp"
+
+[weenie.did]
+Setup = 0x02001121
+MotionTable = 0x09000167
+SoundTable = 0x2000000E
+CombatTable = 0x30000000
+PaletteBase = 0x040018FE
+ClothingBase = 0x10000564
+Icon = 0x0600103A
+PhysicsEffectTable = 0x34000022
+
+[weenie.attribute]
+Strength = { init_level = 190 }
+Endurance = { init_level = 220 }
+Quickness = { init_level = 230 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 150 }
+Self = { init_level = 150 }
+
+[weenie.vital]
+MaxHealth = { init_level = 760, current_level = 870 }
+MaxStamina = { init_level = 900, current_level = 1120 }
+MaxMana = { init_level = 600, current_level = 750 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 430, last_used_time = 313.36962890625 }
+MissileDefense = { sac = 3, init_level = 430, last_used_time = 313.36962890625 }
+MagicDefense = { sac = 3, init_level = 430, last_used_time = 313.36962890625 }
+Deception = { sac = 3, init_level = 430, last_used_time = 313.36962890625 }
+LightWeapons = { sac = 3, init_level = 430, last_used_time = 313.36962890625 }
+SneakAttack = { sac = 3, init_level = 430, last_used_time = 313.36962890625 }
+
+[weenie.body_part]
+Head = { d_type = 32, d_val = 125, d_var = 0.5, base_armor = 430, armor_vs_slash = 430, armor_vs_pierce = 430, armor_vs_bludgeon = 430, armor_vs_cold = 430, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 430, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 32, base_armor = 430, armor_vs_slash = 430, armor_vs_pierce = 430, armor_vs_bludgeon = 430, armor_vs_cold = 430, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 430, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 32, d_val = 125, d_var = 0.75, base_armor = 430, armor_vs_slash = 430, armor_vs_pierce = 430, armor_vs_bludgeon = 430, armor_vs_cold = 430, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 430, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 32, base_armor = 430, armor_vs_slash = 430, armor_vs_pierce = 430, armor_vs_bludgeon = 430, armor_vs_cold = 430, armor_vs_fire = 430, armor_vs_acid = 430, armor_vs_electric = 430, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }

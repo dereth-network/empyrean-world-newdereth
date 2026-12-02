@@ -1,0 +1,51 @@
+[[weenie]]
+class = 42753
+class_name = "ace42753-haebreanhelm"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 20
+ClothingPriority = 16384
+EncumbranceVal = 600
+ValidLocations = 1
+ItemUseable = 1
+Value = 1185
+ArmorType = 32
+ArmorLevel = 150
+PhysicsState = 1044
+Version = 3
+HookPlacement = 103
+HookType = 2
+TsysMutationData = 168427780
+
+[weenie.bool]
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+Shade = 0.893
+ArmorModVsSlash = 1.3
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.4
+BulkMod = 0.8
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Haebrean Helm"
+
+[weenie.did]
+Setup = 0x0200122A
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007A9
+Icon = 0x06006CA4
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032

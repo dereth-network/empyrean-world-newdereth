@@ -1,0 +1,242 @@
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D00
+class = 2550677
+cell = 0xFD760105
+at = [24.068, 6.518, 40.265]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D01
+class = 2550677
+cell = 0xFD760110
+at = [-59.000, 16.000, 50.152]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D02
+class = 2550677
+cell = 0xFD76011B
+at = [-69.000, -29.000, 49.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D03
+class = 2550677
+cell = 0xFD760123
+at = [-57.301, 1.362, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D04
+class = 2550677
+cell = 0xFD760131
+at = [-78.617, -8.679, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D05
+class = 2550677
+cell = 0xFD76013C
+at = [30.191, 81.588, 50.136]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D06
+class = 2550677
+cell = 0xFD760147
+at = [41.000, 91.000, 40.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D07
+class = 2550677
+cell = 0xFD760152
+at = [40.617, 60.679, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D08
+class = 2550677
+cell = 0xFD76015D
+at = [51.000, 61.000, 40.140]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D09
+class = 2550677
+cell = 0xFD760168
+at = [61.000, 91.000, 40.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D0A
+class = 2550677
+cell = 0xFD760173
+at = [71.500, 81.000, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D0B
+class = 2550677
+cell = 0xFD76017E
+at = [62.663, 112.111, 39.250]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D0C
+class = 2550677
+cell = 0xFD760181
+at = [62.000, 101.000, 49.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D0D
+class = 2550677
+cell = 0xFD760194
+at = [17.111, -52.337, 50.250]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D0E
+class = 2550677
+cell = 0xFD76019F
+at = [6.000, -44.000, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D0F
+class = 2550677
+cell = 0xFD7601AA
+at = [25.617, -64.321, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D10
+class = 2550677
+cell = 0xFD7601B5
+at = [86.518, 27.932, 62.265]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D11
+class = 2550677
+cell = 0xFD7601C0
+at = [66.000, 46.000, 71.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D12
+class = 2550677
+cell = 0xFD7601CB
+at = [-4.000, -19.000, 40.135]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D13
+class = 2550677
+cell = 0xFD7601FB
+at = [-14.438, 17.135, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D14
+class = 2550677
+cell = 0xFD7601E1
+at = [5.412, -4.809, 50.136]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D15
+class = 2550677
+cell = 0xFD7601EC
+at = [6.000, 46.000, 50.140]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D16
+class = 2550677
+cell = 0xFD7601F7
+at = [5.617, -4.321, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D17
+class = 2550677
+cell = 0xFD760202
+at = [26.000, 36.000, 59.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D18
+class = 2550677
+cell = 0xFD76020D
+at = [8.494, 17.667, 50.562]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary, band 3
+guid = 0x7FD76D19
+class = 2550677
+cell = 0xFD760218
+at = [91.000, -14.000, 40.154]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary boss, band 3
+guid = 0x7FD76D1A
+class = 2550678
+cell = 0xFD76017E
+at = [62.663, 112.111, 39.250]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

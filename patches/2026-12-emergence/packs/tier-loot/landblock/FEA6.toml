@@ -1,0 +1,8 @@
+[[placement]]
+# Dungeon 04A2: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FEA6B00
+class = 2610003
+cell = 0xFEA601C8
+at = [80.835, 524.57, -51.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

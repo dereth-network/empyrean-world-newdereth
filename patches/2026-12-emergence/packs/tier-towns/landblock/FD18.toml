@@ -1,0 +1,81 @@
+[[placement]]
+# AC2 portal foremans-office-back@07C5
+guid = 0x7FD18A00
+class = 2700409
+cell = 0xFD180136
+at = [-29.0000, -33.0000, 45.3000]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal maintenance@07C5
+guid = 0x7FD18A01
+class = 2700410
+cell = 0xFD180125
+at = [30.1200, 48.1200, 63.2500]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal vent-shaft-back@07C5
+guid = 0x7FD18A02
+class = 2700411
+cell = 0xFD180138
+at = [51.8100, 66.3700, 61.4500]
+rotation = [-0.675590, 0.000000, 0.000000, 0.737277]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal sluice-gates@07C5
+guid = 0x7FD18A03
+class = 2700412
+cell = 0xFD180138
+at = [63.6890, 71.7370, 61.0600]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chiefs-workshop@07C5
+guid = 0x7FD18A04
+class = 2700413
+cell = 0xFD180137
+at = [78.8000, 66.2000, 61.4300]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal maintenance-back@07C5
+guid = 0x7FD18A05
+class = 2700414
+cell = 0xFD180160
+at = [111.0000, 66.1000, 61.2400]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ore-processing@07C5
+guid = 0x7FD18A06
+class = 2700415
+cell = 0xFD180157
+at = [146.0400, 30.3800, 61.3600]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chiefs-workshop-back@07C5
+guid = 0x7FD18A07
+class = 2700416
+cell = 0xFD180158
+at = [145.2000, 3.3000, 61.2100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal smiths-chambers@07C5
+guid = 0x7FD18A08
+class = 2700417
+cell = 0xFD180151
+at = [145.2000, -35.7000, 61.1700]
+rotation = [-1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

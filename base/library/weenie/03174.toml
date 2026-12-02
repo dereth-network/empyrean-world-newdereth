@@ -1,0 +1,34 @@
+[[weenie]]
+class = 3174
+class_name = "scrollbowineptitude3"
+type = "Scroll"
+last_modified = "2022-12-28 05:57:21"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = false
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Missile Weapon Ineptitude Other III"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "Inscribed spell: Missile Weapon Ineptitude Other III\nDecreases the target's Missile Weapons skill by 20 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003362
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000001DB

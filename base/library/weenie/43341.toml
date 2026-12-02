@@ -1,0 +1,36 @@
+[[weenie]]
+class = 43341
+class_name = "ace43341-scrollofweakeningcurseiv"
+type = "Scroll"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ItemUseable = 8
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Weakening Curse IV"
+Use = "Use this item to attempt to learn its spell."
+ShortDesc = "A magic scroll."
+LongDesc = "Inscribed spell: Weakening Curse IV\nDecreases the target's damage rating by 6."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06006E76
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00001506

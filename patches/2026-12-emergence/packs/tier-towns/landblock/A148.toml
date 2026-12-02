@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal s-9@C156
+guid = 0x7A148A00
+class = 2700302
+cell = 0xA148001B
+at = [90.5029, 67.8747, 1.5000]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to the nearest floor a player reaches, owner #1515" }
+

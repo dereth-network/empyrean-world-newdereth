@@ -1,0 +1,17 @@
+[[placement]]
+# The Aerie: Signal Stone 3 (The Rampart Watch)
+guid = 0x79B41C00
+class = 2870212
+cell = 0x9B410035
+at = [161.141, 97.293, 4.941]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Aerie: Line Stone 3 (The Desolation Line)
+guid = 0x79B41C01
+class = 2880212
+cell = 0x9B410026
+at = [100.526, 140.0, 1.612]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

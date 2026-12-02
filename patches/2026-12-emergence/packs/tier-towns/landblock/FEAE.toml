@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal lair-ugruk-exit@04B0
+guid = 0x7FEAEA00
+class = 2700381
+cell = 0xFEAE0100
+at = [18.2100, 14.8700, 100.4990]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: on its floor, clear of the walls, owner #1529" }
+

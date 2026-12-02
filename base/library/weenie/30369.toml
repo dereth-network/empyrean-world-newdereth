@@ -1,0 +1,79 @@
+[[weenie]]
+class = 30369
+class_name = "bootsraretracker"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 1
+ClothingPriority = 65536
+EncumbranceVal = 200
+Mass = 90
+ValidLocations = 256
+ItemUseable = 1
+RareId = 225
+Value = 50000
+AccountRequirements = 1
+ArmorType = 2
+ArmorLevel = 500
+Damage = 6
+DamageType = 4
+PhysicsState = 1044
+ItemSpellcraft = 325
+ItemCurMana = 6000
+ItemMaxMana = 6000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookPlacement = 103
+HookType = 1
+TsysMutationData = 118162702
+EquipmentSetId = 40
+ItemMaxLevel = 50
+ItemXpStyle = 1
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Retained = false
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.3
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 1.2
+ArmorModVsFire = 1.2
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 0.9
+BulkMod = 1.67
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Tracker Boots"
+LongDesc = "These boots are made from finest Auroch leather. Soft and supple, they are the ultimate in style and comfort. Far from just being stylish, these boots allow the user to move speedily and effortlessly over any terrain."
+
+[weenie.did]
+Setup = 0x02001379
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100005E5
+Icon = 0x06005BF1
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4019 = 2.0
+4407 = 2.0
+4710 = 2.0

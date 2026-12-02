@@ -1,0 +1,44 @@
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x77F99D00
+class = 2500172
+cell = 0x7F990004
+at = [15.0, 90.1, 1.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x77F99D01
+class = 2500174
+cell = 0x7F99001C
+at = [85.6, 80.75, 1.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x77F99D02
+class = 2500170
+cell = 0x7F99002C
+at = [140.1, 76.7, 12.651]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x77F99D03
+class = 2500177
+cell = 0x7F990036
+at = [144.8, 130.7, 1.345]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x77F99D04
+class = 2500120
+cell = 0x7F990031
+at = [158.4, 21.6, 33.81]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

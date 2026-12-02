@@ -1,0 +1,17 @@
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A08DD00
+class = 2510992
+cell = 0xA08D0005
+at = [4.7333, 115.4333, 50.8713]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A08DD01
+class = 2510993
+cell = 0xA08D0010
+at = [47.75, 185.675, 21.0301]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

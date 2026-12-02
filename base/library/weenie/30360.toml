@@ -1,0 +1,53 @@
+[[weenie]]
+class = 30360
+class_name = "ringrarechannelling"
+type = "Generic"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 1
+EncumbranceVal = 15
+Mass = 90
+ValidLocations = 786432
+ItemUseable = 1
+RareId = 231
+Value = 50000
+AccountRequirements = 1
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 3000
+ItemMaxMana = 3000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+TsysMutationData = 118162702
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+DefaultScale = 0.5
+
+[weenie.string]
+Name = "Ring of Channeling"
+LongDesc = "Those who have power are always seeking to gain more at any cost. The power of this ring is to channel physical traits into magical traits."
+
+[weenie.did]
+Setup = 0x02000103
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005BE6
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4227 = 2.0
+4329 = 2.0
+4494 = 2.0
+4602 = 2.0
+4705 = 2.0

@@ -1,0 +1,63 @@
+[[placement]]
+# AC2 portal atl-out@048F
+guid = 0x7FE93A00
+class = 2700594
+cell = 0xFE930100
+at = [16.0000, 25.5000, 30.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-tower-1@048F
+guid = 0x7FE93A01
+class = 2700596
+cell = 0xFE9301E4
+at = [96.1300, -131.2000, 30.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-tower-2@048F
+guid = 0x7FE93A02
+class = 2700597
+cell = 0xFE9301EB
+at = [123.2200, -104.2700, 40.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-tower-3@048F
+guid = 0x7FE93A03
+class = 2700598
+cell = 0xFE9301F1
+at = [95.9200, -76.6500, 50.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-tower-4@048F
+guid = 0x7FE93A04
+class = 2700599
+cell = 0xFE9301E1
+at = [68.7700, -103.8900, 60.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-tower-5@048F
+guid = 0x7FE93A05
+class = 2700600
+cell = 0xFE9301E8
+at = [96.2200, -131.5600, 70.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-tower-6@048F
+guid = 0x7FE93A06
+class = 2700601
+cell = 0xFE9301EF
+at = [123.3400, -104.1400, 80.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

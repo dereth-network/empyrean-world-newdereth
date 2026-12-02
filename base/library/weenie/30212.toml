@@ -1,0 +1,54 @@
+[[weenie]]
+class = 30212
+class_name = "gemrarevolatilehermeticlink"
+type = "Gem"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 39
+EncumbranceVal = 5
+Mass = 5
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 0
+ItemUseable = 8
+RareId = 58
+UiEffects = 1
+Value = 0
+AccountRequirements = 1
+Bonded = -1
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 325
+ItemCurMana = 10000
+ItemMaxMana = 10000
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 11
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+RareUsesTimer = true
+
+[weenie.string]
+Name = "Pearl of Hermetic Linking"
+Use = "Using this gem will confer upon an equipped casting device a 100 percent Mana Conversion bonus for 15 minutes."
+PluralName = "Pearls of Hermetic Linking"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000010B
+Icon = 0x06005B67
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000E7D
+IconOverlay = 0x06005B42
+IconUnderlay = 0x06005B0C

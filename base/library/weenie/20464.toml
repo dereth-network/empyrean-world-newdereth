@@ -1,0 +1,30 @@
+[[weenie]]
+class = 20464
+class_name = "scrollwhirlingbladestreak7"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 2000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Rending Wind"
+ShortDesc = "When learned, this spell sends a magical blade streaking towards the target. The bolt does 40-80 points of slashing damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x060035A4
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000863

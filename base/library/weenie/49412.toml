@@ -1,0 +1,76 @@
+[[weenie]]
+class = 49412
+class_name = "ace49412-spectre"
+type = "CombatPet"
+last_modified = "2022-12-04 19:04:52"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 77
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 150
+TargetingTactic = 64
+PhysicsState = 1036
+ShowableOnRadar = 1
+Lifespan = 43
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+VisualAwarenessRange = 25.0
+DefaultScale = 0.9
+Translucency = 0.5
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "Spectre"
+
+[weenie.did]
+Setup = 0x02001120
+MotionTable = 0x09000166
+SoundTable = 0x200000B6
+CombatTable = 0x30000000
+PaletteBase = 0x040018F3
+ClothingBase = 0x10000563
+Icon = 0x06003447
+PhysicsEffectTable = 0x340000AB
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 170 }
+Self = { init_level = 170 }
+
+[weenie.vital]
+MaxHealth = { init_level = 800, current_level = 920 }
+MaxStamina = { init_level = 950, current_level = 1190 }
+MaxMana = { init_level = 650, current_level = 820 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 475, last_used_time = 313.36962890625 }
+MissileDefense = { sac = 3, init_level = 475, last_used_time = 313.36962890625 }
+MagicDefense = { sac = 3, init_level = 475, last_used_time = 313.36962890625 }
+Deception = { sac = 3, init_level = 475, last_used_time = 313.36962890625 }
+LightWeapons = { sac = 3, init_level = 475, last_used_time = 313.36962890625 }
+SneakAttack = { sac = 3, init_level = 475, last_used_time = 313.36962890625 }
+
+[weenie.body_part]
+Head = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 1, hlf = 0.23, mlf = 0.3, hrf = 0.23, mrf = 0.3, hlb = 0.23, mlb = 0.3, hrb = 0.23, mrb = 0.3 }
+LowerArm = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 16, d_val = 262, d_var = 0.75, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 16, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 16, d_val = 262, d_var = 0.75, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }

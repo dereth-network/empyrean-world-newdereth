@@ -1,0 +1,26 @@
+[[placement]]
+# Arwic Outlands camp, band 1
+guid = 0x76A91D00
+class = 2500260
+cell = 0x6A910005
+at = [19.65, 119.35, 31.5703]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arwic Outlands camp, band 1
+guid = 0x76A91D01
+class = 2500099
+cell = 0x6A91000D
+at = [46.5, 113.2, 29.1003]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arwic Outlands camp, band 1
+guid = 0x76A91D02
+class = 2500261
+cell = 0x6A910022
+at = [112.6, 43.5, 34.6855]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

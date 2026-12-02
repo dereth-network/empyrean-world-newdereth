@@ -1,0 +1,62 @@
+[[placement]]
+# Farali Wasteland camp, band 3
+guid = 0x7CB8BD00
+class = 2510739
+cell = 0xCB8B000B
+at = [24.6, 53.6, 7.7381]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7CB8BD01
+class = 2510924
+cell = 0xCB8B0004
+at = [9.8, 87.0, 2.4209]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7CB8BD02
+class = 2510926
+cell = 0xCB8B0004
+at = [12.7, 88.6, 2.5819]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7CB8BD03
+class = 2510927
+cell = 0xCB8B0009
+at = [26.2, 12.4, 10.8673]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7CB8BD04
+class = 2510882
+cell = 0xCB8B000E
+at = [43.2, 135.5, 2.9451]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7CB8BD05
+class = 2510929
+cell = 0xCB8B0011
+at = [64.8, 19.7, 5.0151]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7CB8BD06
+class = 2510932
+cell = 0xCB8B0040
+at = [175.65, 178.9, 5.4345]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

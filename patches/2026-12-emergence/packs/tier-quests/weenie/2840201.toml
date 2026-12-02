@@ -1,0 +1,72 @@
+[[weenie]]
+class = 2840201
+class_name = "ndqskyironoutcrop"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 32
+PhysicsState = 1048
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+UseRadius = 3.0
+DefaultScale = 3.0
+
+[weenie.string]
+Name = "Skyiron Outcrop"
+
+[weenie.did]
+Setup = 0x02000309
+Icon = 0x060013D5
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b4_gather_spot2"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b4_gather_spot2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have taken what you can from here for now. Try again in a few minutes."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b4_gather_spot2"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You gather what you can."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2840100
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ndq_b4_gather_spot2"

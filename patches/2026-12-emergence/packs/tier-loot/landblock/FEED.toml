@@ -1,0 +1,17 @@
+[[placement]]
+# Dungeon 06C8: band 4 chest, on the floor of a room its creatures leave free
+guid = 0x7FEEDB00
+class = 2610004
+cell = 0xFEED01C9
+at = [-148.035, -458.624, 147.869]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 06C8: band 4 chest, on the floor of a room its creatures leave free
+guid = 0x7FEEDB01
+class = 2610004
+cell = 0xFEED015A
+at = [-407.91, -44.52, 212.86]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

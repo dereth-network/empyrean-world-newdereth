@@ -1,0 +1,8 @@
+[[placement]]
+# Molwirth: Corbin Ashgrove
+guid = 0x76B78C00
+class = 2820010
+cell = 0x6B780018
+at = [49.0040, 170.3200, 100.2340]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

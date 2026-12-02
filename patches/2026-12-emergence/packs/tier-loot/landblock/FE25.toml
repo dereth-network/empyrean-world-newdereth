@@ -1,0 +1,8 @@
+[[placement]]
+# Vesayan Isles Vault Dungeon: band 4 chest, on the floor of a room its creatures leave free
+guid = 0x7FE25B00
+class = 2610004
+cell = 0xFE2501BA
+at = [2.406, 87.406, -91.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

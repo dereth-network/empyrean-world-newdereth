@@ -1,0 +1,8 @@
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x75167D00
+class = 2520575
+cell = 0x5167003A
+at = [174.9, 46.4, 46.5231]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

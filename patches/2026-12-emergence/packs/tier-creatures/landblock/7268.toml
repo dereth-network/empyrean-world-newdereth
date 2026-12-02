@@ -1,0 +1,8 @@
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77268D00
+class = 2500870
+cell = 0x7268002E
+at = [136.0, 126.9, 3.8328]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,8 @@
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74458D00
+class = 2530328
+cell = 0x4458001D
+at = [85.0, 114.6, 110.7412]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

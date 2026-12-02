@@ -1,0 +1,31 @@
+[[weenie]]
+class = 8940
+class_name = "scrollfroststreak6"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Frost Streak VI"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell sends a bolt of cold streaking towards the target. The bolt does 32-60 points of cold damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003598
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000715

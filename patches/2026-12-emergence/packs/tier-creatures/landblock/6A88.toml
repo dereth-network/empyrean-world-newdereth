@@ -1,0 +1,26 @@
+[[placement]]
+# Cragstone camp, band 1
+guid = 0x76A88D00
+class = 2500363
+cell = 0x6A880032
+at = [159.4, 38.4, 28.177]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cragstone camp, band 2
+guid = 0x76A88D01
+class = 2500365
+cell = 0x6A880007
+at = [6.7, 160.9, 28.3978]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cragstone camp, band 2
+guid = 0x76A88D02
+class = 2500365
+cell = 0x6A880001
+at = [19.4, 1.4, 39.6572]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

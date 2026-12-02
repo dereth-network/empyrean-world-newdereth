@@ -1,0 +1,126 @@
+[[placement]]
+# AC2 portal s-25@859D
+guid = 0x76E83A00
+class = 2700264
+cell = 0x6E83003D
+at = [179.5262, 115.9144, 37.0210]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Osteth loop, Rithwic to Cragstone
+guid = 0x76E83A01
+class = 2710008
+cell = 0x6E830037
+at = [163.3129, 151.9174, 35.6400]
+rotation = [0.406097, 0.000000, 0.000000, -0.913830]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Osteth loop, Rithwic to Kehan
+guid = 0x76E83A02
+class = 2710013
+cell = 0x6E830037
+at = [159.6168, 146.0148, 35.6290]
+rotation = [0.558999, 0.000000, 0.000000, -0.829168]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Southern Osteth loop, Rithwic to Molwirth
+guid = 0x76E83A03
+class = 2710011
+cell = 0x6E830036
+at = [159.1445, 132.3070, 35.5500]
+rotation = [0.809429, 0.000000, 0.000000, -0.587218]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Southern Osteth loop, Rithwic to Cavendo
+guid = 0x76E83A04
+class = 2710015
+cell = 0x6E830036
+at = [158.1689, 139.2027, 35.5420]
+rotation = [0.694826, 0.000000, 0.000000, -0.719178]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Rosk the Provisioner, Rithwic
+guid = 0x76E83A05
+class = 2720075
+cell = 0x6E83003E
+at = [183.4070, 122.7640, 35.5460]
+rotation = [0.980785, 0.000000, 0.000000, -0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Tobin the Bowyer, Rithwic
+guid = 0x76E83A06
+class = 2720077
+cell = 0x6E83002E
+at = [137.4070, 121.7640, 35.5460]
+rotation = [0.980785, 0.000000, 0.000000, 0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ulla the Healer, Rithwic
+guid = 0x76E83A07
+class = 2720078
+cell = 0x6E83003F
+at = [188.4070, 150.7640, 35.5870]
+rotation = [0.341367, 0.000000, 0.000000, 0.939930]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Varn the Archmage, Rithwic
+guid = 0x76E83A08
+class = 2720079
+cell = 0x6E830027
+at = [116.4070, 159.7640, 25.7510]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Wenna the Tailor, Rithwic
+guid = 0x76E83A09
+class = 2720080
+cell = 0x6E830028
+at = [104.4070, 181.7640, 25.7510]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Yorick the Armorer, Rithwic
+guid = 0x76E83A0A
+class = 2720081
+cell = 0x6E830040
+at = [174.4070, 173.7640, 35.4840]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Zana the Jeweler, Rithwic
+guid = 0x76E83A0B
+class = 2720082
+cell = 0x6E830037
+at = [144.4070, 162.7640, 41.4010]
+rotation = [0.831470, 0.000000, 0.000000, 0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Edric Hollow, Rithwic
+guid = 0x76E83A0C
+class = 2730016
+cell = 0x6E830030
+at = [137.4070, 187.7640, 38.4510]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Jessa Larkmoor, Rithwic
+guid = 0x76E83A0D
+class = 2730017
+cell = 0x6E830026
+at = [96.4070, 129.7640, 25.4770]
+rotation = [0.994791, 0.000000, 0.000000, -0.101932]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal outpost-exit@09C5
+guid = 0x7FD4CA00
+class = 2700485
+cell = 0xFD4C0119
+at = [-5.4200, 13.7800, 29.4500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal strike-portal@09C5
+guid = 0x7FD4CA01
+class = 2700486
+cell = 0xFD4C0118
+at = [204.0000, 36.2000, 9.4500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

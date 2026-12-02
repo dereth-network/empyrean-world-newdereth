@@ -1,0 +1,26 @@
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75C93D00
+class = 2500098
+cell = 0x5C930009
+at = [43.1, 11.1, 45.4759]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75C93D01
+class = 2500128
+cell = 0x5C930018
+at = [48.7, 183.4, 44.2092]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arwic Outlands camp, band 1
+guid = 0x75C93D02
+class = 2500233
+cell = 0x5C930038
+at = [161.1, 187.4, 49.0142]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,107 @@
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D00
+class = 2550346
+cell = 0xFD110114
+at = [-27.36, -14.02, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D01
+class = 2550347
+cell = 0xFD110118
+at = [-63.08, -31.89, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D02
+class = 2550346
+cell = 0xFD11011C
+at = [7.25, -30.44, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D03
+class = 2550348
+cell = 0xFD11011E
+at = [-62.77, -51.58, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D04
+class = 2550347
+cell = 0xFD110120
+at = [-1.41, -48.86, 30.43]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D05
+class = 2550347
+cell = 0xFD11014D
+at = [31.51, -70.32, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D06
+class = 2550346
+cell = 0xFD11012E
+at = [-47.64, -84.76, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D07
+class = 2550346
+cell = 0xFD11013C
+at = [-12.69, -91.97, 30.28]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D08
+class = 2550346
+cell = 0xFD11013D
+at = [3.81, -91.53, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D09
+class = 2550346
+cell = 0xFD110141
+at = [-48.41, -103.24, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House, band 5
+guid = 0x7FD11D0A
+class = 2550355
+cell = 0xFD11013A
+at = [-45.0, -94.1, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Magister's House boss, band 5
+guid = 0x7FD11D0B
+class = 2550350
+cell = 0xFD110141
+at = [-48.41, -103.24, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

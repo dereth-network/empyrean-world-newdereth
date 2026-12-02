@@ -1,0 +1,8 @@
+[[placement]]
+# Olthoi Tunnels: band 8 chest, on the floor of a room its creatures leave free
+guid = 0x7FD6BB00
+class = 2610008
+cell = 0xFD6B013D
+at = [-61.824, -192.388, 11.0]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,36 @@
+[[weenie]]
+class = 261
+class_name = "cheese"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 85
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 85
+StackUnitMass = 50
+StackUnitValue = 15
+ItemUseable = 8
+Value = 15
+BoosterEnum = 4
+BoostValue = 8
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Cheese"
+Use = "Use this item to eat it."
+PluralName = "Hunks of Cheese"
+
+[weenie.did]
+Setup = 0x020000F0
+SoundTable = 0x20000014
+Icon = 0x06001042
+PhysicsEffectTable = 0x3400002B

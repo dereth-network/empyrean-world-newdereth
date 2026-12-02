@@ -1,0 +1,17 @@
+[[placement]]
+# Gurokora: Brannoc Hale
+guid = 0x7414CC00
+class = 2850010
+cell = 0x414C0023
+at = [119.0620, 50.5170, 23.2290]
+rotation = [0.085264, 0.000000, 0.000000, 0.996358]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Gurokora: Frostroot Patch 1
+guid = 0x7414CC01
+class = 2850200
+cell = 0x414C0038
+at = [154.223, 168.815, 1.022]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

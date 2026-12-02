@@ -1,0 +1,17 @@
+[[placement]]
+# Heart Nexus: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FEEBB00
+class = 2610005
+cell = 0xFEEB016A
+at = [41.57, -356.174, 201.616]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FEEBB01
+class = 2610005
+cell = 0xFEEB011C
+at = [-177.804, -236.451, 210.741]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

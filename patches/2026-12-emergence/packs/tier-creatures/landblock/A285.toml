@@ -1,0 +1,53 @@
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A285D00
+class = 2510614
+cell = 0xA2850011
+at = [58.0, 23.5, 17.8]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A285D01
+class = 2510612
+cell = 0xA2850019
+at = [90.8, 23.3, 17.8]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A285D02
+class = 2510617
+cell = 0xA2850023
+at = [114.0, 59.2, 13.7514]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A285D03
+class = 2510612
+cell = 0xA285000E
+at = [42.7, 131.2, 7.919]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A285D04
+class = 2520014
+cell = 0xA2850026
+at = [99.5, 133.9, 1.0831]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7A285D05
+class = 2510843
+cell = 0xA2850006
+at = [11.4, 131.1, 11.6798]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

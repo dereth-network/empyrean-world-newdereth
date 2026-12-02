@@ -1,0 +1,12 @@
+# The splitting tool splits a copper pea into twenty copper scarabs.
+[[recipe]]
+id = 1720
+success_wcid = 686
+success_amount = 20
+success_message = "You split the copper pea."
+fail_message = "You fail to split the pea."
+success_destroy_target_chance = 1.0
+success_destroy_target_amount = 1
+fail_destroy_target_chance = 1.0
+fail_destroy_target_amount = 1
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "splits a scarab pea the loot drops" }

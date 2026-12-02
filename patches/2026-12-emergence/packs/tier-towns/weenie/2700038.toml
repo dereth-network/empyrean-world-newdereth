@@ -1,0 +1,32 @@
+[[weenie]]
+class = 2700038
+class_name = "ndtportal2700038"
+type = "Portal"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 65536
+ItemUseable = 32
+PhysicsState = 3084
+PortalBitmask = 1
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+LightsStatus = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Portal to Tou-Tou Vault (Vault Campaign, Level 30+)"
+
+[weenie.did]
+Setup = 0x0200BF03
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0xAE7B001A, at = [82.020, 24.980, 79.197], rotation = [0.713862, 0.000000, 0.000000, -0.700287] }

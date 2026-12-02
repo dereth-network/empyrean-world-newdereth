@@ -1,0 +1,53 @@
+[[placement]]
+# Linvak loop, Linvak Tukal to Caerlin Skyport
+guid = 0x74A5EA00
+class = 2710016
+cell = 0x4A5E001B
+at = [77.0085, 58.5343, 92.2110]
+rotation = [0.626428, 0.000000, 0.000000, 0.779479]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Linvak loop, Linvak Tukal to Arhovas
+guid = 0x74A5EA01
+class = 2710002
+cell = 0x4A5E001B
+at = [76.6465, 51.6280, 92.3580]
+rotation = [0.811195, 0.000000, 0.000000, 0.584775]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Gilda the Healer, Linvak Tukal
+guid = 0x74A5EA02
+class = 2720035
+cell = 0x4A5E0013
+at = [64.5630, 69.9870, 90.1120]
+rotation = [0.008771, 0.000000, 0.000000, 0.999962]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Isra the Tailor, Linvak Tukal
+guid = 0x74A5EA04
+class = 2720037
+cell = 0x4A5E0015
+at = [67.5630, 97.9870, 85.3520]
+rotation = [0.038377, 0.000000, 0.000000, 0.999263]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ysolde Vane, Linvak Tukal
+guid = 0x74A5EA07
+class = 2730008
+cell = 0x4A5E000D
+at = [47.5630, 111.9870, 77.2080]
+rotation = [0.144204, 0.000000, 0.000000, -0.989548]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Fara Amberly, Linvak Tukal
+guid = 0x74A5EA08
+class = 2730009
+cell = 0x4A5E0005
+at = [14.5630, 98.9870, 70.5450]
+rotation = [0.414678, 0.000000, 0.000000, -0.909968]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

@@ -1,0 +1,17 @@
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x7548AD00
+class = 2500121
+cell = 0x548A001B
+at = [75.6, 54.0, 47.0931]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x7548AD01
+class = 2500120
+cell = 0x548A0031
+at = [145.0, 15.1, 33.7553]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

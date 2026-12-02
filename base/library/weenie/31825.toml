@@ -1,0 +1,50 @@
+[[weenie]]
+class = 31825
+class_name = "ace31825-piercingbaton"
+type = "Caster"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 32768
+PaletteTemplate = 4
+EncumbranceVal = 50
+ValidLocations = 16777216
+ItemUseable = 6291461
+UiEffects = 2048
+Value = 350
+DamageType = 2
+DefaultCombatStyle = 512
+PhysicsState = 1044
+TargetType = 16
+HookPlacement = 103
+HookType = 2
+TsysMutationData = 84084483
+WeaponType = 0
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponDefense = 1.0
+DefaultScale = 1.5
+ManaConversionMod = 0.0
+WeaponMissileDefense = 1.0
+WeaponMagicDefense = 1.0
+ElementalDamageMod = 1.0
+
+[weenie.string]
+Name = "Piercing Baton"
+
+[weenie.did]
+Setup = 0x02001492
+SoundTable = 0x20000014
+PaletteBase = 0x04001E9C
+ClothingBase = 0x1000062A
+Icon = 0x06006090
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x400000E1
+TsysMutationFilter = 0x38000030

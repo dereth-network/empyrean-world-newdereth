@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal cf-violet-out@04C1
+guid = 0x7FEBFA00
+class = 2700625
+cell = 0xFEBF0116
+at = [-16.0100, 16.2100, 228.4500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

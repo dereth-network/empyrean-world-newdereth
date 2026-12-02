@@ -1,0 +1,308 @@
+[[weenie]]
+class = 2880020
+class_name = "ndqcaptainvey"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 20
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+UseRadius = 3.0
+ObviousRadarRange = 10.0
+
+[weenie.string]
+Name = "Captain Vey"
+Sex = "Male"
+HeritageGroup = "Aluvian"
+Template = "Townsperson"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 105 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 121
+palette = 93
+shade = 0.8
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b8_line_done@use"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b8_line_done@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The line still holds. Good."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b8_line_done@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b8_line_started@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b8_line_started@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Old line stones mark where the Desolation begins, and the dead walk past them now."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "Wake three of the stones, then put down fifteen of the undead that crossed."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ndq_b8_line_started"
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 3
+extent = 1.0
+message = "ndq_kill_undead_b8"
+amount = 0
+
+[[weenie.emote.action]]
+type = "AddContract"
+order = 4
+extent = 1.0
+stat = 2883
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b8_line_started@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b8_line_mark1@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b8_line_mark1@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A line stone still sleeps south-west of the Aerie."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b8_line_mark1@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b8_line_mark2@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b8_line_mark2@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A line stone still sleeps north-west of the Aerie."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b8_line_mark2@use"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b8_line_mark3@use"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b8_line_mark3@use"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A line stone still sleeps north-east of the Aerie."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b8_line_mark3@use"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ndq_kill_undead_b8@15"
+min = 15
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_kill_undead_b8@15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The line is drawn again. The Aerie thanks you. Take this."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+percent = 0.75
+min_64 = 493367712
+max_64 = 2542838550
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 19500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 3
+extent = 1.0
+wealth_rating = 8
+treasure_class = 5
+treasure_type = 2
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ndq_b8_line_started"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 5
+extent = 1.0
+message = "ndq_b8_line_mark1"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 6
+extent = 1.0
+message = "ndq_b8_line_mark2"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 7
+extent = 1.0
+message = "ndq_b8_line_mark3"
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 8
+extent = 1.0
+message = "ndq_kill_undead_b8"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 9
+extent = 1.0
+message = "ndq_b8_line_done"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_kill_undead_b8@15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The line holds. Now fifteen of the undead."

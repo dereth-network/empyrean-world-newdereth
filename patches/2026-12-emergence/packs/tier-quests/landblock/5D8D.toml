@@ -1,0 +1,17 @@
+[[placement]]
+# Cragstone: Wenna Brightwater
+guid = 0x75D8DC00
+class = 2810010
+cell = 0x5D8D001C
+at = [87.2500, 92.2500, 60.2360]
+rotation = [0.980785, 0.000000, 0.000000, 0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Cragstone: Greta Pell
+guid = 0x75D8DC01
+class = 2810031
+cell = 0x5D8D0024
+at = [110.2500, 81.2500, 29.5520]
+rotation = [1.000000, 0.000000, 0.000000, -0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

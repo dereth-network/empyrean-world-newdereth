@@ -1,0 +1,36 @@
+[[placement]]
+# AC2 portal s-23@5772
+guid = 0x7485FA00
+class = 2700198
+cell = 0x485F0032
+at = [158.0600, 46.4800, 147.0640]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal linvak-tukal-armor-door@5672
+guid = 0x7485FA01
+class = 2700666
+cell = 0x485F0015
+at = [61.6800, 100.1600, 145.5540]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal linvak-tukal-curiosity-door@5672
+guid = 0x7485FA02
+class = 2700667
+cell = 0x485F0002
+at = [8.7100, 45.1000, 145.5540]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal linvak-tukal-tool-door@5672
+guid = 0x7485FA03
+class = 2700668
+cell = 0x485F0005
+at = [7.3800, 104.1400, 145.5540]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+

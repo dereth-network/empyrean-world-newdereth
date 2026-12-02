@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal mys-proto-exit@06C4
+guid = 0x7FEE9A00
+class = 2700456
+cell = 0xFEE90145
+at = [17.0000, -187.0000, 156.7200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal mys-bridge@06C4
+guid = 0x7FEE9A01
+class = 2700457
+cell = 0xFEE901A2
+at = [330.0000, -33.0000, 272.8000]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

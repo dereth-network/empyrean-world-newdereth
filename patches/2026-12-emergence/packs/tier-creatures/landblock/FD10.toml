@@ -1,0 +1,260 @@
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D00
+class = 2550346
+cell = 0xFD10010F
+at = [15.83, -6.63, 33.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D01
+class = 2550347
+cell = 0xFD10010D
+at = [-25.09, -10.23, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D02
+class = 2550346
+cell = 0xFD100169
+at = [-7.05, -10.76, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D03
+class = 2550346
+cell = 0xFD100163
+at = [78.13, -22.48, 30.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D04
+class = 2550346
+cell = 0xFD10011C
+at = [-66.41, -31.87, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D05
+class = 2550346
+cell = 0xFD10011D
+at = [53.96, -36.49, 30.46]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D06
+class = 2550346
+cell = 0xFD100135
+at = [97.05, -42.13, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D07
+class = 2550346
+cell = 0xFD100128
+at = [7.94, -32.93, 30.22]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D08
+class = 2550347
+cell = 0xFD100132
+at = [71.29, -46.89, 30.27]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D09
+class = 2550346
+cell = 0xFD100133
+at = [84.65, -48.21, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D0A
+class = 2550346
+cell = 0xFD100157
+at = [147.71, -46.87, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D0B
+class = 2550346
+cell = 0xFD10013F
+at = [54.75, -52.44, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D0C
+class = 2550346
+cell = 0xFD100143
+at = [93.46, -53.32, 30.28]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D0D
+class = 2550346
+cell = 0xFD10014F
+at = [117.0, -53.95, 30.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D0E
+class = 2550348
+cell = 0xFD100157
+at = [139.38, -53.8, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D0F
+class = 2550346
+cell = 0xFD10013E
+at = [-65.91, -54.95, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D10
+class = 2550346
+cell = 0xFD10016C
+at = [-22.64, -55.24, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D11
+class = 2550346
+cell = 0xFD100145
+at = [-4.24, -55.48, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D12
+class = 2550346
+cell = 0xFD100157
+at = [147.71, -61.95, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D13
+class = 2550346
+cell = 0xFD100142
+at = [84.22, -56.87, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D14
+class = 2550346
+cell = 0xFD100150
+at = [54.23, -65.27, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D15
+class = 2550346
+cell = 0xFD100154
+at = [94.73, -63.18, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D16
+class = 2550346
+cell = 0xFD10016E
+at = [-62.8, -75.83, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D17
+class = 2550347
+cell = 0xFD10016F
+at = [-46.7, -91.83, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D18
+class = 2550348
+cell = 0xFD100170
+at = [-22.02, -92.89, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D19
+class = 2550346
+cell = 0xFD100160
+at = [77.36, -80.07, 30.31]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D1A
+class = 2550346
+cell = 0xFD100172
+at = [-5.94, -95.56, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D1B
+class = 2550346
+cell = 0xFD100175
+at = [35.11, -93.34, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall, band 5
+guid = 0x7FD10D1C
+class = 2550354
+cell = 0xFD100157
+at = [162.0, -60.0, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

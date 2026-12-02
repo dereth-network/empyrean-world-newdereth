@@ -1,0 +1,8 @@
+[[placement]]
+# Winterhollows camp, band 6
+guid = 0x74867D00
+class = 2530388
+cell = 0x48670008
+at = [3.8, 170.5, 23.5616]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

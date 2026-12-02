@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal xaopitil-door@AB32
+guid = 0x78E29A00
+class = 2700658
+cell = 0x8E290038
+at = [167.7200, 174.1200, 121.1380]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

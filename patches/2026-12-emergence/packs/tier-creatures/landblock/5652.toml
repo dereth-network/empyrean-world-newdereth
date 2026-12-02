@@ -1,0 +1,26 @@
+[[placement]]
+# Stoneshadow Plains camp, band 5
+guid = 0x75652D00
+class = 2520604
+cell = 0x56520003
+at = [12.5, 63.7, 27.1758]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stoneshadow Plains camp, band 5
+guid = 0x75652D01
+class = 2520765
+cell = 0x56520038
+at = [152.7, 181.6, 23.9717]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stoneshadow Plains camp, band 5
+guid = 0x75652D02
+class = 2530277
+cell = 0x5652003A
+at = [170.5, 25.2, 155.1108]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

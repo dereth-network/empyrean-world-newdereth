@@ -1,0 +1,8 @@
+[[placement]]
+# Burun camp, Farali Wasteland: band 4 chest, at its spawn point
+guid = 0x7C57EB00
+class = 2610004
+cell = 0xC57E0032
+at = [157.3667, 39.7333, 2.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

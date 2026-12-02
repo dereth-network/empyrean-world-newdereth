@@ -1,0 +1,75 @@
+[[weenie]]
+class = 42664
+class_name = "ace42664-spearoflosttruths"
+type = "MeleeWeapon"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 750
+Mass = 90
+ValidLocations = 33554432
+ItemUseable = 1
+RareId = 306
+Value = 50000
+AccountRequirements = 1
+Damage = 48
+DamageType = 2
+DefaultCombatStyle = 8
+AttackType = 2
+WeaponSkill = 41
+WeaponTime = 35
+CombatUse = 5
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 2000
+ItemMaxMana = 2000
+ItemDifficulty = 0
+HookType = 2
+ImbuedEffect = 16
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 11
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 1.0
+DamageVariance = 0.6
+MaximumVelocity = 0.0
+WeaponDefense = 1.18
+DefaultScale = 1.0
+WeaponOffense = 1.18
+DamageMod = 1.0
+CriticalMultiplier = 2.0
+
+[weenie.string]
+Name = "Spear of Lost Truths"
+LongDesc = "This spear burns with the \"light of truth;\" a flame that is believed to burn brighter when held before someone telling a lie. Ancient manuscripts indicate that those bearing spears of lost truth would travel the lands bringing law to the people and settling disputes."
+
+[weenie.did]
+Setup = 0x02001A3A
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000860
+Icon = 0x06006F30
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4395 = 2.0
+4400 = 2.0
+4405 = 2.0
+4417 = 2.0
+4661 = 2.0
+4675 = 2.0
+5034 = 2.0

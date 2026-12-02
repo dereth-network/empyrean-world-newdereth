@@ -1,0 +1,30 @@
+[[weenie]]
+class = 49465
+class_name = "ace49465-scrollofsummoningmasteryotheriii"
+type = "Scroll"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Summoning Mastery Other III"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "Inscribed spell: Summoning Mastery Other III\nIncreases the target's Summoning skill by 20 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06007410
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000017DE

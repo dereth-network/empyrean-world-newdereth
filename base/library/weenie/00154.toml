@@ -1,0 +1,49 @@
+[[weenie]]
+class = 154
+class_name = "goblet"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 20
+EncumbranceVal = 50
+Mass = 70
+ValidLocations = 4194304
+ItemUseable = 1
+Value = 140
+Damage = 14
+DamageType = 4
+DefaultCombatStyle = 128
+WeaponSkill = 47
+WeaponTime = 10
+CombatUse = 2
+PhysicsState = 132116
+HookPlacement = 103
+HookType = 1
+TsysMutationData = 268634118
+
+[weenie.bool]
+Inelastic = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.34
+DamageVariance = 0.25
+RotationSpeed = 2.0
+WeaponDefense = 1.0
+WeaponOffense = 1.0
+Friction = 1.0
+Elasticity = 0.0
+
+[weenie.string]
+Name = "Goblet"
+
+[weenie.did]
+Setup = 0x020000E7
+SoundTable = 0x20000064
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000121
+Icon = 0x06001500
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

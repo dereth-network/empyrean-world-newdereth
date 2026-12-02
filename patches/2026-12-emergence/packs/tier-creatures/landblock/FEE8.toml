@@ -1,0 +1,143 @@
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D00
+class = 2550259
+cell = 0xFEE80127
+at = [-50.15, -247.94, 124.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D01
+class = 2550259
+cell = 0xFEE801CE
+at = [4.14, -209.19, 67.46]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D02
+class = 2550260
+cell = 0xFEE80136
+at = [0.5, -201.86, 124.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D03
+class = 2550260
+cell = 0xFEE80118
+at = [-0.85, -283.92, 124.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D04
+class = 2550260
+cell = 0xFEE80129
+at = [-9.14, -242.16, 124.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D05
+class = 2550260
+cell = 0xFEE8010D
+at = [-42.92, -287.57, 124.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D06
+class = 2550260
+cell = 0xFEE801BE
+at = [-58.98, -109.17, 67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D07
+class = 2550260
+cell = 0xFEE801D6
+at = [-99.17, -228.76, 67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D08
+class = 2550260
+cell = 0xFEE801B6
+at = [-56.12, -176.76, 67.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D09
+class = 2550260
+cell = 0xFEE801CC
+at = [-1.03, -129.48, 67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D0A
+class = 2550260
+cell = 0xFEE801D9
+at = [-45.59, -230.29, 67.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D0B
+class = 2550260
+cell = 0xFEE801B4
+at = [-106.48, -169.39, 67.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D0C
+class = 2550260
+cell = 0xFEE801C1
+at = [-13.49, -170.18, 67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D0D
+class = 2550260
+cell = 0xFEE801BA
+at = [-76.79, -143.73, 67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door, band 5
+guid = 0x7FEE8D0E
+class = 2550260
+cell = 0xFEE801B9
+at = [-37.98, -141.43, 67.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Secret Door boss, band 5
+guid = 0x7FEE8D0F
+class = 2550261
+cell = 0xFEE801BE
+at = [-58.98, -109.17, 67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

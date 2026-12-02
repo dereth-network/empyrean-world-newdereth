@@ -1,0 +1,17 @@
+[[placement]]
+# Dungeon 0CF7, band 1
+guid = 0x7FD80D00
+class = 2550679
+cell = 0xFD80010C
+at = [-175.1, 36.8, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 0CF7 boss, band 1
+guid = 0x7FD80D01
+class = 2550191
+cell = 0xFD80010C
+at = [-175.1, 36.8, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

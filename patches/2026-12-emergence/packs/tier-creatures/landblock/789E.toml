@@ -1,0 +1,8 @@
+[[placement]]
+# Lost Wish camp, band 1
+guid = 0x7789ED00
+class = 2500164
+cell = 0x789E0039
+at = [190.9, 15.0, 11.5373]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,71 @@
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7BE89D00
+class = 2510806
+cell = 0xBE89000A
+at = [32.4, 31.4, 16.4779]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7BE89D01
+class = 2510844
+cell = 0xBE89001D
+at = [94.2, 117.2, 6.8537]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7BE89D02
+class = 2510845
+cell = 0xBE890037
+at = [152.25, 162.0, 6.5945]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7BE89D03
+class = 2510807
+cell = 0xBE89003E
+at = [176.8, 134.9, 16.5324]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 5
+guid = 0x7BE89D04
+class = 2510957
+cell = 0xBE890005
+at = [15.6, 107.6, 3.82]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 5
+guid = 0x7BE89D05
+class = 2510963
+cell = 0xBE890013
+at = [54.35, 65.95, 10.4986]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 5
+guid = 0x7BE89D06
+class = 2510958
+cell = 0xBE890026
+at = [103.7, 125.0, 9.0043]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7BE89D07
+class = 2540678
+cell = 0xBE89000B
+at = [35.3, 70.4, 11.606]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

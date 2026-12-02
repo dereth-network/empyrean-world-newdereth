@@ -1,0 +1,54 @@
+[[weenie]]
+class = 31793
+class_name = "ace31793-frostlancet"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 2
+EncumbranceVal = 175
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 128
+Value = 160
+Damage = 4
+DamageType = 8
+DefaultCombatStyle = 2
+AttackType = 160
+WeaponSkill = 46
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+TsysMutationData = 101254914
+WeaponType = 6
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.75
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 0.75
+WeaponOffense = 1.0
+DamageMod = 1.0
+WeaponMissileDefense = 1.0
+WeaponMagicDefense = 1.0
+
+[weenie.string]
+Name = "Frost Lancet"
+
+[weenie.did]
+Setup = 0x0200146B
+SoundTable = 0x20000014
+PaletteBase = 0x04001E9C
+ClothingBase = 0x1000062F
+Icon = 0x060060C3
+PhysicsEffectTable = 0x3400002B

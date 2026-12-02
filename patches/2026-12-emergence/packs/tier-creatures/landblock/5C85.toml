@@ -1,0 +1,26 @@
+[[placement]]
+# Cobalt Sweeps camp, band 1
+guid = 0x75C85D00
+class = 2500288
+cell = 0x5C85000B
+at = [25.5, 52.3, 40.7237]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 1
+guid = 0x75C85D01
+class = 2500288
+cell = 0x5C85000F
+at = [26.7, 146.0, 70.1259]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 2
+guid = 0x75C85D02
+class = 2500345
+cell = 0x5C85002B
+at = [124.7, 52.4, 53.285]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

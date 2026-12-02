@@ -2,7 +2,7 @@
 class = 2300030
 class_name = "arwicminersword"
 type = "MeleeWeapon"
-prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence; Finesse Weapons, as the end of retail's Short Sword" }
 last_modified = "2021-11-01 00:00:00"
 
 [weenie.int]
@@ -25,7 +25,7 @@ HookType = 2
 TsysMutationData = 101254914
 WeaponType = 2
 
-WeaponSkill = 11
+WeaponSkill = 46
 
 [weenie.bool]
 Inscribable = true

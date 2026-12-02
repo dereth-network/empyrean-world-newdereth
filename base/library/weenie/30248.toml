@@ -1,0 +1,42 @@
+[[weenie]]
+class = 30248
+class_name = "healingkitrareeternalmana"
+type = "Healer"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 5
+Mass = 5
+ItemUseable = 2228232
+RareId = 148
+Value = 0
+Bonded = -1
+BoosterEnum = 6
+BoostValue = 100
+Structure = -1
+PhysicsState = 1044
+TargetType = 16
+HookType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+UnlimitedUse = true
+
+[weenie.float]
+HealkitMod = 1.6
+
+[weenie.string]
+Name = "Eternal Mana Kit"
+LongDesc = "Use this item to recover your Mana. It will never run out of uses. "
+
+[weenie.did]
+Setup = 0x020002FA
+PaletteBase = 0x040008B4
+ClothingBase = 0x10000416
+Icon = 0x06005B6C
+IconUnderlay = 0x06005B0C

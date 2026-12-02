@@ -1,0 +1,47 @@
+[[weenie]]
+class = 45369
+class_name = "ace45369-knightscrystal"
+type = "Gem"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2048
+EncumbranceVal = 5
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitValue = 0
+ItemUseable = 8
+RareId = 7
+UiEffects = 1
+Value = 0
+Bonded = -1
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 325
+ItemCurMana = 10000
+ItemMaxMana = 10000
+ItemDifficulty = 0
+HookType = 11
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+RareUsesTimer = true
+
+[weenie.string]
+Name = "Knight's Crystal"
+LongDesc = "Using this gem will increase your Shield skill by 250 for 15 minutes."
+PluralName = "Knight's Crystals"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005B69
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00001713
+IconOverlay = 0x06007116
+IconUnderlay = 0x06005B0C

@@ -1,0 +1,170 @@
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D00
+class = 2550031
+cell = 0xFD480104
+at = [-14.609, 5.412, 59.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D01
+class = 2550031
+cell = 0xFD48010C
+at = [17.200, 46.000, 59.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D02
+class = 2550031
+cell = 0xFD480112
+at = [-44.560, 18.287, 59.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D03
+class = 2550031
+cell = 0xFD480106
+at = [-26.087, 5.240, 59.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D04
+class = 2550031
+cell = 0xFD480110
+at = [17.200, 26.000, 59.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D05
+class = 2550031
+cell = 0xFD48010A
+at = [17.200, 56.000, 59.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D06
+class = 2550031
+cell = 0xFD480134
+at = [-13.550, 66.433, 69.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D07
+class = 2550031
+cell = 0xFD48013C
+at = [16.700, 36.000, 69.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D08
+class = 2550031
+cell = 0xFD480144
+at = [-33.550, 66.433, 69.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D09
+class = 2550031
+cell = 0xFD480132
+at = [-22.101, 66.362, 69.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D0A
+class = 2550031
+cell = 0xFD48013E
+at = [16.700, 26.000, 69.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D0B
+class = 2550031
+cell = 0xFD480138
+at = [-44.238, 37.135, 69.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D0C
+class = 2550031
+cell = 0xFD480164
+at = [-43.800, 66.000, 49.310]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D0D
+class = 2550031
+cell = 0xFD48016C
+at = [16.200, 26.000, 49.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D0E
+class = 2550031
+cell = 0xFD480174
+at = [6.200, 66.000, 49.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D0F
+class = 2550031
+cell = 0xFD48017C
+at = [-13.800, 16.000, 50.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D10
+class = 2550031
+cell = 0xFD480184
+at = [6.200, 36.000, 50.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up, band 8
+guid = 0x7FD48D11
+class = 2550031
+cell = 0xFD48018C
+at = [-23.800, 46.000, 50.300]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Stairs Up boss, band 8
+guid = 0x7FD48D12
+class = 2550032
+cell = 0xFD480164
+at = [-43.800, 66.000, 49.310]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

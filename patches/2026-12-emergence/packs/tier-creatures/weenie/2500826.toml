@@ -1,0 +1,92 @@
+[[weenie]]
+class = 2500826
+class_name = "ndc-gen-2500826"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+MaxGeneratedObjects = 5
+InitGeneratedObjects = 5
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 180.0
+GeneratorRadius = 25.0
+
+[weenie.string]
+Name = "Thornling Camp"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.generator]]
+probability = 0.375
+weenie_class_id = 2902000
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.5
+weenie_class_id = 2512002
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.625
+weenie_class_id = 2519157
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.75
+weenie_class_id = 2519161
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.875
+weenie_class_id = 2902001
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 2902901
+delay = 180.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0

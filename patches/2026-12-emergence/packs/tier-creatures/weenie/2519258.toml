@@ -1,0 +1,100 @@
+[[weenie]]
+class = 2519258
+class_name = "ndc-grey-rabbit-b1-258"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 25
+PaletteTemplate = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 1
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 100
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 14.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Grey Rabbit"
+
+[weenie.did]
+Setup = 0x0200047B
+MotionTable = 0x09000062
+SoundTable = 0x2000003D
+CombatTable = 0x30000015
+PaletteBase = 0x040001BC
+ClothingBase = 0x1000010D
+Icon = 0x060016BC
+PhysicsEffectTable = 0x3400002D
+DeathTreasureType = 0x00000A29
+
+[weenie.attribute]
+Strength = { init_level = 30 }
+Endurance = { init_level = 30 }
+Quickness = { init_level = 40 }
+Coordination = { init_level = 40 }
+Focus = { init_level = 20 }
+Self = { init_level = 20 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 20 }
+MaxStamina = { init_level = 20, current_level = 50 }
+MaxMana = { init_level = 0, current_level = 20 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 10 }
+MissileDefense = { sac = 3, init_level = 20 }
+MagicDefense = { sac = 3, init_level = 10 }
+Run = { sac = 3, init_level = 50 }
+UnarmedCombat = { sac = 3, init_level = 15 }
+HeavyWeapons = { sac = 3, init_level = 15 }
+LightWeapons = { sac = 3, init_level = 15 }
+FinesseWeapons = { sac = 3, init_level = 15 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 1, d_var = 0.75, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 10, armor_vs_bludgeon = 10, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 1, hlf = 0.33, mlf = 0.4, hrf = 0.33, mrf = 0.4, hlb = 0.33, mlb = 0.4, hrb = 0.33, mrb = 0.4 }
+Torso = { d_type = 4, d_val = 2, d_var = 0.75, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 10, armor_vs_bludgeon = 10, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 2, hlf = 0.67, mlf = 0.4, llf = 0.75, hrf = 0.67, mrf = 0.4, lrf = 0.75, hlb = 0.67, mlb = 0.4, llb = 0.75, hrb = 0.67, mrb = 0.4, lrb = 0.75 }
+Tail = { d_type = 4, base_armor = 10, armor_vs_slash = 10, armor_vs_pierce = 10, armor_vs_bludgeon = 10, armor_vs_cold = 10, armor_vs_fire = 10, armor_vs_acid = 10, armor_vs_electric = 10, bh = 3, mlf = 0.2, llf = 0.25, mrf = 0.2, lrf = 0.25, mlb = 0.2, llb = 0.25, mrb = 0.2, lrb = 0.25 }

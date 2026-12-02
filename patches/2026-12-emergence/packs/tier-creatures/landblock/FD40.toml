@@ -1,0 +1,233 @@
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D00
+class = 2550485
+cell = 0xFD400104
+at = [36.000, -19.000, 29.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D01
+class = 2550485
+cell = 0xFD40010C
+at = [76.000, -29.000, 30.122]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D02
+class = 2550485
+cell = 0xFD400114
+at = [76.000, -69.000, 29.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D03
+class = 2550485
+cell = 0xFD40011C
+at = [66.000, -124.000, 30.268]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D04
+class = 2550485
+cell = 0xFD400124
+at = [-4.000, -104.000, 30.268]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D05
+class = 2550485
+cell = 0xFD40012C
+at = [-4.000, -29.000, 29.110]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D06
+class = 2550485
+cell = 0xFD400134
+at = [56.000, -49.000, 30.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D07
+class = 2550485
+cell = 0xFD40013C
+at = [66.000, -79.000, 30.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D08
+class = 2550485
+cell = 0xFD400144
+at = [16.000, -49.000, 30.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D09
+class = 2550485
+cell = 0xFD40014C
+at = [26.000, -29.000, 30.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D0A
+class = 2550485
+cell = 0xFD400154
+at = [46.000, -79.000, 30.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D0B
+class = 2550485
+cell = 0xFD40015C
+at = [76.500, -39.000, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D0C
+class = 2550485
+cell = 0xFD400164
+at = [16.250, -18.567, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D0D
+class = 2550485
+cell = 0xFD40016C
+at = [-14.000, -59.000, 30.122]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D0E
+class = 2550485
+cell = 0xFD400174
+at = [45.750, -89.433, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D0F
+class = 2550485
+cell = 0xFD400159
+at = [76.500, -59.000, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D10
+class = 2550485
+cell = 0xFD400173
+at = [54.301, -89.362, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D11
+class = 2550485
+cell = 0xFD400162
+at = [37.699, -18.638, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D12
+class = 2550485
+cell = 0xFD400144
+at = [16.800, -49.000, 30.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D13
+class = 2550485
+cell = 0xFD400170
+at = [5.562, -80.135, 39.115]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D14
+class = 2550485
+cell = 0xFD4001A4
+at = [-14.000, -49.000, 30.122]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D15
+class = 2550485
+cell = 0xFD4001AC
+at = [-24.000, -39.000, 29.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D16
+class = 2550485
+cell = 0xFD4001B4
+at = [-24.000, -39.000, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D17
+class = 2550485
+cell = 0xFD4001BC
+at = [-54.383, -48.679, 39.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door, band 7
+guid = 0x7FD40D18
+class = 2550485
+cell = 0xFD4001C4
+at = [66.000, -4.000, 30.150]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Chromatic Door boss, band 7
+guid = 0x7FD40D19
+class = 2560105
+cell = 0xFD40011C
+at = [66.000, -124.000, 30.268]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

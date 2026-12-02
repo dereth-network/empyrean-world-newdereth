@@ -1,0 +1,296 @@
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD00
+class = 2550265
+cell = 0xFEEB0100
+at = [-96.65, -258.0, 206.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD01
+class = 2550260
+cell = 0xFEEB0181
+at = [43.15, -358.26, 213.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD02
+class = 2550260
+cell = 0xFEEB0157
+at = [44.32, -217.42, 210.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD03
+class = 2550260
+cell = 0xFEEB0163
+at = [-140.17, -357.59, 196.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD04
+class = 2550260
+cell = 0xFEEB015E
+at = [-39.79, -378.0, 194.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD05
+class = 2550260
+cell = 0xFEEB017A
+at = [-154.48, -175.99, 209.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD06
+class = 2550260
+cell = 0xFEEB0190
+at = [1.6, -290.16, 194.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD07
+class = 2550260
+cell = 0xFEEB011E
+at = [-180.07, -276.42, 213.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD08
+class = 2550260
+cell = 0xFEEB0140
+at = [-43.12, -317.06, 216.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD09
+class = 2550260
+cell = 0xFEEB0170
+at = [-32.89, -196.72, 210.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD0A
+class = 2550260
+cell = 0xFEEB0139
+at = [-121.89, -317.38, 216.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD0B
+class = 2550260
+cell = 0xFEEB0193
+at = [-8.76, -257.62, 216.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD0C
+class = 2550260
+cell = 0xFEEB0168
+at = [-159.09, -222.34, 225.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD0D
+class = 2550260
+cell = 0xFEEB0127
+at = [-82.68, -316.78, 200.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD0E
+class = 2550260
+cell = 0xFEEB016E
+at = [-92.09, -176.56, 209.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD0F
+class = 2550260
+cell = 0xFEEB018A
+at = [12.58, -355.87, 197.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD10
+class = 2550260
+cell = 0xFEEB0150
+at = [22.69, -305.81, 216.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD11
+class = 2550260
+cell = 0xFEEB0125
+at = [-140.29, -294.66, 200.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD12
+class = 2550260
+cell = 0xFEEB0183
+at = [42.98, -258.07, 199.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD13
+class = 2550260
+cell = 0xFEEB016B
+at = [-126.05, -217.91, 209.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD14
+class = 2550260
+cell = 0xFEEB0144
+at = [-16.88, -358.3, 216.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD15
+class = 2550260
+cell = 0xFEEB0135
+at = [-119.47, -270.63, 219.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD16
+class = 2550265
+cell = 0xFEEB0114
+at = [-44.74, -256.31, 206.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD17
+class = 2550260
+cell = 0xFEEB0156
+at = [43.24, -324.87, 203.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD18
+class = 2550260
+cell = 0xFEEB0178
+at = [-166.95, -235.1, 210.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD19
+class = 2550260
+cell = 0xFEEB012F
+at = [-96.56, -359.4, 197.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD1A
+class = 2550260
+cell = 0xFEEB0155
+at = [-19.07, -323.29, 201.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD1B
+class = 2550260
+cell = 0xFEEB017B
+at = [-117.1, -214.28, 228.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD1C
+class = 2550260
+cell = 0xFEEB0166
+at = [8.41, -196.02, 213.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD1D
+class = 2550260
+cell = 0xFEEB013C
+at = [-79.9, -296.06, 216.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD1E
+class = 2550260
+cell = 0xFEEB0164
+at = [-117.08, -325.48, 194.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus, band 5
+guid = 0x7FEEBD1F
+class = 2550260
+cell = 0xFEEB012D
+at = [-56.61, -344.27, 197.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart Nexus boss, band 5
+guid = 0x7FEEBD20
+class = 2550261
+cell = 0xFEEB0181
+at = [43.15, -358.26, 213.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

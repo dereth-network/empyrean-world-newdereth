@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal colony-door@A949
+guid = 0x78D3DA00
+class = 2700491
+cell = 0x8D3D001C
+at = [82.8300, 93.3600, 48.8080]
+rotation = [-0.130526, 0.000000, 0.000000, 0.991445]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

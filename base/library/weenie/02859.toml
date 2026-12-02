@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2859
+class_name = "scrolllightninglure4"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Lightning Lure IV"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell decreases a shield or piece of armor's resistance to electric damage by 75%."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600343C
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000005FC

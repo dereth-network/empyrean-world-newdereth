@@ -1,0 +1,89 @@
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD00
+class = 2550454
+cell = 0xFD3A01D1
+at = [103.0, -121.0, -48.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD01
+class = 2550455
+cell = 0xFD3A01B3
+at = [48.7, -102.2, -58.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD02
+class = 2550456
+cell = 0xFD3A010E
+at = [81.7, 9.6, -63.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD03
+class = 2550457
+cell = 0xFD3A01CD
+at = [73.600, -116.200, -48.720]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD04
+class = 2550458
+cell = 0xFD3A0214
+at = [16.3, -172.4, -48.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD05
+class = 2550459
+cell = 0xFD3A0105
+at = [20.4, -71.5, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD06
+class = 2550460
+cell = 0xFD3A0115
+at = [8.600, 6.400, -70.750]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD07
+class = 2550461
+cell = 0xFD3A0188
+at = [0.700, -112.600, -62.592]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD08
+class = 2550462
+cell = 0xFD3A0135
+at = [78.8, 2.2, -71.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# New Mage Academy, band 5
+guid = 0x7FD3AD09
+class = 2550463
+cell = 0xFD3A0169
+at = [-16.2, 11.8, -69.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

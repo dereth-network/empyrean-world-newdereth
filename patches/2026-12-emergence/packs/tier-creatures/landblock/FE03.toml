@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic Vault Vestibule, band 1
+guid = 0x7FE03D00
+class = 2540736
+cell = 0xFE030105
+at = [17.2, 15.6, -82.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

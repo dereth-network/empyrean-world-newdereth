@@ -1,0 +1,129 @@
+[[weenie]]
+class = 2519520
+class_name = "ndc-elder-dust-bunny-b4-520"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 25
+PaletteTemplate = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 59
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 80000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.8
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Elder Dust Bunny"
+
+[weenie.did]
+Setup = 0x0200047B
+MotionTable = 0x09000062
+SoundTable = 0x2000003D
+CombatTable = 0x30000015
+PaletteBase = 0x040001BC
+ClothingBase = 0x1000010D
+Icon = 0x060016BC
+PhysicsEffectTable = 0x3400002D
+DeathTreasureType = 0x00000A40
+
+[weenie.attribute]
+Strength = { init_level = 176 }
+Endurance = { init_level = 165 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 154 }
+Focus = { init_level = 129 }
+Self = { init_level = 132 }
+
+[weenie.vital]
+MaxHealth = { init_level = 998, current_level = 1080 }
+MaxStamina = { init_level = 150, current_level = 315 }
+MaxMana = { init_level = 40, current_level = 172 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 154 }
+MissileDefense = { sac = 3, init_level = 286 }
+MagicDefense = { sac = 3, init_level = 170 }
+Run = { sac = 3, init_level = 80 }
+UnarmedCombat = { sac = 3, init_level = 154 }
+HeavyWeapons = { sac = 3, init_level = 154 }
+LightWeapons = { sac = 3, init_level = 154 }
+FinesseWeapons = { sac = 3, init_level = 154 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 16, d_var = 0.75, base_armor = 161, armor_vs_slash = 161, armor_vs_pierce = 161, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 161, armor_vs_acid = 161, armor_vs_electric = 161, bh = 1, hlf = 0.33, mlf = 0.4, hrf = 0.33, mrf = 0.4, hlb = 0.33, mlb = 0.4, hrb = 0.33, mrb = 0.4 }
+Torso = { d_type = 4, d_val = 32, d_var = 0.75, base_armor = 161, armor_vs_slash = 161, armor_vs_pierce = 161, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 161, armor_vs_acid = 161, armor_vs_electric = 161, bh = 2, hlf = 0.67, mlf = 0.4, llf = 0.75, hrf = 0.67, mrf = 0.4, lrf = 0.75, hlb = 0.67, mlb = 0.4, llb = 0.75, hrb = 0.67, mrb = 0.4, lrb = 0.75 }
+Tail = { d_type = 4, base_armor = 161, armor_vs_slash = 161, armor_vs_pierce = 161, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 161, armor_vs_acid = 161, armor_vs_electric = 161, bh = 3, mlf = 0.2, llf = 0.25, mrf = 0.2, lrf = 0.25, mlb = 0.2, llb = 0.25, mrb = 0.2, lrb = 0.25 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 2509032
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7299
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7581
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75

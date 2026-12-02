@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal ld-museum-2-out@0492
+guid = 0x7FE96A00
+class = 2700093
+cell = 0xFE960104
+at = [-24.2000, 68.5700, -20.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

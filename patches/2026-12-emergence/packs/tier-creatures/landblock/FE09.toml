@@ -1,0 +1,53 @@
+[[placement]]
+# Distant Platform, band 5
+guid = 0x7FE09D00
+class = 2540744
+cell = 0xFE09016C
+at = [26.600, 36.900, -67.826]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Distant Platform, band 5
+guid = 0x7FE09D01
+class = 2540745
+cell = 0xFE090187
+at = [133.100, -64.200, 2.512]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Distant Platform, band 5
+guid = 0x7FE09D02
+class = 2540746
+cell = 0xFE090187
+at = [108.700, -46.000, 1.218]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Distant Platform, band 5
+guid = 0x7FE09D03
+class = 2540747
+cell = 0xFE09011E
+at = [154.8, 15.0, -48.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Distant Platform, band 5
+guid = 0x7FE09D04
+class = 2540747
+cell = 0xFE09016C
+at = [84.0, 6.4, -67.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Distant Platform boss, band 5
+guid = 0x7FE09D05
+class = 2540748
+cell = 0xFE09016C
+at = [26.600, 36.900, -67.826]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

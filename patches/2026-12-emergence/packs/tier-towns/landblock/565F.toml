@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 life stone vault-lifestone
+guid = 0x7565FA00
+class = 509
+cell = 0x565F0010
+at = [39.6000, 168.8000, 91.1740]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-1@6772
+guid = 0x7565FA01
+class = 2700222
+cell = 0x565F0012
+at = [63.0051, 25.3205, 28.9860]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

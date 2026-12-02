@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal fort-basement-up@09BD
+guid = 0x7FD46A00
+class = 2700475
+cell = 0xFD460110
+at = [8.4600, 61.9300, 30.6500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal fort-armory-door@09BD
+guid = 0x7FD46A01
+class = 2700476
+cell = 0xFD46010F
+at = [-36.1800, 9.3600, 30.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

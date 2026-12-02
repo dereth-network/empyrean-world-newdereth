@@ -1,0 +1,8 @@
+[[placement]]
+# Cragstone: Hearthmint Patch 3
+guid = 0x75D8CC00
+class = 2810202
+cell = 0x5D8C000C
+at = [24.0, 74.115, 59.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

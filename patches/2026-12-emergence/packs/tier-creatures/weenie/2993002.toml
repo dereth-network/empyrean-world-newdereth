@@ -1,0 +1,101 @@
+[[weenie]]
+class = 2993002
+class_name = "ndc-sentient-swarm-b3-2"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 9
+PaletteTemplate = 39
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 48
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 10000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.2
+ArmorModVsBludgeon = 0.9
+ArmorModVsCold = 1.1
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.7
+ResistSlash = 0.8
+ResistPierce = 0.8
+ResistBludgeon = 1.0
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.7
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Sentient Swarm"
+
+[weenie.did]
+Setup = 0x02001121
+MotionTable = 0x09000167
+SoundTable = 0x2000000E
+CombatTable = 0x30000011
+PaletteBase = 0x040018FE
+ClothingBase = 0x10000564
+Icon = 0x0600103A
+PhysicsEffectTable = 0x34000022
+DeathTreasureType = 0x00000A2B
+
+[weenie.attribute]
+Strength = { init_level = 150 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 130 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 80, current_level = 155 }
+MaxStamina = { init_level = 129, current_level = 279 }
+MaxMana = { init_level = 30, current_level = 130 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 120 }
+MissileDefense = { sac = 3, init_level = 225 }
+MagicDefense = { sac = 3, init_level = 136 }
+Run = { sac = 3, init_level = 70 }
+UnarmedCombat = { sac = 3, init_level = 115 }
+HeavyWeapons = { sac = 3, init_level = 115 }
+LightWeapons = { sac = 3, init_level = 115 }
+FinesseWeapons = { sac = 3, init_level = 115 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 25, d_var = 0.5, base_armor = 135, armor_vs_slash = 162, armor_vs_pierce = 162, armor_vs_bludgeon = 122, armor_vs_cold = 148, armor_vs_fire = 148, armor_vs_acid = 148, armor_vs_electric = 230, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 135, armor_vs_slash = 162, armor_vs_pierce = 162, armor_vs_bludgeon = 122, armor_vs_cold = 148, armor_vs_fire = 148, armor_vs_acid = 148, armor_vs_electric = 230, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 1, d_val = 25, d_var = 0.5, base_armor = 135, armor_vs_slash = 162, armor_vs_pierce = 162, armor_vs_bludgeon = 122, armor_vs_cold = 148, armor_vs_fire = 148, armor_vs_acid = 148, armor_vs_electric = 230, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 4, base_armor = 135, armor_vs_slash = 162, armor_vs_pierce = 162, armor_vs_bludgeon = 122, armor_vs_cold = 148, armor_vs_fire = 148, armor_vs_acid = 148, armor_vs_electric = 230, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }

@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal toad-keep@F388
+guid = 0x7CB71A00
+class = 2700535
+cell = 0xCB71000E
+at = [38.9200, 124.0700, 16.4670]
+rotation = [-0.258819, 0.000000, 0.000000, 0.965926]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

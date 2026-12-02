@@ -1,0 +1,8 @@
+[[placement]]
+# Stairs Up: band 8 chest, on the floor of a room its creatures leave free
+guid = 0x7FD48B00
+class = 2610008
+cell = 0xFD480170
+at = [-36.613, 63.188, 50.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

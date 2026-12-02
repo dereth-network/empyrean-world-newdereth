@@ -1,0 +1,44 @@
+[[placement]]
+# Vesayen Islands camp, band 3
+guid = 0x7BC71D00
+class = 2510733
+cell = 0xBC710020
+at = [77.5, 181.5, 10.7583]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vesayen Islands camp, band 4
+guid = 0x7BC71D01
+class = 2510779
+cell = 0xBC710007
+at = [17.3, 160.6, 7.838]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vesayen Islands camp, band 4
+guid = 0x7BC71D02
+class = 2520176
+cell = 0xBC710020
+at = [78.8, 178.95, 10.1097]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vesayen Islands camp, band 4
+guid = 0x7BC71D03
+class = 2510783
+cell = 0xBC71002D
+at = [125.1, 112.0, 3.7881]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vesayen Islands camp, band 4
+guid = 0x7BC71D04
+class = 2510774
+cell = 0xBC71002B
+at = [135.4, 51.8, 2.0087]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

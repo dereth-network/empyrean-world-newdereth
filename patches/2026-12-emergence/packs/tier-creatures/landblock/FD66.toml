@@ -1,0 +1,296 @@
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D00
+class = 2550586
+cell = 0xFD660104
+at = [62.8, 19.4, -23.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D01
+class = 2550586
+cell = 0xFD6601BC
+at = [35.500, -17.000, -24.380]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D02
+class = 2550587
+cell = 0xFD66012B
+at = [33.0, 67.0, -23.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D03
+class = 2550587
+cell = 0xFD660132
+at = [3.8, 56.7, -23.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D04
+class = 2550588
+cell = 0xFD660169
+at = [-5.5, 119.4, -8.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D05
+class = 2550589
+cell = 0xFD66016B
+at = [41.0, 128.8, -6.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D06
+class = 2550590
+cell = 0xFD6601D3
+at = [31.0, 171.0, -27.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D07
+class = 2550591
+cell = 0xFD660173
+at = [-35.300, 180.800, -26.970]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D08
+class = 2550587
+cell = 0xFD6601D4
+at = [-3.8, 246.0, -25.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D09
+class = 2550586
+cell = 0xFD660169
+at = [-45.000, 119.500, -27.760]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D0A
+class = 2550592
+cell = 0xFD66016E
+at = [-87.5, 124.5, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D0B
+class = 2550593
+cell = 0xFD660172
+at = [-104.4, 154.3, -9.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D0C
+class = 2550594
+cell = 0xFD6601AB
+at = [-85.300, 227.700, -27.190]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D0D
+class = 2550587
+cell = 0xFD6601B3
+at = [-134.0, 285.0, -40.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D0E
+class = 2550586
+cell = 0xFD6601B8
+at = [40.000, 243.000, -29.626]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D0F
+class = 2550593
+cell = 0xFD6601CF
+at = [-65.0, 354.0, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D10
+class = 2550587
+cell = 0xFD660177
+at = [-37.0, 219.0, -25.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D11
+class = 2550593
+cell = 0xFD6601D1
+at = [20.2, 387.2, -7.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D12
+class = 2550595
+cell = 0xFD6601F6
+at = [-31.8, 402.8, -9.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D13
+class = 2550596
+cell = 0xFD6601F8
+at = [54.200, 363.500, -28.931]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D14
+class = 2550597
+cell = 0xFD660114
+at = [21.8, 31.0, -23.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D15
+class = 2550598
+cell = 0xFD66011E
+at = [46.0, 48.0, -23.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D16
+class = 2550599
+cell = 0xFD660171
+at = [13.4, 157.0, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D17
+class = 2550600
+cell = 0xFD66016F
+at = [-69.3, 159.7, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D18
+class = 2550598
+cell = 0xFD660181
+at = [-140.0, 140.0, -23.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D19
+class = 2550601
+cell = 0xFD6601B4
+at = [-135.7, 311.3, -40.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D1A
+class = 2550576
+cell = 0xFD660179
+at = [-48.5, 242.0, -25.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D1B
+class = 2550602
+cell = 0xFD66017F
+at = [-39.0, 303.0, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D1C
+class = 2550569
+cell = 0xFD660171
+at = [-3.0, 166.0, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D1D
+class = 2550603
+cell = 0xFD66016F
+at = [-56.0, 143.0, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D1E
+class = 2550604
+cell = 0xFD6601CF
+at = [-35.7, 349.7, -27.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs, band 5
+guid = 0x7FD66D1F
+class = 2550564
+cell = 0xFD6601F8
+at = [57.0, 368.1, -30.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Catacombs boss, band 5
+guid = 0x7FD66D20
+class = 2550605
+cell = 0xFD6601F6
+at = [-31.8, 402.8, -9.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

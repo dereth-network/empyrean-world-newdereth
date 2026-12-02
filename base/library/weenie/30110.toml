@@ -1,0 +1,42 @@
+[[weenie]]
+class = 30110
+class_name = "rationsrareeternalelaborate"
+type = "CraftTool"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 4194304
+EncumbranceVal = 5
+Mass = 5
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 0
+ItemUseable = 1
+RareId = 155
+Value = 0
+Bonded = -1
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+DestroyOnSell = true
+IsSellable = false
+
+[weenie.string]
+Name = "Infinite Elaborate Dried Rations"
+Use = "This item is used in cooking."
+ShortDesc = "An elaborate mix of dried meat, nuts, and fruit."
+LongDesc = "An elaborate mix of dried meat, nuts, and fruit. No matter how many times this item is used the quantity will never diminish. Use a cooking pot on this to produce something edible."
+PluralName = "Elaborate Dried Rations"
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+Icon = 0x060029D2
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C

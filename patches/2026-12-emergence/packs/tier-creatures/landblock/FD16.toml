@@ -1,0 +1,116 @@
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D00
+class = 2550365
+cell = 0xFD160113
+at = [54.1, 57.5, 21.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D01
+class = 2550365
+cell = 0xFD160108
+at = [108.0, 33.9, 19.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D02
+class = 2550366
+cell = 0xFD16010A
+at = [120.5, 3.9, 20.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D03
+class = 2550367
+cell = 0xFD160160
+at = [179.500, 39.200, 18.428]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D04
+class = 2550365
+cell = 0xFD16010D
+at = [123.2, 102.9, 20.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D05
+class = 2550368
+cell = 0xFD1601CA
+at = [-21.200, 29.100, 13.987]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D06
+class = 2550367
+cell = 0xFD1601D0
+at = [-84.2, 54.6, 14.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D07
+class = 2550369
+cell = 0xFD160186
+at = [-85.107, -16.407, 0.179]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D08
+class = 2550370
+cell = 0xFD160163
+at = [179.000, -37.100, 18.988]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D09
+class = 2550367
+cell = 0xFD16016A
+at = [131.0, -38.5, 16.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D0A
+class = 2550371
+cell = 0xFD16016F
+at = [19.400, -33.300, 15.247]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines, band 6
+guid = 0x7FD16D0B
+class = 2550372
+cell = 0xFD16018C
+at = [33.238, -109.891, 6.328]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Pyreal Mines boss, band 6
+guid = 0x7FD16D0C
+class = 2540967
+cell = 0xFD160186
+at = [-85.107, -16.407, 0.179]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

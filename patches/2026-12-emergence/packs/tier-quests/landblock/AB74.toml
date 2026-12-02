@@ -1,0 +1,8 @@
+[[placement]]
+# Ikeras: Vent Pillar 3 (The Ariaki Vents)
+guid = 0x7AB74C00
+class = 2830212
+cell = 0xAB74001F
+at = [76.464, 144.47, 6.006]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

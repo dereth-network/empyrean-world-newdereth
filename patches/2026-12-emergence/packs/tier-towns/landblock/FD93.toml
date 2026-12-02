@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal ondekodo-armor-exit@F9FC
+guid = 0x7FD93A00
+class = 2700686
+cell = 0xFD930100
+at = [9.7640, 19.0020, -68.4280]
+rotation = [0.766040, 0.000000, 0.000000, -0.642790]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Corwin the Armorer, Ondekodo
+guid = 0x7FD93A01
+class = 2720030
+cell = 0xFD930100
+at = [16.3740, 19.4620, -68.5030]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

@@ -1,0 +1,34 @@
+[[weenie]]
+class = 3515
+class_name = "scrollswordineptitude4"
+type = "Scroll"
+last_modified = "2022-12-28 05:57:21"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = false
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Heavy Weapon Ineptitude Other IV"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "Inscribed spell: Heavy Weapon Ineptitude Other IV\nDecreases the target's Heavy Weapons skill by 25 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600711E
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000001AB

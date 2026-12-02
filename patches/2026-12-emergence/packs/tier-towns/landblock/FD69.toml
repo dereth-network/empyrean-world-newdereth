@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal spawning-pit-exit-south@09FC
+guid = 0x7FD69A00
+class = 2700592
+cell = 0xFD6901A4
+at = [-38.3500, -404.1300, -43.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal spawning-pit-exit-north@09FC
+guid = 0x7FD69A01
+class = 2700592
+cell = 0xFD69021C
+at = [56.0000, 425.6400, -98.9500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

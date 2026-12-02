@@ -1,0 +1,287 @@
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D00
+class = 2550331
+cell = 0xFD090272
+at = [-168.57, -189.21, -99.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D01
+class = 2550332
+cell = 0xFD0901D3
+at = [-131.25, -46.66, -72.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D02
+class = 2550333
+cell = 0xFD090134
+at = [-18.64, -121.32, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D03
+class = 2550333
+cell = 0xFD0901E7
+at = [-47.74, 35.25, -94.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D04
+class = 2550333
+cell = 0xFD0901ED
+at = [-94.41, -86.31, -98.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D05
+class = 2550332
+cell = 0xFD0901CC
+at = [-131.47, -140.29, -69.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D06
+class = 2550332
+cell = 0xFD09019B
+at = [-48.35, -43.62, -69.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D07
+class = 2550333
+cell = 0xFD09018F
+at = [33.630, -70.920, -68.596]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D08
+class = 2550333
+cell = 0xFD0901FE
+at = [-149.76, -101.81, -84.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D09
+class = 2550332
+cell = 0xFD0901B9
+at = [-86.94, -87.31, -74.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D0A
+class = 2550333
+cell = 0xFD0901E3
+at = [-88.99, -36.82, -89.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D0B
+class = 2550332
+cell = 0xFD0901C1
+at = [-23.450, 44.400, -69.707]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D0C
+class = 2550333
+cell = 0xFD090225
+at = [-155.17, -142.6, -98.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D0D
+class = 2550333
+cell = 0xFD09013F
+at = [56.32, -29.08, -69.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D0E
+class = 2550333
+cell = 0xFD090230
+at = [-124.740, -195.690, -98.880]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D0F
+class = 2550332
+cell = 0xFD090140
+at = [12.94, -30.4, -68.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D10
+class = 2550332
+cell = 0xFD0901DB
+at = [-116.89, -66.41, -84.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D11
+class = 2550333
+cell = 0xFD0901A9
+at = [-74.1, -125.26, -69.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D12
+class = 2550333
+cell = 0xFD090188
+at = [-9.100, -73.170, -69.750]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D13
+class = 2550333
+cell = 0xFD0901DF
+at = [-67.14, -0.97, -89.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D14
+class = 2550332
+cell = 0xFD0901D0
+at = [-101.18, -62.11, -64.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D15
+class = 2550332
+cell = 0xFD0901D2
+at = [-129.78, -6.61, -69.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D16
+class = 2550333
+cell = 0xFD09026D
+at = [-121.230, -117.470, -98.280]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D17
+class = 2550333
+cell = 0xFD09013D
+at = [57.45, 40.57, -69.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D18
+class = 2550333
+cell = 0xFD0901C4
+at = [-26.25, -9.35, -68.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D19
+class = 2550332
+cell = 0xFD0901EE
+at = [-131.33, -72.14, -99.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D1A
+class = 2550332
+cell = 0xFD0901D4
+at = [-130.55, -85.36, -74.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D1B
+class = 2550332
+cell = 0xFD09019D
+at = [-86.94, -55.12, -79.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D1C
+class = 2550332
+cell = 0xFD0901D6
+at = [-96.31, -21.76, -79.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D1D
+class = 2550332
+cell = 0xFD0901CB
+at = [-99.0, -146.24, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D1E
+class = 2550333
+cell = 0xFD09015A
+at = [43.11, -100.29, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines, band 4
+guid = 0x7FD09D1F
+class = 2550333
+cell = 0xFD0901E1
+at = [-93.87, -85.9, -84.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

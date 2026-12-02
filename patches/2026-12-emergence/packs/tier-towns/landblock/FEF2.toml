@@ -1,0 +1,63 @@
+[[placement]]
+# AC2 portal golemsgrave-exit@06DF
+guid = 0x7FEF2A00
+class = 2700500
+cell = 0xFEF20150
+at = [0.4100, -125.9300, 157.0500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal golemsgrave-a-to-c@06DF
+guid = 0x7FEF2A01
+class = 2700501
+cell = 0xFEF20131
+at = [126.7100, -81.2300, 126.8500]
+rotation = [0.608761, 0.000000, 0.000000, -0.793353]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal golemsgrave-b-to-e@06DF
+guid = 0x7FEF2A02
+class = 2700502
+cell = 0xFEF2017C
+at = [231.7300, 26.6200, 106.9500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal golemsgrave-c-to-a@06DF
+guid = 0x7FEF2A03
+class = 2700503
+cell = 0xFEF2015B
+at = [61.8700, -153.7600, 116.9500]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal golemsgrave-d-to-e@06DF
+guid = 0x7FEF2A04
+class = 2700502
+cell = 0xFEF2015C
+at = [-38.6500, -82.2800, 96.9500]
+rotation = [-0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal golemsgrave-e-to-b@06DF
+guid = 0x7FEF2A05
+class = 2700504
+cell = 0xFEF20135
+at = [-7.5500, -10.6100, 105.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal golemsgrave-e-to-d@06DF
+guid = 0x7FEF2A06
+class = 2700505
+cell = 0xFEF20101
+at = [-3.1400, -10.6100, 105.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

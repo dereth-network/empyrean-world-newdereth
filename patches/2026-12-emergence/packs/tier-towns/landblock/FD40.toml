@@ -1,0 +1,63 @@
+[[placement]]
+# AC2 portal chroma-room-exit@08C4
+guid = 0x7FD40A00
+class = 2700493
+cell = 0xFD4001B0
+at = [-37.5000, -51.0000, 30.0500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chroma-chest-room-1-exit@08C4
+guid = 0x7FD40A01
+class = 2700493
+cell = 0xFD400100
+at = [13.5300, 16.1500, 30.2200]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chroma-chest-room-2-exit@08C4
+guid = 0x7FD40A02
+class = 2700493
+cell = 0xFD40010A
+at = [63.4600, 16.3100, 30.2200]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chroma-chest-room-3-exit@08C4
+guid = 0x7FD40A03
+class = 2700493
+cell = 0xFD40010D
+at = [111.0900, -26.5000, 30.2200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chroma-chest-room-4-exit@08C4
+guid = 0x7FD40A04
+class = 2700493
+cell = 0xFD400116
+at = [111.1500, -76.4500, 30.2200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chroma-chest-room-5-exit@08C4
+guid = 0x7FD40A05
+class = 2700493
+cell = 0xFD40011C
+at = [68.5800, -123.9400, 30.2200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal chroma-chest-room-6-exit@08C4
+guid = 0x7FD40A06
+class = 2700493
+cell = 0xFD400125
+at = [18.5700, -123.8700, 30.2200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

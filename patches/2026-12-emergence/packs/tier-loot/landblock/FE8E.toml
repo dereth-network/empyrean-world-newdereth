@@ -1,0 +1,8 @@
+[[placement]]
+# Vault Door: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FE8EB00
+class = 2610007
+cell = 0xFE8E0115
+at = [156.022, 108.872, 29.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

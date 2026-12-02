@@ -1,0 +1,79 @@
+[[weenie]]
+class = 49016
+class_name = "ace49016-zombie"
+type = "CombatPet"
+last_modified = "2022-12-04 19:04:52"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 50
+CombatMode = 1
+TargetingTactic = 64
+PhysicsState = 1036
+ShowableOnRadar = 1
+Lifespan = 43
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+VisualAwarenessRange = 25.0
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "Zombie"
+
+[weenie.did]
+Setup = 0x02001A96
+MotionTable = 0x09000001
+SoundTable = 0x20000016
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+Icon = 0x06001226
+PhysicsEffectTable = 0x34000028
+
+[weenie.attribute]
+Strength = { init_level = 130 }
+Endurance = { init_level = 160 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 350, current_level = 430 }
+MaxStamina = { init_level = 450, current_level = 610 }
+MaxMana = { init_level = 300, current_level = 400 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 310, last_used_time = 313.36962890625 }
+MissileDefense = { sac = 3, init_level = 310, last_used_time = 313.36962890625 }
+MagicDefense = { sac = 3, init_level = 310, last_used_time = 313.36962890625 }
+Deception = { sac = 3, init_level = 310, last_used_time = 313.36962890625 }
+LightWeapons = { sac = 3, init_level = 310, last_used_time = 313.36962890625 }
+SneakAttack = { sac = 3, init_level = 310, last_used_time = 313.36962890625 }
+
+[weenie.body_part]
+Head = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 16, d_val = 81, d_var = 0.75, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 16, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 16, d_val = 81, d_var = 0.75, base_armor = 310, armor_vs_slash = 310, armor_vs_pierce = 310, armor_vs_bludgeon = 310, armor_vs_cold = 310, armor_vs_fire = 310, armor_vs_acid = 310, armor_vs_electric = 310, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 48985
+stack_size = 1
+palette = 1

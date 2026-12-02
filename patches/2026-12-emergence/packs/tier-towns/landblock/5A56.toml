@@ -1,0 +1,99 @@
+[[placement]]
+# Linvak loop, Keidelur to Ondekodo
+guid = 0x75A56A00
+class = 2710004
+cell = 0x5A560036
+at = [164.5068, 120.4506, 163.2220]
+rotation = [0.596846, 0.000000, 0.000000, -0.802356]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Linvak loop, Keidelur to Whitebay
+guid = 0x75A56A01
+class = 2710010
+cell = 0x5A560035
+at = [164.5068, 113.5494, 163.0000]
+rotation = [0.802356, 0.000000, 0.000000, -0.596846]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Sorin the Provisioner, Keidelur
+guid = 0x75A56A02
+class = 2720044
+cell = 0x5A56003E
+at = [185.2500, 132.2500, 165.5480]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Uther the Bowyer, Keidelur
+guid = 0x75A56A03
+class = 2720046
+cell = 0x5A560038
+at = [164.2500, 172.2500, 165.5460]
+rotation = [0.831470, 0.000000, 0.000000, 0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Vessa the Healer, Keidelur
+guid = 0x75A56A04
+class = 2720047
+cell = 0x5A56003D
+at = [187.2500, 108.2500, 162.4660]
+rotation = [0.898315, 0.000000, 0.000000, 0.439351]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Wyn the Archmage, Keidelur
+guid = 0x75A56A05
+class = 2720048
+cell = 0x5A560040
+at = [187.2500, 180.2500, 165.5460]
+rotation = [0.087899, 0.000000, 0.000000, 0.996129]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ysolde the Tailor, Keidelur
+guid = 0x75A56A06
+class = 2720049
+cell = 0x5A560036
+at = [165.2500, 143.2500, 165.5410]
+rotation = [0.831470, 0.000000, 0.000000, 0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Bram the Armorer, Keidelur
+guid = 0x75A56A07
+class = 2720050
+cell = 0x5A56003F
+at = [183.2500, 156.2500, 165.5460]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Calla the Jeweler, Keidelur
+guid = 0x75A56A08
+class = 2720051
+cell = 0x5A560040
+at = [176.2500, 169.2500, 165.5460]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Jessa Greaves, Keidelur
+guid = 0x75A56A09
+class = 2730010
+cell = 0x5A56003F
+at = [168.2500, 157.2500, 165.5460]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Orvin Kestrel, Keidelur
+guid = 0x75A56A0A
+class = 2730011
+cell = 0x5A560040
+at = [176.2500, 188.2500, 165.5390]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

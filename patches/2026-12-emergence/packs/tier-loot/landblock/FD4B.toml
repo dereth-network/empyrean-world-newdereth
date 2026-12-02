@@ -1,0 +1,17 @@
+[[placement]]
+# Grievver Colony: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FD4BB00
+class = 2610007
+cell = 0xFD4B012C
+at = [-49.348, -153.649, -89.911]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FD4BB01
+class = 2610007
+cell = 0xFD4B0144
+at = [116.77, -146.178, -111.288]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

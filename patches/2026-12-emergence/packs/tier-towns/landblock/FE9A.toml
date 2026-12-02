@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal erobal-purification-exit@0496
+guid = 0x7FE9AA00
+class = 2700496
+cell = 0xFE9A0103
+at = [78.6900, 82.7300, -68.8230]
+rotation = [0.608761, 0.000000, 0.000000, 0.793353]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: on its floor, clear of the walls, owner #1529" }
+

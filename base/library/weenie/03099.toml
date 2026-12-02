@@ -1,0 +1,31 @@
+[[weenie]]
+class = 3099
+class_name = "scrollmanarenewalother3"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Mana Renewal Other III"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell increases the target's natural mana rate by 75%."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600354B
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000000D0

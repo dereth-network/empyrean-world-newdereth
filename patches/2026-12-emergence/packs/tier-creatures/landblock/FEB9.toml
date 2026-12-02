@@ -1,0 +1,116 @@
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D00
+class = 2550173
+cell = 0xFEB9011C
+at = [-1.0, -134.0, -136.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D01
+class = 2550173
+cell = 0xFEB90119
+at = [27.93, -181.31, -136.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D02
+class = 2550174
+cell = 0xFEB90114
+at = [66.88, -130.82, -109.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D03
+class = 2550175
+cell = 0xFEB90162
+at = [-27.39, -204.1, -117.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D04
+class = 2550176
+cell = 0xFEB9011D
+at = [-30.01, -126.57, -117.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D05
+class = 2550174
+cell = 0xFEB9014E
+at = [-132.93, -236.42, -137.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D06
+class = 2550176
+cell = 0xFEB90160
+at = [28.22, -204.91, -117.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D07
+class = 2550176
+cell = 0xFEB9011B
+at = [20.94, -130.37, -117.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D08
+class = 2550176
+cell = 0xFEB9011A
+at = [-20.0, -185.47, -138.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D09
+class = 2550176
+cell = 0xFEB90117
+at = [62.64, -167.48, -115.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D0A
+class = 2550176
+cell = 0xFEB90119
+at = [29.84, -170.96, -119.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB, band 7
+guid = 0x7FEB9D0B
+class = 2550176
+cell = 0xFEB9011A
+at = [1.44, -167.2, -138.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 04BB boss, band 7
+guid = 0x7FEB9D0C
+class = 2550177
+cell = 0xFEB9014E
+at = [-132.93, -236.42, -137.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

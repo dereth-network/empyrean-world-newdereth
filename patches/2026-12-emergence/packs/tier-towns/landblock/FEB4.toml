@@ -1,0 +1,135 @@
+[[placement]]
+# AC2 portal cp-shadow-a-to-b@04B6
+guid = 0x7FEB4A00
+class = 2700612
+cell = 0xFEB4011A
+at = [87.2900, 39.8200, 66.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-a-to-4@04B6
+guid = 0x7FEB4A01
+class = 2700613
+cell = 0xFEB4011A
+at = [84.9500, 35.5800, 66.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-a-to-nexus@04B6
+guid = 0x7FEB4A02
+class = 2700122
+cell = 0xFEB4011A
+at = [81.8300, 30.8700, 66.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-b-to-a@04B6
+guid = 0x7FEB4A03
+class = 2700609
+cell = 0xFEB40177
+at = [-38.2800, 33.7800, 342.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-b-to-c@04B6
+guid = 0x7FEB4A04
+class = 2700614
+cell = 0xFEB40177
+at = [-30.5000, 34.4800, 342.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-c-to-2@04B6
+guid = 0x7FEB4A05
+class = 2700615
+cell = 0xFEB40145
+at = [-92.2200, -53.0700, 153.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-c-to-b@04B6
+guid = 0x7FEB4A06
+class = 2700612
+cell = 0xFEB40145
+at = [-95.8000, -59.7300, 153.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-2-to-c@04B6
+guid = 0x7FEB4A07
+class = 2700614
+cell = 0xFEB4013E
+at = [36.7900, 149.7300, 166.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-2-to-3@04B6
+guid = 0x7FEB4A08
+class = 2700616
+cell = 0xFEB40142
+at = [32.2100, 142.9100, 166.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-3-to-2@04B6
+guid = 0x7FEB4A09
+class = 2700615
+cell = 0xFEB40155
+at = [-120.4100, -54.6700, 276.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-3-to-4@04B6
+guid = 0x7FEB4A0A
+class = 2700613
+cell = 0xFEB40155
+at = [-120.2800, -46.3000, 276.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-4-to-a@04B6
+guid = 0x7FEB4A0B
+class = 2700609
+cell = 0xFEB4010C
+at = [-67.4200, 67.3100, 84.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-4-to-1@04B6
+guid = 0x7FEB4A0C
+class = 2700617
+cell = 0xFEB40116
+at = [-67.4200, 58.8300, 84.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-1-to-4@04B6
+guid = 0x7FEB4A0D
+class = 2700613
+cell = 0xFEB40154
+at = [-138.2900, 28.8000, 238.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-shadow-1-to-2@04B6
+guid = 0x7FEB4A0E
+class = 2700615
+cell = 0xFEB40154
+at = [-138.2900, 37.2900, 238.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

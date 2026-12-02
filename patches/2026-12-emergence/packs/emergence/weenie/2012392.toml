@@ -236,3 +236,9 @@ order = 1
 extent = 1.0
 message = "QuestBeetleHunt"
 amount = 0
+
+[[weenie.emote.action]]
+type = "AddContract"
+order = 2
+extent = 1.0
+stat = 2703

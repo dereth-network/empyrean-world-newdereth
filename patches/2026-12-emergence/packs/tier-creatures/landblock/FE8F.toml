@@ -1,0 +1,89 @@
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD00
+class = 2550002
+cell = 0xFE8F0174
+at = [-168.8, 75.9, 27.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD01
+class = 2550002
+cell = 0xFE8F016F
+at = [-169.1, -32.3, 27.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD02
+class = 2550002
+cell = 0xFE8F0168
+at = [-211.029, 11.785, 27.428]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD03
+class = 2550002
+cell = 0xFE8F0159
+at = [-305.0, 45.9, 77.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD04
+class = 2550002
+cell = 0xFE8F015B
+at = [-258.1, 106.0, 27.43]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD05
+class = 2550002
+cell = 0xFE8F0140
+at = [-365.400, 79.500, 27.428]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD06
+class = 2550002
+cell = 0xFE8F0145
+at = [-365.557, -47.904, 27.428]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD07
+class = 2550002
+cell = 0xFE8F013C
+at = [-395.600, -59.700, 27.428]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate, band 7
+guid = 0x7FE8FD08
+class = 2550002
+cell = 0xFE8F013D
+at = [-401.0, 135.5, 27.43]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Security Gate boss, band 7
+guid = 0x7FE8FD09
+class = 2550004
+cell = 0xFE8F0174
+at = [-168.8, 75.9, 27.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

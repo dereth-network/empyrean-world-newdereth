@@ -1,0 +1,27 @@
+[[weenie]]
+class = 2860110
+class_name = "ndqcrateofforgedblades"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+Mass = 50
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Crate of Forged Blades"
+ShortDesc = "For Quartermaster Dain in Greenstone, from Brekka Stone."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+Icon = 0x06001A5F
+PhysicsEffectTable = 0x3400002B

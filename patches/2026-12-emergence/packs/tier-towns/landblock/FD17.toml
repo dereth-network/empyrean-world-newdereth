@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal ore-processing-back@07C4
+guid = 0x7FD17A00
+class = 2700408
+cell = 0xFD17012D
+at = [178.0000, 67.0000, 76.8800]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

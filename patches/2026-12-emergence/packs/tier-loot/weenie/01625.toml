@@ -1,0 +1,7 @@
+# Mountain Rat, level 20: band 2's death treasure in place of the end-of-retail type 459.
+[[weenie]]
+class = 1625
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: its band's death treasure" }
+
+[weenie.did]
+DeathTreasureType = 2602

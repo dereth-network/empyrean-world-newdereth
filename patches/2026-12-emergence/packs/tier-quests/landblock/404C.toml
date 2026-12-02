@@ -1,0 +1,8 @@
+[[placement]]
+# Gurokora: Frostroot Patch 4
+guid = 0x7404CC00
+class = 2850203
+cell = 0x404C0035
+at = [148.927, 104.267, 29.18]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

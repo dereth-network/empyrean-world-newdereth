@@ -1,0 +1,48 @@
+[[weenie]]
+class = 87376
+class_name = "ace87376-haebreangreaves"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 20
+ClothingPriority = 512
+EncumbranceVal = 919
+Mass = 460
+ValidLocations = 16384
+ItemUseable = 1
+Value = 653
+ArmorType = 32
+ArmorLevel = 0
+PhysicsState = 1044
+Version = 3
+
+[weenie.bool]
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+Shade = 0.33
+ArmorModVsSlash = 1.3
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.4
+DefaultScale = 1.33
+BulkMod = 1.0
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Haebrean Greaves"
+
+[weenie.did]
+Setup = 0x020000D1
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100007A8
+Icon = 0x06006C9B
+PhysicsEffectTable = 0x3400002B

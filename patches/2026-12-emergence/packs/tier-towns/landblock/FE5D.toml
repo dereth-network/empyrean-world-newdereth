@@ -1,0 +1,81 @@
+[[placement]]
+# AC2 portal s-15@037E
+guid = 0x7FE5DA00
+class = 2700069
+cell = 0xFE5D0120
+at = [124.7900, 686.9700, 25.8700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-25@037E
+guid = 0x7FE5DA01
+class = 2700070
+cell = 0xFE5D016D
+at = [110.2683, 651.2750, 25.9551]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-28@037E
+guid = 0x7FE5DA02
+class = 2700071
+cell = 0xFE5D0101
+at = [144.0845, 593.0965, 24.9584]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-27@037E
+guid = 0x7FE5DA03
+class = 2700072
+cell = 0xFE5D0171
+at = [124.5386, 509.0202, 25.6680]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-26@037E
+guid = 0x7FE5DA04
+class = 2700073
+cell = 0xFE5D0110
+at = [192.9300, 453.3600, 30.0400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0150@037E
+guid = 0x7FE5DA05
+class = 2700542
+cell = 0xFE5D0150
+at = [499.2900, 530.5500, 24.7100]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0169@037E
+guid = 0x7FE5DA06
+class = 2700543
+cell = 0xFE5D0169
+at = [237.9200, 276.5500, 19.5700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0174@037E
+guid = 0x7FE5DA07
+class = 2700544
+cell = 0xFE5D0174
+at = [338.2700, 379.6900, 25.8200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0175@037E
+guid = 0x7FE5DA08
+class = 2700545
+cell = 0xFE5D0175
+at = [142.7900, 285.7200, 21.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

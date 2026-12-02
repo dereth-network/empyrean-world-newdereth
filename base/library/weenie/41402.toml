@@ -1,0 +1,27 @@
+[[weenie]]
+class = 41402
+class_name = "ace41402-jewelerssawblade"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 5
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitValue = 10
+ItemUseable = 524296
+Value = 10
+PhysicsState = 1044
+TargetType = 67108864
+HookType = 9
+
+[weenie.string]
+Name = "Jeweler's Saw Blade"
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+Icon = 0x06006B25
+PhysicsEffectTable = 0x3400002B

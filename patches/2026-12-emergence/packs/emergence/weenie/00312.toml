@@ -1,6 +1,0 @@
-[[weenie]]
-class = 312
-prov = { from = "source", source = "ACE-World-16PY", revision = "v0.8.8", note = "the weapon skill before the 2012 consolidation" }
-
-[weenie.int]
-WeaponSkill = 3

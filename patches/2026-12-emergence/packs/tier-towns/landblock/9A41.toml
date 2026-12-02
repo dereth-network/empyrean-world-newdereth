@@ -1,0 +1,81 @@
+[[placement]]
+# Knorr loop, The Aerie to Yaosenji
+guid = 0x79A41A00
+class = 2710017
+cell = 0x9A410021
+at = [106.0474, 18.7031, 122.5180]
+rotation = [0.985242, 0.000000, 0.000000, 0.171166]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Knorr loop, The Aerie to Greenstone
+guid = 0x79A41A01
+class = 2710020
+cell = 0x9A410021
+at = [99.1556, 18.3420, 122.5230]
+rotation = [0.992850, 0.000000, 0.000000, -0.119368]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Gorran the Provisioner, The Aerie
+guid = 0x79A41A02
+class = 2720127
+cell = 0x9A41001A
+at = [92.2500, 41.2500, 122.8270]
+rotation = [0.923880, 0.000000, 0.000000, 0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hesta the Weaponsmith, The Aerie
+guid = 0x79A41A03
+class = 2720128
+cell = 0x9A41002A
+at = [143.2500, 41.2500, 117.6140]
+rotation = [0.555570, 0.000000, 0.000000, 0.831470]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Lirien the Tailor, The Aerie
+guid = 0x79A41A04
+class = 2720132
+cell = 0x9A410023
+at = [100.2500, 58.2500, 122.8270]
+rotation = [0.968854, 0.000000, 0.000000, 0.247634]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Marro the Armorer, The Aerie
+guid = 0x79A41A05
+class = 2720133
+cell = 0x9A410023
+at = [119.2500, 55.2500, 122.8270]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Nessa the Jeweler, The Aerie
+guid = 0x79A41A06
+class = 2720134
+cell = 0x9A41002B
+at = [136.2500, 56.2500, 122.8270]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Varn Thistle, The Aerie
+guid = 0x79A41A07
+class = 2730028
+cell = 0x9A410023
+at = [119.2500, 64.2500, 122.8270]
+rotation = [1.000000, 0.000000, 0.000000, -0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Brisa Westmarch, The Aerie
+guid = 0x79A41A08
+class = 2730029
+cell = 0x9A41002A
+at = [136.2500, 47.2500, 122.8270]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

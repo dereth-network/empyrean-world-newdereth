@@ -1,0 +1,31 @@
+[[weenie]]
+class = 8933
+class_name = "scrollforcestreak5"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 200
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Force Streak V"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell sends a bolt of force streaking towards the target. The bolt does 23-45 points of piercing damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600359B
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000070E

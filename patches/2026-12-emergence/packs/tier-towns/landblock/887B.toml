@@ -1,0 +1,134 @@
+[[placement]]
+# AC2 portal s-10@A394
+guid = 0x7887BA00
+class = 2700289
+cell = 0x887B0023
+at = [114.4401, 68.3095, 18.7710]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-11@A394
+guid = 0x7887BA01
+class = 2700290
+cell = 0x887B0025
+at = [114.6026, 99.3967, 18.7710]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-3@A494
+guid = 0x7887BA02
+class = 2700293
+cell = 0x887B0036
+at = [153.1600, 125.1000, 20.2300]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cavendo-weapon-door@A394
+guid = 0x7887BA03
+class = 2700676
+cell = 0x887B000D
+at = [26.7600, 116.7200, 18.9600]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Southern Osteth loop, Cavendo to Rithwic
+guid = 0x7887BA04
+class = 2710012
+cell = 0x887B002C
+at = [128.0152, 91.2133, 17.3100]
+rotation = [0.749110, 0.000000, 0.000000, -0.662445]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Southern Osteth loop, Cavendo to Shoushi
+guid = 0x7887BA05
+class = 2710014
+cell = 0x887B002C
+at = [130.0576, 84.5552, 17.3040]
+rotation = [0.853006, 0.000000, 0.000000, -0.521901]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Omishan loop, Cavendo to Mayoi
+guid = 0x7887BA06
+class = 2710018
+cell = 0x887B002D
+at = [131.1069, 104.5763, 17.3000]
+rotation = [0.476543, 0.000000, 0.000000, -0.879151]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Omishan loop, Cavendo to Rakani
+guid = 0x7887BA07
+class = 2710021
+cell = 0x887B002D
+at = [128.3797, 98.1681, 17.3040]
+rotation = [0.622332, 0.000000, 0.000000, -0.782754]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Niall the Provisioner, Cavendo
+guid = 0x7887BA08
+class = 2720095
+cell = 0x887B0034
+at = [158.1150, 83.9100, 17.3000]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Pell the Bowyer, Cavendo
+guid = 0x7887BA0A
+class = 2720097
+cell = 0x887B003E
+at = [188.1150, 140.9100, 17.3000]
+rotation = [0.195090, 0.000000, 0.000000, 0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Sorin the Archmage, Cavendo
+guid = 0x7887BA0B
+class = 2720099
+cell = 0x887B002E
+at = [136.1150, 126.9100, 17.3000]
+rotation = [0.775501, 0.000000, 0.000000, 0.631347]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Talla the Tailor, Cavendo
+guid = 0x7887BA0C
+class = 2720100
+cell = 0x887B003F
+at = [174.1150, 156.9100, 17.3000]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Mott Yarrow, Cavendo
+guid = 0x7887BA0E
+class = 2730020
+cell = 0x887B0024
+at = [107.1150, 75.9100, 17.3590]
+rotation = [0.923880, 0.000000, 0.000000, 0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Sorin Brightwater, Cavendo
+guid = 0x7887BA0F
+class = 2730021
+cell = 0x887B003B
+at = [175.1150, 69.9100, 17.3110]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Renna the Healer, Cavendo
+guid = 0x7887BA10
+class = 2720098
+cell = 0x887B0034
+at = [161.8650, 93.6600, 17.3000]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved into its town by its life stone, owner #1507" }

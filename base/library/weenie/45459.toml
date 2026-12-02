@@ -1,0 +1,77 @@
+[[weenie]]
+class = 45459
+class_name = "ace45459-spiritshiftingstaff"
+type = "MeleeWeapon"
+last_modified = "2023-06-05 00:31:03"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 400
+ValidLocations = 1048576
+ItemUseable = 1
+RareId = 258
+Value = 50000
+Damage = 52
+DamageType = 4
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 45
+WeaponTime = 35
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 400
+ItemCurMana = 3600
+ItemMaxMana = 3600
+ItemDifficulty = 0
+Version = 2
+HookType = 2
+SlayerCreatureType = 31
+ImbuedEffect = 32
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 7
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.0
+DamageVariance = 0.25
+MaximumVelocity = 0.0
+WeaponDefense = 1.18
+DefaultScale = 1.0
+WeaponOffense = 1.18
+DamageMod = 1.0
+SlayerDamageBonus = 1.2
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Spirit Shifting Staff"
+LongDesc = "This staff has been carved from the bones of some great magical beast. Apparently the soul of the beast still lives on in this staff, because the weapon's wielder seems to draw upon some bestial strength. Other times, however, the wielder will have his mind clouded with hallucinations of running free and wild across a vast, unfamiliar plain."
+
+[weenie.did]
+Setup = 0x0200135F
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005BAD
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+1436 = 2.0
+4325 = 2.0
+4395 = 2.0
+4496 = 2.0
+4498 = 2.0
+4572 = 2.0
+4616 = 2.0
+4661 = 2.0

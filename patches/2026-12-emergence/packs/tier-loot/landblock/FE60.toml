@@ -1,0 +1,17 @@
+[[placement]]
+# Refocusing Chamber: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FE60B00
+class = 2610006
+cell = 0xFE6002DC
+at = [51.0, -494.0, 100.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Refocusing Chamber: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FE60B01
+class = 2610006
+cell = 0xFE600125
+at = [36.0, -23.688, 30.085]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

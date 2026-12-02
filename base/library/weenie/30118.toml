@@ -1,0 +1,53 @@
+[[weenie]]
+class = 30118
+class_name = "gemrareeternalassesscreature"
+type = "Gem"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 39
+EncumbranceVal = 5
+Mass = 5
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 0
+ItemUseable = 8
+RareId = 86
+UiEffects = 1
+Value = 0
+Bonded = -1
+Structure = -1
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 325
+ItemCurMana = 10000
+ItemMaxMana = 10000
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 11
+SharedCooldown = 10
+
+[weenie.bool]
+Inscribable = true
+UnlimitedUse = true
+
+[weenie.float]
+CooldownDuration = 5.0
+
+[weenie.string]
+Name = "Hieroglyph of Monster Attunement"
+LongDesc = "Use this gem to cast Incantation of Monster Attunement Self. This gem does not run out of charges. It will not be destroyed upon use."
+
+[weenie.did]
+Setup = 0x020009A7
+SoundTable = 0x20000014
+PaletteBase = 0x040001FA
+ClothingBase = 0x1000010B
+Icon = 0x06005B30
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000011FC
+IconOverlay = 0x06005B27
+IconUnderlay = 0x06005B0C

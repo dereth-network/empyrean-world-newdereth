@@ -1,0 +1,34 @@
+[[weenie]]
+class = 41487
+class_name = "ace41487-mechanicalscarab"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 21
+EncumbranceVal = 100
+Mass = 60
+ValidLocations = 67108864
+ItemUseable = 1
+Value = 100
+PhysicsState = 1044
+TsysMutationData = 33687297
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 0.67
+
+[weenie.string]
+Name = "Mechanical Scarab"
+
+[weenie.did]
+Setup = 0x0200030B
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000784
+Icon = 0x06006B13
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

@@ -1,0 +1,54 @@
+[[placement]]
+# AC2 portal silent-city-exit@0380
+guid = 0x7FE5EA00
+class = 2700550
+cell = 0xFE5E0100
+at = [60.2600, 16.6900, 59.6800]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: on its floor, clear of the walls, owner #1529" }
+
+[[placement]]
+# AC2 portal silent-city-to-lair-a@0380
+guid = 0x7FE5EA01
+class = 2700551
+cell = 0xFE5E018C
+at = [63.1200, 45.7100, 50.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal silent-city-to-lair-b@0380
+guid = 0x7FE5EA02
+class = 2700552
+cell = 0xFE5E018C
+at = [66.3600, 45.7900, 50.4500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal silent-city-crypt-a@0380
+guid = 0x7FE5EA03
+class = 2700553
+cell = 0xFE5E0210
+at = [120.4100, 102.7800, 150.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal silent-city-crypt-b@0380
+guid = 0x7FE5EA04
+class = 2700553
+cell = 0xFE5E01AE
+at = [55.4600, 101.1900, 150.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal silent-city-crypt-exit@0380
+guid = 0x7FE5EA05
+class = 2700550
+cell = 0xFE5E018D
+at = [63.6700, -59.5700, 124.7500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

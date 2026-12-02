@@ -1,0 +1,8 @@
+[[placement]]
+# Yaosenji: Skyiron Outcrop 4
+guid = 0x78F45C00
+class = 2840203
+cell = 0x8F450021
+at = [100.133, 8.587, 20.426]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

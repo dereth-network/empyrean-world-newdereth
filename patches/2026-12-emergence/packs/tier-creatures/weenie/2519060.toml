@@ -1,0 +1,101 @@
+[[weenie]]
+class = 2519060
+class_name = "ndc-eli-mumper-b5-60"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 46
+PaletteTemplate = 46
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 84
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 30000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 22.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+ArmorModVsSlash = 0.56
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.56
+ArmorModVsCold = 0.56
+ArmorModVsFire = 0.73
+ArmorModVsAcid = 0.56
+ArmorModVsElectric = 0.56
+ResistSlash = 0.58
+ResistPierce = 1.0
+ResistBludgeon = 0.58
+ResistFire = 0.86
+ResistCold = 0.58
+ResistAcid = 0.58
+ResistElectric = 0.58
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Eli Mumper"
+
+[weenie.did]
+Setup = 0x02000925
+MotionTable = 0x0900009C
+SoundTable = 0x20000063
+CombatTable = 0x30000029
+PaletteBase = 0x04000FF0
+ClothingBase = 0x10000248
+Icon = 0x06001DEF
+PhysicsEffectTable = 0x34000086
+DeathTreasureType = 0x00000A2D
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 190 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 140 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 180, current_level = 275 }
+MaxStamina = { init_level = 200, current_level = 390 }
+MaxMana = { init_level = 80, current_level = 210 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 220 }
+MissileDefense = { sac = 3, init_level = 320 }
+MagicDefense = { sac = 3, init_level = 205 }
+Run = { sac = 3, init_level = 90 }
+UnarmedCombat = { sac = 3, init_level = 200 }
+HeavyWeapons = { sac = 3, init_level = 200 }
+LightWeapons = { sac = 3, init_level = 200 }
+FinesseWeapons = { sac = 3, init_level = 200 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 45, d_var = 0.75, base_armor = 240, armor_vs_slash = 134, armor_vs_pierce = 192, armor_vs_bludgeon = 134, armor_vs_cold = 134, armor_vs_fire = 175, armor_vs_acid = 134, armor_vs_electric = 134, bh = 1, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 1, d_val = 45, d_var = 0.75, base_armor = 240, armor_vs_slash = 134, armor_vs_pierce = 192, armor_vs_bludgeon = 134, armor_vs_cold = 134, armor_vs_fire = 175, armor_vs_acid = 134, armor_vs_electric = 134, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 1, d_val = 45, d_var = 0.75, base_armor = 240, armor_vs_slash = 134, armor_vs_pierce = 192, armor_vs_bludgeon = 134, armor_vs_cold = 134, armor_vs_fire = 175, armor_vs_acid = 134, armor_vs_electric = 134, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 232, armor_vs_slash = 130, armor_vs_pierce = 186, armor_vs_bludgeon = 130, armor_vs_cold = 130, armor_vs_fire = 169, armor_vs_acid = 130, armor_vs_electric = 130, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }

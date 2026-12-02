@@ -1,0 +1,77 @@
+[[weenie]]
+class = 30511
+class_name = "helmraregelidite"
+type = "Clothing"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 4
+ClothingPriority = 16384
+EncumbranceVal = 100
+Mass = 90
+ValidLocations = 1
+ItemUseable = 1
+RareId = 262
+Value = 50000
+AccountRequirements = 1
+ArmorType = 2
+ArmorLevel = 525
+PhysicsState = 1044
+ItemSpellcraft = 325
+ItemCurMana = 6000
+ItemMaxMana = 6000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+TsysMutationData = 118162702
+EquipmentSetId = 40
+ItemMaxLevel = 50
+ItemXpStyle = 1
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Retained = false
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.3
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 1.1
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 0.9
+BulkMod = 1.67
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Gelidite Mitre"
+LongDesc = "After the destruction of the Great Work, some human mages who followed the Gelidite agenda returned to Frore in hopes of reviving the project. Finding only shattered fragments of the Great Work, they attempted to rebuild it by using the shards as a foundation. Years later, they had achieved little success, and the project was soon abandoned. Not wanting to waste their efforts, they took the remaining crystals and fashioned great suits of armor. This is one piece of one such suit of armor."
+
+[weenie.did]
+Setup = 0x02001384
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100005E7
+Icon = 0x06005C0F
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+3964 = 2.0
+4407 = 2.0
+4705 = 2.0

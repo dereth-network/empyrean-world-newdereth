@@ -1,0 +1,26 @@
+[[placement]]
+# Rings of Oriad camp, band 4
+guid = 0x76856D00
+class = 2520549
+cell = 0x6856000F
+at = [29.3, 150.7, 23.192]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76856D01
+class = 2520824
+cell = 0x68560004
+at = [5.3, 81.5, 32.6197]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76856D02
+class = 2520831
+cell = 0x6856000F
+at = [44.2333, 159.8333, 32.8863]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

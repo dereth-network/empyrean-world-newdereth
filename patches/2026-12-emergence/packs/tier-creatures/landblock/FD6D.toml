@@ -1,0 +1,62 @@
+[[placement]]
+# Breeding Den, band 7
+guid = 0x7FD6DD00
+class = 2550649
+cell = 0xFD6D011D
+at = [134.41, -63.77, 17.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Breeding Den, band 7
+guid = 0x7FD6DD01
+class = 2550650
+cell = 0xFD6D0188
+at = [-198.22, -182.19, 21.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Breeding Den, band 7
+guid = 0x7FD6DD02
+class = 2550651
+cell = 0xFD6D018A
+at = [-48.91, -130.42, 37.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Breeding Den, band 7
+guid = 0x7FD6DD03
+class = 2550651
+cell = 0xFD6D0174
+at = [-157.71, -58.83, 29.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Breeding Den, band 7
+guid = 0x7FD6DD04
+class = 2550651
+cell = 0xFD6D0145
+at = [89.84, -152.96, 37.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Breeding Den, band 7
+guid = 0x7FD6DD05
+class = 2550650
+cell = 0xFD6D0120
+at = [27.79, -90.92, 33.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Breeding Den boss, band 7
+guid = 0x7FD6DD06
+class = 2550503
+cell = 0xFD6D0188
+at = [-198.22, -182.19, 21.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

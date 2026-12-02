@@ -1,0 +1,179 @@
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D00
+class = 2550357
+cell = 0xFD130153
+at = [55.0, 26.0, -30.38]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D01
+class = 2550358
+cell = 0xFD13010F
+at = [13.550, -10.360, 30.415]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D02
+class = 2550359
+cell = 0xFD130117
+at = [16.500, 21.410, 19.600]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D03
+class = 2550359
+cell = 0xFD13014D
+at = [62.44, 16.49, 9.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D04
+class = 2550359
+cell = 0xFD13014F
+at = [16.17, 62.09, -0.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D05
+class = 2550359
+cell = 0xFD13014F
+at = [16.33, 28.17, -0.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D06
+class = 2550359
+cell = 0xFD130150
+at = [28.82, 15.89, -10.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D07
+class = 2550359
+cell = 0xFD130151
+at = [-10.9, 15.65, -9.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D08
+class = 2550360
+cell = 0xFD130153
+at = [27.81, 15.82, -30.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D09
+class = 2550358
+cell = 0xFD130154
+at = [-6.24, 16.0, 40.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D0A
+class = 2550359
+cell = 0xFD130102
+at = [14.05, 17.71, 40.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D0B
+class = 2550358
+cell = 0xFD13010D
+at = [34.88, 16.29, 40.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D0C
+class = 2550359
+cell = 0xFD13011C
+at = [16.0, 35.17, 50.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D0D
+class = 2550360
+cell = 0xFD130121
+at = [13.17, 15.76, 50.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D0E
+class = 2550358
+cell = 0xFD130126
+at = [37.54, 15.93, 50.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D0F
+class = 2550358
+cell = 0xFD130140
+at = [15.95, 38.15, 70.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D10
+class = 2550358
+cell = 0xFD130144
+at = [16.12, 16.29, 70.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D11
+class = 2550358
+cell = 0xFD13013F
+at = [37.71, 16.29, 70.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks, band 5
+guid = 0x7FD13D12
+class = 2550358
+cell = 0xFD130149
+at = [16.49, -6.04, 70.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tower Barracks boss, band 5
+guid = 0x7FD13D13
+class = 2550350
+cell = 0xFD130153
+at = [55.0, 26.0, -30.38]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

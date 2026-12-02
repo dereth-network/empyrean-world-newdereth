@@ -1,0 +1,18 @@
+# Band 7 (levels 125-180): the common creatures' death treasure, tier 7.
+[[treasure_death]]
+type = 2607
+tier = 7
+unknown_chances = 19
+item_chance = 100
+item_min_amount = 1
+item_max_amount = 2
+item_treasure_type_selection_chances = 8
+magic_item_chance = 100
+magic_item_min_amount = 2
+magic_item_max_amount = 3
+magic_item_treasure_type_selection_chances = 8
+mundane_item_chance = 100
+mundane_item_min_amount = 1
+mundane_item_max_amount = 2
+mundane_item_type_selection_chances = 7
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "end-of-retail type 1000, as New Dereth's band 7 death treasure" }

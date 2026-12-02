@@ -1,0 +1,143 @@
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D00
+class = 2550389
+cell = 0xFD320109
+at = [15.7, -15.4, -74.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D01
+class = 2550390
+cell = 0xFD32010C
+at = [40.0, -64.8, -82.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D02
+class = 2550391
+cell = 0xFD32011F
+at = [136.9, -67.9, -93.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D03
+class = 2550392
+cell = 0xFD320110
+at = [77.1, -100.3, -79.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D04
+class = 2550392
+cell = 0xFD32011A
+at = [76.7, -23.3, -78.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D05
+class = 2550393
+cell = 0xFD320115
+at = [183.700, -111.800, -75.190]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D06
+class = 2550394
+cell = 0xFD320125
+at = [124.0, -3.2, -103.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D07
+class = 2550395
+cell = 0xFD320129
+at = [49.700, 41.000, -109.780]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D08
+class = 2550396
+cell = 0xFD320136
+at = [67.1, 92.8, -98.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D09
+class = 2550397
+cell = 0xFD32013D
+at = [75.8, 134.5, -92.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D0A
+class = 2550398
+cell = 0xFD32011F
+at = [142.9, -64.2, -93.86]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D0B
+class = 2550399
+cell = 0xFD320113
+at = [137.8, -103.7, -73.83]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D0C
+class = 2550400
+cell = 0xFD32013E
+at = [75.1, 154.2, -89.07]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D0D
+class = 2550401
+cell = 0xFD32013A
+at = [110.0, 103.0, -98.76]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave, band 2
+guid = 0x7FD32D0E
+class = 2550402
+cell = 0xFD320132
+at = [25.000, 86.700, -105.331]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Illuminated Drudge Cave boss, band 2
+guid = 0x7FD32D0F
+class = 2550403
+cell = 0xFD320115
+at = [183.700, -111.800, -75.190]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,26 @@
+[[weenie]]
+class = 41395
+class_name = "ace41395-unfinishedlense"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 50
+MaxStackSize = 10
+StackSize = 1
+StackUnitEncumbrance = 50
+StackUnitValue = 1000
+ItemUseable = 1
+Value = 1000
+PhysicsState = 1044
+HookType = 9
+
+[weenie.string]
+Name = "Unfinished Lense"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+Icon = 0x06006B17
+PhysicsEffectTable = 0x3400002B

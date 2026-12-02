@@ -1,0 +1,98 @@
+[[weenie]]
+class = 2519281
+class_name = "ndc-veteran-reedshark-b2-281"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 16
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 20
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 3500
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 16.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.4
+ArmorModVsSlash = 0.42
+ArmorModVsPierce = 0.49
+ArmorModVsBludgeon = 0.7
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.7
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.49
+ResistSlash = 0.6
+ResistPierce = 0.75
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.66
+ResistAcid = 1.0
+ResistElectric = 0.75
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Veteran Reedshark"
+
+[weenie.did]
+Setup = 0x02000039
+MotionTable = 0x0900001A
+SoundTable = 0x20000010
+CombatTable = 0x3000000A
+Icon = 0x06001223
+PhysicsEffectTable = 0x34000024
+DeathTreasureType = 0x00000A2A
+
+[weenie.attribute]
+Strength = { init_level = 90 }
+Endurance = { init_level = 90 }
+Quickness = { init_level = 80 }
+Coordination = { init_level = 90 }
+Focus = { init_level = 65 }
+Self = { init_level = 70 }
+
+[weenie.vital]
+MaxHealth = { init_level = 50, current_level = 95 }
+MaxStamina = { init_level = 100, current_level = 190 }
+MaxMana = { init_level = 0, current_level = 70 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 60 }
+MissileDefense = { sac = 3, init_level = 94 }
+MagicDefense = { sac = 3, init_level = 66 }
+Run = { sac = 3, init_level = 60 }
+UnarmedCombat = { sac = 3, init_level = 80 }
+HeavyWeapons = { sac = 3, init_level = 80 }
+LightWeapons = { sac = 3, init_level = 80 }
+FinesseWeapons = { sac = 3, init_level = 80 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 15, d_var = 0.75, base_armor = 75, armor_vs_slash = 31, armor_vs_pierce = 36, armor_vs_bludgeon = 52, armor_vs_cold = 30, armor_vs_fire = 52, armor_vs_acid = 45, armor_vs_electric = 36, bh = 2, hlf = 0.4, mlf = 0.1, hrf = 0.4, mrf = 0.1 }
+FrontLeg = { d_type = 2, d_val = 11, d_var = 0.5, base_armor = 50, armor_vs_slash = 21, armor_vs_pierce = 25, armor_vs_bludgeon = 35, armor_vs_cold = 20, armor_vs_fire = 35, armor_vs_acid = 30, armor_vs_electric = 25, bh = 3, mlf = 0.2, llf = 0.8, mrf = 0.2, lrf = 0.8 }
+RearLeg = { d_type = 2, d_val = 11, d_var = 0.5, base_armor = 50, armor_vs_slash = 21, armor_vs_pierce = 25, armor_vs_bludgeon = 35, armor_vs_cold = 20, armor_vs_fire = 35, armor_vs_acid = 30, armor_vs_electric = 25, bh = 3, hlb = 0.1, mlb = 0.3, llb = 0.7, hrb = 0.1, mrb = 0.3, lrb = 0.7 }
+Torso = { d_type = 4, base_armor = 75, armor_vs_slash = 31, armor_vs_pierce = 36, armor_vs_bludgeon = 52, armor_vs_cold = 30, armor_vs_fire = 52, armor_vs_acid = 45, armor_vs_electric = 36, bh = 2, hlf = 0.6, mlf = 0.7, llf = 0.2, hrf = 0.6, mrf = 0.7, lrf = 0.2, hlb = 0.9, mlb = 0.7, llb = 0.3, hrb = 0.9, mrb = 0.7, lrb = 0.3 }

@@ -1,0 +1,26 @@
+[[placement]]
+# Dungeon 0491, band 6
+guid = 0x7FE95D00
+class = 2550011
+cell = 0xFE950117
+at = [110.79, -3.77, -81.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 0491, band 6
+guid = 0x7FE95D01
+class = 2550012
+cell = 0xFE950139
+at = [215.8, 10.46, -80.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 0491 boss, band 6
+guid = 0x7FE95D02
+class = 2550013
+cell = 0xFE950139
+at = [215.8, 10.46, -80.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

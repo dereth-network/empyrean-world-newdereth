@@ -1,0 +1,32 @@
+[[weenie]]
+class = 2700132
+class_name = "ndtportal2700132"
+type = "Portal"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 65536
+ItemUseable = 32
+PhysicsState = 3084
+PortalBitmask = 1
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+LightsStatus = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Portal to Dank Empyrean Ruins (Dungeon, Level 33-34)"
+
+[weenie.did]
+Setup = 0x0200BF03
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0xC68B003D, at = [189.610, 98.130, 20.191], rotation = [-0.862955, 0.000000, 0.000000, -0.505281] }

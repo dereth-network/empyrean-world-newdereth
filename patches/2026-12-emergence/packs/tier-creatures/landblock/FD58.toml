@@ -1,0 +1,143 @@
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D00
+class = 2550524
+cell = 0xFD580104
+at = [17.253, 4.239, -35.603]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D01
+class = 2550524
+cell = 0xFD58010C
+at = [12.422, 74.470, -40.470]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D02
+class = 2550524
+cell = 0xFD580114
+at = [-59.660, 23.747, -15.424]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D03
+class = 2550524
+cell = 0xFD58011C
+at = [106.192, -33.481, -36.472]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D04
+class = 2550524
+cell = 0xFD580170
+at = [-44.160, 143.747, -15.602]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D05
+class = 2550524
+cell = 0xFD58012C
+at = [135.194, 191.148, -35.842]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D06
+class = 2550524
+cell = 0xFD580134
+at = [-92.660, 63.747, 43.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D07
+class = 2550524
+cell = 0xFD58013C
+at = [-52.660, 63.747, 43.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D08
+class = 2550524
+cell = 0xFD580144
+at = [67.340, 163.747, 23.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D09
+class = 2550524
+cell = 0xFD58014C
+at = [147.340, 3.747, 23.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D0A
+class = 2550524
+cell = 0xFD580154
+at = [107.340, -36.253, 23.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D0B
+class = 2550524
+cell = 0xFD58015C
+at = [-2.660, -36.253, -16.062]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D0C
+class = 2550524
+cell = 0xFD580164
+at = [-22.660, -16.253, -16.062]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D0D
+class = 2550524
+cell = 0xFD58016C
+at = [-2.660, 163.747, -16.062]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard, band 3
+guid = 0x7FD58D0E
+class = 2550524
+cell = 0xFD580174
+at = [-3.994, 25.072, -35.452]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Hoard boss, band 3
+guid = 0x7FD58D0F
+class = 2550525
+cell = 0xFD58012C
+at = [135.194, 191.148, -35.842]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

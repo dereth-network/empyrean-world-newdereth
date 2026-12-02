@@ -1,0 +1,8 @@
+[[placement]]
+# Linvak Massif Armory: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FD0BB00
+class = 2610005
+cell = 0xFD0B0270
+at = [461.382, 111.886, -51.535]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

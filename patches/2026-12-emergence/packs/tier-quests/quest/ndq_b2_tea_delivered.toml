@@ -1,0 +1,6 @@
+[[quest]]
+name = "ndq_b2_tea_delivered"
+min_delta = 0
+max_solves = 1
+message = "Delivered the tea trade from Shoushi to Mayoi"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

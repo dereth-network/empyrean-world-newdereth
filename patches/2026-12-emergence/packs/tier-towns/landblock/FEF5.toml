@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal soulburn-exit@06E2
+guid = 0x7FEF5A00
+class = 2700508
+cell = 0xFEF50108
+at = [-72.8000, 15.1500, -46.2500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

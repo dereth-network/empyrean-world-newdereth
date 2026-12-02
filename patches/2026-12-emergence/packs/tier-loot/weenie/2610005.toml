@@ -1,0 +1,65 @@
+# Band 5's chest: its treasure is the band's chest treasure, 2615.
+[[weenie]]
+class = 2610005
+class_name = "ndlchestband5"
+type = "Chest"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 512
+EncumbranceVal = 9000
+ItemsCapacity = 120
+ContainersCapacity = 10
+Mass = 3000
+ItemUseable = 48
+Value = 2500
+MaxGeneratedObjects = 1
+InitGeneratedObjects = 1
+ActivationResponse = 2
+PhysicsState = 1048
+EncumbranceCapacity = 55000
+GeneratorType = 1
+
+[weenie.bool]
+Stuck = true
+Open = false
+ReportCollisions = true
+Ethereal = false
+ResetMessagePending = false
+DefaultOpen = false
+
+[weenie.float]
+RegenerationInterval = 900.0
+GeneratorRadius = 1.0
+UseRadius = 1.0
+
+[weenie.string]
+Name = "Rune-Carved Chest"
+Use = "Open it to see what it holds. It fills again in time."
+
+[weenie.did]
+Setup = 0x02000E4F
+MotionTable = 0x09000004
+SoundTable = 0x20000021
+Icon = 0x06001020
+PhysicsEffectTable = 0x3400002B
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 2615
+delay = 0.0
+init_create = 1
+max_create = 1
+when_create = 2
+where_create = 72
+stack_size = -1
+palette_id = 0
+shade = 0.0
+obj_cell_id = 0x00000000
+origin_x = 0.0
+origin_y = 0.0
+origin_z = 0.0
+angles_w = 1.0
+angles_x = 0.0
+angles_y = 0.0
+angles_z = 0.0

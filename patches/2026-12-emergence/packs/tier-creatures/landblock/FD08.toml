@@ -1,0 +1,134 @@
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D00
+class = 2550328
+cell = 0xFD080182
+at = [-134.04, 3.68, -114.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D01
+class = 2550329
+cell = 0xFD080143
+at = [1.81, 6.27, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D02
+class = 2550329
+cell = 0xFD08015A
+at = [-56.28, -6.04, -108.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D03
+class = 2550329
+cell = 0xFD080127
+at = [-20.32, 30.5, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D04
+class = 2550329
+cell = 0xFD080118
+at = [-18.42, -16.33, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D05
+class = 2550329
+cell = 0xFD080159
+at = [-52.73, 17.31, -108.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D06
+class = 2550329
+cell = 0xFD080140
+at = [-22.54, 6.28, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D07
+class = 2550329
+cell = 0xFD0801B4
+at = [-155.17, 5.8, -114.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D08
+class = 2550329
+cell = 0xFD08014E
+at = [-36.76, 3.79, -108.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D09
+class = 2550329
+cell = 0xFD080176
+at = [-140.14, 21.49, -114.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D0A
+class = 2550329
+cell = 0xFD080120
+at = [-0.59, -20.57, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D0B
+class = 2550329
+cell = 0xFD08016D
+at = [-117.75, 4.39, -114.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D0C
+class = 2550329
+cell = 0xFD08017C
+at = [-140.05, -11.4, -114.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D0D
+class = 2550329
+cell = 0xFD080138
+at = [-10.03, 16.73, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Toad Keep, band 4
+guid = 0x7FD08D0E
+class = 2550330
+cell = 0xFD08013C
+at = [-10.23, -3.13, -90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

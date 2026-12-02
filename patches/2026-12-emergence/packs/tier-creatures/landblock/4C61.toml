@@ -1,0 +1,89 @@
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D00
+class = 2520932
+cell = 0x4C610004
+at = [4.7667, 88.9333, 70.0792]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D01
+class = 2520937
+cell = 0x4C610012
+at = [57.75, 46.0, 49.1988]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D02
+class = 2520941
+cell = 0x4C610020
+at = [84.9, 169.3667, 51.0574]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D03
+class = 2520943
+cell = 0x4C610025
+at = [97.4667, 112.9667, 44.6586]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D04
+class = 2520945
+cell = 0x4C610022
+at = [119.4, 30.65, 58.7479]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D05
+class = 2520946
+cell = 0x4C61002F
+at = [130.7, 160.5, 40.4971]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D06
+class = 2520950
+cell = 0x4C610036
+at = [156.0667, 127.7667, 58.5767]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 7
+guid = 0x74C61D07
+class = 2530146
+cell = 0x4C610012
+at = [61.1, 33.5, 50.124]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 7
+guid = 0x74C61D08
+class = 2530147
+cell = 0x4C61002A
+at = [120.7, 25.6, 58.6194]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Thusik Delta camp, band 5
+guid = 0x74C61D09
+class = 2540709
+cell = 0x4C61002E
+at = [133.8, 121.7, 55.4972]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,36 @@
+[[placement]]
+# AC2 portal lair-rift-in@03EB
+guid = 0x7FE78A00
+class = 2700546
+cell = 0xFE78014F
+at = [40.5800, -202.8400, -93.6300]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal lair-rift-out@03EB
+guid = 0x7FE78A01
+class = 2700547
+cell = 0xFE780151
+at = [101.1600, -193.3700, -69.6800]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal lair-way-out-0176@03EB
+guid = 0x7FE78A02
+class = 2700548
+cell = 0xFE780176
+at = [-0.3900, 130.0200, -67.8300]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal lair-way-out-0111@03EB
+guid = 0x7FE78A03
+class = 2700548
+cell = 0xFE780111
+at = [115.8500, 3.3800, -52.8600]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

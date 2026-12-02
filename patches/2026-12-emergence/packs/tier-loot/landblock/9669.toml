@@ -1,0 +1,8 @@
+[[placement]]
+# Mimbu camp, Kydi Delta: band 2 chest, at its spawn point
+guid = 0x79669B00
+class = 2610002
+cell = 0x96690008
+at = [10.8, 188.1, 2.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,302 @@
+[[weenie]]
+class = 2911001
+class_name = "ndc-brave-crawlspace-vermin-b1-1"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 113
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 6
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 600
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 14.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.15
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 0.71
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+
+[weenie.string]
+Name = "Brave Crawlspace Vermin"
+KillQuest2 = "ndq_kill_vermin_b1"
+
+[weenie.did]
+Setup = 0x0200BB00
+MotionTable = 0x0900BB00
+SoundTable = 0x2000BB00
+CombatTable = 0x3000BB00
+Icon = 0x0600BBFF
+DeathTreasureType = 0x00000A29
+
+[weenie.attribute]
+Strength = { init_level = 47 }
+Endurance = { init_level = 47 }
+Quickness = { init_level = 57 }
+Coordination = { init_level = 57 }
+Focus = { init_level = 31 }
+Self = { init_level = 26 }
+
+[weenie.vital]
+MaxHealth = { init_level = 8, current_level = 31 }
+MaxStamina = { init_level = 31, current_level = 78 }
+MaxMana = { init_level = 0, current_level = 26 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 16 }
+MissileDefense = { sac = 3, init_level = 32 }
+MagicDefense = { sac = 3, init_level = 16 }
+Run = { sac = 3, init_level = 50 }
+UnarmedCombat = { sac = 3, init_level = 23 }
+HeavyWeapons = { sac = 3, init_level = 23 }
+LightWeapons = { sac = 3, init_level = 23 }
+FinesseWeapons = { sac = 3, init_level = 23 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 3, d_var = 0.5, base_armor = 16, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 14, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 22, armor_vs_electric = 16, bh = 1, hlf = 0.4, hrf = 0.4, hlb = 0.4, hrb = 0.4 }
+Chest = { d_type = 4, d_var = 0.5, base_armor = 16, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 14, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 22, armor_vs_electric = 16, bh = 2, hlf = 0.6, mlf = 0.5, hrf = 0.6, mrf = 0.5, hlb = 0.6, mlb = 0.5, hrb = 0.6, mrb = 0.5 }
+Abdomen = { d_type = 4, d_var = 0.5, base_armor = 16, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 14, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 22, armor_vs_electric = 16, bh = 3, mlf = 0.5, llf = 0.6, mrf = 0.5, lrf = 0.6, mlb = 0.5, llb = 0.6, mrb = 0.5, lrb = 0.6 }
+Claw = { d_type = 1, d_val = 4, d_var = 0.5, base_armor = 16, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 14, armor_vs_cold = 16, armor_vs_fire = 16, armor_vs_acid = 22, armor_vs_electric = 16, bh = 2, llf = 0.4, lrf = 0.4, llb = 0.4, lrb = 0.4 }
+
+[[weenie.texture_map]]
+index = 0
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 0
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 1
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 1
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 2
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 2
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 3
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 4
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 5
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 6
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 7
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 7
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 8
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 9
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 10
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 11
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 12
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 12
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 13
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 13
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 14
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 14
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 15
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 15
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 16
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 16
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 17
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 19
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 20
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 21
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 21
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 22
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 23
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 24
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 25
+old_id = 0x0500BB00
+new_id = 0x0500BB02
+
+[[weenie.texture_map]]
+index = 25
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 26
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 27
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 28
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 29
+old_id = 0x0500BB01
+new_id = 0x0500BB03
+
+[[weenie.texture_map]]
+index = 30
+old_id = 0x0500BB01
+new_id = 0x0500BB03

@@ -1,0 +1,63 @@
+[[placement]]
+# AC2 portal s-16@66AF
+guid = 0x75591A00
+class = 2700217
+cell = 0x55910008
+at = [4.1990, 185.8536, 102.1200]
+rotation = [0.707100, 0.000000, 0.000000, -0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Osteth loop, Millstone to Arwic
+guid = 0x75591A01
+class = 2710009
+cell = 0x55910007
+at = [5.4930, 153.9633, 98.6080]
+rotation = [0.965926, 0.000000, 0.000000, -0.258819]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Osteth loop, Millstone to Cragstone
+guid = 0x75591A02
+class = 2710008
+cell = 0x55910007
+at = [12.4930, 153.9633, 98.6070]
+rotation = [0.965926, 0.000000, 0.000000, -0.258819]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Kira the Archmage, Millstone
+guid = 0x75591A03
+class = 2720040
+cell = 0x55910018
+at = [62.7430, 177.7300, 97.9640]
+rotation = [0.540494, 0.000000, 0.000000, -0.841348]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Lessa the Tailor, Millstone
+guid = 0x75591A04
+class = 2720041
+cell = 0x55910017
+at = [50.7430, 162.7300, 98.6390]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Mott the Armorer, Millstone
+guid = 0x75591A05
+class = 2720042
+cell = 0x55910008
+at = [3.7430, 174.7300, 99.8800]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Niall the Jeweler, Millstone
+guid = 0x75591A06
+class = 2720043
+cell = 0x55910018
+at = [53.7430, 188.7300, 99.2050]
+rotation = [0.555570, 0.000000, 0.000000, -0.831470]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

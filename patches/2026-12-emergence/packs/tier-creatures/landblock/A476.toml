@@ -1,0 +1,71 @@
+[[placement]]
+# Ariaki River Basin camp, band 2
+guid = 0x7A476D00
+class = 2510580
+cell = 0xA4760006
+at = [8.25, 137.1, 14.5948]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 2
+guid = 0x7A476D01
+class = 2510332
+cell = 0xA4760003
+at = [23.2, 54.2, 8.403]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A476D02
+class = 2510406
+cell = 0xA476000E
+at = [44.1, 138.6, 8.8212]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A476D03
+class = 2510460
+cell = 0xA4760013
+at = [48.2, 67.4, 12.34]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A476D04
+class = 2510630
+cell = 0xA4760021
+at = [103.1, 9.25, 13.2966]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A476D05
+class = 2510460
+cell = 0xA476001E
+at = [95.7, 132.7, 8.0525]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A476D06
+class = 2510631
+cell = 0xA4760031
+at = [147.8, 8.4, 16.1195]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x7A476D07
+class = 2540681
+cell = 0xA476001C
+at = [93.2, 77.4, 8.863]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

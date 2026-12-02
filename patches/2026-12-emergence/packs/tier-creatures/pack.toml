@@ -1,0 +1,9 @@
+# Lane C: creatures and their population.
+format_version = 1
+name = "tier-creatures"
+version = "0.1.0"
+game = "ac1"
+license = "AGPL-3.0-only"
+authors = ["Dereth Network"]
+description = "AC2's creature families as AC1 creatures across levels 1 to 275, their camps and the dungeons they fill."
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,26 @@
+[[placement]]
+# Knorr Gardens camp, band 6
+guid = 0x7A438D00
+class = 2540477
+cell = 0xA4380007
+at = [11.3, 149.2, 18.4279]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Gardens camp, band 6
+guid = 0x7A438D01
+class = 2540471
+cell = 0xA438002A
+at = [126.5, 32.8, 19.2661]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Gardens camp, band 6
+guid = 0x7A438D02
+class = 2540666
+cell = 0xA438003A
+at = [171.5, 42.8, 46.4656]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

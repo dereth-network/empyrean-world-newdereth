@@ -1,0 +1,8 @@
+[[placement]]
+# Oriad Vault Vestibule, band 5
+guid = 0x7FE20D00
+class = 2540807
+cell = 0xFE200104
+at = [-132.1, -86.1, -48.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

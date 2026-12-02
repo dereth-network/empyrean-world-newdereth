@@ -1,0 +1,15 @@
+# Band 8 (levels 180-275): a chest's treasure, tier 8.
+[[treasure_death]]
+type = 2618
+tier = 8
+loot_quality_mod = 0.3
+unknown_chances = 19
+magic_item_chance = 100
+magic_item_min_amount = 4
+magic_item_max_amount = 5
+magic_item_treasure_type_selection_chances = 22
+mundane_item_chance = 100
+mundane_item_min_amount = 1
+mundane_item_max_amount = 2
+mundane_item_type_selection_chances = 7
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "end-of-retail type 2001, as New Dereth's band 8 chest treasure; one or two common items added" }

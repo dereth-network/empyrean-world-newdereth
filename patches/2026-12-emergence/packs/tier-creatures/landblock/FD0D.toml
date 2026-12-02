@@ -1,0 +1,206 @@
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD00
+class = 2550346
+cell = 0xFD0D0108
+at = [15.69, -1.16, 33.34]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD01
+class = 2550346
+cell = 0xFD0D0126
+at = [88.11, -11.46, 20.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD02
+class = 2550346
+cell = 0xFD0D0124
+at = [71.97, -11.19, 20.27]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD03
+class = 2550346
+cell = 0xFD0D0117
+at = [15.91, -13.55, 32.0]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD04
+class = 2550347
+cell = 0xFD0D0152
+at = [-5.77, -14.73, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD05
+class = 2550348
+cell = 0xFD0D014F
+at = [33.02, -15.71, 24.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD06
+class = 2550346
+cell = 0xFD0D0129
+at = [87.74, -36.48, 30.49]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD07
+class = 2550346
+cell = 0xFD0D012B
+at = [7.77, -34.04, 30.23]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD08
+class = 2550346
+cell = 0xFD0D0127
+at = [73.5, -37.24, 30.49]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD09
+class = 2550346
+cell = 0xFD0D0151
+at = [-23.02, -34.5, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD0A
+class = 2550346
+cell = 0xFD0D0132
+at = [79.67, -44.68, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD0B
+class = 2550347
+cell = 0xFD0D0138
+at = [-2.06, -51.35, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD0C
+class = 2550346
+cell = 0xFD0D014D
+at = [38.99, -55.38, 30.39]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD0D
+class = 2550346
+cell = 0xFD0D0144
+at = [86.2, -59.75, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD0E
+class = 2550346
+cell = 0xFD0D0147
+at = [71.76, -66.01, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD0F
+class = 2550348
+cell = 0xFD0D0153
+at = [1.8, -72.54, 30.32]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD10
+class = 2550346
+cell = 0xFD0D0154
+at = [-24.27, -73.51, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD11
+class = 2550346
+cell = 0xFD0D0140
+at = [87.97, -71.28, 30.49]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD12
+class = 2550347
+cell = 0xFD0D014B
+at = [52.4, -76.06, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD13
+class = 2550346
+cell = 0xFD0D0155
+at = [-6.59, -94.14, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD14
+class = 2550346
+cell = 0xFD0D0143
+at = [79.26, -90.37, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House, band 5
+guid = 0x7FD0DD15
+class = 2550349
+cell = 0xFD0D010A
+at = [81.0, 5.0, 30.36]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inquisitor's House boss, band 5
+guid = 0x7FD0DD16
+class = 2550350
+cell = 0xFD0D0143
+at = [79.26, -90.37, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

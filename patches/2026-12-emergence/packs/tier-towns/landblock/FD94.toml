@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal ondekodo-weapon-exit@F9FD
+guid = 0x7FD94A00
+class = 2700687
+cell = 0xFD940100
+at = [17.4700, 8.7010, -70.4600]
+rotation = [0.999050, 0.000000, 0.000000, -0.043620]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Wenna the Weaponsmith, Ondekodo
+guid = 0x7FD94A01
+class = 2720025
+cell = 0xFD940100
+at = [21.7010, 11.3410, -70.4720]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

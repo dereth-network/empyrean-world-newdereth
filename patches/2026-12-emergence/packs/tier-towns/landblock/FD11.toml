@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-magister-exit@07BE
+guid = 0x7FD11A00
+class = 2700387
+cell = 0xFD110100
+at = [-2.0400, -7.0000, 75.2400]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal magister-trap-door@07BE
+guid = 0x7FD11A01
+class = 2700430
+cell = 0xFD110100
+at = [-8.0400, -7.0000, 75.2400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal magister-basement-exit@07BE
+guid = 0x7FD11A02
+class = 2700387
+cell = 0xFD110107
+at = [-2.0000, -13.8000, 51.2100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

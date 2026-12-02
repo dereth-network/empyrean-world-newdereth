@@ -1,0 +1,30 @@
+[[weenie]]
+class = 20422
+class_name = "scrolllureblade7"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 2000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Wi's Folly"
+ShortDesc = "When learned, this spell decreases a weapon's Defense Skill modifier by 17.0 percentage points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600343E
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000840

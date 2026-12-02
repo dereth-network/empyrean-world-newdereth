@@ -1,0 +1,17 @@
+# Band 4 (levels 50-80): a boss's death treasure, tier 4.
+[[treasure_death]]
+type = 2624
+tier = 4
+unknown_chances = 19
+item_chance = 100
+item_min_amount = 3
+item_max_amount = 6
+item_treasure_type_selection_chances = 9
+magic_item_chance = 100
+magic_item_min_amount = 3
+magic_item_max_amount = 6
+magic_item_treasure_type_selection_chances = 9
+mundane_item_chance = 100
+mundane_item_max_amount = 3
+mundane_item_type_selection_chances = 7
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "end-of-retail type 25, as New Dereth's band 4 boss death treasure" }

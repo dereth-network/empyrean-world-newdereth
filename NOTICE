@@ -11,24 +11,23 @@ world database of the end of retail, converted to rows and cut to what base/libr
 the GNU Affero General Public License version 3. It is a modified copy; PROVENANCE.md says how it was
 made.
 
+Emergence's levels 1 to 275 packs (patches/2026-12-emergence/packs/tier-*) copy further classes from ACE-World-Database
+v0.9.296: the items its loot tables, chests and stores name, the summoning essences and their pets, and the
+creatures and vendors it adapts, each row naming that source, under the GNU Affero General Public License
+version 3.
+
 ACE
 https://github.com/ACEmulator/ACE
 
 The rows are written in ACE's world schema (Database/Base/WorldBase.sql), the ACEmulator project's,
 under the GNU Affero General Public License version 3.
 
-ACE-World-16PY
-https://github.com/ACEmulator/ACE-World-16PY
-
-The weapon skills Emergence gives the library's weapons are taken from ACE-World-16PY v0.8.8, the
-ACEmulator project's world database of February 2005, under the GNU Affero General Public License
-version 3.
-
 yalain-world
 https://github.com/dereth-network/yalain-world
 
-Emergence places its people and camps where yalain-world v0.41.0 places AC2's. yalain-world's rows are
-dedicated to the public domain (CC0 1.0).
+Emergence places its people and camps where yalain-world v0.41.0 places AC2's, and the levels 1 to 275
+tier its life stones, portals, people, camps and quests where yalain-world v0.45.0 places AC2's. yalain-world's
+rows are dedicated to the public domain (CC0 1.0).
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
 even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU

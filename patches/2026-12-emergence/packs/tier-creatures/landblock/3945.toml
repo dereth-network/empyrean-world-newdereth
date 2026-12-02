@@ -1,0 +1,44 @@
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73945D00
+class = 2530625
+cell = 0x39450008
+at = [7.9667, 173.1, 96.4774]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73945D01
+class = 2530633
+cell = 0x3945001C
+at = [74.44, 87.6, 91.0546]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73945D02
+class = 2530634
+cell = 0x3945001D
+at = [80.3, 113.75, 90.7382]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73945D03
+class = 2500044
+cell = 0x3945002C
+at = [120.0, 72.6, 86.992]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mount Malthabbor camp, band 5
+guid = 0x73945D04
+class = 2530641
+cell = 0x3945002F
+at = [140.06, 153.18, 84.5733]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

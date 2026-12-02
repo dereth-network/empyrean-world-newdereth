@@ -1,0 +1,54 @@
+[[weenie]]
+class = 44853
+class_name = "ace44853-borderedcloak"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "a class the end-of-retail loot rolls; its palette base, which is no palette, left out" }
+
+[weenie.int]
+ItemType = 4
+PaletteTemplate = 2
+ClothingPriority = 131072
+EncumbranceVal = 75
+ValidLocations = 134217728
+ItemUseable = 1
+UiEffects = 1
+Value = 35
+ArmorLevel = 0
+ResistMagic = 9999
+PhysicsState = 1044
+WieldRequirements = 7
+WieldSkillType = 1
+TsysMutationData = 16
+ItemXpStyle = 2
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 1000000000
+
+[weenie.bool]
+Inscribable = true
+IgnoreCloIcons = true
+Dyable = false
+
+[weenie.float]
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.2
+ArmorModVsFire = 0.2
+ArmorModVsAcid = 0.1
+ArmorModVsElectric = 0.2
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Bordered Cloak"
+LongDesc = "Bordered Cloak"
+
+[weenie.did]
+Setup = 0x02001B2A
+SoundTable = 0x20000014
+ClothingBase = 0x100007EF
+Icon = 0x060070A0
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E00001E

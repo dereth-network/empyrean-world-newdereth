@@ -1,0 +1,33 @@
+[[weenie]]
+class = 3525
+class_name = "scrollswordmasteryself4"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Heavy Weapon Mastery Self IV"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "Inscribed spell: Heavy Weapon Mastery Self IV\nIncreases the caster's Heavy Weapons skill by 25 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600711E
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000001A5

@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2912
+class_name = "scrollacidvolley3"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Acid Volley III"
+ShortDesc = "A magic scroll."
+LongDesc = "When Learned, this spell shoots three streams of acid toward the target. Each stream does 6-10 points of acid damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x060035A2
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000007F

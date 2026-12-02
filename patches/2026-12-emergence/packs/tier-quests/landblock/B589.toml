@@ -1,0 +1,8 @@
+[[placement]]
+# Ankoro: Mimbu Idol Stone 1 (Idols of the Farali)
+guid = 0x7B589C00
+class = 2840210
+cell = 0xB5890025
+at = [116.613, 111.333, 4.771]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

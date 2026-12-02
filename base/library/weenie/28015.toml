@@ -1,0 +1,31 @@
+[[weenie]]
+class = 28015
+class_name = "scrollspiritloather7"
+type = "Scroll"
+last_modified = "2022-04-12 04:33:53"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 2000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Spirit Pacification"
+ShortDesc = "When learned, this spell decreases a caster's damage mod by 0.07 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003443
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000CC2

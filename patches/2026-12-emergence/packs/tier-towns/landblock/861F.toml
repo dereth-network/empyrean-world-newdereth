@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal olthoi-nursery-door@A125
+guid = 0x7861FA00
+class = 2700657
+cell = 0x861F002A
+at = [120.0000, 27.0000, 44.0020]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

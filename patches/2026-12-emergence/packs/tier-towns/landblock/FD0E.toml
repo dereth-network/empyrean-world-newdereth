@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-officers-exit@07BB
+guid = 0x7FD0EA00
+class = 2700384
+cell = 0xFD0E0100
+at = [-2.0400, -7.0000, 75.2400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal officers-trap-door@07BB
+guid = 0x7FD0EA01
+class = 2700427
+cell = 0xFD0E0100
+at = [-8.0400, -7.0000, 75.2400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal officers-basement-exit@07BB
+guid = 0x7FD0EA02
+class = 2700384
+cell = 0xFD0E0104
+at = [-2.0000, -13.8000, 51.2100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

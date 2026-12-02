@@ -1,0 +1,44 @@
+[[placement]]
+# Knorr Foundry camp, band 5
+guid = 0x7A74BD00
+class = 2540402
+cell = 0xA74B0027
+at = [115.9, 165.0, 85.8881]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Foundry camp, band 5
+guid = 0x7A74BD01
+class = 2540399
+cell = 0xA74B002B
+at = [127.7, 50.6, 29.506]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Foundry camp, band 6
+guid = 0x7A74BD02
+class = 2540439
+cell = 0xA74B0018
+at = [54.85, 182.1, 24.5372]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Foundry camp, band 6
+guid = 0x7A74BD03
+class = 2540440
+cell = 0xA74B0022
+at = [96.2, 45.2, 42.8909]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Foundry camp, band 6
+guid = 0x7A74BD04
+class = 2540441
+cell = 0xA74B002F
+at = [143.75, 165.15, 87.595]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

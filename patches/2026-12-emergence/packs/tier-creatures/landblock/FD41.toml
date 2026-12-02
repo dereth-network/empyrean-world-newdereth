@@ -1,0 +1,197 @@
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D00
+class = 2550486
+cell = 0xFD410104
+at = [-24.000, 16.000, 149.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D01
+class = 2550486
+cell = 0xFD41010C
+at = [-124.000, 16.000, 149.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D02
+class = 2550486
+cell = 0xFD410114
+at = [-271.280, 143.279, 149.654]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D03
+class = 2550486
+cell = 0xFD41011C
+at = [204.284, 44.284, 149.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D04
+class = 2550486
+cell = 0xFD410124
+at = [347.705, 185.705, 150.214]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D05
+class = 2550486
+cell = 0xFD41012C
+at = [345.705, 265.705, 149.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D06
+class = 2550486
+cell = 0xFD410134
+at = [303.279, 428.132, 149.654]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D07
+class = 2550486
+cell = 0xFD41013C
+at = [156.000, 555.411, 149.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D08
+class = 2550486
+cell = 0xFD410144
+at = [-44.000, 555.411, 149.654]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D09
+class = 2550486
+cell = 0xFD41014C
+at = [-186.427, 512.984, 149.654]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D0A
+class = 2550486
+cell = 0xFD410154
+at = [-313.706, 365.705, 149.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D0B
+class = 2550486
+cell = 0xFD41015C
+at = [-44.000, 535.411, 129.094]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D0C
+class = 2550486
+cell = 0xFD410164
+at = [16.000, -24.000, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D0D
+class = 2550486
+cell = 0xFD41016C
+at = [36.000, 75.999, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D0E
+class = 2550486
+cell = 0xFD410174
+at = [303.279, 58.426, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D0F
+class = 2550486
+cell = 0xFD41017C
+at = [232.568, 442.274, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D10
+class = 2550486
+cell = 0xFD410184
+at = [56.000, 615.411, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D11
+class = 2550486
+cell = 0xFD41018C
+at = [-44.000, 495.411, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D12
+class = 2550486
+cell = 0xFD410194
+at = [-257.138, 498.842, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D13
+class = 2550486
+cell = 0xFD41019C
+at = [-257.138, 72.568, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus, band 6
+guid = 0x7FD41D14
+class = 2550486
+cell = 0xFD4101A4
+at = [232.568, 157.421, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus boss, band 6
+guid = 0x7FD41D15
+class = 2550487
+cell = 0xFD410184
+at = [56.000, 615.411, 129.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

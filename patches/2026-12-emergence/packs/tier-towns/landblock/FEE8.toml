@@ -1,0 +1,45 @@
+[[placement]]
+# AC2 portal mys-house-exit@06C3
+guid = 0x7FEE8A00
+class = 2700451
+cell = 0xFEE80113
+at = [-44.7500, -327.4000, 124.0000]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal mys-study-door@06C3
+guid = 0x7FEE8A01
+class = 2700452
+cell = 0xFEE80128
+at = [-60.1500, -247.9400, 123.9300]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal mys-study-exit@06C3
+guid = 0x7FEE8A02
+class = 2700453
+cell = 0xFEE8014B
+at = [-139.0000, -250.0000, 125.9000]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal mys-bookcase@06C3
+guid = 0x7FEE8A03
+class = 2700454
+cell = 0xFEE80143
+at = [-156.6040, -240.5690, 126.0700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal mys-archive-exit@06C3
+guid = 0x7FEE8A04
+class = 2700455
+cell = 0xFEE80165
+at = [-157.2500, -171.5000, 130.2800]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

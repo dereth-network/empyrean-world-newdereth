@@ -3,7 +3,7 @@
 guid = 0x7608C800
 class = 2103046
 cell = 0x608C001D
-at = [75.6, 107.5, 42.25]
+at = [75.6, 107.5, 41.690]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -12,7 +12,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C801
 class = 2103042
 cell = 0x608C0011
-at = [57.1, 7.9, 47.35]
+at = [57.1, 7.9, 46.823]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -21,7 +21,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C802
 class = 2103047
 cell = 0x608C001D
-at = [77.6, 104.7, 42.45]
+at = [77.6, 104.7, 41.929]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -30,7 +30,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C803
 class = 2103048
 cell = 0x608C001D
-at = [74.4, 103.4, 44.65]
+at = [74.4, 103.4, 42.539]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -39,7 +39,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C804
 class = 2103016
 cell = 0x608C0011
-at = [54.1, 7.2, 48.95]
+at = [54.1, 7.2, 47.154]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -48,7 +48,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C805
 class = 2103009
 cell = 0x608C002C
-at = [127.5, 85.0, 42.55]
+at = [127.5, 85.0, 42.051]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -57,7 +57,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C806
 class = 2103049
 cell = 0x608C0015
-at = [70.9, 101.8, 43.55]
+at = [70.9, 101.8, 43.132]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -75,7 +75,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C808
 class = 2103021
 cell = 0x608C0011
-at = [60.2, 6.8, 46.95]
+at = [60.2, 6.8, 46.518]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -84,7 +84,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C809
 class = 2103049
 cell = 0x608C0016
-at = [71.5, 125.1, 40.85]
+at = [71.5, 125.1, 40.175]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -93,7 +93,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C80A
 class = 2103042
 cell = 0x608C0035
-at = [161.2, 116.0, 40.75]
+at = [161.2, 116.0, 40.271]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -102,7 +102,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C80B
 class = 2103009
 cell = 0x608C0035
-at = [162.6, 119.7, 40.65]
+at = [162.6, 119.7, 40.041]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -111,7 +111,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C80C
 class = 2103016
 cell = 0x608C0035
-at = [161.6, 117.7, 41.85]
+at = [161.6, 117.7, 40.141]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -120,7 +120,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C80D
 class = 2103049
 cell = 0x608C0036
-at = [161.1, 121.1, 40.35]
+at = [161.1, 121.1, 39.861]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -129,7 +129,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C80E
 class = 2103021
 cell = 0x608C0036
-at = [159.7, 124.5, 40.25]
+at = [159.7, 124.5, 39.699]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -138,7 +138,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C80F
 class = 2103003
 cell = 0x608C0040
-at = [177.9, 175.2, 43.05]
+at = [177.9, 175.2, 42.396]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -147,7 +147,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C810
 class = 2103009
 cell = 0x608C0040
-at = [178.2, 175.7, 43.05]
+at = [178.2, 175.7, 42.403]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -156,7 +156,7 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C811
 class = 2103016
 cell = 0x608C0040
-at = [179.8, 173.7, 44.05]
+at = [179.8, 173.7, 42.443]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
@@ -165,6 +165,6 @@ prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence
 guid = 0x7608C812
 class = 2103021
 cell = 0x608C0040
-at = [188.0, 176.4, 43.05]
+at = [188.0, 176.4, 42.548]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal estate-secundus@CB35
+guid = 0x7A92CA00
+class = 2700450
+cell = 0xA92C003F
+at = [170.6300, 159.5800, 7.5940]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-secundus@CB35
+guid = 0x7A92CA01
+class = 2700665
+cell = 0xA92C003F
+at = [171.3400, 157.4600, 8.0960]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

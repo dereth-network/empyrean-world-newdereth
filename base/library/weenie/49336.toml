@@ -1,0 +1,46 @@
+[[weenie]]
+class = 49336
+class_name = "ace49336-frostwispessence180"
+type = "PetDevice"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+ItemUseable = 8
+UiEffects = 128
+Value = 9000
+Bonded = 0
+MaxStructure = 50
+Structure = 50
+PhysicsState = 1044
+TargetType = 16
+Attuned = 0
+Version = 2
+PetClass = 49211
+SharedCooldown = 213
+SummoningMastery = 1
+UseRequiresSkill = 54
+UseRequiresSkillLevel = 530
+UseRequiresLevel = 170
+
+[weenie.bool]
+Inscribable = true
+IsSellable = true
+
+[weenie.float]
+DefaultScale = 0.4
+CooldownDuration = 45.0
+
+[weenie.string]
+Name = "Frost Wisp Essence (180)"
+Use = "Use this essence to summon or dismiss your Frost Wisp."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x0600742B
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x06007427
+IconUnderlay = 0x06007420

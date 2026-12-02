@@ -1,0 +1,17 @@
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77171D00
+class = 2500830
+cell = 0x71710002
+at = [14.05, 38.2, 86.6243]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77171D01
+class = 2500756
+cell = 0x7171001F
+at = [93.2, 144.2, 99.9193]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

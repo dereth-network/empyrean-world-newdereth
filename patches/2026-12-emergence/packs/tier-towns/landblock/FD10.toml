@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-meeting-exit@07BD
+guid = 0x7FD10A00
+class = 2700386
+cell = 0xFD100100
+at = [18.0300, -58.5600, 69.2300]
+rotation = [0.000001, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal meeting-trap-door@07BD
+guid = 0x7FD10A01
+class = 2700429
+cell = 0xFD100100
+at = [16.0300, -62.5600, 69.2300]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal meeting-basement-exit@07BD
+guid = 0x7FD10A02
+class = 2700386
+cell = 0xFD100165
+at = [17.9800, -55.8900, 45.2300]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

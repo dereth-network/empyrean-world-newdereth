@@ -1,0 +1,53 @@
+[[placement]]
+# Steam Caverns Portal, band 5
+guid = 0x7FD36D00
+class = 2550421
+cell = 0xFD360154
+at = [-12.300, -215.600, -213.756]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Steam Caverns Portal, band 5
+guid = 0x7FD36D01
+class = 2550422
+cell = 0xFD36014F
+at = [-14.3, -351.6, -235.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Steam Caverns Portal, band 5
+guid = 0x7FD36D02
+class = 2550423
+cell = 0xFD360193
+at = [17.9, -4.4, -88.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Steam Caverns Portal, band 5
+guid = 0x7FD36D03
+class = 2550424
+cell = 0xFD36018B
+at = [16.3, -43.8, -108.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Steam Caverns Portal, band 5
+guid = 0x7FD36D04
+class = 2550425
+cell = 0xFD36018A
+at = [17.6, -89.3, -133.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Steam Caverns Portal, band 5
+guid = 0x7FD36D05
+class = 2550426
+cell = 0xFD360168
+at = [-27.56, 206.04, -156.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

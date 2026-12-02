@@ -1,0 +1,41 @@
+[[weenie]]
+class = 30077
+class_name = "arrowheadrareeternalblunt"
+type = "CraftTool"
+last_modified = "2022-08-22 03:09:27"
+
+[weenie.int]
+ItemType = 134217728
+EncumbranceVal = 5
+Mass = 5
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 5
+ItemUseable = 524296
+RareId = 158
+Value = 0
+AccountRequirements = 1
+Bonded = -1
+PhysicsState = 1044
+TargetType = 134217728
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+IsSellable = false
+
+[weenie.string]
+Name = "Infinite Deadly Blunt Arrowheads"
+Use = "This item is used in fletching."
+LongDesc = "A stack of deadly blunt arrowheads. No matter how many of these are used the number of arrowheads never diminishes."
+
+[weenie.did]
+Setup = 0x020005F6
+SoundTable = 0x20000014
+Icon = 0x0600249E
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C

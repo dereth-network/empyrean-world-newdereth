@@ -1,0 +1,220 @@
+[[weenie]]
+class = 2840000
+class_name = "ndqrentashiro"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 31
+ItemsCapacity = -1
+ContainersCapacity = -1
+Mass = 120
+ItemUseable = 32
+Level = 20
+ArmorType = 0
+PhysicsState = 6292504
+RadarBlipColor = 8
+ShowableOnRadar = 4
+PlayerKillerStatus = 16
+
+[weenie.bool]
+Stuck = true
+AllowGive = true
+ReportCollisions = true
+Ethereal = false
+Attackable = false
+NoCorpse = true
+ReportCollisionsAsEnvironment = true
+AllowEdgeSlide = true
+AiImmobile = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.16
+StaminaRate = 5.0
+ManaRate = 1.0
+UseRadius = 3.0
+ObviousRadarRange = 10.0
+
+[weenie.string]
+Name = "Ren Tashiro"
+Sex = "Male"
+HeritageGroup = "Sho"
+Template = "Townsperson"
+
+[weenie.did]
+Setup = 0x02000001
+MotionTable = 0x09000001
+SoundTable = 0x20000001
+CombatTable = 0x30000000
+Icon = 0x06001036
+
+[weenie.attribute]
+Strength = { init_level = 110 }
+Endurance = { init_level = 120 }
+Quickness = { init_level = 120 }
+Coordination = { init_level = 120 }
+Focus = { init_level = 100 }
+Self = { init_level = 100 }
+
+[weenie.vital]
+MaxHealth = { init_level = 5, current_level = 65 }
+MaxStamina = { init_level = 110, current_level = 230 }
+MaxMana = { init_level = 5, current_level = 105 }
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2588
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 2597
+palette = 9
+shade = 1.0
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 5850
+palette = 2
+shade = 0.5
+
+[[weenie.create_list]]
+destination_type = 2
+weenie_class_id = 121
+palette = 93
+shade = 0.8
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b4_hunt_mucor_wait"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b4_hunt_mucor_wait"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "That is enough for today. Come back tomorrow if you want more work."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b4_hunt_mucor_wait"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ndq_kill_mucor_b4@15"
+min = 15
+max = 9999
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_kill_mucor_b4@15"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You slowed the rot, at least for now. Take this for your trouble."
+
+[[weenie.emote.action]]
+type = "AwardLevelProportionalXP"
+order = 1
+extent = 1.0
+percent = 0.25
+min_64 = 1317983
+max_64 = 7422696
+
+[[weenie.emote.action]]
+type = "Give"
+order = 2
+extent = 1.0
+destination_type = 0
+weenie_class_id = 273
+stack_size = 1500
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "CreateTreasure"
+order = 3
+extent = 1.0
+wealth_rating = 4
+treasure_class = 2
+treasure_type = 3
+
+[[weenie.emote.action]]
+type = "EraseQuest"
+order = 4
+extent = 1.0
+message = "ndq_kill_mucor_b4"
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 5
+extent = 1.0
+message = "ndq_b4_hunt_mucor_wait"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_kill_mucor_b4@15"
+
+[[weenie.emote.action]]
+type = "InqQuestSolves"
+extent = 1.0
+message = "ndq_kill_mucor_b4@1"
+min = 1
+max = 14
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_kill_mucor_b4@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "The mucor grow thick on the low ground of the isles. Fifteen of them."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_kill_mucor_b4@1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "Mucor spread across the Vesayen Isles faster than we can burn them. Destroy fifteen."
+
+[[weenie.emote.action]]
+type = "Tell"
+order = 1
+extent = 1.0
+message = "You will find them in the wet ground of the Vesayen Isles."
+
+[[weenie.emote.action]]
+type = "SetQuestCompletions"
+order = 2
+extent = 1.0
+message = "ndq_kill_mucor_b4"
+amount = 0
+
+[[weenie.emote.action]]
+type = "AddContract"
+order = 3
+extent = 1.0
+stat = 2840

@@ -1,0 +1,71 @@
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A386D00
+class = 2520027
+cell = 0xA3860014
+at = [48.35, 88.1, 6.5409]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A386D01
+class = 2510973
+cell = 0xA3860020
+at = [76.4, 174.2, 7.3764]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7A386D02
+class = 2510614
+cell = 0xA3860038
+at = [157.7, 171.9, 17.8407]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7A386D03
+class = 2520157
+cell = 0xA386000C
+at = [41.6, 88.0, 7.27]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7A386D04
+class = 2520158
+cell = 0xA3860017
+at = [54.7, 156.4, 5.2649]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7A386D05
+class = 2510727
+cell = 0xA3860020
+at = [83.7, 184.8, 10.6189]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7A386D06
+class = 2520159
+cell = 0xA3860038
+at = [155.5, 171.3, 16.8388]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7A386D07
+class = 2520160
+cell = 0xA386003F
+at = [189.6, 145.1, 2.6388]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

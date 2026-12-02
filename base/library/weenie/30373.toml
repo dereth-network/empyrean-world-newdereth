@@ -1,0 +1,71 @@
+[[weenie]]
+class = 30373
+class_name = "shieldraremirroredjustice"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 4
+EncumbranceVal = 690
+ValidLocations = 2097152
+ItemUseable = 1
+RareId = 228
+Value = 50000
+AccountRequirements = 1
+ArmorType = 2
+ArmorLevel = 480
+CombatUse = 4
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 3500
+ItemMaxMana = 3500
+ItemDifficulty = 0
+HookType = 2
+TsysMutationData = 118162702
+EquipmentSetId = 40
+ItemMaxLevel = 50
+ItemXpStyle = 1
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+Inscribable = true
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.7
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.4
+ArmorModVsCold = 0.9
+ArmorModVsFire = 0.9
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 0.9
+BulkMod = 1.7
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Mirrored Justice"
+LongDesc = "This shield once belonged to Sir Alterio the Vain of Viamont. So consumed was he with his looks that he had this shield made so that he could gaze at his reflection whenever he felt the need to... which was quite often, by most accounts."
+
+[weenie.did]
+Setup = 0x0200137D
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+Icon = 0x06005BFC
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4407 = 2.0
+4673 = 2.0
+4675 = 2.0
+4676 = 2.0
+4679 = 2.0

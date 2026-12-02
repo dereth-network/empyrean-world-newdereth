@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-library-exit@07C1
+guid = 0x7FD14A00
+class = 2700389
+cell = 0xFD140104
+at = [-1.9100, -13.2500, 75.2400]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal library-trap-door@07C1
+guid = 0x7FD14A01
+class = 2700434
+cell = 0xFD140104
+at = [-7.9100, -13.2500, 75.2400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal library-basement-exit@07C1
+guid = 0x7FD14A02
+class = 2700389
+cell = 0xFD140103
+at = [-2.0000, -13.8000, 51.2100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

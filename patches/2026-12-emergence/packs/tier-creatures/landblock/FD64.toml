@@ -1,0 +1,134 @@
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D00
+class = 2550561
+cell = 0xFD64016A
+at = [76.4, -32.3, 64.00]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D01
+class = 2550562
+cell = 0xFD64016C
+at = [46.0, 4.3, 74.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D02
+class = 2550563
+cell = 0xFD640106
+at = [-53.6, 3.5, 72.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D03
+class = 2550564
+cell = 0xFD640175
+at = [-62.2, -96.9, 69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D04
+class = 2550565
+cell = 0xFD640166
+at = [61.161, -36.434, 68.529]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D05
+class = 2550566
+cell = 0xFD640110
+at = [11.400, -5.600, 74.494]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D06
+class = 2550567
+cell = 0xFD640106
+at = [-42.5, -4.3, 72.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D07
+class = 2550568
+cell = 0xFD640173
+at = [-48.700, -81.700, 70.292]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D08
+class = 2550569
+cell = 0xFD640106
+at = [-38.3, -18.3, 72.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D09
+class = 2550570
+cell = 0xFD640172
+at = [-43.9, -32.3, 73.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D0A
+class = 2550571
+cell = 0xFD640130
+at = [-118.73, 270.93, 67.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D0B
+class = 2550571
+cell = 0xFD64012F
+at = [-82.01, 270.92, 68.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D0C
+class = 2550571
+cell = 0xFD64012D
+at = [-101.98, 228.04, 68.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D0D
+class = 2550572
+cell = 0xFD640141
+at = [11.77, 125.02, 74.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deeper Catacombs, band 5
+guid = 0x7FD64D0E
+class = 2540972
+cell = 0xFD640120
+at = [-81.74, 115.01, 64.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

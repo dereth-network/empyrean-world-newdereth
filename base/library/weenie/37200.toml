@@ -1,0 +1,43 @@
+[[weenie]]
+class = 37200
+class_name = "ace37200-olthoialduressaleggings"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+ClothingPriority = 2816
+EncumbranceVal = 2461
+ValidLocations = 25600
+ItemUseable = 1
+ArmorType = 32
+ArmorLevel = 110
+PhysicsState = 1044
+Version = 3
+HookType = 2
+TsysMutationData = 252313860
+
+[weenie.bool]
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.5
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 0.3
+ArmorModVsElectric = 1.235
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Olthoi Alduressa Leggings"
+
+[weenie.did]
+Setup = 0x02001321
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x10000739
+Icon = 0x060068D7
+PhysicsEffectTable = 0x3400002B

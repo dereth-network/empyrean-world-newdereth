@@ -289,3 +289,9 @@ order = 2
 extent = 1.0
 message = "QuestArwicMinesKills"
 amount = 0
+
+[[weenie.emote.action]]
+type = "AddContract"
+order = 3
+extent = 1.0
+stat = 2702

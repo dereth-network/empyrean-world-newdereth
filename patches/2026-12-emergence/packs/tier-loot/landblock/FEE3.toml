@@ -1,0 +1,17 @@
+[[placement]]
+# Fiery Crypt: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FEE3B00
+class = 2610002
+cell = 0xFEE30262
+at = [16.156, -415.457, -77.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FEE3B01
+class = 2610002
+cell = 0xFEE30118
+at = [16.0, -83.688, -87.915]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

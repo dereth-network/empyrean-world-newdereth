@@ -1,0 +1,17 @@
+[[placement]]
+# Caerlin Skyport: Eadric Vane
+guid = 0x78F49C00
+class = 2840002
+cell = 0x8F49003F
+at = [172.2500, 148.2500, 130.6210]
+rotation = [0.923880, 0.000000, 0.000000, 0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Caerlin Skyport: Lisbet Marrow
+guid = 0x78F49C01
+class = 2840003
+cell = 0x8F490035
+at = [161.2500, 100.2500, 126.2750]
+rotation = [0.596614, 0.000000, 0.000000, 0.802528]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

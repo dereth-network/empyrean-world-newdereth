@@ -1,0 +1,17 @@
+[[placement]]
+# Linvak Tukal: Grushak
+guid = 0x74A5EC00
+class = 2850000
+cell = 0x4A5E0019
+at = [86.5630, 3.9870, 91.7110]
+rotation = [0.979460, 0.000000, 0.000000, 0.201637]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Linvak Tukal: Adda Fernreach
+guid = 0x74A5EC01
+class = 2850001
+cell = 0x4A5E0012
+at = [65.5630, 37.9870, 91.2350]
+rotation = [0.999382, 0.000000, 0.000000, 0.035146]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal xaopitil-exit@0AC5
+guid = 0x7FD6CA00
+class = 2700652
+cell = 0xFD6C0100
+at = [-83.5000, 17.0000, 29.4500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,39 @@
+[[weenie]]
+class = 48989
+class_name = "ace48989-flaminghatchet"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 450
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 32
+Value = 130
+Damage = 206
+DamageType = 16
+DefaultCombatStyle = 2
+AttackType = 4
+CombatUse = 1
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DamageVariance = 0.5
+
+[weenie.string]
+Name = "Flaming Hatchet"
+
+[weenie.did]
+Setup = 0x02001399
+SoundTable = 0x20000014
+PaletteBase = 0x04001A26
+Icon = 0x06005C42
+PhysicsEffectTable = 0x3400002B

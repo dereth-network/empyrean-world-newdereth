@@ -1,0 +1,104 @@
+[[weenie]]
+class = 2519428
+class_name = "ndc-faint-energy-cluster-b4-428"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 19
+PaletteTemplate = 61
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 56
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 20000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.72
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 0.72
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 0.5
+ResistAcid = 1.0
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Faint Energy Cluster"
+
+[weenie.did]
+Setup = 0x02000041
+MotionTable = 0x09000028
+SoundTable = 0x20000012
+CombatTable = 0x3000000D
+PaletteBase = 0x040009B2
+ClothingBase = 0x100000C1
+Icon = 0x06001227
+PhysicsEffectTable = 0x34000029
+DeathTreasureType = 0x00000A2C
+
+[weenie.attribute]
+Strength = { init_level = 160 }
+Endurance = { init_level = 150 }
+Quickness = { init_level = 145 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 118 }
+Self = { init_level = 120 }
+
+[weenie.vital]
+MaxHealth = { init_level = 271, current_level = 346 }
+MaxStamina = { init_level = 150, current_level = 300 }
+MaxMana = { init_level = 40, current_level = 160 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 140 }
+MissileDefense = { sac = 3, init_level = 260 }
+MagicDefense = { sac = 3, init_level = 155 }
+Run = { sac = 3, init_level = 80 }
+UnarmedCombat = { sac = 3, init_level = 140 }
+HeavyWeapons = { sac = 3, init_level = 140 }
+LightWeapons = { sac = 3, init_level = 140 }
+FinesseWeapons = { sac = 3, init_level = 140 }
+
+[weenie.body_part]
+Head = { d_type = 1, base_armor = 168, armor_vs_slash = 168, armor_vs_pierce = 168, armor_vs_bludgeon = 168, armor_vs_cold = 120, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 120, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 1, base_armor = 168, armor_vs_slash = 168, armor_vs_pierce = 168, armor_vs_bludgeon = 168, armor_vs_cold = 120, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 120, bh = 2, hlf = 0.44, mlf = 0.23, hrf = 0.44, mrf = 0.23, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 1, base_armor = 168, armor_vs_slash = 168, armor_vs_pierce = 168, armor_vs_bludgeon = 168, armor_vs_cold = 120, armor_vs_fire = 168, armor_vs_acid = 168, armor_vs_electric = 120, bh = 3, mlf = 0.23, llf = 0.1, mrf = 0.23, lrf = 0.2, mlb = 0.17, llb = 0.45, mrb = 0.17, lrb = 0.45 }
+UpperArm = { d_type = 1, base_armor = 140, armor_vs_slash = 140, armor_vs_pierce = 140, armor_vs_bludgeon = 140, armor_vs_cold = 101, armor_vs_fire = 140, armor_vs_acid = 140, armor_vs_electric = 101, bh = 1, hlf = 0.23, mlf = 0.04, llf = 0.2, hrf = 0.23, mrf = 0.04, lrf = 0.1, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 1, base_armor = 140, armor_vs_slash = 140, armor_vs_pierce = 140, armor_vs_bludgeon = 140, armor_vs_cold = 101, armor_vs_fire = 140, armor_vs_acid = 140, armor_vs_electric = 101, bh = 2, mlf = 0.3, llf = 0.3, mrf = 0.3, lrf = 0.4, mlb = 0.3, llb = 0.1, mrb = 0.3, lrb = 0.1 }
+Hand = { d_type = 1, d_val = 25, d_var = 0.75, base_armor = 140, armor_vs_slash = 140, armor_vs_pierce = 140, armor_vs_bludgeon = 140, armor_vs_cold = 101, armor_vs_fire = 140, armor_vs_acid = 140, armor_vs_electric = 101, bh = 2, mlf = 0.2, llf = 0.3, mrf = 0.2, lrf = 0.2, mlb = 0.2, mrb = 0.2 }
+Tail = { d_type = 1, base_armor = 140, armor_vs_slash = 140, armor_vs_pierce = 140, armor_vs_bludgeon = 140, armor_vs_cold = 101, armor_vs_fire = 140, armor_vs_acid = 140, armor_vs_electric = 101, bh = 3, llf = 0.1, lrf = 0.1, mlb = 0.13, llb = 0.45, mrb = 0.13, lrb = 0.45 }

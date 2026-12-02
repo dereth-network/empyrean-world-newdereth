@@ -1,0 +1,108 @@
+[[placement]]
+# AC2 portal estate-duel1-exit@08C7
+guid = 0x7FD43A00
+class = 2700443
+cell = 0xFD430109
+at = [33.6900, 334.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel2-exit@08C7
+guid = 0x7FD43A01
+class = 2700443
+cell = 0xFD430106
+at = [33.6900, 234.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel3-exit@08C7
+guid = 0x7FD43A02
+class = 2700443
+cell = 0xFD430103
+at = [33.6900, 134.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel4-exit@08C7
+guid = 0x7FD43A03
+class = 2700443
+cell = 0xFD430100
+at = [33.6900, 34.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel5-exit@08C7
+guid = 0x7FD43A04
+class = 2700443
+cell = 0xFD43010C
+at = [33.6900, -65.9600, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel6-exit@08C7
+guid = 0x7FD43A05
+class = 2700443
+cell = 0xFD43010F
+at = [33.6900, -165.9600, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel7-exit@08C7
+guid = 0x7FD43A06
+class = 2700443
+cell = 0xFD430121
+at = [183.6900, -165.9600, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel8-exit@08C7
+guid = 0x7FD43A07
+class = 2700443
+cell = 0xFD43011E
+at = [183.6900, -65.9600, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel9-exit@08C7
+guid = 0x7FD43A08
+class = 2700443
+cell = 0xFD430112
+at = [183.6900, 34.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel10-exit@08C7
+guid = 0x7FD43A09
+class = 2700443
+cell = 0xFD430115
+at = [183.6900, 134.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel11-exit@08C7
+guid = 0x7FD43A0A
+class = 2700443
+cell = 0xFD430118
+at = [183.6900, 234.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-duel12-exit@08C7
+guid = 0x7FD43A0B
+class = 2700443
+cell = 0xFD43011B
+at = [183.6900, 334.0400, 9.5600]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

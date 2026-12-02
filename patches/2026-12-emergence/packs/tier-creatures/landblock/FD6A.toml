@@ -1,0 +1,305 @@
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD00
+class = 2550639
+cell = 0xFD6A0138
+at = [76.89, -54.81, -114.01]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD01
+class = 2550639
+cell = 0xFD6A0135
+at = [78.67, -103.7, -123.87]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD02
+class = 2550640
+cell = 0xFD6A0133
+at = [93.21, -125.02, -123.86]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD03
+class = 2550640
+cell = 0xFD6A0189
+at = [81.1, -144.17, -123.76]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD04
+class = 2550641
+cell = 0xFD6A0116
+at = [-2.48, -383.4, -198.06]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD05
+class = 2550641
+cell = 0xFD6A015C
+at = [155.32, -370.54, -259.07]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD06
+class = 2550641
+cell = 0xFD6A015C
+at = [155.39, -380.35, -257.96]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD07
+class = 2550641
+cell = 0xFD6A011B
+at = [-6.86, -429.07, -203.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD08
+class = 2550641
+cell = 0xFD6A0160
+at = [113.53, -426.69, -260.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD09
+class = 2550641
+cell = 0xFD6A0158
+at = [19.0, -433.17, -258.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD0A
+class = 2550641
+cell = 0xFD6A0161
+at = [79.35, -428.2, -260.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD0B
+class = 2550641
+cell = 0xFD6A015F
+at = [151.13, -436.24, -260.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD0C
+class = 2550641
+cell = 0xFD6A011E
+at = [-7.12, -477.54, -208.9]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD0D
+class = 2550641
+cell = 0xFD6A011E
+at = [2.45, -478.41, -208.84]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD0E
+class = 2550641
+cell = 0xFD6A016A
+at = [74.9, -490.54, -259.09]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD0F
+class = 2550641
+cell = 0xFD6A0168
+at = [156.99, -490.25, -259.02]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD10
+class = 2550642
+cell = 0xFD6A0122
+at = [-23.76, -510.16, -213.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD11
+class = 2550641
+cell = 0xFD6A0122
+at = [-33.83, -519.01, -213.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD12
+class = 2550641
+cell = 0xFD6A013D
+at = [46.48, -518.8, -223.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD13
+class = 2550641
+cell = 0xFD6A013D
+at = [56.39, -518.4, -224.17]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD14
+class = 2550641
+cell = 0xFD6A0148
+at = [100.76, -518.67, -234.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD15
+class = 2550641
+cell = 0xFD6A0126
+at = [-63.41, -522.44, -219.18]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD16
+class = 2550641
+cell = 0xFD6A0127
+at = [-65.38, -530.84, -219.54]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD17
+class = 2550641
+cell = 0xFD6A0140
+at = [40.76, -539.27, -224.06]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD18
+class = 2550641
+cell = 0xFD6A0143
+at = [116.82, -536.42, -233.89]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD19
+class = 2550641
+cell = 0xFD6A0127
+at = [-65.31, -539.26, -221.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD1A
+class = 2550641
+cell = 0xFD6A0143
+at = [117.68, -544.7, -233.76]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD1B
+class = 2550641
+cell = 0xFD6A013F
+at = [61.15, -550.4, -223.08]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD1C
+class = 2550641
+cell = 0xFD6A0129
+at = [-44.69, -560.09, -223.89]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD1D
+class = 2550641
+cell = 0xFD6A0128
+at = [-66.49, -561.25, -223.87]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD1E
+class = 2550641
+cell = 0xFD6A012B
+at = [-65.86, -569.53, -223.93]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD1F
+class = 2550641
+cell = 0xFD6A012D
+at = [-46.49, -579.39, -223.89]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts, band 3
+guid = 0x7FD6AD20
+class = 2550641
+cell = 0xFD6A018C
+at = [-37.22, -600.75, -223.78]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Deep Darkenfowl Roosts boss, band 3
+guid = 0x7FD6AD21
+class = 2550643
+cell = 0xFD6A0138
+at = [76.89, -54.81, -114.01]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

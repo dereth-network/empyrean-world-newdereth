@@ -1,0 +1,287 @@
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D00
+class = 2550359
+cell = 0xFD150173
+at = [-65.2, 25.87, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D01
+class = 2550358
+cell = 0xFD15013F
+at = [-45.28, -1.37, 28.38]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D02
+class = 2550358
+cell = 0xFD150158
+at = [-81.24, 4.83, 30.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D03
+class = 2550358
+cell = 0xFD150172
+at = [-71.67, 4.19, 30.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D04
+class = 2550358
+cell = 0xFD15010D
+at = [15.87, -12.91, 32.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D05
+class = 2550360
+cell = 0xFD150100
+at = [-28.05, -15.82, 30.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D06
+class = 2550358
+cell = 0xFD150139
+at = [32.25, -13.64, 30.43]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D07
+class = 2550359
+cell = 0xFD15013A
+at = [-8.02, -17.73, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D08
+class = 2550358
+cell = 0xFD15015A
+at = [-88.28, -15.34, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D09
+class = 2550358
+cell = 0xFD15015C
+at = [-77.95, -15.54, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D0A
+class = 2550358
+cell = 0xFD15010B
+at = [7.86, -33.13, 30.22]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D0B
+class = 2550358
+cell = 0xFD150161
+at = [-88.28, -32.46, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D0C
+class = 2550358
+cell = 0xFD150161
+at = [-79.18, -32.52, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D0D
+class = 2550358
+cell = 0xFD150174
+at = [27.74, -34.42, 30.32]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D0E
+class = 2550359
+cell = 0xFD150135
+at = [-4.7, -44.8, 30.46]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D0F
+class = 2550358
+cell = 0xFD150178
+at = [-23.81, -59.33, 30.37]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D10
+class = 2550358
+cell = 0xFD150137
+at = [-4.77, -61.42, 30.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D11
+class = 2550358
+cell = 0xFD15014A
+at = [-52.790, -69.480, 30.763]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D12
+class = 2550363
+cell = 0xFD15011C
+at = [38.8, -71.44, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D13
+class = 2550358
+cell = 0xFD150142
+at = [-41.96, -74.72, 30.26]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D14
+class = 2550358
+cell = 0xFD150154
+at = [-3.65, -75.45, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D15
+class = 2550358
+cell = 0xFD15014A
+at = [-52.410, -78.520, 30.766]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D16
+class = 2550359
+cell = 0xFD15011B
+at = [18.61, 29.58, 21.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D17
+class = 2550359
+cell = 0xFD15013B
+at = [38.26, 7.44, 21.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D18
+class = 2550359
+cell = 0xFD15013D
+at = [-9.33, -12.17, 21.43]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D19
+class = 2550359
+cell = 0xFD15010F
+at = [15.27, -39.85, 18.39]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D1A
+class = 2550358
+cell = 0xFD150113
+at = [24.04, -76.72, 13.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D1B
+class = 2550358
+cell = 0xFD150113
+at = [8.36, -79.91, 13.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D1C
+class = 2550358
+cell = 0xFD150113
+at = [7.71, -91.78, 13.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D1D
+class = 2550358
+cell = 0xFD150113
+at = [23.44, -91.97, 13.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory, band 5
+guid = 0x7FD15D1E
+class = 2550364
+cell = 0xFD150113
+at = [16.0, -95.0, 13.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Armory boss, band 5
+guid = 0x7FD15D1F
+class = 2550350
+cell = 0xFD150113
+at = [23.44, -91.97, 13.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

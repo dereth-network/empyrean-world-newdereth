@@ -1,0 +1,43 @@
+[[weenie]]
+class = 37208
+class_name = "ace37208-olthoiamulisollerets"
+type = "Clothing"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 2
+ClothingPriority = 65536
+EncumbranceVal = 365
+ValidLocations = 256
+ItemUseable = 1
+ArmorType = 8
+ArmorLevel = 140
+PhysicsState = 1044
+Version = 3
+HookType = 2
+TsysMutationData = 185206276
+
+[weenie.bool]
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+ArmorModVsSlash = 1.3
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.984
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.6
+ArmorModVsElectric = 0.825
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Olthoi Amuli Sollerets"
+
+[weenie.did]
+Setup = 0x020000DE
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100006F7
+Icon = 0x06002C45
+PhysicsEffectTable = 0x3400002B

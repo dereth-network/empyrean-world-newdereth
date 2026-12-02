@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal nest-exit@06EF
+guid = 0x7FEFCA00
+class = 2700515
+cell = 0xFEFC011E
+at = [23.8700, 22.4900, 12.2500]
+rotation = [0.013090, 0.000000, 0.000000, 0.999914]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

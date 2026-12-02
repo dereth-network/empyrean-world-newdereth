@@ -1,0 +1,34 @@
+[[weenie]]
+class = 28010
+class_name = "scrollspiritloather2"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ItemUseable = 8
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Spirit Loather II"
+Use = "Use this item to attempt to learn its spell."
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell will decrease the Elemental Damage bonus of an elemental casting implement by 2%."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003443
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000CBD

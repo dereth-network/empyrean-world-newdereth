@@ -1,0 +1,17 @@
+[[placement]]
+# Meeting Hall: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FD10B00
+class = 2610005
+cell = 0xFD100146
+at = [109.906, -54.0, 30.068]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Meeting Hall: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FD10B01
+class = 2610005
+cell = 0xFD100125
+at = [-4.0, -34.25, 30.099]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

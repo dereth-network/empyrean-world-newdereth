@@ -1,0 +1,37 @@
+[[weenie]]
+class = 9060
+class_name = "manachargetitan"
+type = "ManaStone"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 524288
+EncumbranceVal = 50
+Mass = 50
+ItemUseable = 655368
+UiEffects = 1
+Value = 9000
+PhysicsState = 1044
+TargetType = 35103
+ItemCurMana = 5000
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+ItemEfficiency = 1.0
+ManaStoneDestroyChance = 1.0
+
+[weenie.string]
+Name = "Titan Mana Charge"
+Use = "Use on a magic item to give the stone's stored Mana to that item."
+
+[weenie.did]
+Setup = 0x020004B9
+Icon = 0x06003332

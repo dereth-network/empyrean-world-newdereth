@@ -1,0 +1,56 @@
+[[weenie]]
+class = 30364
+class_name = "ringrareweeping"
+type = "Generic"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 4
+EncumbranceVal = 15
+Mass = 90
+ValidLocations = 786432
+ItemUseable = 1
+RareId = 273
+Value = 50000
+AccountRequirements = 1
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 3000
+ItemMaxMana = 3000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+TsysMutationData = 118162702
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+Inscribable = true
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+DefaultScale = 0.5
+
+[weenie.string]
+Name = "Weeping Ring"
+LongDesc = "A single tear is mounted to the face of this Empyrean ring. Frozen in time, one can not but wonder as to the circumstances behind the tear and to why it was so important to preserve it. Memories of lost love, futility of war and betrayal floods the mind when this ring is worn. "
+
+[weenie.did]
+Setup = 0x02000103
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005BEA
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4556 = 2.0
+4582 = 2.0
+4700 = 2.0

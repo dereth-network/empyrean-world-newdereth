@@ -1,0 +1,39 @@
+[[weenie]]
+class = 8897
+class_name = "scarabplatinum"
+type = "SpellComponent"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 4096
+PaletteTemplate = 18
+EncumbranceVal = 4
+Mass = 100
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 4
+StackUnitMass = 100
+StackUnitValue = 10000
+ItemUseable = 1
+Value = 10000
+Bonded = 1
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+
+[weenie.string]
+Name = "Platinum Scarab"
+
+[weenie.did]
+Setup = 0x0200030B
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000109
+Icon = 0x06001F61
+PhysicsEffectTable = 0x3400002B
+SpellComponent = 0x00000070

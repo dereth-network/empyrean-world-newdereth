@@ -1,0 +1,8 @@
+[[placement]]
+# Stairs Down: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FD46B00
+class = 2610007
+cell = 0xFD46010A
+at = [-40.523, 13.187, 30.66]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

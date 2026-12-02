@@ -1,0 +1,8 @@
+[[placement]]
+# Dungeon 0489: band 7 chest, at the spawn point that scatters widest
+guid = 0x7FE8DB00
+class = 2610007
+cell = 0xFE8D01D0
+at = [-274.9, 50.7, 97.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

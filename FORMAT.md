@@ -77,10 +77,14 @@ format 2 (`format_version = 2`), `world.toml`'s `[land]` names the land by what 
   and numbered on that host alone, past the land's own iteration: nothing goes into this repository.
 - **The base's rows are AC1 positions on this land.** A cell a row names is a cell of the converted
   landblocks, or one of AC1's dungeon rooms the conversion keeps under them.
-- **Closure on the land, today.** `--dats` with the AC1 install and the overlay folder finds the overlay's
-  two files as cell 983 and portal 2073. But it reads each as a file of its own, holding only what the land
-  changes, so an AC1 record the base names (a weenie's setup, a kept dungeon room) is reported missing there.
-  Until the check reads an overlay folder over its base files, those reports are not real.
+- **Checking a world on its land.** `empyrean-import world check --world world.toml --dats <AC1 install>
+  --land <served>/overlay`, with the overlay folder `lyceum publish` writes (the land with the world's own
+  records over it), checks every layer against the AC1 files with that overlay over them, so a record the
+  world names that the served land lacks is an error. It also tries every place the world sends a player
+  (each portal's destination, each emote's teleport) as the server puts a player there: one where a person
+  can't be placed, stands buried in a floor, is slid or lifted out of something, or is in no room is an
+  error (a warning when nothing places the portal), said with the nearest place a person stands; one left
+  in the air is a warning. A destination is a place a person stands.
 
 ## Rows
 
@@ -117,7 +121,7 @@ items = ["spawn 0x7A9B400A"]              # take items away
 ## Checking and building
 
 ```text
-empyrean-import world check --world world.toml [--dumps <folder>] [--dats <folder>]...
+empyrean-import world check --world world.toml [--dumps <folder>] [--dats <folder>]... [--land <folder>]
 empyrean-import world build --world world.toml [--layer <id>] --out world.pack [--sql <folder>] [--dumps <folder>] [--dats <folder>]...
 ```
 

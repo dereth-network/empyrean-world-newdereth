@@ -1,0 +1,8 @@
+[[placement]]
+# Security Gate: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FE8FB00
+class = 2610007
+cell = 0xFE8F0139
+at = [-411.5, -24.0, 27.228]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

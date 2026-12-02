@@ -1,0 +1,8 @@
+[[placement]]
+# Arwic Outlands outskirts camp, band 1
+guid = 0x764A7D00
+class = 2560042
+cell = 0x64A70033
+at = [148.2, 48.7, 56.9681]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

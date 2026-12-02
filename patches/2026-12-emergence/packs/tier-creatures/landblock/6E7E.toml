@@ -1,0 +1,71 @@
+[[placement]]
+# Cobalt Sweeps camp, band 2
+guid = 0x76E7ED00
+class = 2500004
+cell = 0x6E7E003A
+at = [178.6, 32.8, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7ED01
+class = 2500656
+cell = 0x6E7E000B
+at = [47.2, 53.75, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7ED02
+class = 2500006
+cell = 0x6E7E0016
+at = [65.5, 142.0, 9.0997]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7ED03
+class = 2500009
+cell = 0x6E7E0026
+at = [97.1, 135.4, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7ED04
+class = 2500007
+cell = 0x6E7E002A
+at = [130.2, 29.0, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7ED05
+class = 2500008
+cell = 0x6E7E002F
+at = [138.3, 145.6, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7ED06
+class = 2500006
+cell = 0x6E7E0035
+at = [145.1, 105.4, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 2
+guid = 0x76E7ED07
+class = 2540676
+cell = 0x6E7E000F
+at = [35.4, 160.8, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

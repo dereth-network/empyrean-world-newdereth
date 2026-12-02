@@ -1,0 +1,30 @@
+[[weenie]]
+class = 21096
+class_name = "scrollhealthbolt2"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Martyr's Hecatomb II"
+ShortDesc = "When learned, this spell drains one-quarter of the casters Health into a bolt of energy which shoots at the target.  The bolt does 65% of the amount drained."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600354A
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000AC9

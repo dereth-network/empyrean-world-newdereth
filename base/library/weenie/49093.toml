@@ -1,0 +1,68 @@
+[[weenie]]
+class = 49093
+class_name = "ace49093-knath"
+type = "CombatPet"
+last_modified = "2022-12-04 19:04:52"
+
+[weenie.int]
+ItemType = 16
+CreatureType = 21
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 200
+TargetingTactic = 64
+PhysicsState = 1036
+ShowableOnRadar = 1
+Lifespan = 43
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+VisualAwarenessRange = 25.0
+DefaultScale = 1.7
+Translucency = 0.5
+PhysicsScriptIntensity = 1.0
+
+[weenie.string]
+Name = "K'nath"
+
+[weenie.did]
+Setup = 0x02001BBC
+MotionTable = 0x09000032
+SoundTable = 0x20000048
+CombatTable = 0x30000000
+Icon = 0x0600141B
+PhysicsEffectTable = 0x3400001D
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 170 }
+Self = { init_level = 170 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1250, current_level = 1370 }
+MaxStamina = { init_level = 1500, current_level = 1740 }
+MaxMana = { init_level = 900, current_level = 1070 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 570, last_used_time = 313.36962890625 }
+MissileDefense = { sac = 3, init_level = 570, last_used_time = 313.36962890625 }
+MagicDefense = { sac = 3, init_level = 570, last_used_time = 313.36962890625 }
+Deception = { sac = 3, init_level = 570, last_used_time = 313.36962890625 }
+LightWeapons = { sac = 3, init_level = 570, last_used_time = 313.36962890625 }
+SneakAttack = { sac = 3, init_level = 570, last_used_time = 313.36962890625 }
+
+[weenie.body_part]
+Head = { d_type = 64, d_val = 1275, d_var = 0.3, base_armor = 570, armor_vs_slash = 570, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 570, armor_vs_fire = 570, armor_vs_acid = 570, armor_vs_electric = 570, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Abdomen = { d_type = 64, base_armor = 570, armor_vs_slash = 570, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 570, armor_vs_fire = 570, armor_vs_acid = 570, armor_vs_electric = 570, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperLeg = { d_type = 64, base_armor = 570, armor_vs_slash = 570, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 570, armor_vs_fire = 570, armor_vs_acid = 570, armor_vs_electric = 570, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 64, base_armor = 570, armor_vs_slash = 570, armor_vs_pierce = 570, armor_vs_bludgeon = 570, armor_vs_cold = 570, armor_vs_fire = 570, armor_vs_acid = 570, armor_vs_electric = 570, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }

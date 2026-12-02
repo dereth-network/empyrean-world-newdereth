@@ -1,0 +1,102 @@
+[[weenie]]
+class = 2519246
+class_name = "ndc-pearly-lumna-niffis-b6-246"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 45
+PaletteTemplate = 2
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 112
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 160000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 24.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 0.86
+ArmorModVsBludgeon = 0.86
+ArmorModVsCold = 0.98
+ArmorModVsFire = 0.86
+ArmorModVsAcid = 0.98
+ArmorModVsElectric = 0.86
+ResistSlash = 1.0
+ResistPierce = 0.5
+ResistBludgeon = 0.5
+ResistFire = 0.5
+ResistCold = 0.91
+ResistAcid = 0.91
+ResistElectric = 0.5
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.85
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.85
+ResistManaBoost = 1.0
+ResistHealthDrain = 0.85
+
+[weenie.string]
+Name = "Pearly Lumna Niffis"
+
+[weenie.did]
+Setup = 0x02000926
+MotionTable = 0x0900009B
+SoundTable = 0x20000062
+CombatTable = 0x3000002A
+PaletteBase = 0x04000FE9
+ClothingBase = 0x10000247
+Icon = 0x06001DF1
+PhysicsEffectTable = 0x34000085
+DeathTreasureType = 0x00000A2E
+
+[weenie.attribute]
+Strength = { init_level = 230 }
+Endurance = { init_level = 210 }
+Quickness = { init_level = 200 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 160 }
+Self = { init_level = 160 }
+
+[weenie.vital]
+MaxHealth = { init_level = 846, current_level = 951 }
+MaxStamina = { init_level = 300, current_level = 510 }
+MaxMana = { init_level = 200, current_level = 360 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 280 }
+MissileDefense = { sac = 3, init_level = 380 }
+MagicDefense = { sac = 3, init_level = 249 }
+Run = { sac = 3, init_level = 100 }
+UnarmedCombat = { sac = 3, init_level = 255 }
+HeavyWeapons = { sac = 3, init_level = 255 }
+LightWeapons = { sac = 3, init_level = 255 }
+FinesseWeapons = { sac = 3, init_level = 255 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 65, d_var = 0.75, base_armor = 295, armor_vs_slash = 295, armor_vs_pierce = 254, armor_vs_bludgeon = 254, armor_vs_cold = 289, armor_vs_fire = 254, armor_vs_acid = 289, armor_vs_electric = 254, bh = 1, hlf = 0.44, mlf = 0.3, hrf = 0.4, mrf = 0.1, hlb = 0.44, mlb = 0.3, hrb = 0.4, mrb = 0.1 }
+Torso = { d_type = 4, base_armor = 295, armor_vs_slash = 295, armor_vs_pierce = 254, armor_vs_bludgeon = 254, armor_vs_cold = 289, armor_vs_fire = 254, armor_vs_acid = 289, armor_vs_electric = 254, bh = 2, hlf = 0.5, mlf = 0.48, llf = 0.1, hrf = 0.5, mrf = 0.6, lrf = 0.1, hlb = 0.5, mlb = 0.48, llb = 0.1, hrb = 0.5, mrb = 0.6, lrb = 0.22 }
+Wings = { d_type = 4, base_armor = 295, armor_vs_slash = 295, armor_vs_pierce = 254, armor_vs_bludgeon = 254, armor_vs_cold = 289, armor_vs_fire = 254, armor_vs_acid = 289, armor_vs_electric = 254, bh = 2, llf = 0.3, lrf = 0.3, llb = 0.3, lrb = 0.28 }
+UpperTentacle = { d_type = 4, base_armor = 295, armor_vs_slash = 295, armor_vs_pierce = 254, armor_vs_bludgeon = 254, armor_vs_cold = 289, armor_vs_fire = 254, armor_vs_acid = 289, armor_vs_electric = 254, bh = 2, hlf = 0.06, mlf = 0.22, llf = 0.3, hrf = 0.1, mrf = 0.2, lrf = 0.3, hlb = 0.06, mlb = 0.22, llb = 0.3, hrb = 0.1, mrb = 0.2, lrb = 0.22 }
+LowerTentacle = { d_type = 4, d_val = 65, d_var = 0.75, base_armor = 295, armor_vs_slash = 295, armor_vs_pierce = 254, armor_vs_bludgeon = 254, armor_vs_cold = 289, armor_vs_fire = 254, armor_vs_acid = 289, armor_vs_electric = 254, bh = 3, llf = 0.3, mrf = 0.1, lrf = 0.3, llb = 0.3, mrb = 0.1, lrb = 0.28 }

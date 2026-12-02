@@ -1,0 +1,71 @@
+[[placement]]
+# Rings of Oriad camp, band 4
+guid = 0x76A50D00
+class = 2520547
+cell = 0x6A500010
+at = [40.8, 181.3, 20.1671]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 4
+guid = 0x76A50D01
+class = 2520547
+cell = 0x6A50001E
+at = [88.0, 137.9, 21.0773]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76A50D02
+class = 2520867
+cell = 0x6A50000D
+at = [42.9, 108.3, 8.2935]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76A50D03
+class = 2520572
+cell = 0x6A50001E
+at = [74.9, 129.8, 19.6625]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76A50D04
+class = 2520572
+cell = 0x6A500020
+at = [81.2, 173.4, 37.5614]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76A50D05
+class = 2520575
+cell = 0x6A500024
+at = [117.5, 74.3, 4.9617]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76A50D06
+class = 2520572
+cell = 0x6A50002D
+at = [142.2, 115.5, 22.5787]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x76A50D07
+class = 2520604
+cell = 0x6A50003E
+at = [171.2, 132.1, 18.4276]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

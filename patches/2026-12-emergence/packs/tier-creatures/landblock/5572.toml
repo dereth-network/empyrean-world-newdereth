@@ -1,0 +1,71 @@
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D00
+class = 2540341
+cell = 0x55720025
+at = [115.1, 109.4, 112.3529]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D01
+class = 2540343
+cell = 0x55720039
+at = [183.9, 5.4, 150.5068]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D02
+class = 2540658
+cell = 0x55720035
+at = [160.1, 119.4, 120.8642]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D03
+class = 2540673
+cell = 0x55720035
+at = [160.1, 119.4, 120.8642]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D04
+class = 2540685
+cell = 0x55720035
+at = [160.1, 119.4, 120.8642]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D05
+class = 2540697
+cell = 0x55720035
+at = [160.1, 119.4, 120.8642]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D06
+class = 2540710
+cell = 0x55720035
+at = [160.1, 119.4, 120.8642]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75572D07
+class = 2540725
+cell = 0x55720035
+at = [160.1, 119.4, 120.8642]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

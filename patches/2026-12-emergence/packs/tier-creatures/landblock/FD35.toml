@@ -1,0 +1,62 @@
+[[placement]]
+# Golden Age Reliquary Inner Sanctum, band 5
+guid = 0x7FD35D00
+class = 2550416
+cell = 0xFD350108
+at = [-15.5, -19.0, -61.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary Inner Sanctum, band 5
+guid = 0x7FD35D01
+class = 2550417
+cell = 0xFD35010C
+at = [-48.900, -19.400, -61.017]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary Inner Sanctum, band 5
+guid = 0x7FD35D02
+class = 2550418
+cell = 0xFD350143
+at = [-123.200, -10.000, -72.647]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary Inner Sanctum, band 5
+guid = 0x7FD35D03
+class = 2550419
+cell = 0xFD350119
+at = [-57.0, 45.0, -66.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary Inner Sanctum, band 5
+guid = 0x7FD35D04
+class = 2550419
+cell = 0xFD3501D6
+at = [-195.9, 45.1, -81.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary Inner Sanctum, band 5
+guid = 0x7FD35D05
+class = 2550419
+cell = 0xFD3501D5
+at = [-196.2, -44.4, -81.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary Inner Sanctum boss, band 5
+guid = 0x7FD35D06
+class = 2550420
+cell = 0xFD3501D6
+at = [-195.9, 45.1, -81.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

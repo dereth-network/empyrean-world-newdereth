@@ -1,0 +1,89 @@
+[[weenie]]
+class = 30307
+class_name = "crossbowrareironbull"
+type = "MissileLauncher"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 4
+EncumbranceVal = 1400
+Mass = 90
+ValidLocations = 4194304
+ItemUseable = 1
+RareId = 250
+Value = 50000
+AccountRequirements = 1
+DamageType = 2
+DefaultCombatStyle = 32
+WeaponSkill = 47
+WeaponTime = 120
+AmmoType = 2
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 2850
+ItemMaxMana = 2850
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+SlayerCreatureType = 83
+TsysMutationData = 118162702
+ImbuedEffect = 16
+ElementalDamageBonus = 16
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 9
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 27.3
+WeaponDefense = 1.18
+DefaultScale = 1.2
+DamageMod = 2.95
+BulkMod = 1.67
+SizeMod = 1.0
+SlayerDamageBonus = 1.23
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Iron Bull"
+LongDesc = "This crossbow belonged to the famed Viamontian bowman Frecciano, a soldier in King Varicci's army. When the royal legions laid siege to the fortress of the rebellious Duke of Bellenesse, Frecciano served as the captain of the Viamontian archers. As the battle progressed, a small group of the Duke's cavalry charged toward the archers, trampling over the foot soldiers who stood in their way. Frecciano held his ground at the head of the archer formation, firing quarrels into the oncoming cavalry. He was impaled on the spear of the cavalry captain, but he somehow found the fortitude to reload his crossbow and fire it almost point-blank into the chest of the cavalry captain. The blunt quarrel at that short range crushed the heart of the captain upon impact. Help from the royal cavalry arrived soon after, and the Duke's soldiers were annihilated. Frecciano died, but his crossbow lives on with the name granted to him upon death: Iron Bull."
+
+[weenie.did]
+Setup = 0x0200134B
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005B85
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+2101 = 2.0
+4226 = 2.0
+4297 = 2.0
+4417 = 2.0
+4522 = 2.0
+4661 = 2.0
+4713 = 2.0
+5183 = 2.0

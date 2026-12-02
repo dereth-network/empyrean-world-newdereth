@@ -1,0 +1,98 @@
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D00
+class = 2550677
+cell = 0xFD770104
+at = [16.000, -24.000, 149.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D01
+class = 2550677
+cell = 0xFD770124
+at = [-23.686, 9.518, -89.774]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D02
+class = 2550677
+cell = 0xFD770114
+at = [-24.000, -64.000, 149.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D03
+class = 2550677
+cell = 0xFD77011C
+at = [-64.195, 16.981, -30.886]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D04
+class = 2550677
+cell = 0xFD770124
+at = [-24.486, 9.518, -89.774]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D05
+class = 2550677
+cell = 0xFD77012C
+at = [-20.174, -96.369, 110.100]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D06
+class = 2550677
+cell = 0xFD770134
+at = [-122.284, -24.000, 115.118]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D07
+class = 2550677
+cell = 0xFD77013C
+at = [-23.010, -93.902, 48.879]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D08
+class = 2550677
+cell = 0xFD770144
+at = [80.642, -29.858, 120.118]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold, band 3
+guid = 0x7FD77D09
+class = 2550677
+cell = 0xFD77014C
+at = [66.000, -24.000, 49.660]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow Stronghold boss, band 3
+guid = 0x7FD77D0A
+class = 2550678
+cell = 0xFD770124
+at = [-24.486, 9.518, -89.774]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

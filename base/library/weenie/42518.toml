@@ -1,0 +1,38 @@
+[[weenie]]
+class = 42518
+class_name = "ace42518-coalescedmana"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 5
+MaxStackSize = 10
+StackSize = 1
+ItemUseable = 1
+Value = 0
+Bonded = 1
+PhysicsState = 1044
+Attuned = 1
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+IsSellable = false
+
+[weenie.float]
+DefaultScale = 0.3
+
+[weenie.string]
+Name = "Coalesced Mana"
+LongDesc = "A mote of coalesced mana."
+PluralName = "Coalesced Mana"
+
+[weenie.did]
+Setup = 0x02000C02
+SoundTable = 0x20000014
+PaletteBase = 0x04000F68
+Icon = 0x06006BD5
+PhysicsEffectTable = 0x3400002B

@@ -1,0 +1,65 @@
+[[weenie]]
+class = 2509013
+class_name = "ndc-pet-beetle-150"
+type = "CombatPet"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 103
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 150
+TargetingTactic = 64
+PhysicsState = 1036
+ShowableOnRadar = 1
+Lifespan = 43
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+DefaultScale = 0.8
+
+[weenie.string]
+Name = "Beetle"
+
+[weenie.did]
+Setup = 0x0200B100
+MotionTable = 0x0900B100
+SoundTable = 0x2000B100
+CombatTable = 0x3000B100
+Icon = 0x0600B1FF
+
+[weenie.attribute]
+Strength = { init_level = 210 }
+Endurance = { init_level = 240 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 160 }
+Focus = { init_level = 170 }
+Self = { init_level = 170 }
+
+[weenie.vital]
+MaxHealth = { init_level = 800, current_level = 920 }
+MaxStamina = { init_level = 950, current_level = 1190 }
+MaxMana = { init_level = 650, current_level = 820 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 475 }
+MissileDefense = { sac = 3, init_level = 475 }
+MagicDefense = { sac = 3, init_level = 475 }
+Deception = { sac = 3, init_level = 475 }
+LightWeapons = { sac = 3, init_level = 475 }
+SneakAttack = { sac = 3, init_level = 475 }
+UnarmedCombat = { sac = 3, init_level = 475 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 112, d_var = 0.5, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 1, hlf = 0.4, hrf = 0.4, hlb = 0.4, hrb = 0.4 }
+Chest = { d_type = 4, d_var = 0.5, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 2, hlf = 0.6, mlf = 0.5, hrf = 0.6, mrf = 0.5, hlb = 0.6, mlb = 0.5, hrb = 0.6, mrb = 0.5 }
+Abdomen = { d_type = 4, d_var = 0.5, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 3, mlf = 0.5, llf = 0.6, mrf = 0.5, lrf = 0.6, mlb = 0.5, llb = 0.6, mrb = 0.5, lrb = 0.6 }
+Claw = { d_type = 1, d_val = 150, d_var = 0.5, base_armor = 475, armor_vs_slash = 475, armor_vs_pierce = 475, armor_vs_bludgeon = 475, armor_vs_cold = 475, armor_vs_fire = 475, armor_vs_acid = 475, armor_vs_electric = 475, bh = 2, llf = 0.4, lrf = 0.4, llb = 0.4, lrb = 0.4 }

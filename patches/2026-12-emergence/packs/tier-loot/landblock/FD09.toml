@@ -1,0 +1,17 @@
+[[placement]]
+# Ghost Mines: band 4 chest, on the floor of a room its creatures leave free
+guid = 0x7FD09B00
+class = 2610004
+cell = 0xFD09013C
+at = [56.156, 23.5, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ghost Mines: band 4 chest, on the floor of a room its creatures leave free
+guid = 0x7FD09B01
+class = 2610004
+cell = 0xFD09022C
+at = [-165.43, -195.43, -99.986]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

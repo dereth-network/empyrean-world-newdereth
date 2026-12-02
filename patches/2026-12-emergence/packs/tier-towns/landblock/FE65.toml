@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal gtomb-exit@03C8
+guid = 0x7FE65A00
+class = 2700564
+cell = 0xFE650100
+at = [16.0800, 23.3900, -24.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal gtomb-bridge@03C8
+guid = 0x7FE65A01
+class = 2700568
+cell = 0xFE650192
+at = [14.6700, -74.0200, -24.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal gtomb-shaft@03C8
+guid = 0x7FE65A02
+class = 2700569
+cell = 0xFE65012A
+at = [-4.1320, -224.0110, -120.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

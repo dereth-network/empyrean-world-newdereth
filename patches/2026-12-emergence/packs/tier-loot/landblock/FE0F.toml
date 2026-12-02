@@ -1,0 +1,8 @@
+[[placement]]
+# Gevoth Vault Dungeon: band 5 chest, at the spawn point that scatters widest
+guid = 0x7FE0FB00
+class = 2610005
+cell = 0xFE0F0137
+at = [29.7000, 13.8000, -157.6750]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

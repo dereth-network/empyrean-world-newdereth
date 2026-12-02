@@ -1,0 +1,170 @@
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D00
+class = 2550538
+cell = 0xFD60010C
+at = [30.6, -101.1, 21.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D01
+class = 2550539
+cell = 0xFD600120
+at = [85.500, -229.800, 21.703]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D02
+class = 2550540
+cell = 0xFD60012F
+at = [98.1, -292.4, 21.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D03
+class = 2550541
+cell = 0xFD600166
+at = [-17.300, -327.300, 0.690]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D04
+class = 2550542
+cell = 0xFD600133
+at = [41.2, -285.3, 16.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D05
+class = 2550543
+cell = 0xFD60017C
+at = [-166.7, -337.5, -0.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D06
+class = 2550544
+cell = 0xFD600158
+at = [212.7, -369.1, 13.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D07
+class = 2550545
+cell = 0xFD600161
+at = [147.5, -428.1, 13.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D08
+class = 2550546
+cell = 0xFD600121
+at = [83.8, -262.2, 21.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D09
+class = 2550547
+cell = 0xFD600124
+at = [46.4, -217.8, 21.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D0A
+class = 2550548
+cell = 0xFD600131
+at = [68.7, -305.3, 15.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D0B
+class = 2550549
+cell = 0xFD600133
+at = [28.200, -291.700, 15.225]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D0C
+class = 2550550
+cell = 0xFD600175
+at = [-17.9, -264.1, 21.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D0D
+class = 2550551
+cell = 0xFD600154
+at = [132.9, -356.1, 15.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D0E
+class = 2550552
+cell = 0xFD600137
+at = [145.600, -335.000, 14.750]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D0F
+class = 2550553
+cell = 0xFD60015B
+at = [154.3, -366.3, 14.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D10
+class = 2550554
+cell = 0xFD600158
+at = [212.600, -372.000, 13.879]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast, band 4
+guid = 0x7FD60D11
+class = 2550555
+cell = 0xFD600161
+at = [146.9, -426.0, 13.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Lair of the Beast boss, band 4
+guid = 0x7FD60D12
+class = 2550556
+cell = 0xFD600161
+at = [147.5, -428.1, 13.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

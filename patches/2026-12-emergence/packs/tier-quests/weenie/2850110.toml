@@ -1,0 +1,27 @@
+[[weenie]]
+class = 2850110
+class_name = "ndqrollofseacharts"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+Mass = 50
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Roll of Sea Charts"
+ShortDesc = "For Captain Merrow in Whitebay, from Sten Halvor."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+Icon = 0x06001A5F
+PhysicsEffectTable = 0x3400002B

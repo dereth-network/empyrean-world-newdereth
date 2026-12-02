@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-omikesh-exit@07BF
+guid = 0x7FD12A00
+class = 2700388
+cell = 0xFD120100
+at = [42.6700, -14.0400, 69.2700]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal omikesh-trap-door@07BF
+guid = 0x7FD12A01
+class = 2700431
+cell = 0xFD120100
+at = [40.6700, -10.0400, 69.2700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal omikesh-basement-exit@07BF
+guid = 0x7FD12A02
+class = 2700388
+cell = 0xFD120104
+at = [37.6300, -14.0600, 45.2200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

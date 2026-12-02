@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2135
+class_name = "scrollflamevolley3"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Flame Volley III"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell shoots three bolts of flame toward the target. Each bolt does 6-10 points of fire damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600359E
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000008F

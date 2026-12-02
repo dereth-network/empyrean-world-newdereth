@@ -1,0 +1,46 @@
+[[weenie]]
+class = 49526
+class_name = "ace49526-acidphyntoswaspessence100"
+type = "PetDevice"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+ItemUseable = 8
+UiEffects = 256
+Value = 6000
+Bonded = 0
+MaxStructure = 50
+Structure = 50
+PhysicsState = 1044
+TargetType = 16
+Attuned = 0
+Version = 2
+PetClass = 49138
+SharedCooldown = 213
+SummoningMastery = 3
+UseRequiresSkill = 54
+UseRequiresSkillLevel = 400
+UseRequiresLevel = 90
+
+[weenie.bool]
+Inscribable = true
+IsSellable = true
+
+[weenie.float]
+DefaultScale = 0.4
+CooldownDuration = 45.0
+
+[weenie.string]
+Name = "Acid Phyntos Wasp Essence (100)"
+Use = "Use this essence to summon or dismiss your Acid Phyntos Wasp."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x0600103A
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x06007424
+IconUnderlay = 0x06007420

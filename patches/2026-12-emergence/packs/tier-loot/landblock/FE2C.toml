@@ -1,0 +1,8 @@
+[[placement]]
+# Ariaki River Valley Vault Vestibule: band 3 chest, at the spawn point that scatters widest
+guid = 0x7FE2CB00
+class = 2610003
+cell = 0xFE2C0102
+at = [89.7, 24.2, -63.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

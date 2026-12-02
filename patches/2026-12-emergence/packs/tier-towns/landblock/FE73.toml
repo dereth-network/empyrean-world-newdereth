@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal acrypt-1-on@03E5
+guid = 0x7FE73A00
+class = 2700589
+cell = 0xFE73017C
+at = [21.9600, -50.2000, -78.9500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

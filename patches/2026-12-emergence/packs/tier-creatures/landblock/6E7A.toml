@@ -1,0 +1,71 @@
+[[placement]]
+# Cobalt Sweeps camp, band 2
+guid = 0x76E7AD00
+class = 2500647
+cell = 0x6E7A0007
+at = [6.1, 161.9, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 2
+guid = 0x76E7AD01
+class = 2500650
+cell = 0x6E7A0024
+at = [118.9, 85.5, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7AD02
+class = 2500654
+cell = 0x6E7A0007
+at = [7.3, 159.4, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7AD03
+class = 2500655
+cell = 0x6E7A000C
+at = [24.4667, 94.2667, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7AD04
+class = 2500658
+cell = 0x6E7A0018
+at = [52.9, 169.7, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7AD05
+class = 2500008
+cell = 0x6E7A0020
+at = [82.2, 182.3, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7AD06
+class = 2500663
+cell = 0x6E7A0024
+at = [114.5, 88.5, 8.7977]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 3
+guid = 0x76E7AD07
+class = 2500666
+cell = 0x6E7A0038
+at = [157.4, 188.0, 2.9951]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal lh-quick-exit@04F3
+guid = 0x7FEC7A00
+class = 2700707
+cell = 0xFEC70145
+at = [16.0305, -7.1351, -93.4210]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved on its floor, owner #1529" }
+
+[[placement]]
+# AC2 portal lh-menhir-shard@04F3
+guid = 0x7FEC7A01
+class = 2700707
+cell = 0xFEC70146
+at = [122.3519, -175.4540, -65.2918]
+rotation = [-0.258800, 0.000000, 0.000000, 0.965900]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

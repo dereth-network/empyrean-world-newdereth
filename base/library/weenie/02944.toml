@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2944
+class_name = "scrollfrostbolt5"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 200
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Frost Bolt V"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell shoots a bolt of frost at the target. The bolt does 38-75 points of cold damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003598
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000049

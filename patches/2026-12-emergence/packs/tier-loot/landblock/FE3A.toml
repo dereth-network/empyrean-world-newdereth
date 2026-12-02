@@ -1,0 +1,8 @@
+[[placement]]
+# Naderu Vault Dungeon: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FE3AB00
+class = 2610003
+cell = 0xFE3A0148
+at = [-43.688, 54.538, 32.661]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

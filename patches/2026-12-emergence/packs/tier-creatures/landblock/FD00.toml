@@ -1,0 +1,98 @@
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D00
+class = 2550289
+cell = 0xFD0001D7
+at = [-12.04, -294.27, 82.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D01
+class = 2550289
+cell = 0xFD00020F
+at = [-61.23, -69.49, 65.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D02
+class = 2550289
+cell = 0xFD000272
+at = [157.89, -137.17, 81.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D03
+class = 2550290
+cell = 0xFD00017D
+at = [35.47, 247.25, 92.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D04
+class = 2550291
+cell = 0xFD0001F4
+at = [-120.07, -190.17, 83.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D05
+class = 2550289
+cell = 0xFD00017F
+at = [-5.4, 87.5, 80.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D06
+class = 2550289
+cell = 0xFD00010E
+at = [-131.19, 37.68, 80.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D07
+class = 2550289
+cell = 0xFD0001A7
+at = [64.9, -37.22, 75.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D08
+class = 2550289
+cell = 0xFD000256
+at = [-180.36, -80.76, 83.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren, band 4
+guid = 0x7FD00D09
+class = 2550291
+cell = 0xFD000191
+at = [-9.51, -98.86, 102.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Warren boss, band 4
+guid = 0x7FD00D0A
+class = 2550141
+cell = 0xFD0001D7
+at = [-12.04, -294.27, 82.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

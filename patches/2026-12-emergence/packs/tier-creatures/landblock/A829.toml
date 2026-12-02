@@ -1,0 +1,8 @@
+[[placement]]
+# Knorr Gardens camp, band 7
+guid = 0x7A829D00
+class = 2540511
+cell = 0xA829003A
+at = [187.9, 39.3, 5.3089]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

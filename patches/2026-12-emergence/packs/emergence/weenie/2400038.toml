@@ -62,6 +62,7 @@ Name = "Fledgling Mucor"
 [weenie.did]
 Setup = 0x0200B800
 MotionTable = 0x0900B800
+SoundTable = 0x2000B800
 CombatTable = 0x3000B800
 Icon = 0x0600B8FF
 

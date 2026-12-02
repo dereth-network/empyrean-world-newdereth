@@ -1,0 +1,18 @@
+[[placement]]
+# Knorr loop, Greenstone to The Aerie
+guid = 0x79F34A00
+class = 2710019
+cell = 0x9F340038
+at = [156.5384, 175.5483, 49.5540]
+rotation = [0.256876, 0.000000, 0.000000, -0.966444]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Knorr loop, Greenstone to Vothardun
+guid = 0x79F34A01
+class = 2710022
+cell = 0x9F340038
+at = [151.9331, 170.4336, 49.5540]
+rotation = [0.546325, 0.000000, 0.000000, -0.837573]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

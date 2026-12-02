@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal h-temple@D58A
+guid = 0x7B273A00
+class = 2700380
+cell = 0xB273000E
+at = [29.9400, 130.6400, 64.5770]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

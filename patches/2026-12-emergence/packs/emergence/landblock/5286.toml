@@ -1,0 +1,8 @@
+[[placement]]
+# Esper's vault: entrance hall to the landing, where AC2 stands the vault's door
+guid = 0x75286800
+class = 2200016
+cell = 0x52860100
+at = [46.22, 149.55, 26.4]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

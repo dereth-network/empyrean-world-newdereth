@@ -1,0 +1,35 @@
+[[placement]]
+# AC2 portal s-1@5972
+guid = 0x74A5FA00
+class = 2700202
+cell = 0x4A5F002D
+at = [127.2781, 116.9458, 72.9940]
+rotation = [0.500000, 0.000000, 0.000000, 0.866000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-2@5972
+guid = 0x74A5FA01
+class = 2700203
+cell = 0x4A5F002C
+at = [127.2759, 95.2795, 73.9710]
+rotation = [0.866000, 0.000000, 0.000000, 0.500000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Elowen the Weaponsmith, Linvak Tukal
+guid = 0x74A5FA03
+class = 2720033
+cell = 0x4A5F0001
+at = [14.5630, 3.9870, 70.5450]
+rotation = [0.169614, 0.000000, 0.000000, -0.985511]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Faro the Bowyer, Linvak Tukal
+guid = 0x74A5FA04
+class = 2720034
+cell = 0x4A5F0009
+at = [46.5630, 3.9870, 70.7190]
+rotation = [0.062904, 0.000000, 0.000000, -0.998020]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

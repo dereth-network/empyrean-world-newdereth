@@ -8,24 +8,6 @@ rotation = [-0.0923, 0.0, 0.0, 0.9957]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
 [[placement]]
-# Cragstone Provisioner
-guid = 0x75C8C801
-class = 2013262
-cell = 0x5C8C000B
-at = [29.859, 56.602, 49.554]
-rotation = [0.9852, 0.0, 0.0, -0.1716]
-prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
-
-[[placement]]
-# Cragstone Weaponsmith
-guid = 0x75C8C802
-class = 2013264
-cell = 0x5C8C0002
-at = [19.527, 39.735, 49.555]
-rotation = [0.9981, 0.0, 0.0, -0.0616]
-prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
-
-[[placement]]
 # Cragstone Bowyer
 guid = 0x75C8C803
 class = 2013266

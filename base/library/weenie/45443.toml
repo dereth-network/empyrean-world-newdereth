@@ -1,0 +1,84 @@
+[[weenie]]
+class = 45443
+class_name = "ace45443-pitfightersedge"
+type = "MeleeWeapon"
+last_modified = "2023-06-05 00:31:03"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 200
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+RareId = 288
+Value = 50000
+AccountRequirements = 1
+Damage = 20
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 160
+WeaponSkill = 46
+WeaponTime = 20
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 400
+ItemCurMana = 2800
+ItemMaxMana = 2800
+ItemDifficulty = 0
+Version = 2
+HookType = 2
+SlayerCreatureType = 31
+ImbuedEffect = 8
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 6
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.0
+DamageVariance = 0.3
+MaximumVelocity = 0.0
+WeaponDefense = 1.18
+DefaultScale = 1.1
+WeaponOffense = 1.18
+DamageMod = 1.0
+SlayerDamageBonus = 1.18
+CriticalFrequency = 0.33
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Pitfighter's Edge"
+LongDesc = "One of the most popular entertainments in the port cities of the Ironsea was the sport of pitfighting. The rules were simple: two fighters, unarmored and armed only with daggers, would fight to the death in a circular pit with wooden walls. The most successful pitfighter of them all was Enza \"The Jugular\" Speltari of Corcosa. She survived fifty pitfights, relying on uncanny quickness and blinding hand-speed. She went so far as to embark on a tour of all the great pitfighting cities of the Ironsea. Sadly, she was washed overboard in a storm off the coast of Tirethas, halfway through her tour. Her knife was left stuck into the railing of the ship."
+
+[weenie.did]
+Setup = 0x02001356
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000860
+Icon = 0x06005B9B
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+3963 = 2.0
+4019 = 2.0
+4319 = 2.0
+4395 = 2.0
+4496 = 2.0
+4538 = 2.0
+4661 = 2.0
+4682 = 2.0
+4691 = 2.0

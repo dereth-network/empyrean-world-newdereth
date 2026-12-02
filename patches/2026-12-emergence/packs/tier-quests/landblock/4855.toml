@@ -1,0 +1,8 @@
+[[placement]]
+# Ondekodo: Ward Stone 1 (The Ondekodo Wards)
+guid = 0x74855C00
+class = 2850213
+cell = 0x4855003A
+at = [174.413, 41.133, 119.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,17 @@
+[[placement]]
+# Frozen Ravine Portal, band 5
+guid = 0x7FEA3D00
+class = 2550068
+cell = 0xFEA30108
+at = [147.800, -93.900, -63.630]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Frozen Ravine Portal, band 5
+guid = 0x7FEA3D01
+class = 2550069
+cell = 0xFEA3010A
+at = [113.800, -127.500, -58.992]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,8 @@
+[[placement]]
+# Lumari Vault Dungeon: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FE37B00
+class = 2610003
+cell = 0xFE37018E
+at = [-4.005, 93.486, 10.806]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

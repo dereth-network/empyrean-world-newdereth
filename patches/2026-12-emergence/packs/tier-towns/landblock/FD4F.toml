@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal desolation-to-tunnel@09C8
+guid = 0x7FD4FA00
+class = 2700466
+cell = 0xFD4F0102
+at = [42.4000, 71.6700, -31.7000]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-to-ramparts@09C8
+guid = 0x7FD4FA01
+class = 2700467
+cell = 0xFD4F0102
+at = [69.7300, 71.6200, -31.6000]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal desolation-tunnel-exit@09C8
+guid = 0x7FD4FA02
+class = 2700304
+cell = 0xFD4F0158
+at = [-134.0000, 376.0000, -30.5660]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: on its floor, clear of the walls, owner #1529" }
+

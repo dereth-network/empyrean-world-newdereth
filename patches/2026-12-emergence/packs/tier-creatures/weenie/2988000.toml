@@ -1,0 +1,103 @@
+[[weenie]]
+class = 2988000
+class_name = "ndc-primeval-armoredillo-b8-0"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 17
+PaletteTemplate = 12
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 220
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 1300000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 28.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.6
+ArmorModVsSlash = 0.6
+ArmorModVsPierce = 0.5
+ArmorModVsBludgeon = 0.75
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.95
+ArmorModVsAcid = 0.95
+ArmorModVsElectric = 1.0
+ResistSlash = 0.65
+ResistPierce = 0.75
+ResistBludgeon = 0.5
+ResistFire = 0.4
+ResistCold = 0.4
+ResistAcid = 0.4
+ResistElectric = 0.7
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+ResistNether = 1.0
+
+[weenie.string]
+Name = "Primeval Armoredillo"
+
+[weenie.did]
+Setup = 0x02000004
+MotionTable = 0x0900001C
+SoundTable = 0x20000003
+CombatTable = 0x3000000E
+PaletteBase = 0x040001B5
+ClothingBase = 0x1000005B
+Icon = 0x0600121F
+PhysicsEffectTable = 0x34000015
+DeathTreasureType = 0x00000A30
+
+[weenie.attribute]
+Strength = { init_level = 380 }
+Endurance = { init_level = 360 }
+Quickness = { init_level = 320 }
+Coordination = { init_level = 350 }
+Focus = { init_level = 320 }
+Self = { init_level = 340 }
+
+[weenie.vital]
+MaxHealth = { init_level = 3100, current_level = 3280 }
+MaxStamina = { init_level = 2600, current_level = 2960 }
+MaxMana = { init_level = 2000, current_level = 2340 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 426 }
+MissileDefense = { sac = 3, init_level = 450 }
+MagicDefense = { sac = 3, init_level = 345 }
+Run = { sac = 3, init_level = 120 }
+UnarmedCombat = { sac = 3, init_level = 430 }
+HeavyWeapons = { sac = 3, init_level = 430 }
+LightWeapons = { sac = 3, init_level = 430 }
+FinesseWeapons = { sac = 3, init_level = 430 }
+
+[weenie.body_part]
+Head = { d_type = 1, d_val = 200, d_var = 0.75, base_armor = 450, armor_vs_slash = 270, armor_vs_pierce = 225, armor_vs_bludgeon = 338, armor_vs_cold = 450, armor_vs_fire = 428, armor_vs_acid = 428, armor_vs_electric = 450, bh = 1, hlf = 0.7, mlf = 0.34, hrf = 0.7, mrf = 0.34 }
+Horn = { d_type = 1, d_val = 200, d_var = 0.75, base_armor = 450, armor_vs_slash = 270, armor_vs_pierce = 225, armor_vs_bludgeon = 338, armor_vs_cold = 450, armor_vs_fire = 428, armor_vs_acid = 428, armor_vs_electric = 450, bh = 1, hlf = 0.3, mlf = 0.33, hrf = 0.3, mrf = 0.33 }
+Torso = { d_type = 1, d_val = 200, d_var = 0.5, base_armor = 450, armor_vs_slash = 270, armor_vs_pierce = 225, armor_vs_bludgeon = 338, armor_vs_cold = 450, armor_vs_fire = 428, armor_vs_acid = 428, armor_vs_electric = 450, bh = 2, mlf = 0.33, llf = 0.3, mrf = 0.33, lrf = 0.3, hlb = 0.5, mlb = 0.34, llb = 0.3, hrb = 0.5, mrb = 0.34, lrb = 0.3 }
+Tail = { d_type = 4, base_armor = 450, armor_vs_slash = 270, armor_vs_pierce = 225, armor_vs_bludgeon = 338, armor_vs_cold = 450, armor_vs_fire = 428, armor_vs_acid = 428, armor_vs_electric = 450, bh = 2, hlb = 0.5, mlb = 0.33, hrb = 0.5, mrb = 0.33 }
+Leg = { d_type = 4, base_armor = 450, armor_vs_slash = 270, armor_vs_pierce = 225, armor_vs_bludgeon = 338, armor_vs_cold = 450, armor_vs_fire = 428, armor_vs_acid = 428, armor_vs_electric = 450, bh = 3, llf = 0.7, lrf = 0.7, mlb = 0.33, llb = 0.7, mrb = 0.33, lrb = 0.7 }

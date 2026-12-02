@@ -1,0 +1,26 @@
+[[placement]]
+# Outer Gate, band 8
+guid = 0x7FE90D00
+class = 2550005
+cell = 0xFE900180
+at = [-55.9, 355.5, -0.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Gate, band 8
+guid = 0x7FE90D01
+class = 2550006
+cell = 0xFE900180
+at = [-63.5, 356.1, -0.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Outer Gate boss, band 8
+guid = 0x7FE90D02
+class = 2550007
+cell = 0xFE900180
+at = [-55.9, 355.5, -0.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,32 @@
+[[weenie]]
+class = 41259
+class_name = "ace41259-scrolloftwohandedweaponmasteryselfiv"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Two Handed Weapon Mastery Self IV"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "When learned, This spell increases the caster's Two Handed Combat skill by 25 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06006AD4
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000013EE

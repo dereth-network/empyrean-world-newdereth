@@ -1,0 +1,8 @@
+[[placement]]
+# Crumbled Sanctuary: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FD07B00
+class = 2610003
+cell = 0xFD0702A1
+at = [144.7, 19.8, -90.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

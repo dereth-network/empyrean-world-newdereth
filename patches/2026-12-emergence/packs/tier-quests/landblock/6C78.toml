@@ -1,0 +1,8 @@
+[[placement]]
+# Molwirth: Mist Opal Seam 2
+guid = 0x76C78C00
+class = 2820201
+cell = 0x6C780006
+at = [3.621, 143.483, 95.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

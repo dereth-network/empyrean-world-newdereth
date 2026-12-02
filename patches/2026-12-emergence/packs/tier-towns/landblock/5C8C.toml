@@ -1,0 +1,54 @@
+[[placement]]
+# AC2 portal s-3a@6FA8
+guid = 0x75C8CA00
+class = 2700229
+cell = 0x5C8C003E
+at = [178.1239, 125.4392, 60.9770]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-2d@6FA8
+guid = 0x75C8CA01
+class = 2700230
+cell = 0x5C8C003B
+at = [188.4400, 53.6500, 62.4960]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-37@6FA8
+guid = 0x75C8CA02
+class = 2700231
+cell = 0x5C8C002A
+at = [134.3033, 41.4646, 60.9340]
+rotation = [0.965900, 0.000000, 0.000000, -0.258800]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-39@6FA8
+guid = 0x75C8CA03
+class = 2700232
+cell = 0x5C8C002E
+at = [133.5871, 123.8080, 61.0570]
+rotation = [-0.382700, 0.000000, 0.000000, 0.923900]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cragstone-weapon-door@6EA8
+guid = 0x75C8CA04
+class = 2700673
+cell = 0x5C8C001A
+at = [78.8200, 41.4300, 50.6760]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal cragstone-armor-door@6EA9
+guid = 0x75C8CA05
+class = 2700674
+cell = 0x5C8C0018
+at = [57.2400, 188.6800, 31.3720]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+

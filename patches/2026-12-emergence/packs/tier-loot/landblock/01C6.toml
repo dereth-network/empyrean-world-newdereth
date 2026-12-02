@@ -1,0 +1,17 @@
+[[placement]]
+# Hunter's Leap: band 2 chest, where retail kept a chest
+guid = 0x701C6B00
+class = 2610002
+cell = 0x01C6010D
+at = [16.0366, -40.0409, -6.0]
+rotation = [-0.707107, 0.0, 0.0, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Hunter's Leap: band 2 chest, where retail kept a chest
+guid = 0x701C6B01
+class = 2610002
+cell = 0x01C601D7
+at = [0.222909, -16.0399, 6.005]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

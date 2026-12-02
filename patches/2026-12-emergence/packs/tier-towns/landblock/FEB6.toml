@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal cp-spiral-north-to-a@04B8
+guid = 0x7FEB6A00
+class = 2700621
+cell = 0xFEB60115
+at = [15.0100, 112.9700, 189.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-spiral-south-to-b@04B8
+guid = 0x7FEB6A01
+class = 2700622
+cell = 0xFEB60173
+at = [9.6800, -119.5900, 189.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cp-spiral-out@04B8
+guid = 0x7FEB6A02
+class = 2700623
+cell = 0xFEB60147
+at = [8.1400, -103.5600, -12.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

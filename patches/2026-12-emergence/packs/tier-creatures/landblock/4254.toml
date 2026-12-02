@@ -1,0 +1,17 @@
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74254D00
+class = 2500537
+cell = 0x4254001F
+at = [90.1, 145.2, 60.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74254D01
+class = 2500537
+cell = 0x4254003E
+at = [174.0, 128.0, 54.5492]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

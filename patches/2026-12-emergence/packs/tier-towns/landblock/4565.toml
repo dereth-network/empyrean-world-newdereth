@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal s-1@5379
+guid = 0x74565A00
+class = 2700190
+cell = 0x4565002C
+at = [133.7174, 78.5554, 68.4530]
+rotation = [0.936894, 0.000000, 0.000000, -0.349615]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

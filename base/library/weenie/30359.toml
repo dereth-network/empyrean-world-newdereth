@@ -1,0 +1,65 @@
+[[weenie]]
+class = 30359
+class_name = "necklacerareirbriyaschoice"
+type = "Generic"
+last_modified = "2022-11-05 05:26:30"
+
+[weenie.int]
+ItemType = 8
+PaletteTemplate = 4
+EncumbranceVal = 100
+Mass = 90
+ValidLocations = 32768
+ItemUseable = 1
+RareId = 238
+Value = 50000
+AccountRequirements = 1
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 3000
+ItemMaxMana = 3000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+TsysMutationData = 118162702
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+DefaultScale = 0.67
+BulkMod = 1.0
+SizeMod = 1.0
+
+[weenie.string]
+Name = "Ibriya's Choice"
+LongDesc = "This necklace was commissioned by Mu'allim Fasair ibn Jambuz to commemorate Ibriya bint Raglan's victory in the tournament to win his daughter's hand in marriage. With her bravery and skill at arms, Ibriya defeated all the men in the tournament, thus securing her right to marry the daughter of Mu'allim Fasair ibn Jambuz. But to the surprise of all, she forfeited her right and let Lashanda bint Fasair choose her own husband. The full tale of this battle is a favorite among the women at court and can be purchased at any bookstore that carries volumes on Isparian Lore. "
+
+[weenie.did]
+Setup = 0x020000F8
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005BE5
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4019 = 2.0
+4226 = 2.0
+4297 = 2.0
+4299 = 2.0
+4319 = 2.0
+4325 = 2.0

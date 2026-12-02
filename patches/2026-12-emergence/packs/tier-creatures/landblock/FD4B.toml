@@ -1,0 +1,242 @@
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD00
+class = 2550497
+cell = 0xFD4B014B
+at = [176.78, -15.14, -115.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD01
+class = 2550498
+cell = 0xFD4B0110
+at = [-9.97, -19.42, -25.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD02
+class = 2550498
+cell = 0xFD4B0110
+at = [-7.61, -14.89, -40.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD03
+class = 2550498
+cell = 0xFD4B010A
+at = [-9.78, -77.83, -51.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD04
+class = 2550499
+cell = 0xFD4B0121
+at = [-5.29, -123.52, -54.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD05
+class = 2550498
+cell = 0xFD4B0104
+at = [43.54, -102.51, -49.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD06
+class = 2550499
+cell = 0xFD4B0120
+at = [6.23, -156.87, -50.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD07
+class = 2550498
+cell = 0xFD4B0124
+at = [32.79, -182.33, -51.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD08
+class = 2550498
+cell = 0xFD4B011D
+at = [44.71, -147.98, -50.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD09
+class = 2550498
+cell = 0xFD4B0113
+at = [59.76, -60.44, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD0A
+class = 2550498
+cell = 0xFD4B0128
+at = [-0.82, -188.5, -55.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD0B
+class = 2550498
+cell = 0xFD4B0108
+at = [91.36, -79.77, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD0C
+class = 2550498
+cell = 0xFD4B0119
+at = [97.82, -115.52, -51.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD0D
+class = 2550498
+cell = 0xFD4B0115
+at = [92.75, -31.41, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD0E
+class = 2550498
+cell = 0xFD4B0115
+at = [44.72, -23.54, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD0F
+class = 2550500
+cell = 0xFD4B0129
+at = [-11.03, -172.9, -76.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD10
+class = 2550500
+cell = 0xFD4B0115
+at = [70.81, 5.61, -50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD11
+class = 2550501
+cell = 0xFD4B012D
+at = [-60.26, -163.33, -91.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD12
+class = 2550500
+cell = 0xFD4B012F
+at = [-25.99, -140.02, -95.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD13
+class = 2550500
+cell = 0xFD4B0134
+at = [9.91, -149.22, -96.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD14
+class = 2550500
+cell = 0xFD4B0137
+at = [67.93, -116.44, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD15
+class = 2550500
+cell = 0xFD4B0142
+at = [82.75, -73.71, -105.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD16
+class = 2550500
+cell = 0xFD4B0143
+at = [110.16, -138.06, -108.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD17
+class = 2550500
+cell = 0xFD4B0146
+at = [126.28, -76.08, -108.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD18
+class = 2550502
+cell = 0xFD4B014C
+at = [210.83, 14.26, -108.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony, band 7
+guid = 0x7FD4BD19
+class = 2550500
+cell = 0xFD4B014D
+at = [214.08, 22.34, -95.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Grievver Colony boss, band 7
+guid = 0x7FD4BD1A
+class = 2550503
+cell = 0xFD4B014D
+at = [214.08, 22.34, -95.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

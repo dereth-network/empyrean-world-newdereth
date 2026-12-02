@@ -1,0 +1,110 @@
+[[weenie]]
+class = 2991900
+class_name = "ndc-green-wasp-scout-b1-900"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 9
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 12
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 16000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 14.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.44
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.5
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.4
+ArmorModVsElectric = 0.4
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.9
+ResistCold = 0.8
+ResistAcid = 0.9
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Green Wasp Scout"
+
+[weenie.did]
+Setup = 0x02001121
+MotionTable = 0x09000167
+SoundTable = 0x2000000E
+CombatTable = 0x30000011
+PaletteBase = 0x040018FE
+ClothingBase = 0x10000564
+Icon = 0x0600103A
+PhysicsEffectTable = 0x34000022
+DeathTreasureType = 0x00000A3D
+
+[weenie.attribute]
+Strength = { init_level = 88 }
+Endurance = { init_level = 99 }
+Quickness = { init_level = 82 }
+Coordination = { init_level = 99 }
+Focus = { init_level = 55 }
+Self = { init_level = 50 }
+
+[weenie.vital]
+MaxHealth = { init_level = 395, current_level = 444 }
+MaxStamina = { init_level = 65, current_level = 164 }
+MaxMana = { init_level = 0, current_level = 50 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 57 }
+MissileDefense = { sac = 3, init_level = 81 }
+MagicDefense = { sac = 3, init_level = 57 }
+Run = { sac = 3, init_level = 50 }
+UnarmedCombat = { sac = 3, init_level = 77 }
+HeavyWeapons = { sac = 3, init_level = 77 }
+LightWeapons = { sac = 3, init_level = 77 }
+FinesseWeapons = { sac = 3, init_level = 77 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 13, d_var = 0.5, base_armor = 46, armor_vs_slash = 37, armor_vs_pierce = 37, armor_vs_bludgeon = 23, armor_vs_cold = 18, armor_vs_fire = 18, armor_vs_acid = 18, armor_vs_electric = 18, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 46, armor_vs_slash = 37, armor_vs_pierce = 37, armor_vs_bludgeon = 23, armor_vs_cold = 18, armor_vs_fire = 18, armor_vs_acid = 18, armor_vs_electric = 18, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 1, d_val = 4, d_var = 0.75, base_armor = 46, armor_vs_slash = 37, armor_vs_pierce = 37, armor_vs_bludgeon = 23, armor_vs_cold = 18, armor_vs_fire = 18, armor_vs_acid = 18, armor_vs_electric = 18, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 4, base_armor = 46, armor_vs_slash = 37, armor_vs_pierce = 37, armor_vs_bludgeon = 23, armor_vs_cold = 18, armor_vs_fire = 18, armor_vs_acid = 18, armor_vs_electric = 18, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 2509008
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8

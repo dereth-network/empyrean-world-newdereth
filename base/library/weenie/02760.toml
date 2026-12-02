@@ -1,0 +1,32 @@
+[[weenie]]
+class = 2760
+class_name = "scrollwillpowerself5"
+type = "Scroll"
+last_modified = "2022-04-12 04:33:53"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 200
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Willpower Self V"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell increases the caster's Self by 50 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003377
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000005A9

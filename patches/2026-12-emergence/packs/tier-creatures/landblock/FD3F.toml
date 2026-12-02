@@ -1,0 +1,26 @@
+[[placement]]
+# Realaidain Estate, band 6
+guid = 0x7FD3FD00
+class = 2550483
+cell = 0xFD3F011A
+at = [-26.7, 17.7, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Realaidain Estate, band 6
+guid = 0x7FD3FD01
+class = 2550483
+cell = 0xFD3F0127
+at = [-30.7, 54.0, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Realaidain Estate boss, band 6
+guid = 0x7FD3FD02
+class = 2550484
+cell = 0xFD3F0127
+at = [-30.7, 54.0, 30.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

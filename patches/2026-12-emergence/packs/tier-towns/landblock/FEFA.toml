@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal rimehold-exit@06EC
+guid = 0x7FEFAA00
+class = 2700513
+cell = 0xFEFA0126
+at = [-110.8200, -53.3600, 3.6500]
+rotation = [0.923879, 0.000000, 0.000000, -0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

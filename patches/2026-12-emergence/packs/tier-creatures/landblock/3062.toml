@@ -1,0 +1,35 @@
+[[placement]]
+# Gevoth camp, band 5
+guid = 0x73062D00
+class = 2530711
+cell = 0x30620009
+at = [42.9, 7.5, 33.1019]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth camp, band 5
+guid = 0x73062D01
+class = 2530711
+cell = 0x30620032
+at = [161.4, 31.5, 80.7829]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth camp, band 5
+guid = 0x73062D02
+class = 2530738
+cell = 0x30620036
+at = [167.8, 133.3, 23.5687]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth camp, band 5
+guid = 0x73062D03
+class = 2530360
+cell = 0x30620040
+at = [179.2, 176.5, 23.1614]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

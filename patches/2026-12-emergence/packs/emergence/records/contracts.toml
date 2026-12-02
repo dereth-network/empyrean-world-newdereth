@@ -1,0 +1,50 @@
+# The contracts Arwic's quests and tasks show in the Journal: each giver hands its own out
+# (AddContract), and the server follows the quest flags each names.
+
+[[contract]]
+id = 2701
+name = "The Arwic Obelisks"
+description = "Selwen the Explorer in Arwic asks: \"Three obelisks stand in the wilds around here: ruby, sapphire and emerald. Find all three and touch each one, then come back to me.\""
+npc_start = "Selwen the Explorer"
+npc_start_at = { cell = 0x629A0031, at = [158.94, 3.725, 96.716] }
+started = "QuestObeliskSearchArwic"
+finished = "QuestObeliskSearchArwicDone"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[contract]]
+id = 2702
+name = "The Arwic Mine Works"
+description = "Sel the Overseer in Arwic asks: \"Drudges have taken the mine works east of town. My crew will not go back while they are there. Kill six of them and come back to me.\""
+progress = "%d of 6 drudges killed"
+npc_start = "Sel the Overseer"
+npc_start_at = { cell = 0x63980020, at = [89.317, 188.342, 152.248] }
+area_at = { cell = 0x679A0026, at = [101.5, 142.4, 20.0] }
+stamped = "FindArwicOverseer"
+started = "QuestArwicMinesKills"
+counter = "QuestArwicMinesKills"
+finished = "QuestArwicMines"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[contract]]
+id = 2703
+name = "Hunting Mites for Brenel Fairford"
+description = "Brenel Fairford in Arwic pays for 10 mites killed in the country around town."
+progress = "%d of 10 mites killed"
+npc_start = "Brenel Fairford"
+npc_start_at = { cell = 0x63990011, at = [65.15, 12.882, 147.185] }
+started = "QuestBeetleHunt"
+counter = "QuestBeetleHunt"
+repeat = "QuestBeetleHuntDone"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
+
+[[contract]]
+id = 2704
+name = "Hunting Wasps for Mara Elmwell"
+description = "Mara Elmwell in Arwic pays for 10 wasps killed in the country around town."
+progress = "%d of 10 wasps killed"
+npc_start = "Mara Elmwell"
+npc_start_at = { cell = 0x6398002B, at = [138.879, 59.059, 176.054] }
+started = "QuestWaspHunt"
+counter = "QuestWaspHunt"
+repeat = "QuestWaspHuntDone"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

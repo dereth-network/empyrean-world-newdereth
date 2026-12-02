@@ -1,0 +1,70 @@
+[[weenie]]
+class = 2550235
+class_name = "ndc-gen-2550235"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+MaxGeneratedObjects = 8
+InitGeneratedObjects = 8
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 192.0
+GeneratorRadius = 6.0
+
+[weenie.string]
+Name = "Drudge Lair"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.generator]]
+probability = 0.6
+weenie_class_id = 2922009
+delay = 192.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.8667
+weenie_class_id = 2922011
+delay = 192.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.9333
+weenie_class_id = 2923004
+delay = 192.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 2923902
+delay = 192.0
+init_create = 2
+max_create = 2
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0

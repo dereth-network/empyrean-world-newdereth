@@ -1,0 +1,17 @@
+[[placement]]
+# Naderu Greenwood outskirts camp, band 3
+guid = 0x79B83D00
+class = 2560094
+cell = 0x9B830025
+at = [96.5, 105.4, 27.6432]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood outskirts camp, band 3
+guid = 0x79B83D01
+class = 2560095
+cell = 0x9B83003F
+at = [187.3, 156.9, 6.5183]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

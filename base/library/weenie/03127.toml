@@ -1,0 +1,30 @@
+[[weenie]]
+class = 3127
+class_name = "scrollrejuvenateself6"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Rejuvenate Self VI"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell increases the rate at which the caster regains Stamina by 200%."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600354C
+Spell = 0x000000C1

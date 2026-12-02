@@ -1,0 +1,17 @@
+[[placement]]
+# Halls of the Lost Light: band 2 chest, where retail kept a chest
+guid = 0x701CEB00
+class = 2610002
+cell = 0x01CE010D
+at = [30.0, -102.0, -18.0]
+rotation = [0.0, 0.0, 0.0, -1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Halls of the Lost Light: band 2 chest, where retail kept a chest
+guid = 0x701CEB01
+class = 2610002
+cell = 0x01CE013A
+at = [70.2319, -49.881, -18.0]
+rotation = [0.707107, 0.0, 0.0, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

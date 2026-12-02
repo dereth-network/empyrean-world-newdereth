@@ -1,0 +1,56 @@
+[[weenie]]
+class = 31808
+class_name = "ace31808-electriccompoundcrossbow"
+type = "MissileLauncher"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 82
+EncumbranceVal = 1920
+Mass = 640
+ValidLocations = 4194304
+ItemUseable = 1
+UiEffects = 64
+Value = 375
+Damage = 0
+DamageType = 64
+DefaultCombatStyle = 32
+WeaponSkill = 47
+WeaponTime = 120
+AmmoType = 2
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 192
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 2
+TsysMutationData = 285738762
+ElementalDamageBonus = 0
+WeaponType = 9
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+MaximumVelocity = 27.3
+WeaponDefense = 1.0
+DefaultScale = 1.0
+WeaponOffense = 1.0
+DamageMod = 1.8
+
+[weenie.string]
+Name = "Electric Compound Crossbow"
+
+[weenie.did]
+Setup = 0x0200146E
+SoundTable = 0x20000014
+PaletteBase = 0x04001E9C
+ClothingBase = 0x1000062C
+Icon = 0x060060B7
+PhysicsEffectTable = 0x3400002B

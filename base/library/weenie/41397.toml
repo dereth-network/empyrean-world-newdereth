@@ -1,0 +1,27 @@
+[[weenie]]
+class = 41397
+class_name = "ace41397-abrasivepolish"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 150
+MaxStackSize = 10
+StackSize = 1
+StackUnitEncumbrance = 150
+StackUnitValue = 10
+ItemUseable = 524296
+Value = 10
+PhysicsState = 1044
+TargetType = 67108864
+HookType = 9
+
+[weenie.string]
+Name = "Abrasive Polish"
+
+[weenie.did]
+Setup = 0x020000A6
+SoundTable = 0x20000014
+Icon = 0x06006B24
+PhysicsEffectTable = 0x3400002B

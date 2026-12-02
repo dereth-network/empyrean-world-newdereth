@@ -1,0 +1,62 @@
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D00
+class = 2520076
+cell = 0xAB920001
+at = [4.3, 6.35, 17.4813]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D01
+class = 2520077
+cell = 0xAB920006
+at = [13.6, 132.3, 14.3508]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D02
+class = 2520078
+cell = 0xAB920003
+at = [16.9667, 65.0333, 21.1252]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D03
+class = 2520083
+cell = 0xAB92001C
+at = [81.8, 84.2, 13.0909]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D04
+class = 2520060
+cell = 0xAB92001F
+at = [90.0, 156.0, 19.5239]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D05
+class = 2510733
+cell = 0xAB920029
+at = [142.6, 2.2, 35.6464]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Greenwood camp, band 3
+guid = 0x7AB92D06
+class = 2510733
+cell = 0xAB92002A
+at = [143.0, 41.3, 41.0283]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

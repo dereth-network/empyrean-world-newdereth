@@ -1,0 +1,8 @@
+[[placement]]
+# Drudge Hero Shrine: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FEAAB00
+class = 2610006
+cell = 0xFEAA017E
+at = [-5.538, -228.663, 49.847]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

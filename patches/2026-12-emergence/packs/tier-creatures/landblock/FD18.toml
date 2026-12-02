@@ -1,0 +1,17 @@
+[[placement]]
+# Refinery Vent Shaft, band 6
+guid = 0x7FD18D00
+class = 2550373
+cell = 0xFD180115
+at = [34.0, 31.0, 47.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Refinery Vent Shaft boss, band 6
+guid = 0x7FD18D01
+class = 2550374
+cell = 0xFD180115
+at = [34.0, 31.0, 47.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

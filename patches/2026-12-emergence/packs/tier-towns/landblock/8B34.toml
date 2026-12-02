@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal mound-door@A73F
+guid = 0x78B34A00
+class = 2700489
+cell = 0x8B340018
+at = [69.7800, 170.6700, 22.5600]
+rotation = [0.258819, 0.000000, 0.000000, 0.965926]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

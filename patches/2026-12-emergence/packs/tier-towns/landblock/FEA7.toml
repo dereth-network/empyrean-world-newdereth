@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal bi-arramora-exit@04A7
+guid = 0x7FEA7A00
+class = 2700570
+cell = 0xFEA70100
+at = [14.5000, 9.5000, 385.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,8 @@
+[[placement]]
+# Steam Caverns Portal: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FD36B00
+class = 2610005
+cell = 0xFD360167
+at = [-28.044, 220.276, -157.01]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

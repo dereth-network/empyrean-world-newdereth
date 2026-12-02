@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal remembrance-exit@06FB
+guid = 0x7FD09A00
+class = 2700531
+cell = 0xFD090273
+at = [-188.5700, -187.2100, -99.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ghost-mines-exit@06FB
+guid = 0x7FD09A01
+class = 2700531
+cell = 0xFD090251
+at = [29.3300, 15.4090, -69.0600]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved on its floor, owner #1529" }
+

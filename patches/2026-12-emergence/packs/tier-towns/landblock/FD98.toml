@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal linvak-tukal-armor-exit@FAFC
+guid = 0x7FD98A00
+class = 2700690
+cell = 0xFD980100
+at = [15.8500, 25.1500, -69.4900]
+rotation = [-0.173637, 0.000000, 0.000000, 0.984746]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where the recorded room of its shape and town has it, owner #1531" }
+
+[[placement]]
+# Joran the Armorer, Linvak Tukal
+guid = 0x7FD98A01
+class = 2720038
+cell = 0xFD980100
+at = [21.3280, 26.3280, -69.5030]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

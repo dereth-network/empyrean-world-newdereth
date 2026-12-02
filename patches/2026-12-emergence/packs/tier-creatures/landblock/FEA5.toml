@@ -1,0 +1,296 @@
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D00
+class = 2550076
+cell = 0xFEA50104
+at = [98.100, 49.700, 30.335]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D01
+class = 2550077
+cell = 0xFEA5013E
+at = [91.200, -78.600, 28.096]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D02
+class = 2550078
+cell = 0xFEA50111
+at = [128.4, -78.7, 32.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D03
+class = 2550079
+cell = 0xFEA5012A
+at = [149.300, -230.000, 10.176]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D04
+class = 2550080
+cell = 0xFEA5016B
+at = [69.000, -280.500, 12.223]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D05
+class = 2550079
+cell = 0xFEA5016E
+at = [72.800, -334.700, 12.008]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D06
+class = 2550077
+cell = 0xFEA50128
+at = [17.600, -151.400, 31.948]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D07
+class = 2550077
+cell = 0xFEA50133
+at = [-34.800, -114.100, 24.696]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D08
+class = 2550081
+cell = 0xFEA5010B
+at = [127.1, -28.5, 41.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D09
+class = 2550082
+cell = 0xFEA5010E
+at = [116.9, -83.5, 32.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D0A
+class = 2550082
+cell = 0xFEA5017D
+at = [150.700, -164.600, 30.737]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D0B
+class = 2550083
+cell = 0xFEA5011D
+at = [126.5, -212.6, 29.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D0C
+class = 2550084
+cell = 0xFEA5012E
+at = [149.9, -314.3, 31.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D0D
+class = 2550084
+cell = 0xFEA5011F
+at = [184.4, -230.3, 29.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D0E
+class = 2550084
+cell = 0xFEA50115
+at = [205.5, -22.8, 49.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D0F
+class = 2550084
+cell = 0xFEA5014B
+at = [-5.2, -35.2, 0.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D10
+class = 2550084
+cell = 0xFEA50181
+at = [199.0, -160.5, 31.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D11
+class = 2550085
+cell = 0xFEA50183
+at = [247.700, -165.100, 12.445]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D12
+class = 2550084
+cell = 0xFEA50177
+at = [125.6, -245.8, 29.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D13
+class = 2550084
+cell = 0xFEA50122
+at = [68.4, -244.4, 28.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D14
+class = 2550085
+cell = 0xFEA50126
+at = [-3.500, -223.400, 5.177]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D15
+class = 2550084
+cell = 0xFEA5012D
+at = [172.1, -293.0, 32.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D16
+class = 2550085
+cell = 0xFEA50170
+at = [103.6, -361.1, 11.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D17
+class = 2550085
+cell = 0xFEA50198
+at = [171.1, -425.7, 10.20]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D18
+class = 2550084
+cell = 0xFEA5019A
+at = [199.0, -395.7, 29.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D19
+class = 2550084
+cell = 0xFEA5019C
+at = [144.1, -451.6, 29.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D1A
+class = 2550086
+cell = 0xFEA50117
+at = [206.500, -50.700, 30.334]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D1B
+class = 2550087
+cell = 0xFEA50124
+at = [14.000, -228.600, 10.422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D1C
+class = 2550088
+cell = 0xFEA5016F
+at = [95.2, -347.4, 12.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D1D
+class = 2550089
+cell = 0xFEA50197
+at = [170.800, -423.700, 10.174]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D1E
+class = 2550090
+cell = 0xFEA50121
+at = [68.8, -228.0, 10.30]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah, band 7
+guid = 0x7FEA5D1F
+class = 2550091
+cell = 0xFEA50171
+at = [122.9, -377.3, 12.13]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah boss, band 7
+guid = 0x7FEA5D20
+class = 2550092
+cell = 0xFEA5019C
+at = [144.1, -451.6, 29.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

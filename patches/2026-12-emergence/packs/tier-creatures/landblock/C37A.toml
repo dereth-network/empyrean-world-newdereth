@@ -1,0 +1,8 @@
+[[placement]]
+# Vesayen Islands camp, band 3
+guid = 0x7C37AD00
+class = 2510733
+cell = 0xC37A0016
+at = [59.2, 141.9, 24.1325]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

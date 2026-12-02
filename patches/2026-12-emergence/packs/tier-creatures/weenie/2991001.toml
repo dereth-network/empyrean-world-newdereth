@@ -1,0 +1,101 @@
+[[weenie]]
+class = 2991001
+class_name = "ndc-red-soldier-wasp-b1-1"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 9
+PaletteTemplate = 14
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 7
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 1400
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 14.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ArmorModVsSlash = 0.8
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.5
+ArmorModVsCold = 0.4
+ArmorModVsFire = 0.4
+ArmorModVsAcid = 0.4
+ArmorModVsElectric = 0.4
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 0.9
+ResistCold = 0.8
+ResistAcid = 0.9
+ResistElectric = 0.9
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Red Soldier Wasp"
+
+[weenie.did]
+Setup = 0x02001121
+MotionTable = 0x09000167
+SoundTable = 0x2000000E
+CombatTable = 0x30000011
+PaletteBase = 0x040018FE
+ClothingBase = 0x10000564
+Icon = 0x0600103A
+PhysicsEffectTable = 0x34000022
+DeathTreasureType = 0x00000A29
+
+[weenie.attribute]
+Strength = { init_level = 50 }
+Endurance = { init_level = 50 }
+Quickness = { init_level = 60 }
+Coordination = { init_level = 60 }
+Focus = { init_level = 33 }
+Self = { init_level = 27 }
+
+[weenie.vital]
+MaxHealth = { init_level = 42, current_level = 67 }
+MaxStamina = { init_level = 33, current_level = 83 }
+MaxMana = { init_level = 0, current_level = 27 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 17 }
+MissileDefense = { sac = 3, init_level = 35 }
+MagicDefense = { sac = 3, init_level = 17 }
+Run = { sac = 3, init_level = 50 }
+UnarmedCombat = { sac = 3, init_level = 25 }
+HeavyWeapons = { sac = 3, init_level = 25 }
+LightWeapons = { sac = 3, init_level = 25 }
+FinesseWeapons = { sac = 3, init_level = 25 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 4, d_var = 0.5, base_armor = 17, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 8, armor_vs_cold = 7, armor_vs_fire = 7, armor_vs_acid = 7, armor_vs_electric = 7, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 17, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 8, armor_vs_cold = 7, armor_vs_fire = 7, armor_vs_acid = 7, armor_vs_electric = 7, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 1, d_val = 1, d_var = 0.75, base_armor = 17, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 8, armor_vs_cold = 7, armor_vs_fire = 7, armor_vs_acid = 7, armor_vs_electric = 7, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 4, base_armor = 17, armor_vs_slash = 14, armor_vs_pierce = 14, armor_vs_bludgeon = 8, armor_vs_cold = 7, armor_vs_fire = 7, armor_vs_acid = 7, armor_vs_electric = 7, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }

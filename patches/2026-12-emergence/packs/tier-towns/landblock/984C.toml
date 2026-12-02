@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal mys-bridge-back@B75B
+guid = 0x7984CA00
+class = 2700463
+cell = 0x984C0022
+at = [117.8100, 42.3400, 108.0270]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: stands on the floor AC2 stands it on, owner #1515" }
+

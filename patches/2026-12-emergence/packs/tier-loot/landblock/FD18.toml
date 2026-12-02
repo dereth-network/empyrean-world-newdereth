@@ -1,0 +1,8 @@
+[[placement]]
+# Refinery Vent Shaft: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FD18B00
+class = 2610006
+cell = 0xFD180100
+at = [28.656, 43.656, 29.259]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,79 @@
+[[weenie]]
+class = 30376
+class_name = "wandrareorbironsea"
+type = "Caster"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 32768
+PaletteTemplate = 4
+EncumbranceVal = 100
+Mass = 90
+ValidLocations = 16777216
+ItemUseable = 6291460
+RareId = 187
+Value = 50000
+AccountRequirements = 1
+DamageType = 2
+DefaultCombatStyle = 512
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 350
+ItemCurMana = 6000
+ItemMaxMana = 6000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+ItemManaCost = 30
+HookType = 2
+SlayerCreatureType = 31
+TsysMutationData = 118162702
+ImbuedEffect = 16
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 0
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+WeaponDefense = 1.18
+DefaultScale = 1.0
+SlayerDamageBonus = 1.25
+ManaConversionMod = 0.2
+CriticalFrequency = 0.75
+ElementalDamageMod = 1.22
+
+[weenie.string]
+Name = "Orb of the Ironsea"
+LongDesc = "Although this jewel looks solid, one has only to touch it to realize otherwise. The surface ripples like water when disturbed and yet somehow still manages to hold its spherical shape. Legend has it that this water comes from the deepest parts of the Ironsea and can only be retrieved by coaxing the denizens that live there to the surface. Such water is highly sought after by mages as it seems to help them cast their spells with more power and efficiency."
+
+[weenie.did]
+Setup = 0x02001380
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005C03
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x400000E1
+Spell = 0x00000854
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4305 = 2.0
+4329 = 2.0
+4602 = 2.0
+4670 = 2.0
+4705 = 2.0

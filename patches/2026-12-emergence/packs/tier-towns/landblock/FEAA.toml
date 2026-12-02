@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal drudge-hero-shrine-exit@04AA
+guid = 0x7FEAAA00
+class = 2700561
+cell = 0xFEAA0100
+at = [15.2600, 18.4200, 58.8500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal drudge-hero-shrine-back@04AA
+guid = 0x7FEAAA01
+class = 2700562
+cell = 0xFEAA0181
+at = [13.6300, -248.6500, 49.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal drudge-hero-shrine-altar-exit@04AA
+guid = 0x7FEAAA02
+class = 2700561
+cell = 0xFEAA017C
+at = [7.4700, -422.9000, 61.5500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

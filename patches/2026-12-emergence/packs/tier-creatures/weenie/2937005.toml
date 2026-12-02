@@ -1,0 +1,105 @@
+[[weenie]]
+class = 2937005
+class_name = "ndc-olthoi-eviscerator-grub-b7-5"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 147
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 500000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 26.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 0.8
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.0
+ResistSlash = 0.75
+ResistPierce = 0.7
+ResistBludgeon = 1.0
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.4
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.25
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.25
+ResistManaBoost = 1.0
+ResistHealthDrain = 0.25
+AiUseMagicDelay = 3.0
+
+[weenie.string]
+Name = "Olthoi Eviscerator Grub"
+
+[weenie.did]
+Setup = 0x02000A36
+MotionTable = 0x090000BA
+SoundTable = 0x2000007C
+CombatTable = 0x3000001B
+Icon = 0x060010E7
+PhysicsEffectTable = 0x34000092
+DeathTreasureType = 0x00000A2F
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 280 }
+Focus = { init_level = 240 }
+Self = { init_level = 260 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1000, current_level = 1150 }
+MaxStamina = { init_level = 800, current_level = 1100 }
+MaxMana = { init_level = 420, current_level = 680 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 320 }
+MissileDefense = { sac = 3, init_level = 415 }
+MagicDefense = { sac = 3, init_level = 280 }
+Run = { sac = 3, init_level = 110 }
+UnarmedCombat = { sac = 3, init_level = 313 }
+HeavyWeapons = { sac = 3, init_level = 313 }
+LightWeapons = { sac = 3, init_level = 313 }
+FinesseWeapons = { sac = 3, init_level = 313 }
+WarMagic = { sac = 3, init_level = 210 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 6, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 336, armor_vs_bludgeon = 336, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 420, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 6, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 336, armor_vs_bludgeon = 336, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 420, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 4, d_val = 100, d_var = 0.5, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 336, armor_vs_bludgeon = 336, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 420, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 4, d_val = 17, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 336, armor_vs_bludgeon = 336, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 420, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 2, d_val = 100, d_var = 0.75, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 336, armor_vs_bludgeon = 336, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 420, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 67, d_var = 0.5, base_armor = 420 }
+
+[weenie.spell_book]
+62 = 2.4

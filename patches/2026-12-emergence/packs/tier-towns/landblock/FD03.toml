@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal warren-portal-1@06F5
+guid = 0x7FD03A00
+class = 2700647
+cell = 0xFD030197
+at = [-162.0900, -21.5100, 67.9500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal warren-portal-2@06F5
+guid = 0x7FD03A01
+class = 2700648
+cell = 0xFD030170
+at = [41.7600, 114.1000, 83.6500]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

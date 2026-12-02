@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal maintenance-back-sluice@07C6
+guid = 0x7FD19A00
+class = 2700418
+cell = 0xFD190103
+at = [-15.9000, 15.9000, 29.1300]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

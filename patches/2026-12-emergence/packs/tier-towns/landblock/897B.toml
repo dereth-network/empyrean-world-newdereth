@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal s-2@A494
+guid = 0x7897BA00
+class = 2700292
+cell = 0x897B0015
+at = [52.5480, 101.3906, 23.0020]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal cavendo-trait-door@A494
+guid = 0x7897BA01
+class = 2700677
+cell = 0x897B0006
+at = [17.0000, 127.1000, 18.2500]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }

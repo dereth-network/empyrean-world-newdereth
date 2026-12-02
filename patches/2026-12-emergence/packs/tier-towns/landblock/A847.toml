@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal house-library@CA55
+guid = 0x7A847A00
+class = 2700400
+cell = 0xA8470021
+at = [111.7900, 6.5000, 137.5460]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

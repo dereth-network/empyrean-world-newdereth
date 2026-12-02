@@ -1,0 +1,161 @@
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D00
+class = 2550628
+cell = 0xFD690195
+at = [-24.14, -244.15, -58.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D01
+class = 2550629
+cell = 0xFD690112
+at = [-4.19, -203.62, -58.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D02
+class = 2550630
+cell = 0xFD690109
+at = [15.24, -88.25, -69.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D03
+class = 2550630
+cell = 0xFD690101
+at = [35.63, -21.48, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D04
+class = 2550631
+cell = 0xFD690101
+at = [5.49, -24.27, -69.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D05
+class = 2550631
+cell = 0xFD690100
+at = [17.07, 21.32, -69.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D06
+class = 2550631
+cell = 0xFD69011D
+at = [29.23, 85.61, -81.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D07
+class = 2550632
+cell = 0xFD6901CB
+at = [-15.67, 96.51, -84.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D08
+class = 2550633
+cell = 0xFD690128
+at = [16.81, 163.03, -90.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D09
+class = 2550632
+cell = 0xFD690131
+at = [-8.26, 157.1, -90.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D0A
+class = 2550634
+cell = 0xFD69013F
+at = [41.13, 244.93, -93.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D0B
+class = 2550632
+cell = 0xFD690145
+at = [7.83, 254.0, -93.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D0C
+class = 2550632
+cell = 0xFD690148
+at = [56.13, 298.9, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D0D
+class = 2550635
+cell = 0xFD690153
+at = [52.3, 332.9, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D0E
+class = 2550631
+cell = 0xFD690158
+at = [52.3, 338.9, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D0F
+class = 2550636
+cell = 0xFD69016B
+at = [2.33, 398.86, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit, band 4
+guid = 0x7FD69D10
+class = 2550637
+cell = 0xFD690168
+at = [5.87, 390.57, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shreth Spawning Pit boss, band 4
+guid = 0x7FD69D11
+class = 2550638
+cell = 0xFD69016B
+at = [2.33, 398.86, -105.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

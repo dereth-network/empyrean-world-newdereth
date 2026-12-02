@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal estate-mansion@CA34
+guid = 0x7A82CA00
+class = 2700378
+cell = 0xA82C0031
+at = [154.0400, 13.7400, 4.5490]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-primus@CA35
+guid = 0x7A82CA01
+class = 2700448
+cell = 0xA82C0038
+at = [154.2900, 173.2200, 14.1160]
+rotation = [0.000001, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-primus@CA35
+guid = 0x7A82CA02
+class = 2700663
+cell = 0xA82C0038
+at = [152.5900, 174.9300, 15.1240]
+rotation = [0.000001, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -8,27 +8,6 @@ rotation = [0.9908, 0.0, 0.0, 0.1351]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }
 
 [[placement]]
-guid = 0x76299801
-at = [179.64, 107.702, 113.996]
-cell = 0x6299003D
-class = 1432
-rotation = [-0.965926, 0.0, 0.0, -0.258818]
-
-[[placement]]
-guid = 0x76299802
-at = [146.641, 117.549, 114.0]
-cell = 0x62990035
-class = 2082
-rotation = [0.906308, 0.0, 0.0, -0.422617]
-
-[[placement]]
-guid = 0x76299803
-at = [157.68, 96.681, 114.0]
-cell = 0x62990035
-class = 2200011
-rotation = [0.991445, 0.0, 0.0, -0.130526]
-
-[[placement]]
 guid = 0x76299804
 at = [80.953, 115.43, 71.546]
 cell = 0x6299001D
@@ -111,3 +90,27 @@ at = [64.954, 144.487, 71.551]
 cell = 0x62990017
 class = 2400054
 rotation = [0.382683, 0.0, 0.0, -0.92388]
+
+[[placement]]
+# Rithwic Crypt, on open ground beside the portal stones
+guid = 0x76299801
+at = [176.96, 114.17, 111.555]
+cell = 0x6299003D
+class = 1432
+rotation = [0.965900, 0.000000, 0.000000, 0.258800]
+
+[[placement]]
+# Hunter's Leap, on open ground beside the portal stones
+guid = 0x76299802
+at = [151.59, 122.5, 111.545]
+cell = 0x62990036
+class = 2082
+rotation = [0.923900, 0.000000, 0.000000, -0.382700]
+
+[[placement]]
+# Arwic's vault, on open ground beside the portal stones
+guid = 0x76299803
+at = [167.68, 96.78, 111.561]
+cell = 0x62990035
+class = 2200011
+rotation = [0.991400, 0.000000, 0.000000, -0.130500]

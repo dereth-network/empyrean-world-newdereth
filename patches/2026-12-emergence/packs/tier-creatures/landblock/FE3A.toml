@@ -1,0 +1,71 @@
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD00
+class = 2540864
+cell = 0xFE3A0132
+at = [19.600, -0.800, 34.457]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD01
+class = 2540865
+cell = 0xFE3A0177
+at = [-44.9, -72.6, 32.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD02
+class = 2540865
+cell = 0xFE3A013F
+at = [-6.0, 33.0, 41.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD03
+class = 2540865
+cell = 0xFE3A0131
+at = [-33.3, -2.4, 44.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD04
+class = 2540865
+cell = 0xFE3A016A
+at = [-44.6, 71.9, 32.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD05
+class = 2540865
+cell = 0xFE3A014F
+at = [-59.1, -22.6, 50.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon, band 3
+guid = 0x7FE3AD06
+class = 2540866
+cell = 0xFE3A014C
+at = [-67.037, 29.611, 49.826]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Naderu Vault Dungeon boss, band 3
+guid = 0x7FE3AD07
+class = 2540867
+cell = 0xFE3A016A
+at = [-44.6, 71.9, 32.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

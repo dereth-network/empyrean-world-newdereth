@@ -62,6 +62,7 @@ Name = "Fledgling Vermin (look 3)"
 [weenie.did]
 Setup = 0x0200BB00
 MotionTable = 0x0900BB00
+SoundTable = 0x2000BB00
 CombatTable = 0x3000BB00
 Icon = 0x0600BBFF
 

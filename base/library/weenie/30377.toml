@@ -1,0 +1,75 @@
+[[weenie]]
+class = 30377
+class_name = "wandrarewingsrakhil"
+type = "Caster"
+last_modified = "2022-06-06 04:05:48"
+
+[weenie.int]
+ItemType = 32768
+PaletteTemplate = 1
+EncumbranceVal = 100
+Mass = 90
+ValidLocations = 16777216
+ItemUseable = 6291460
+RareId = 278
+Value = 50000
+AccountRequirements = 1
+DamageType = 16
+DefaultCombatStyle = 512
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 500
+ItemCurMana = 8000
+ItemMaxMana = 8000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+ItemManaCost = 30
+HookType = 2
+TsysMutationData = 118162702
+ImbuedEffect = 512
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 0
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+WeaponDefense = 1.18
+DefaultScale = 1.2
+CriticalMultiplier = 2.0
+ManaConversionMod = 0.18
+ElementalDamageMod = 1.22
+
+[weenie.string]
+Name = "Wings of Rakhil"
+LongDesc = "Rakhil al-Kur was the First Malik, the founder of the nation of Gharu'n. He was the one who led the first wave of nomadic peoples in a campaign of conquest, sweeping the antiquated Roulean Empire out of Tirethas. A great mage of Tirethas who sought to curry favor with the Malik crafted this wand for him, which bears the mark of Rakhil's chosen symbol, the eagle. Rakhil found the present pleasing enough, but he showed little patience for magical study and this wand soon ended up gathering dust in the royal storehouse of the al-Nafalt."
+
+[weenie.did]
+Setup = 0x02001381
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005C05
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x400000E0
+Spell = 0x00000850
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4299 = 2.0
+4329 = 2.0
+4468 = 2.0
+4494 = 2.0
+4578 = 2.0
+4638 = 2.0
+4670 = 2.0
+4705 = 2.0

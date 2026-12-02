@@ -1,0 +1,7 @@
+# Brown Rat, level 8: band 1's death treasure in place of the end-of-retail type 459.
+[[weenie]]
+class = 220
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: its band's death treasure" }
+
+[weenie.did]
+DeathTreasureType = 2601

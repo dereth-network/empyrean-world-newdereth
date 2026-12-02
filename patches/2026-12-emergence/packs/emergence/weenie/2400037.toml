@@ -62,6 +62,7 @@ Name = "Fledgling Mimbu (look 4)"
 [weenie.did]
 Setup = 0x0200B700
 MotionTable = 0x0900B700
+SoundTable = 0x2000B700
 CombatTable = 0x3000B700
 Icon = 0x0600B7FF
 

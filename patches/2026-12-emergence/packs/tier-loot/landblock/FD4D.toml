@@ -1,0 +1,8 @@
+[[placement]]
+# Armory: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FD4DB00
+class = 2610007
+cell = 0xFD4D011A
+at = [95.963, 93.812, 24.715]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

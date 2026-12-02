@@ -1,0 +1,32 @@
+[[weenie]]
+class = 45281
+class_name = "ace45281-scrollofdualwieldmasteryselfvi"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 1000
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Dual Wield Mastery Self VI"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "When learned, This spell increases the caster's Dual Wield skill by 35 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600711B
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000016B0

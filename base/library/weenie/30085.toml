@@ -1,0 +1,40 @@
+[[weenie]]
+class = 30085
+class_name = "dyerareeternalfoolproofdarkgreen"
+type = "CraftTool"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 4194304
+PaletteTemplate = 84
+EncumbranceVal = 5
+Mass = 50
+MaxStackSize = 1
+StackSize = 1
+ItemUseable = 524296
+RareId = 163
+Value = 0
+Bonded = -1
+PhysicsState = 1044
+TargetType = 134
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+IsSellable = false
+
+[weenie.string]
+Name = "Perennial Verdalim Dye"
+Use = "This item is used in cooking."
+ShortDesc = "An everlasting pot of dark green Verdalim dye. No matter how many times this dye is used the contents will never diminish."
+LongDesc = "An everlasting pot of dark green Verdalim dye. No matter how many times this dye is used the contents will never diminish."
+
+[weenie.did]
+Setup = 0x02000911
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005B10
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C

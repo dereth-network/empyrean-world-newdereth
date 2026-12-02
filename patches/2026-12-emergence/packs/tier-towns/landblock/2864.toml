@@ -1,0 +1,117 @@
+[[placement]]
+# AC2 portal s-2@3078
+guid = 0x72864A00
+class = 2700161
+cell = 0x28640019
+at = [77.0000, 17.0000, 85.7210]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak loop, Palisade to Arhovas
+guid = 0x72864A01
+class = 2710002
+cell = 0x2864001D
+at = [84.3881, 118.2236, 36.5530]
+rotation = [0.943311, 0.000000, 0.000000, 0.331910]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Linvak loop, Palisade to Gurokora
+guid = 0x72864A02
+class = 2710003
+cell = 0x2864001E
+at = [88.1366, 123.9958, 36.5530]
+rotation = [0.792127, 0.000000, 0.000000, 0.610356]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Aldric the Provisioner, Palisade
+guid = 0x72864A03
+class = 2720000
+cell = 0x28640016
+at = [67.7500, 137.0500, 42.4950]
+rotation = [0.371108, 0.000000, 0.000000, -0.928590]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Bera the Weaponsmith, Palisade
+guid = 0x72864A04
+class = 2720001
+cell = 0x28640019
+at = [73.7500, 12.0500, 84.3370]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Cadmon the Bowyer, Palisade
+guid = 0x72864A05
+class = 2720002
+cell = 0x28640012
+at = [59.7500, 31.0500, 83.0790]
+rotation = [0.995803, 0.000000, 0.000000, -0.091521]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Dalia the Healer, Palisade
+guid = 0x72864A06
+class = 2720003
+cell = 0x2864001E
+at = [83.7500, 140.0500, 41.4680]
+rotation = [0.218596, 0.000000, 0.000000, 0.975815]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Edric the Archmage, Palisade
+guid = 0x72864A07
+class = 2720004
+cell = 0x2864001A
+at = [76.7500, 24.0500, 84.7840]
+rotation = [1.000000, 0.000000, 0.000000, -0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Fenna the Tailor, Palisade
+guid = 0x72864A08
+class = 2720005
+cell = 0x28640011
+at = [49.7500, 9.0500, 85.2960]
+rotation = [0.993312, 0.000000, 0.000000, -0.115465]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Gorran the Armorer, Palisade
+guid = 0x72864A09
+class = 2720006
+cell = 0x2864001A
+at = [85.7500, 33.0500, 85.3010]
+rotation = [0.999037, 0.000000, 0.000000, 0.043873]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hesta the Jeweler, Palisade
+guid = 0x72864A0A
+class = 2720007
+cell = 0x28640021
+at = [97.7500, 9.0500, 90.2640]
+rotation = [0.996377, 0.000000, 0.000000, 0.085051]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Dalia Ashby, Palisade
+guid = 0x72864A0B
+class = 2730000
+cell = 0x2864000A
+at = [35.7500, 29.0500, 86.5460]
+rotation = [0.979702, 0.000000, 0.000000, -0.200461]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ivor Dunmere, Palisade
+guid = 0x72864A0C
+class = 2730001
+cell = 0x28640013
+at = [64.7500, 57.0500, 74.5620]
+rotation = [0.995917, 0.000000, 0.000000, -0.090277]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

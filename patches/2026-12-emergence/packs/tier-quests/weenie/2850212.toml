@@ -1,0 +1,80 @@
+[[weenie]]
+class = 2850212
+class_name = "ndqbeaconstone"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 32
+PhysicsState = 1048
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+UseRadius = 3.0
+
+[weenie.string]
+Name = "Beacon Stone"
+
+[weenie.did]
+Setup = 0x0200031D
+Icon = 0x060012D3
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b5_beacons_started@m3"
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b5_beacons_started@m3"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "A tall beacon stone, its oil cup cold."
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b5_beacons_started@m3"
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b5_beacons_mark3@m"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b5_beacons_mark3@m"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have already been here."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b5_beacons_mark3@m"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You light the oil cup atop the stone. It catches and burns bright."
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 1
+extent = 1.0
+message = "ndq_b5_beacons_mark3"

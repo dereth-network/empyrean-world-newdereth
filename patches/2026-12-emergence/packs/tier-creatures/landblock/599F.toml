@@ -1,0 +1,26 @@
+[[placement]]
+# Esper Reaches outskirts camp, band 1
+guid = 0x7599FD00
+class = 2560012
+cell = 0x599F002D
+at = [127.5, 105.3, 188.0772]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches outskirts camp, band 1
+guid = 0x7599FD01
+class = 2560013
+cell = 0x599F0033
+at = [147.7, 65.7, 202.9858]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches outskirts camp, band 1
+guid = 0x7599FD02
+class = 2560014
+cell = 0x599F003F
+at = [173.6, 165.8, 203.2889]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

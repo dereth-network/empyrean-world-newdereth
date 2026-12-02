@@ -30,4 +30,4 @@ MotionTable = 0x09000003
 Icon = 0x0600106B
 
 [weenie.position]
-Destination = { cell = 0x6498002C, at = [122.593, 72.659, 127.922], rotation = [1.0, 0.0, 0.0, 0.0] }
+Destination = { cell = 0x6498002C, at = [122.593, 72.659, 125.261], rotation = [1.0, 0.0, 0.0, 0.0] }

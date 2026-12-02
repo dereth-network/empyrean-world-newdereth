@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal abyssal-exit@06EB
+guid = 0x7FEF9A00
+class = 2700512
+cell = 0xFEF90142
+at = [-83.2700, 101.8400, 38.7500]
+rotation = [0.017452, 0.000000, 0.000000, 0.999848]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

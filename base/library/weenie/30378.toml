@@ -1,0 +1,67 @@
+[[weenie]]
+class = 30378
+class_name = "wandrarederulimb"
+type = "Caster"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 32768
+PaletteTemplate = 4
+EncumbranceVal = 100
+Mass = 90
+ValidLocations = 16777216
+ItemUseable = 655364
+RareId = 188
+UiEffects = 32
+Value = 50000
+AccountRequirements = 1
+DefaultCombatStyle = 512
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 350
+ItemCurMana = 6000
+ItemMaxMana = 6000
+ItemManaCost = 30
+HookType = 2
+TsysMutationData = 118162702
+ImbuedEffect = 512
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+WeaponDefense = 1.2
+CriticalMultiplier = 2.0
+ManaConversionMod = 0.2
+
+[weenie.string]
+Name = "Deru Limb"
+LongDesc = "All the Deru can trace their ancestry to the First Tree, because they all were once twigs on its great trunk. It is said that the First Tree has seen the beginning of the world and that when the First Tree perishes, so will the world. On rare occasions the First Tree will grant a blessing to those that show exceptional awareness of the cycles of life. This wand is one such gift. This wand must be cultivated from the First Tree in such a way that no knife is used. The petitioner must pray and coax a piece of the First Tree so that the limb will naturally fall off the tree, neither harming the First Tree nor the new limb."
+
+[weenie.did]
+Setup = 0x02001382
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005C07
+PhysicsEffectTable = 0x3400002B
+UseUserAnimation = 0x400000E0
+Spell = 0x00000819
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+995 = 2.0
+4464 = 2.0
+4468 = 2.0
+4494 = 2.0
+4705 = 2.0

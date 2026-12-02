@@ -1,0 +1,44 @@
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75B99D00
+class = 2500128
+cell = 0x5B99001C
+at = [82.9, 77.3, 70.5234]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75B99D01
+class = 2500131
+cell = 0x5B990024
+at = [115.7, 81.6, 70.5452]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75B99D02
+class = 2500146
+cell = 0x5B99002E
+at = [140.4, 122.6, 72.1422]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75B99D03
+class = 2500123
+cell = 0x5B990033
+at = [152.0, 52.6, 67.027]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Esper Reaches camp, band 1
+guid = 0x75B99D04
+class = 2500148
+cell = 0x5B99003D
+at = [177.7, 117.5, 72.0508]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

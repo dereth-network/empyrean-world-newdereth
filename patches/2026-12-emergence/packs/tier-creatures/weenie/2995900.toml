@@ -1,0 +1,135 @@
+[[weenie]]
+class = 2995900
+class_name = "ndc-iridescent-queen-b5-900"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 9
+PaletteTemplate = 11
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 96
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 640000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 22.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.68
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.2
+ArmorModVsCold = 1.2
+ArmorModVsFire = 1.2
+ArmorModVsAcid = 1.2
+ArmorModVsElectric = 0.9
+ResistSlash = 0.8
+ResistPierce = 1.0
+ResistBludgeon = 0.8
+ResistFire = 0.5
+ResistCold = 0.5
+ResistAcid = 0.7
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+AiUseMagicDelay = 3.0
+
+[weenie.string]
+Name = "Iridescent Queen"
+
+[weenie.did]
+Setup = 0x02001121
+MotionTable = 0x09000167
+SoundTable = 0x2000000E
+CombatTable = 0x30000011
+PaletteBase = 0x040018FE
+ClothingBase = 0x10000564
+Icon = 0x0600103A
+PhysicsEffectTable = 0x34000022
+DeathTreasureType = 0x00000A41
+
+[weenie.attribute]
+Strength = { init_level = 253 }
+Endurance = { init_level = 231 }
+Quickness = { init_level = 220 }
+Coordination = { init_level = 220 }
+Focus = { init_level = 170 }
+Self = { init_level = 176 }
+
+[weenie.vital]
+MaxHealth = { init_level = 2375, current_level = 2490 }
+MaxStamina = { init_level = 245, current_level = 476 }
+MaxMana = { init_level = 300, current_level = 476 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 297 }
+MissileDefense = { sac = 3, init_level = 405 }
+MagicDefense = { sac = 3, init_level = 253 }
+Run = { sac = 3, init_level = 90 }
+UnarmedCombat = { sac = 3, init_level = 264 }
+HeavyWeapons = { sac = 3, init_level = 264 }
+LightWeapons = { sac = 3, init_level = 264 }
+FinesseWeapons = { sac = 3, init_level = 264 }
+WarMagic = { sac = 3, init_level = 165 }
+
+[weenie.body_part]
+Head = { d_type = 2, d_val = 78, d_var = 0.5, base_armor = 305, armor_vs_slash = 366, armor_vs_pierce = 305, armor_vs_bludgeon = 366, armor_vs_cold = 366, armor_vs_fire = 366, armor_vs_acid = 366, armor_vs_electric = 274, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Torso = { d_type = 4, base_armor = 305, armor_vs_slash = 366, armor_vs_pierce = 305, armor_vs_bludgeon = 366, armor_vs_cold = 366, armor_vs_fire = 366, armor_vs_acid = 366, armor_vs_electric = 274, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+Tail = { d_type = 1, d_val = 78, d_var = 0.75, base_armor = 305, armor_vs_slash = 366, armor_vs_pierce = 305, armor_vs_bludgeon = 366, armor_vs_cold = 366, armor_vs_fire = 366, armor_vs_acid = 366, armor_vs_electric = 274, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Wings = { d_type = 4, base_armor = 305, armor_vs_slash = 366, armor_vs_pierce = 305, armor_vs_bludgeon = 366, armor_vs_cold = 366, armor_vs_fire = 366, armor_vs_acid = 366, armor_vs_electric = 274, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+
+[weenie.spell_book]
+62 = 2.4
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 2509010
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7299
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7581
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75

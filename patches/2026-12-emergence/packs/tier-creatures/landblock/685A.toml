@@ -1,0 +1,71 @@
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD00
+class = 2520822
+cell = 0x685A0007
+at = [2.5, 155.1, 111.1372]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD01
+class = 2520825
+cell = 0x685A0002
+at = [15.975, 43.9, 100.6983]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD02
+class = 2520826
+cell = 0x685A0004
+at = [20.85, 87.25, 110.0562]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD03
+class = 2520833
+cell = 0x685A0015
+at = [55.0667, 101.2, 110.5436]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD04
+class = 2520563
+cell = 0x685A0012
+at = [67.0, 46.0, 108.9486]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD05
+class = 2520838
+cell = 0x685A0025
+at = [98.725, 104.675, 110.1882]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD06
+class = 2520839
+cell = 0x685A0025
+at = [101.0, 107.9, 110.0343]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Rings of Oriad camp, band 5
+guid = 0x7685AD07
+class = 2520845
+cell = 0x685A0032
+at = [148.05, 24.65, 109.5369]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

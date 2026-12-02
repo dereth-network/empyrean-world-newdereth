@@ -1,0 +1,26 @@
+[[placement]]
+# Vothardun: Slag Heap 1
+guid = 0x7A847C00
+class = 2860200
+cell = 0xA847003D
+at = [184.0, 113.885, 104.254]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vothardun: Slag Heap 4
+guid = 0x7A847C01
+class = 2860203
+cell = 0xA8470013
+at = [68.118, 54.593, 160.278]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vothardun: Forge Rune Stone 2 (The Cold Forges)
+guid = 0x7A847C02
+class = 2860211
+cell = 0xA847001E
+at = [94.0, 138.0, 132.749]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

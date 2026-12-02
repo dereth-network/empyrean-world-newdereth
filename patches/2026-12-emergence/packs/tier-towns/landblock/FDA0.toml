@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal ikeras-armor-exit@FCFC
+guid = 0x7FDA0A00
+class = 2700697
+cell = 0xFDA00100
+at = [-119.6170, 109.5630, -83.9740]
+rotation = [0.713250, 0.000000, 0.000000, 0.700910]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Pell the Armorer, Ikeras
+guid = 0x7FDA0A01
+class = 2720165
+cell = 0xFDA00100
+at = [-123.7980, 113.3050, -84.0200]
+rotation = [0.195098, 0.000000, 0.000000, -0.980784]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

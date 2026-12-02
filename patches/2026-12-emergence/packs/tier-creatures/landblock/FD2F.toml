@@ -1,0 +1,98 @@
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD00
+class = 2550383
+cell = 0xFD2F0175
+at = [34.57, -567.17, -71.78]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD01
+class = 2550384
+cell = 0xFD2F0101
+at = [13.43, -17.09, 81.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD02
+class = 2550384
+cell = 0xFD2F01D4
+at = [-177.68, -256.46, -29.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD03
+class = 2550385
+cell = 0xFD2F01E2
+at = [213.03, -239.89, -29.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD04
+class = 2550386
+cell = 0xFD2F01B8
+at = [21.14, -287.75, 63.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD05
+class = 2550386
+cell = 0xFD2F0199
+at = [19.66, -316.22, -43.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD06
+class = 2550386
+cell = 0xFD2F018E
+at = [15.48, -150.28, -10.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD07
+class = 2550386
+cell = 0xFD2F0202
+at = [112.7, -148.45, 71.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD08
+class = 2550386
+cell = 0xFD2F01F4
+at = [-117.6, -215.14, 41.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos, band 7
+guid = 0x7FD2FD09
+class = 2540344
+cell = 0xFD2F01A7
+at = [130.73, -322.12, 17.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Heart of the Cacophos boss, band 7
+guid = 0x7FD2FD0A
+class = 2550387
+cell = 0xFD2F0175
+at = [34.57, -567.17, -71.77]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

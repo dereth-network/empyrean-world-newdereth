@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal grisly-exit@06E0
+guid = 0x7FEF3A00
+class = 2700506
+cell = 0xFEF30185
+at = [143.0200, -106.0500, 127.0500]
+rotation = [0.999990, 0.000000, 0.000000, 0.004363]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

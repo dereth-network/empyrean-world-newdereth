@@ -1,0 +1,26 @@
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77B68D00
+class = 2510003
+cell = 0x7B680040
+at = [180.0, 191.5, 57.4484]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 3
+guid = 0x77B68D01
+class = 2510104
+cell = 0x7B68003A
+at = [168.2, 39.8, 55.4119]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 3
+guid = 0x77B68D02
+class = 2510152
+cell = 0x7B680040
+at = [181.3, 188.95, 57.3538]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

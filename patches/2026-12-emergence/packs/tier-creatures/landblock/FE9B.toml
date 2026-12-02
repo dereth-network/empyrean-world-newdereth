@@ -1,0 +1,125 @@
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD00
+class = 2550021
+cell = 0xFE9B01DC
+at = [-107.600, -192.700, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD01
+class = 2550022
+cell = 0xFE9B01D3
+at = [-72.643, -90.022, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD02
+class = 2550023
+cell = 0xFE9B01D8
+at = [-163.800, -130.000, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD03
+class = 2550023
+cell = 0xFE9B01C6
+at = [-186.600, -84.400, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD04
+class = 2550024
+cell = 0xFE9B01D2
+at = [2.371, -44.315, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD05
+class = 2550023
+cell = 0xFE9B01DC
+at = [-134.429, -226.715, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD06
+class = 2550023
+cell = 0xFE9B01CE
+at = [-88.829, -21.515, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD07
+class = 2550025
+cell = 0xFE9B01D7
+at = [-85.800, -126.200, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD08
+class = 2550026
+cell = 0xFE9B01C4
+at = [-227.847, -255.447, 349.350]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD09
+class = 2550026
+cell = 0xFE9B01A6
+at = [-191.400, -276.900, 303.236]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD0A
+class = 2550027
+cell = 0xFE9B01A9
+at = [-8.700, -276.400, 303.236]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD0B
+class = 2550028
+cell = 0xFE9B01DC
+at = [-156.5, -219.2, 346.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room, band 8
+guid = 0x7FE9BD0C
+class = 2550029
+cell = 0xFE9B01DC
+at = [-183.0, -243.8, 346.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Throne Room boss, band 8
+guid = 0x7FE9BD0D
+class = 2550030
+cell = 0xFE9B01D2
+at = [2.371, -44.315, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

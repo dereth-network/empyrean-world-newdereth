@@ -1,0 +1,8 @@
+[[placement]]
+# Portal to the Ascended Chaos Archon: band 7 chest, at the spawn point that scatters widest
+guid = 0x7FEB2B00
+class = 2610007
+cell = 0xFEB20100
+at = [-15.4, 20.6, -22.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

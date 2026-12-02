@@ -1,0 +1,71 @@
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77969D00
+class = 2500903
+cell = 0x79690018
+at = [52.4, 179.1, 60.5995]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77969D01
+class = 2500958
+cell = 0x79690028
+at = [103.2, 178.2, 57.7009]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77969D02
+class = 2500961
+cell = 0x79690025
+at = [119.0, 114.7, 57.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 2
+guid = 0x77969D03
+class = 2500950
+cell = 0x7969003C
+at = [173.0, 90.1, 58.1983]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 3
+guid = 0x77969D04
+class = 2510077
+cell = 0x79690018
+at = [69.8, 178.85, 57.6172]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 3
+guid = 0x77969D05
+class = 2510080
+cell = 0x79690026
+at = [101.5, 133.0, 57.1115]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 3
+guid = 0x77969D06
+class = 2510082
+cell = 0x79690027
+at = [111.6, 165.8, 57.433]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 3
+guid = 0x77969D07
+class = 2510092
+cell = 0x7969003C
+at = [170.85, 86.95, 58.3546]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

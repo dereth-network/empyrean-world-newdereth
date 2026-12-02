@@ -1,0 +1,143 @@
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D00
+class = 2550663
+cell = 0xFD700103
+at = [-12.9, 120.9, 13.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D01
+class = 2550664
+cell = 0xFD70012E
+at = [-73.8, 125.7, -4.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D02
+class = 2550664
+cell = 0xFD700136
+at = [-122.4, 145.2, -4.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D03
+class = 2550665
+cell = 0xFD70013A
+at = [33.4, 173.6, -40.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D04
+class = 2550664
+cell = 0xFD700113
+at = [83.6, 275.9, -3.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D05
+class = 2550664
+cell = 0xFD700114
+at = [86.8, 320.7, -6.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D06
+class = 2550664
+cell = 0xFD700131
+at = [-107.2, 110.8, -4.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D07
+class = 2550666
+cell = 0xFD700126
+at = [54.400, 259.500, -20.597]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D08
+class = 2550667
+cell = 0xFD70012A
+at = [-29.000, 210.400, -20.570]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D09
+class = 2550664
+cell = 0xFD700118
+at = [146.3, 300.7, -14.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D0A
+class = 2550664
+cell = 0xFD70011B
+at = [173.6, 273.2, -14.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D0B
+class = 2550664
+cell = 0xFD70011E
+at = [168.7, 206.6, -14.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D0C
+class = 2550664
+cell = 0xFD700121
+at = [133.5, 207.6, -34.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D0D
+class = 2550667
+cell = 0xFD700123
+at = [77.9, 213.4, -40.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D0E
+class = 2550664
+cell = 0xFD700128
+at = [4.6, 238.2, -40.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Golden Age Reliquary, band 5
+guid = 0x7FD70D0F
+class = 2550668
+cell = 0xFD70013A
+at = [24.0, 176.4, -40.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,36 @@
+[[weenie]]
+class = 43280
+class_name = "ace43280-scrollofcorrosioniii"
+type = "Scroll"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Corrosion III"
+Use = "Use this item to attempt to learn its spell."
+ShortDesc = "A magic scroll."
+LongDesc = "Inscribed spell: Corrosion III\nSends a bolt of corrosion towards the target. The bolt does 152 points of damage over 15 seconds."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06006E75
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000150D

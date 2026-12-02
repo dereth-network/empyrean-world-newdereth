@@ -1,0 +1,17 @@
+[[placement]]
+# Drudge Citadel Vault Vestibule, band 3
+guid = 0x7FE3ED00
+class = 2540874
+cell = 0xFE3E010A
+at = [25.905, 16.019, -47.492]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Vestibule boss, band 3
+guid = 0x7FE3ED01
+class = 2540875
+cell = 0xFE3E010A
+at = [25.905, 16.019, -47.492]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,26 @@
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75671D00
+class = 2540342
+cell = 0x5671003A
+at = [185.5, 35.9, 268.5405]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75671D01
+class = 2540685
+cell = 0x56710021
+at = [109.3, 2.8, 279.9525]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75671D02
+class = 2540697
+cell = 0x56710021
+at = [109.3, 2.8, 279.9525]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

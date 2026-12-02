@@ -1,0 +1,71 @@
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD00
+class = 2550338
+cell = 0xFD0B027B
+at = [458.7, 106.7, -51.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD01
+class = 2550339
+cell = 0xFD0B02B9
+at = [427.700, 62.000, -52.335]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD02
+class = 2550340
+cell = 0xFD0B0245
+at = [345.3, 144.1, -42.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD03
+class = 2550341
+cell = 0xFD0B01A3
+at = [270.1, 156.0, -35.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD04
+class = 2550342
+cell = 0xFD0B0115
+at = [218.7, 135.8, -45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD05
+class = 2550343
+cell = 0xFD0B0107
+at = [171.922, 146.257, -49.335]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory, band 5
+guid = 0x7FD0BD06
+class = 2550344
+cell = 0xFD0B0101
+at = [132.4, 132.9, -48.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak Massif Armory boss, band 5
+guid = 0x7FD0BD07
+class = 2550345
+cell = 0xFD0B027B
+at = [458.7, 106.7, -51.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

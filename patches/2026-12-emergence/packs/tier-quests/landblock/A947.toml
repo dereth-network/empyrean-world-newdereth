@@ -1,0 +1,8 @@
+[[placement]]
+# Vothardun: Forge Rune Stone 3 (The Cold Forges)
+guid = 0x7A947C00
+class = 2860212
+cell = 0xA9470019
+at = [75.867, 4.587, 136.869]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

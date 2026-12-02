@@ -1,0 +1,8 @@
+[[placement]]
+# Cragstone camp, band 1
+guid = 0x7598DD00
+class = 2500120
+cell = 0x598D0031
+at = [166.4, 14.2, 42.0412]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

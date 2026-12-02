@@ -1,0 +1,53 @@
+[[placement]]
+# Drudge Hero Shrine, band 6
+guid = 0x7FEAAD00
+class = 2550118
+cell = 0xFEAA0180
+at = [-6.33, -250.23, 50.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Hero Shrine, band 6
+guid = 0x7FEAAD01
+class = 2550119
+cell = 0xFEAA0101
+at = [17.91, -4.55, 58.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Hero Shrine, band 6
+guid = 0x7FEAAD02
+class = 2550120
+cell = 0xFEAA016E
+at = [-29.48, -123.24, 50.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Hero Shrine, band 6
+guid = 0x7FEAAD03
+class = 2550120
+cell = 0xFEAA010D
+at = [18.04, -181.96, 50.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Hero Shrine, band 6
+guid = 0x7FEAAD04
+class = 2550120
+cell = 0xFEAA0176
+at = [-27.02, -56.2, 56.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Hero Shrine boss, band 6
+guid = 0x7FEAAD05
+class = 2550121
+cell = 0xFEAA0180
+at = [-6.33, -250.23, 50.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,305 @@
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D00
+class = 2550427
+cell = 0xFD370156
+at = [-84.427, -9.006, 42.680]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D01
+class = 2550428
+cell = 0xFD37015C
+at = [-144.8, 1.3, 46.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D02
+class = 2550429
+cell = 0xFD370153
+at = [-88.0, 29.7, 36.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D03
+class = 2550430
+cell = 0xFD37010B
+at = [9.4, -123.2, -50.74]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D04
+class = 2550430
+cell = 0xFD370102
+at = [55.8, 67.4, -110.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D05
+class = 2550430
+cell = 0xFD37010D
+at = [11.4, 114.2, -110.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D06
+class = 2550430
+cell = 0xFD370116
+at = [10.1, -160.7, -32.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D07
+class = 2550430
+cell = 0xFD370115
+at = [57.2, -167.2, -30.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D08
+class = 2550430
+cell = 0xFD37010E
+at = [-15.4, 57.6, -88.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D09
+class = 2550431
+cell = 0xFD370105
+at = [86.2, 112.4, -109.56]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D0A
+class = 2550432
+cell = 0xFD370152
+at = [-113.500, 3.800, 39.243]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D0B
+class = 2550433
+cell = 0xFD370114
+at = [82.000, -123.900, -50.177]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D0C
+class = 2550433
+cell = 0xFD370111
+at = [15.1, 54.2, -28.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D0D
+class = 2550433
+cell = 0xFD370122
+at = [58.5, 95.8, -19.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D0E
+class = 2550433
+cell = 0xFD370113
+at = [14.5, 145.9, -28.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D0F
+class = 2550434
+cell = 0xFD370109
+at = [-5.6, -151.0, -49.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D10
+class = 2550433
+cell = 0xFD370188
+at = [55.9, -61.1, -49.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D11
+class = 2550435
+cell = 0xFD37014D
+at = [-95.9, 94.3, 31.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D12
+class = 2550436
+cell = 0xFD37014A
+at = [-152.6, 41.7, 16.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D13
+class = 2550437
+cell = 0xFD370146
+at = [-139.200, 8.000, 6.064]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D14
+class = 2550438
+cell = 0xFD370143
+at = [-80.0, -25.7, -15.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D15
+class = 2550438
+cell = 0xFD37013F
+at = [-14.5, -29.6, -27.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D16
+class = 2550435
+cell = 0xFD37013D
+at = [14.800, -43.900, -28.020]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D17
+class = 2550438
+cell = 0xFD37013E
+at = [15.2, 11.6, -28.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D18
+class = 2550437
+cell = 0xFD370100
+at = [58.9, -119.5, -50.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D19
+class = 2550438
+cell = 0xFD370102
+at = [57.1, 36.7, -108.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D1A
+class = 2550435
+cell = 0xFD37010D
+at = [35.3, 98.5, -110.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D1B
+class = 2550439
+cell = 0xFD370110
+at = [6.8, 95.7, -19.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D1C
+class = 2550439
+cell = 0xFD370119
+at = [83.5, -207.8, -28.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D1D
+class = 2550439
+cell = 0xFD370198
+at = [16.6, 180.9, -29.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D1E
+class = 2550440
+cell = 0xFD37016B
+at = [161.000, -163.400, -46.117]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D1F
+class = 2550440
+cell = 0xFD37016E
+at = [183.2, -110.5, -53.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D20
+class = 2550441
+cell = 0xFD37018A
+at = [189.8, 10.6, -78.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crystal Caves, band 5
+guid = 0x7FD37D21
+class = 2550442
+cell = 0xFD370189
+at = [184.7, -38.9, -80.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

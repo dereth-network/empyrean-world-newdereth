@@ -1,0 +1,17 @@
+[[placement]]
+# Order Sanctuary: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FD76B00
+class = 2610003
+cell = 0xFD76017B
+at = [57.406, 101.312, 40.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Order Sanctuary: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FD76B01
+class = 2610003
+cell = 0xFD760130
+at = [-86.344, -15.458, 50.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

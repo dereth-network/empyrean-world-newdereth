@@ -1,0 +1,8 @@
+[[placement]]
+# Mount Malthabbor camp, band 7
+guid = 0x7384BD00
+class = 2530704
+cell = 0x384B0020
+at = [78.0, 175.1, 6.5679]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

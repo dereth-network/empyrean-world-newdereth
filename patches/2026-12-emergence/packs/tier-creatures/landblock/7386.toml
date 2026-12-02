@@ -1,0 +1,8 @@
+[[placement]]
+# Mad Crone Mountains camp, band 4
+guid = 0x77386D00
+class = 2500027
+cell = 0x7386001E
+at = [80.8, 122.6, 174.9582]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,39 @@
+[[weenie]]
+class = 30258
+class_name = "keyrarevolatileuniversal"
+type = "Key"
+last_modified = "2022-08-22 03:09:27"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 5
+Mass = 5
+ItemUseable = 2097160
+RareId = 76
+Value = 0
+AccountRequirements = 1
+Bonded = -1
+MaxStructure = 1
+Structure = 1
+PhysicsState = 1044
+TargetType = 640
+HookType = 2
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+OpensAnyLock = true
+
+[weenie.string]
+Name = "Shimmering Skeleton Key"
+LongDesc = "It is thought that the great assassin Hamud ibn Rafik crafted this key to help him in the execution of his dark deeds.  It will open any locked chest or door."
+
+[weenie.did]
+Setup = 0x02000160
+SoundTable = 0x20000014
+Icon = 0x06005B76
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C

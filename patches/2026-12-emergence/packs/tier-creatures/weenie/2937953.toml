@@ -1,0 +1,132 @@
+[[weenie]]
+class = 2937953
+class_name = "ndc-elder-swarm-harvester-b7-953"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 167
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 4000000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 26.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.96
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.1
+ResistSlash = 0.65
+ResistPierce = 0.75
+ResistBludgeon = 0.75
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.4
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.5
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.5
+ResistManaBoost = 1.0
+ResistHealthDrain = 0.5
+
+[weenie.string]
+Name = "Elder Swarm Harvester"
+
+[weenie.did]
+Setup = 0x02000FB3
+MotionTable = 0x09000135
+SoundTable = 0x200000A1
+CombatTable = 0x30000039
+PaletteBase = 0x04001606
+ClothingBase = 0x100004C7
+Icon = 0x06002D3E
+PhysicsEffectTable = 0x340000A8
+DeathTreasureType = 0x00000A43
+
+[weenie.attribute]
+Strength = { init_level = 363 }
+Endurance = { init_level = 374 }
+Quickness = { init_level = 330 }
+Coordination = { init_level = 352 }
+Focus = { init_level = 330 }
+Self = { init_level = 352 }
+
+[weenie.vital]
+MaxHealth = { init_level = 11735, current_level = 11922 }
+MaxStamina = { init_level = 1500, current_level = 1874 }
+MaxMana = { init_level = 600, current_level = 952 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 385 }
+MissileDefense = { sac = 3, init_level = 462 }
+MagicDefense = { sac = 3, init_level = 327 }
+Run = { sac = 3, init_level = 110 }
+UnarmedCombat = { sac = 3, init_level = 375 }
+HeavyWeapons = { sac = 3, init_level = 375 }
+LightWeapons = { sac = 3, init_level = 375 }
+FinesseWeapons = { sac = 3, init_level = 375 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 6, base_armor = 483, armor_vs_slash = 531, armor_vs_pierce = 483, armor_vs_bludgeon = 483, armor_vs_cold = 483, armor_vs_fire = 531, armor_vs_acid = 531, armor_vs_electric = 531, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 6, base_armor = 483, armor_vs_slash = 531, armor_vs_pierce = 483, armor_vs_bludgeon = 483, armor_vs_cold = 483, armor_vs_fire = 531, armor_vs_acid = 531, armor_vs_electric = 531, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 2, d_val = 143, d_var = 0.5, base_armor = 483, armor_vs_slash = 531, armor_vs_pierce = 483, armor_vs_bludgeon = 483, armor_vs_cold = 483, armor_vs_fire = 531, armor_vs_acid = 531, armor_vs_electric = 531, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 2, d_val = 143, d_var = 0.75, base_armor = 483, armor_vs_slash = 531, armor_vs_pierce = 483, armor_vs_bludgeon = 483, armor_vs_cold = 483, armor_vs_fire = 531, armor_vs_acid = 531, armor_vs_electric = 531, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 1, d_val = 143, d_var = 0.75, base_armor = 483, armor_vs_slash = 531, armor_vs_pierce = 483, armor_vs_bludgeon = 483, armor_vs_cold = 483, armor_vs_fire = 531, armor_vs_acid = 531, armor_vs_electric = 531, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 95, d_var = 0.5, base_armor = 483 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 2509012
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7299
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7581
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75

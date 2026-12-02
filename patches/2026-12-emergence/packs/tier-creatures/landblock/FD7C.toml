@@ -1,0 +1,17 @@
+[[placement]]
+# Ikeras Allegiance Hall, band 1
+guid = 0x7FD7CD00
+class = 2550680
+cell = 0xFD7C011E
+at = [-218.1, 241.8, -141.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ikeras Allegiance Hall boss, band 1
+guid = 0x7FD7CD01
+class = 2550191
+cell = 0xFD7C011E
+at = [-218.1, 241.8, -141.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

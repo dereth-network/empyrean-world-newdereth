@@ -1,0 +1,98 @@
+[[weenie]]
+class = 2519364
+class_name = "ndc-slithis-tendril-shoot-b7-364"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 36
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 147
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 1000000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 26.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.5
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 0.85
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.9
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 0.95
+ArmorModVsElectric = 0.5
+ResistSlash = 0.55
+ResistPierce = 0.55
+ResistBludgeon = 0.75
+ResistFire = 0.75
+ResistCold = 0.4
+ResistAcid = 0.65
+ResistElectric = 0.4
+ResistHealthDrain = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+
+[weenie.string]
+Name = "Slithis Tendril Shoot"
+
+[weenie.did]
+Setup = 0x02001855
+MotionTable = 0x0900007B
+SoundTable = 0x20000067
+CombatTable = 0x30000024
+Icon = 0x06001ED2
+PhysicsEffectTable = 0x34000064
+DeathTreasureType = 0x00000A2F
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 280 }
+Focus = { init_level = 240 }
+Self = { init_level = 260 }
+
+[weenie.vital]
+MaxHealth = { init_level = 2150, current_level = 2300 }
+MaxStamina = { init_level = 800, current_level = 1100 }
+MaxMana = { init_level = 400, current_level = 660 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 320 }
+MissileDefense = { sac = 3, init_level = 415 }
+MagicDefense = { sac = 3, init_level = 280 }
+Run = { sac = 3, init_level = 110 }
+UnarmedCombat = { sac = 3, init_level = 313 }
+HeavyWeapons = { sac = 3, init_level = 313 }
+LightWeapons = { sac = 3, init_level = 313 }
+FinesseWeapons = { sac = 3, init_level = 313 }
+
+[weenie.body_part]
+Head = { d_type = 16, d_val = 100, d_var = 0.75, base_armor = 394, armor_vs_slash = 336, armor_vs_pierce = 336, armor_vs_bludgeon = 394, armor_vs_cold = 355, armor_vs_fire = 394, armor_vs_acid = 376, armor_vs_electric = 197, bh = 1, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+Tentacle = { d_type = 4, base_armor = 420, armor_vs_slash = 357, armor_vs_pierce = 357, armor_vs_bludgeon = 420, armor_vs_cold = 378, armor_vs_fire = 420, armor_vs_acid = 399, armor_vs_electric = 210, bh = 2, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }
+UpperTentacle = { d_type = 4, base_armor = 420, armor_vs_slash = 357, armor_vs_pierce = 357, armor_vs_bludgeon = 420, armor_vs_cold = 378, armor_vs_fire = 420, armor_vs_acid = 399, armor_vs_electric = 210, bh = 2, hlf = 0.4, mlf = 0.4, llf = 0.4, hrf = 0.4, mrf = 0.4, lrf = 0.4, hlb = 0.4, mlb = 0.4, llb = 0.4, hrb = 0.4, mrb = 0.4, lrb = 0.4 }
+LowerTentacle = { d_type = 4, d_val = 50, d_var = 0.75, base_armor = 472, armor_vs_slash = 401, armor_vs_pierce = 401, armor_vs_bludgeon = 472, armor_vs_cold = 425, armor_vs_fire = 472, armor_vs_acid = 448, armor_vs_electric = 236, bh = 3, hlf = 0.2, mlf = 0.2, llf = 0.2, hrf = 0.2, mrf = 0.2, lrf = 0.2, hlb = 0.2, mlb = 0.2, llb = 0.2, hrb = 0.2, mrb = 0.2, lrb = 0.2 }

@@ -1,0 +1,17 @@
+[[placement]]
+# Underground Drudge City: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FEE2B00
+class = 2610002
+cell = 0xFEE20139
+at = [78.784, 341.514, -60.17]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FEE2B01
+class = 2610002
+cell = 0xFEE20111
+at = [-23.98, 116.625, -69.078]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

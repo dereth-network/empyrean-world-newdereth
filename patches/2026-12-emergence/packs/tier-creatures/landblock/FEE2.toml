@@ -1,0 +1,368 @@
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D00
+class = 2550224
+cell = 0xFEE20148
+at = [98.02, 356.01, -60.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D01
+class = 2550225
+cell = 0xFEE2011C
+at = [-96.23, 202.77, -59.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D02
+class = 2550225
+cell = 0xFEE20151
+at = [155.36, 522.04, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D03
+class = 2550225
+cell = 0xFEE20132
+at = [-61.49, 359.4, -59.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D04
+class = 2550225
+cell = 0xFEE20123
+at = [40.29, 201.71, -59.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D05
+class = 2550226
+cell = 0xFEE20158
+at = [43.74, 575.25, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D06
+class = 2550226
+cell = 0xFEE20104
+at = [-24.58, 103.02, -69.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D07
+class = 2550225
+cell = 0xFEE2014A
+at = [119.02, 438.44, -64.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D08
+class = 2550225
+cell = 0xFEE20120
+at = [-50.19, 273.26, -58.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D09
+class = 2550225
+cell = 0xFEE20134
+at = [18.19, 355.17, -60.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D0A
+class = 2550225
+cell = 0xFEE20101
+at = [53.76, 89.45, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D0B
+class = 2550225
+cell = 0xFEE20118
+at = [-28.19, 179.7, -59.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D0C
+class = 2550225
+cell = 0xFEE2014E
+at = [189.13, 461.92, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D0D
+class = 2550225
+cell = 0xFEE20168
+at = [89.36, 625.56, -66.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D0E
+class = 2550225
+cell = 0xFEE20153
+at = [103.82, 557.79, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D0F
+class = 2550225
+cell = 0xFEE2016F
+at = [-20.56, 42.73, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D10
+class = 2550225
+cell = 0xFEE20115
+at = [19.77, 149.64, -53.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D11
+class = 2550226
+cell = 0xFEE20149
+at = [80.74, 412.39, -58.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D12
+class = 2550225
+cell = 0xFEE20130
+at = [-33.54, 320.66, -57.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D13
+class = 2550225
+cell = 0xFEE20119
+at = [-45.38, 224.15, -59.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D14
+class = 2550225
+cell = 0xFEE20152
+at = [109.770, 509.790, -67.362]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D15
+class = 2550225
+cell = 0xFEE20137
+at = [58.72, 330.56, -59.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D16
+class = 2550225
+cell = 0xFEE20133
+at = [-20.37, 379.34, -59.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D17
+class = 2550225
+cell = 0xFEE20169
+at = [20.73, 59.39, -70.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D18
+class = 2550225
+cell = 0xFEE20103
+at = [77.18, 55.99, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D19
+class = 2550225
+cell = 0xFEE20138
+at = [57.48, 371.29, -59.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D1A
+class = 2550225
+cell = 0xFEE20135
+at = [6.43, 317.1, -59.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D1B
+class = 2550225
+cell = 0xFEE20105
+at = [-53.42, 65.39, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D1C
+class = 2550227
+cell = 0xFEE20156
+at = [43.73, 613.96, -67.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D1D
+class = 2550225
+cell = 0xFEE2014C
+at = [157.36, 483.83, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D1E
+class = 2550225
+cell = 0xFEE20121
+at = [2.49, 201.46, -60.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D1F
+class = 2550226
+cell = 0xFEE20113
+at = [2.46, 122.3, -64.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D20
+class = 2550225
+cell = 0xFEE2011A
+at = [-65.07, 183.67, -59.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D21
+class = 2550225
+cell = 0xFEE20154
+at = [68.41, 550.74, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D22
+class = 2550225
+cell = 0xFEE20159
+at = [74.19, 591.16, -67.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D23
+class = 2550225
+cell = 0xFEE20153
+at = [130.4, 541.14, -67.47]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D24
+class = 2550225
+cell = 0xFEE20170
+at = [-70.38, 246.65, -58.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D25
+class = 2550225
+cell = 0xFEE20135
+at = [-14.49, 346.8, -60.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D26
+class = 2550226
+cell = 0xFEE20176
+at = [79.54, 668.75, -72.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D27
+class = 2550226
+cell = 0xFEE2014C
+at = [143.01, 455.51, -66.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Drudge City, band 2
+guid = 0x7FEE2D28
+class = 2550225
+cell = 0xFEE20148
+at = [85.28, 382.27, -58.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

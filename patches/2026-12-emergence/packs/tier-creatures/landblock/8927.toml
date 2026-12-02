@@ -1,0 +1,26 @@
+[[placement]]
+# Knorr Desolation camp, band 8
+guid = 0x78927D00
+class = 2540595
+cell = 0x89270016
+at = [60.31, 136.74, 32.1825]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Desolation camp, band 8
+guid = 0x78927D01
+class = 2540597
+cell = 0x89270014
+at = [62.65, 89.14, 24.449]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Desolation camp, band 8
+guid = 0x78927D02
+class = 2540576
+cell = 0x8927001D
+at = [94.25, 108.05, 16.1022]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

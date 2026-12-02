@@ -1,0 +1,8 @@
+[[placement]]
+# Shaper's Hoard: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FD55B00
+class = 2610003
+cell = 0xFD55016A
+at = [35.264, 163.822, -14.72]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

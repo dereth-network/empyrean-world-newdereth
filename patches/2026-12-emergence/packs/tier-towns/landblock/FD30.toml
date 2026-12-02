@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal tunnels-rupture@07F0
+guid = 0x7FD30A00
+class = 2700642
+cell = 0xFD3001A2
+at = [122.6200, -629.2600, 22.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

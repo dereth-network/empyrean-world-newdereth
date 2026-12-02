@@ -1,0 +1,32 @@
+[[weenie]]
+class = 52034
+class_name = "ace52034-casinoexquisitekeyring"
+type = "Key"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 5
+ItemUseable = 2097160
+RareId = 73
+Value = 0
+MaxStructure = 25
+Structure = 25
+PhysicsState = 1044
+TargetType = 640
+HookType = 2
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Casino Exquisite Keyring"
+KeyCode = "exquisitekey"
+LongDesc = "This key will open the Exquisite Casino Chest in any of the casinos. The employee who dropped this is certainly in a heap of trouble."
+
+[weenie.did]
+Setup = 0x02000A0D
+SoundTable = 0x20000014
+Icon = 0x06005B73
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C

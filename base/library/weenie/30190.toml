@@ -1,0 +1,52 @@
+[[weenie]]
+class = 30190
+class_name = "gemrarevolatilebladebane"
+type = "Gem"
+last_modified = "2022-12-28 05:57:21"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 39
+EncumbranceVal = 5
+Mass = 5
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 0
+ItemUseable = 8
+RareId = 59
+UiEffects = 1
+Value = 0
+Bonded = -1
+PhysicsState = 1044
+TargetType = 16
+ItemSpellcraft = 325
+ItemCurMana = 10000
+ItemMaxMana = 10000
+HookPlacement = 103
+HookType = 11
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+RareUsesTimer = true
+
+[weenie.string]
+Name = "Pearl of Blade Baning"
+Use = "Using this gem will increase the resistance to Blade Damage for all equipped armor and clothing by 500% for 15 minutes."
+PluralName = "Pearls of Blade Baning"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000010B
+Icon = 0x06005B67
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000E66
+IconOverlay = 0x06005B2A
+IconUnderlay = 0x06005B0C

@@ -1,0 +1,45 @@
+[[placement]]
+# Osteth loop, Arwic to Kehan
+guid = 0x76498A00
+class = 2710013
+cell = 0x6498002D
+at = [121.5825, 98.6289, 132.4990]
+rotation = [0.029733, 0.000000, 0.000000, -0.999558]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Osteth loop, Arwic to Millstone
+guid = 0x76498A01
+class = 2710006
+cell = 0x64980025
+at = [114.8752, 96.8061, 133.9530]
+rotation = [0.233445, 0.000000, 0.000000, -0.972370]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Jaro the Tailor, Arwic
+guid = 0x76498A02
+class = 2720056
+cell = 0x6498001F
+at = [92.8430, 144.9090, 141.3350]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Kesta the Armorer, Arwic
+guid = 0x76498A03
+class = 2720057
+cell = 0x6498000C
+at = [39.8430, 78.9090, 176.3560]
+rotation = [0.195090, 0.000000, 0.000000, 0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Lorne the Jeweler, Arwic
+guid = 0x76498A04
+class = 2720058
+cell = 0x6498001A
+at = [80.8430, 41.9090, 126.4750]
+rotation = [0.980785, 0.000000, 0.000000, 0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

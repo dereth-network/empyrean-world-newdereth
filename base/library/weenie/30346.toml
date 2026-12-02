@@ -1,0 +1,89 @@
+[[weenie]]
+class = 30346
+class_name = "atlatlraredriftersatlatl"
+type = "MissileLauncher"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 256
+PaletteTemplate = 1
+EncumbranceVal = 400
+Mass = 90
+ValidLocations = 4194304
+ItemUseable = 1
+RareId = 199
+Value = 50000
+AccountRequirements = 1
+Damage = 0
+DamageType = 2
+DefaultCombatStyle = 1024
+WeaponSkill = 47
+WeaponTime = 15
+AmmoType = 4
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 2000
+ItemMaxMana = 2000
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+SlayerCreatureType = 8
+TsysMutationData = 118162702
+ImbuedEffect = 16
+ElementalDamageBonus = 15
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 10
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 27.3
+WeaponDefense = 1.18
+DefaultScale = 1.2
+DamageMod = 2.9
+BulkMod = 1.0
+SizeMod = 1.0
+SlayerDamageBonus = 1.23
+
+[weenie.string]
+Name = "Drifter's Atlatl"
+LongDesc = "A superbly carved atlatl, whittled from Tusker ivory. Such atatls are utilitarian in nature and meant to be a means of protection while traveling. It looks like the person who made this atlatl had started to carve a hole to turn it into a pipe, before realizing that would make it useless as a weapon. The initials \"UU\" can be seen, carved into the stem."
+
+[weenie.did]
+Setup = 0x02001371
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06005BD2
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4400 = 2.0
+4417 = 2.0
+4498 = 2.0
+4522 = 2.0
+4604 = 2.0
+4608 = 2.0
+4661 = 2.0
+4687 = 2.0

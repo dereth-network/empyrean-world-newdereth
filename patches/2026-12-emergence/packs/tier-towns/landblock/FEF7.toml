@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal tinker-exit@06E5
+guid = 0x7FEF7A00
+class = 2700510
+cell = 0xFEF70158
+at = [111.3000, -43.7000, 54.3500]
+rotation = [0.922201, 0.000000, 0.000000, 0.386711]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

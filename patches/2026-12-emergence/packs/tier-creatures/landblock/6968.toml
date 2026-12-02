@@ -1,0 +1,8 @@
+[[placement]]
+# southern Osteth (zone 9) camp, band 2
+guid = 0x76968D00
+class = 2500722
+cell = 0x6968002F
+at = [123.5, 144.0, 158.3246]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

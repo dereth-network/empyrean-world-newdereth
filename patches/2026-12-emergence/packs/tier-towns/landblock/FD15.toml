@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-armory-exit@07C2
+guid = 0x7FD15A00
+class = 2700390
+cell = 0xFD150118
+at = [-5.2000, -10.0900, 75.2400]
+rotation = [0.923880, 0.000000, 0.000000, 0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal armory-trap-door@07C2
+guid = 0x7FD15A01
+class = 2700435
+cell = 0xFD150118
+at = [-3.2000, -6.0900, 75.2400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal armory-basement-exit@07C2
+guid = 0x7FD15A02
+class = 2700390
+cell = 0xFD150101
+at = [-2.0000, -10.8000, 51.2200]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

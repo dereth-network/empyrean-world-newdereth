@@ -1,0 +1,8 @@
+[[placement]]
+# The Aerie: Line Stone 1 (The Desolation Line)
+guid = 0x79940C00
+class = 2880210
+cell = 0x99400034
+at = [166.721, 94.721, 3.399]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

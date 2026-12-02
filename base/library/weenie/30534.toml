@@ -1,0 +1,77 @@
+[[weenie]]
+class = 30534
+class_name = "gauntletsrarecrimsonstar"
+type = "Clothing"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 2
+PaletteTemplate = 1
+ClothingPriority = 32768
+EncumbranceVal = 270
+Mass = 90
+ValidLocations = 32
+ItemUseable = 1
+RareId = 264
+Value = 50000
+AccountRequirements = 1
+ArmorType = 2
+ArmorLevel = 500
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 2600
+ItemMaxMana = 2600
+ItemDifficulty = 0
+ItemAllegianceRankLimit = 0
+HookType = 2
+TsysMutationData = 118162702
+EquipmentSetId = 40
+ItemMaxLevel = 50
+ItemXpStyle = 1
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Retained = false
+Dyable = false
+
+[weenie.float]
+ManaRate = -0.033
+Shade = 0.66
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.1
+ArmorModVsBludgeon = 1.1
+ArmorModVsCold = 0.9
+ArmorModVsFire = 1.3
+ArmorModVsAcid = 0.9
+ArmorModVsElectric = 0.9
+BulkMod = 1.67
+SizeMod = 1.0
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Gauntlets of the Crimson Star"
+LongDesc = "Using a combination of chain, scale, and plate armor, these gauntlets are the ultimate in comfort and protection. They were built to protect the wearer from fire."
+
+[weenie.did]
+Setup = 0x02001397
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100005FE
+Icon = 0x06005C3F
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+3963 = 2.0
+4407 = 2.0
+4694 = 2.0

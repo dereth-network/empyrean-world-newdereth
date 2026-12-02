@@ -1,0 +1,17 @@
+[[placement]]
+# Heart of Darkness: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FEF1B00
+class = 2610006
+cell = 0xFEF101FA
+at = [-49.0, -527.069, 20.058]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FEF1B01
+class = 2610006
+cell = 0xFEF1013A
+at = [185.426, -148.142, 9.83]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

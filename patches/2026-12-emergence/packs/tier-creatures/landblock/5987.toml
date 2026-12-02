@@ -1,0 +1,17 @@
+[[placement]]
+# Cragstone camp, band 1
+guid = 0x75987D00
+class = 2500120
+cell = 0x59870018
+at = [58.9, 174.5, 10.3782]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps camp, band 1
+guid = 0x75987D01
+class = 2500288
+cell = 0x59870031
+at = [163.3, 11.1, 58.7887]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

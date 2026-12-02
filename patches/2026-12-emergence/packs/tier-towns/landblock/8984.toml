@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal stockpile@A59F
+guid = 0x78984A00
+class = 2700578
+cell = 0x8984002F
+at = [143.5800, 164.0000, 119.8490]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

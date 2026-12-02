@@ -1,0 +1,8 @@
+[[placement]]
+# Drudge camp, Cobalt Sweeps: band 2 chest, at its spawn point
+guid = 0x76D79B00
+class = 2610002
+cell = 0x6D790005
+at = [13.85, 100.9, 27.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

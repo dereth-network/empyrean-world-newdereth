@@ -1,0 +1,8 @@
+[[placement]]
+# Shoushi: Ama Kiyoshi
+guid = 0x78176C00
+class = 2820030
+cell = 0x81760022
+at = [116.2500, 43.2500, 83.7080]
+rotation = [0.800339, 0.000000, 0.000000, -0.599548]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

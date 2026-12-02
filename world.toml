@@ -46,9 +46,11 @@ land_format = 1
 # --start puts the creation table's starting area near the point land/start.toml gives.
 # --vista copies land/vista.toml, the views behind character select, into the overlay folder.
 # --scenery-omit leaves out of the land's scenery the AC2 objects land/scenery-omit.tsv lists; every other
-# small plant grows.
+# small plant grows. Its lines naming a single placement leave out those of AC2's statics alone.
+# --objects makes the AC2 objects land/objects.tsv lists (the market shop doors) into setups the world's rows
+# wear; overlay/objects.tsv says which setup each became.
 converter = "dereth-art newdereth-world"
-converter_args = ["--vaults", "land/vaults.txt", "--start", "land/start.toml", "--vista", "land/vista.toml", "--scenery-omit", "land/scenery-omit.tsv"]
+converter_args = ["--vaults", "land/vaults.txt", "--start", "land/start.toml", "--vista", "land/vista.toml", "--scenery-omit", "land/scenery-omit.tsv", "--objects", "land/objects.tsv"]
 # The arguments and their files make the land's recipe; this ledger numbers each recipe the world has had.
 recipes = "land/recipes.tsv"
 
@@ -77,12 +79,12 @@ ac2_highres_sha256 = "ff74aab435bed14e746fe133f0a1efdd571834aa1deb04c0e3e84c5a44
 [land.authored]
 # The land this world was written on, as its provenance: what the converter made at that dereth commit. Nothing
 # checks it; a host's land is checked by its format and recipe.
-converter_commit = "c3b3037bb4990973b4005755a0b10ed82f47cd61"
+converter_commit = "963d7ac8c044b88f6b33295a4948c44033dfe5b8"
 ledger = "land/generations.tsv"
-land = 2002
-content_sha256 = "4d8f5275d7346ce52b06a0c321fb205848e677a802bb2f6f424848c8094a0bc8"
+land = 4004
+content_sha256 = "7cf4e1512b6c391dbb0fc48fa4c1cc1274022c015e4a1a098829401909545912"
 cell_iteration = 983
 portal_iteration = 2073
-cell_overlay_sha256 = "8356c13bde19c6152882d3a667226b3065edd31c568063dafb59baf4c799ac66"
-portal_overlay_sha256 = "55c1add8a632fd1c9b0abf0e38b2e9066237cbc13dd84ec57c39efb1e93698fe"
+cell_overlay_sha256 = "1a09fe43cf26333c5c980d2f4b49137050581b72a1a63da92dd12016b4aa36c1"
+portal_overlay_sha256 = "4eee80cc7cc27f53e53d4b09300ac447a68c7c60225a4b631abe3a82b2ef8598"
 rules_sha256 = "327e60c6da85a8ecafebc6724c2ce0399d6a2806278903d5f8459f8f7e32af52"

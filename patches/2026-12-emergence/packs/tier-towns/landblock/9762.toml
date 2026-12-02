@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal atl-bridge-back@B675
+guid = 0x79762A00
+class = 2700604
+cell = 0x97620029
+at = [136.0000, 7.5000, 146.8340]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

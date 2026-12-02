@@ -1,0 +1,35 @@
+[[placement]]
+# Kydi Vault Dungeon, band 2
+guid = 0x7FE3DD00
+class = 2540870
+cell = 0xFE3D0122
+at = [-14.2, 12.8, -3.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Vault Dungeon, band 2
+guid = 0x7FE3DD01
+class = 2540871
+cell = 0xFE3D0170
+at = [-58.011, 61.589, 4.250]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Vault Dungeon, band 2
+guid = 0x7FE3DD02
+class = 2540872
+cell = 0xFE3D0157
+at = [-64.200, -14.000, -12.715]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kydi Vault Dungeon boss, band 2
+guid = 0x7FE3DD03
+class = 2540873
+cell = 0xFE3D0157
+at = [-64.200, -14.000, -12.715]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

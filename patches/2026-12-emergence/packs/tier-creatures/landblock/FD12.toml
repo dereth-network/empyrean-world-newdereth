@@ -1,0 +1,98 @@
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D00
+class = 2550346
+cell = 0xFD120112
+at = [-23.52, -65.21, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D01
+class = 2550348
+cell = 0xFD120107
+at = [-22.79, -25.17, 30.36]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D02
+class = 2550348
+cell = 0xFD120112
+at = [-17.32, -82.21, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D03
+class = 2550346
+cell = 0xFD120110
+at = [-1.4, -20.9, 30.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D04
+class = 2550346
+cell = 0xFD120115
+at = [17.44, -87.73, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D05
+class = 2550346
+cell = 0xFD120115
+at = [30.53, -90.6, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D06
+class = 2550347
+cell = 0xFD120117
+at = [33.29, -18.12, 30.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D07
+class = 2550346
+cell = 0xFD120114
+at = [35.0, -61.22, 30.39]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D08
+class = 2550346
+cell = 0xFD120115
+at = [42.25, -79.26, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D09
+class = 2550348
+cell = 0xFD12010A
+at = [53.55, -31.99, 30.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# House of Omikesh, band 5
+guid = 0x7FD12D0A
+class = 2550356
+cell = 0xFD120115
+at = [11.0, -94.0, 30.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,27 @@
+[[weenie]]
+class = 2850111
+class_name = "ndqcaptainstoken"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+Mass = 50
+ValidLocations = 0
+ItemUseable = 1
+Value = 0
+PhysicsState = 1044
+
+[weenie.bool]
+IsSellable = false
+
+[weenie.string]
+Name = "Captain's Token"
+ShortDesc = "For Sten Halvor in Keidelur, from Captain Merrow."
+
+[weenie.did]
+Setup = 0x02000155
+SoundTable = 0x20000014
+Icon = 0x0600106F
+PhysicsEffectTable = 0x3400002B

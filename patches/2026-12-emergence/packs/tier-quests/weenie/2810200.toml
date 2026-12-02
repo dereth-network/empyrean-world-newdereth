@@ -1,0 +1,72 @@
+[[weenie]]
+class = 2810200
+class_name = "ndqhearthmintpatch"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+ItemUseable = 32
+PhysicsState = 1048
+
+[weenie.bool]
+Stuck = true
+ReportCollisions = true
+Ethereal = false
+
+[weenie.float]
+UseRadius = 3.0
+DefaultScale = 3.0
+
+[weenie.string]
+Name = "Hearthmint Patch"
+
+[weenie.did]
+Setup = 0x02000181
+Icon = 0x06001401
+
+[[weenie.emote]]
+category = "Use"
+probability = 1.0
+
+[[weenie.emote.action]]
+type = "InqQuest"
+extent = 1.0
+message = "ndq_b1_gather_spot1"
+
+[[weenie.emote]]
+category = "QuestSuccess"
+probability = 1.0
+quest = "ndq_b1_gather_spot1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You have taken what you can from here for now. Try again in a few minutes."
+
+[[weenie.emote]]
+category = "QuestFailure"
+probability = 1.0
+quest = "ndq_b1_gather_spot1"
+
+[[weenie.emote.action]]
+type = "Tell"
+extent = 1.0
+message = "You gather what you can."
+
+[[weenie.emote.action]]
+type = "Give"
+order = 1
+extent = 1.0
+destination_type = 0
+weenie_class_id = 2810100
+stack_size = 2
+palette = 0
+shade = 0.0
+try_to_bond = false
+
+[[weenie.emote.action]]
+type = "StampQuest"
+order = 2
+extent = 1.0
+message = "ndq_b1_gather_spot1"

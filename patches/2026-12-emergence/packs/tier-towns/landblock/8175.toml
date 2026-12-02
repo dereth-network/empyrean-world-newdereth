@@ -1,0 +1,18 @@
+[[placement]]
+# Hollin the Weaponsmith, Shoushi
+guid = 0x78175A00
+class = 2720088
+cell = 0x81750002
+at = [16.2500, 37.2500, 58.5470]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Isra the Bowyer, Shoushi
+guid = 0x78175A01
+class = 2720089
+cell = 0x8175001A
+at = [73.2500, 25.2500, 58.5470]
+rotation = [0.195090, 0.000000, 0.000000, -0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

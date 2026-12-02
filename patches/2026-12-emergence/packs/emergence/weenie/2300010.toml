@@ -544,6 +544,16 @@ stack_size = -1
 
 [[weenie.create_list]]
 destination_type = 4
+weenie_class_id = 2460
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 379
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
 weenie_class_id = 6062
 stack_size = -1
 
@@ -565,6 +575,11 @@ stack_size = -1
 [[weenie.create_list]]
 destination_type = 4
 weenie_class_id = 4751
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 8283
 stack_size = -1
 
 [[weenie.create_list]]
@@ -625,54 +640,4 @@ stack_size = -1
 [[weenie.create_list]]
 destination_type = 4
 weenie_class_id = 2472
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 26639
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8973
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8984
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8980
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8983
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8981
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8978
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8976
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8977
-stack_size = -1
-
-[[weenie.create_list]]
-destination_type = 4
-weenie_class_id = 8979
 stack_size = -1

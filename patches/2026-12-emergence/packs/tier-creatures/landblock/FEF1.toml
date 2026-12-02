@@ -1,0 +1,602 @@
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D00
+class = 2550276
+cell = 0xFEF1018F
+at = [71.86, 487.22, -0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D01
+class = 2550276
+cell = 0xFEF10180
+at = [-40.5, 397.85, -0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D02
+class = 2550276
+cell = 0xFEF10181
+at = [51.27, 397.63, 0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D03
+class = 2550276
+cell = 0xFEF1018D
+at = [-11.35, 485.69, -0.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D04
+class = 2550276
+cell = 0xFEF1017F
+at = [5.79, 431.55, -0.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D05
+class = 2550276
+cell = 0xFEF10188
+at = [-47.1, 448.44, 0.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D06
+class = 2550277
+cell = 0xFEF10185
+at = [79.28, 438.64, 0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D07
+class = 2550276
+cell = 0xFEF10167
+at = [-151.49, 173.24, 10.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D08
+class = 2550276
+cell = 0xFEF10153
+at = [-70.02, 105.64, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D09
+class = 2550276
+cell = 0xFEF10150
+at = [-63.37, 193.3, 9.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D0A
+class = 2550276
+cell = 0xFEF10164
+at = [-117.62, 225.37, 10.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D0B
+class = 2550276
+cell = 0xFEF10161
+at = [-122.86, 124.61, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D0C
+class = 2550276
+cell = 0xFEF10152
+at = [-104.77, 171.52, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D0D
+class = 2550276
+cell = 0xFEF1014F
+at = [-61.66, 149.0, 10.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D0E
+class = 2550276
+cell = 0xFEF10166
+at = [-151.08, 211.82, 10.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D0F
+class = 2550276
+cell = 0xFEF1014B
+at = [-103.36, 97.1, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D10
+class = 2550276
+cell = 0xFEF10152
+at = [-93.53, 140.27, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D11
+class = 2550276
+cell = 0xFEF10154
+at = [-94.53, 202.27, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D12
+class = 2550276
+cell = 0xFEF10167
+at = [-150.01, 140.75, 9.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D13
+class = 2550277
+cell = 0xFEF10163
+at = [-125.28, 195.02, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D14
+class = 2550276
+cell = 0xFEF10131
+at = [183.33, 183.11, 9.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D15
+class = 2550276
+cell = 0xFEF1012F
+at = [92.72, 119.0, 9.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D16
+class = 2550276
+cell = 0xFEF10130
+at = [93.77, 215.96, 9.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D17
+class = 2550276
+cell = 0xFEF1012A
+at = [165.32, 112.62, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D18
+class = 2550276
+cell = 0xFEF1012E
+at = [127.17, 166.48, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D19
+class = 2550276
+cell = 0xFEF10135
+at = [148.14, 223.45, 10.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D1A
+class = 2550276
+cell = 0xFEF1011D
+at = [127.47, 98.77, 9.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D1B
+class = 2550276
+cell = 0xFEF1012D
+at = [162.33, 151.01, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D1C
+class = 2550276
+cell = 0xFEF1014E
+at = [95.18, 153.54, 9.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D1D
+class = 2550276
+cell = 0xFEF10129
+at = [132.42, 132.72, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D1E
+class = 2550276
+cell = 0xFEF10133
+at = [123.64, 199.94, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D1F
+class = 2550276
+cell = 0xFEF10132
+at = [151.97, 186.28, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D20
+class = 2550277
+cell = 0xFEF10132
+at = [174.36, 210.67, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D21
+class = 2550276
+cell = 0xFEF10140
+at = [183.46, -189.99, 9.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D22
+class = 2550276
+cell = 0xFEF10139
+at = [145.96, -96.61, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D23
+class = 2550276
+cell = 0xFEF10142
+at = [93.78, -173.49, 10.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D24
+class = 2550276
+cell = 0xFEF1013D
+at = [94.66, -117.61, 10.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D25
+class = 2550276
+cell = 0xFEF1013F
+at = [143.86, -151.39, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D26
+class = 2550276
+cell = 0xFEF101C3
+at = [133.96, -211.49, 10.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D27
+class = 2550276
+cell = 0xFEF10138
+at = [182.77, -125.28, 9.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D28
+class = 2550276
+cell = 0xFEF10143
+at = [96.78, -209.49, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D29
+class = 2550276
+cell = 0xFEF10120
+at = [109.68, -86.0, 9.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D2A
+class = 2550276
+cell = 0xFEF1013F
+at = [177.1, -157.62, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D2B
+class = 2550276
+cell = 0xFEF10145
+at = [150.98, -183.75, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D2C
+class = 2550276
+cell = 0xFEF1013B
+at = [126.94, -123.71, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D2D
+class = 2550276
+cell = 0xFEF10144
+at = [121.24, -184.76, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D2E
+class = 2550276
+cell = 0xFEF101C0
+at = [-149.05, -208.41, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D2F
+class = 2550276
+cell = 0xFEF101AA
+at = [-142.82, -83.59, 10.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D30
+class = 2550276
+cell = 0xFEF101B5
+at = [-63.64, -167.87, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D31
+class = 2550276
+cell = 0xFEF101B4
+at = [-80.07, -103.31, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D32
+class = 2550276
+cell = 0xFEF101BB
+at = [-128.2, -146.46, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D33
+class = 2550276
+cell = 0xFEF101C2
+at = [-95.04, -211.3, 9.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D34
+class = 2550276
+cell = 0xFEF101B6
+at = [-90.5, -140.76, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D35
+class = 2550276
+cell = 0xFEF101BA
+at = [-117.01, -110.27, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D36
+class = 2550276
+cell = 0xFEF101B9
+at = [-104.11, -175.37, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D37
+class = 2550276
+cell = 0xFEF101BF
+at = [-150.88, -173.14, 9.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D38
+class = 2550276
+cell = 0xFEF101B7
+at = [-61.56, -202.65, 10.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D39
+class = 2550276
+cell = 0xFEF101BA
+at = [-145.39, -121.65, 9.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D3A
+class = 2550276
+cell = 0xFEF101B3
+at = [-62.22, -124.28, 9.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D3B
+class = 2550276
+cell = 0xFEF101F8
+at = [10.59, -515.39, 0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D3C
+class = 2550276
+cell = 0xFEF101E4
+at = [-42.23, -386.51, -0.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D3D
+class = 2550276
+cell = 0xFEF101E6
+at = [81.31, -411.38, -0.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D3E
+class = 2550276
+cell = 0xFEF101ED
+at = [-47.24, -464.11, 0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D3F
+class = 2550276
+cell = 0xFEF101F5
+at = [81.3, -497.78, 0.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D40
+class = 2550276
+cell = 0xFEF101E8
+at = [13.42, -429.56, -0.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness, band 6
+guid = 0x7FEF1D41
+class = 2550277
+cell = 0xFEF101F9
+at = [-40.43, -514.63, -0.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Heart of Darkness boss, band 6
+guid = 0x7FEF1D42
+class = 2550117
+cell = 0xFEF101F9
+at = [-40.43, -514.63, -0.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

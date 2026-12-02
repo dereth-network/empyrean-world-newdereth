@@ -1,0 +1,30 @@
+[[weenie]]
+class = 20460
+class_name = "scrollshockwave7"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 2000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Crushing Shame"
+ShortDesc = "When learned, this spell shoots a shock wave at the target. The wave does 110-180 points of bludgeoning damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003590
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000860

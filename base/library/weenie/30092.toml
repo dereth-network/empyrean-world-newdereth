@@ -1,0 +1,48 @@
+[[weenie]]
+class = 30092
+class_name = "materialrareeternalivory"
+type = "CraftTool"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 128
+PaletteTemplate = 77
+EncumbranceVal = 5
+Mass = 5
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 0
+ItemUseable = 524296
+RareId = 151
+Value = 0
+Bonded = -1
+Structure = 100
+PhysicsState = 1044
+TargetType = 35215
+HookPlacement = 103
+HookType = 9
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+UnlimitedUse = true
+
+[weenie.string]
+Name = "Infinite Ivory"
+Use = "A bag that contains endless amounts of ivory. No matter how much ivory is used the bag will always remain full. Apply this material to any of a set of specific quest items in order to unattune it from your soul. Note that this action will also cause it to only be wieldable by you. Applying this material does not require a tinkering skill, does not add a tinker to the target's count, and cannot destroy the target."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x100003CE
+Icon = 0x060026BF
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x060026FF
+IconUnderlay = 0x06005B0C

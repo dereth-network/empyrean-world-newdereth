@@ -1,0 +1,99 @@
+[[placement]]
+# AC2 portal s-4@8DB5
+guid = 0x77697A00
+class = 2700269
+cell = 0x7697000B
+at = [27.7100, 48.8500, 61.1820]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-2@8EB5
+guid = 0x77697A01
+class = 2700271
+cell = 0x76970016
+at = [69.5118, 121.0250, 49.0850]
+rotation = [0.608800, 0.000000, 0.000000, -0.793400]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-8@8EB6
+guid = 0x77697A02
+class = 2700272
+cell = 0x76970020
+at = [89.1061, 180.5511, 38.3440]
+rotation = [0.923900, 0.000000, 0.000000, -0.382700]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-a@8EB6
+guid = 0x77697A03
+class = 2700273
+cell = 0x76970026
+at = [103.6273, 143.3725, 47.9930]
+rotation = [0.258800, 0.000000, 0.000000, 0.965900]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-b@8EB6
+guid = 0x77697A04
+class = 2700274
+cell = 0x7697001E
+at = [77.9915, 143.6150, 47.9890]
+rotation = [-0.258800, 0.000000, 0.000000, 0.965900]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Osteth loop, Kehan to Rithwic
+guid = 0x77697A05
+class = 2710012
+cell = 0x76970030
+at = [135.2907, 177.9999, 36.5770]
+rotation = [0.485320, 0.000000, 0.000000, 0.874337]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Osteth loop, Kehan to Arwic
+guid = 0x77697A06
+class = 2710009
+cell = 0x76970030
+at = [137.5972, 171.4498, 36.5530]
+rotation = [0.663494, 0.000000, 0.000000, 0.748181]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Zana the Archmage, Kehan
+guid = 0x77697A07
+class = 2720083
+cell = 0x76970016
+at = [64.9620, 122.7870, 47.0430]
+rotation = [0.831470, 0.000000, 0.000000, 0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Abran the Tailor, Kehan
+guid = 0x77697A08
+class = 2720084
+cell = 0x7697000C
+at = [41.9620, 77.7870, 58.5600]
+rotation = [0.988008, 0.000000, 0.000000, -0.154402]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Brisa the Armorer, Kehan
+guid = 0x77697A09
+class = 2720085
+cell = 0x7697001E
+at = [85.9620, 137.7870, 46.5520]
+rotation = [0.509980, 0.000000, 0.000000, -0.860186]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Corwin the Jeweler, Kehan
+guid = 0x77697A0A
+class = 2720086
+cell = 0x76970026
+at = [109.9620, 138.7870, 46.5550]
+rotation = [0.555570, 0.000000, 0.000000, -0.831470]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

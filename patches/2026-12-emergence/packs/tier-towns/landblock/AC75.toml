@@ -1,0 +1,45 @@
+[[placement]]
+# AC2 portal s-8@CE8D
+guid = 0x7AC75A00
+class = 2700333
+cell = 0xAC750020
+at = [84.0000, 175.0000, 4.3230]
+rotation = [-0.130500, 0.000000, 0.000000, 0.991400]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-11@CE8D
+guid = 0x7AC75A01
+class = 2700334
+cell = 0xAC750020
+at = [94.0000, 171.0000, 2.2980]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ikeras-armor-door@CF8C
+guid = 0x7AC75A02
+class = 2700678
+cell = 0xAC75002B
+at = [128.7000, 60.5000, 23.2760]
+rotation = [0.887011, 0.000000, 0.000000, -0.461749]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal ikeras-tool-door@CF8C
+guid = 0x7AC75A03
+class = 2700680
+cell = 0xAC75003B
+at = [180.7800, 56.2100, 26.2910]
+rotation = [-0.374606, 0.000000, 0.000000, 0.927184]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal ikeras-trait-door@CF8C
+guid = 0x7AC75A04
+class = 2700681
+cell = 0xAC75003A
+at = [174.2000, 27.9000, 25.9560]
+rotation = [-0.173648, 0.000000, 0.000000, 0.984808]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+

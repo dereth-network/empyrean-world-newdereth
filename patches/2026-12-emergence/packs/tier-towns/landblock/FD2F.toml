@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal to-the-lair@07EF
+guid = 0x7FD2FA00
+class = 2700645
+cell = 0xFD2F0167
+at = [20.0000, -543.0000, -7.7700]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

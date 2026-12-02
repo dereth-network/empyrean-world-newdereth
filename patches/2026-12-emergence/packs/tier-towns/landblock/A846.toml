@@ -1,0 +1,170 @@
+[[placement]]
+# AC2 portal house-inquisitor@CA54
+guid = 0x7A846A00
+class = 2700394
+cell = 0xA8460035
+at = [146.0600, 105.4600, 137.5500]
+rotation = [0.737277, 0.000000, 0.000000, 0.675590]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-officers@CA54
+guid = 0x7A846A01
+class = 2700395
+cell = 0xA846002B
+at = [127.9700, 62.0200, 137.5580]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-tinker@CA54
+guid = 0x7A846A02
+class = 2700396
+cell = 0xA8460023
+at = [103.0100, 70.6700, 137.5500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-meeting@CA54
+guid = 0x7A846A03
+class = 2700397
+cell = 0xA8460027
+at = [98.5900, 147.4100, 137.5500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-magister@CA54
+guid = 0x7A846A04
+class = 2700398
+cell = 0xA846002D
+at = [133.6100, 119.2600, 137.5500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-armory@CA55
+guid = 0x7A846A05
+class = 2700401
+cell = 0xA8460028
+at = [113.6600, 183.5900, 137.5560]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-tower@CA55
+guid = 0x7A846A06
+class = 2700436
+cell = 0xA8460038
+at = [152.0500, 180.2100, 136.8640]
+rotation = [0.737277, 0.000000, 0.000000, 0.675590]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr loop, Vothardun to Greenstone
+guid = 0x7A846A07
+class = 2710020
+cell = 0xA8460027
+at = [102.5764, 156.8881, 137.5500]
+rotation = [0.432326, 0.000000, 0.000000, 0.901718]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Knorr loop, Vothardun to Hakata
+guid = 0x7A846A08
+class = 2710027
+cell = 0xA8460027
+at = [96.8042, 160.6366, 137.5500]
+rotation = [0.128532, 0.000000, 0.000000, 0.991705]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Desta the Weaponsmith, Vothardun
+guid = 0x7A846A09
+class = 2720152
+cell = 0xA8460024
+at = [116.2500, 81.2500, 137.5500]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Elowen the Bowyer, Vothardun
+guid = 0x7A846A0A
+class = 2720153
+cell = 0xA846002D
+at = [124.2500, 104.2500, 137.5500]
+rotation = [0.980785, 0.000000, 0.000000, -0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Faro the Healer, Vothardun
+guid = 0x7A846A0B
+class = 2720154
+cell = 0xA846001E
+at = [85.2500, 137.2500, 137.5540]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Gilda the Archmage, Vothardun
+guid = 0x7A846A0C
+class = 2720155
+cell = 0xA846001D
+at = [92.2500, 110.2500, 137.5500]
+rotation = [0.101932, 0.000000, 0.000000, 0.994791]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hollin the Tailor, Vothardun
+guid = 0x7A846A0D
+class = 2720156
+cell = 0xA8460026
+at = [111.2500, 127.2500, 137.5500]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Isra the Armorer, Vothardun
+guid = 0x7A846A0E
+class = 2720157
+cell = 0xA846001C
+at = [90.2500, 86.2500, 137.5500]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Joran the Jeweler, Vothardun
+guid = 0x7A846A0F
+class = 2720158
+cell = 0xA846002E
+at = [143.2500, 141.2500, 137.5500]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hanna Kestrel, Vothardun
+guid = 0x7A846A10
+class = 2730034
+cell = 0xA8460027
+at = [118.2500, 145.2500, 137.5500]
+rotation = [1.000000, 0.000000, 0.000000, -0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Mira Northcote, Vothardun
+guid = 0x7A846A11
+class = 2730035
+cell = 0xA8460020
+at = [83.2500, 183.2500, 137.5500]
+rotation = [0.775501, 0.000000, 0.000000, 0.631347]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Corwin the Provisioner, Vothardun
+guid = 0x7A846A12
+class = 2720151
+cell = 0xA8460027
+at = [108.0000, 150.0000, 137.5500]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved into its town by its life stone, owner #1507" }

@@ -1,0 +1,54 @@
+[[placement]]
+# AC2 portal estate-primus-exit@08C5
+guid = 0x7FD41A00
+class = 2700437
+cell = 0xFD410112
+at = [-215.6800, 97.0600, 130.9200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-secundus-exit@08C5
+guid = 0x7FD41A01
+class = 2700438
+cell = 0xFD410100
+at = [30.5600, 4.8000, 130.8700]
+rotation = [0.923880, 0.000000, 0.000000, 0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-tertius-exit@08C5
+guid = 0x7FD41A02
+class = 2700439
+cell = 0xFD41011F
+at = [257.4300, 81.8200, 130.8700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-quartus-exit@08C5
+guid = 0x7FD41A03
+class = 2700440
+cell = 0xFD410136
+at = [259.1900, 483.1300, 131.0000]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-quintus-exit@08C5
+guid = 0x7FD41A04
+class = 2700441
+cell = 0xFD410142
+at = [6.8700, 547.2100, 130.8400]
+rotation = [0.866025, 0.000000, 0.000000, -0.500000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal estate-sextus-exit@08C5
+guid = 0x7FD41A05
+class = 2700442
+cell = 0xFD41014E
+at = [-242.7900, 469.7000, 130.9400]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

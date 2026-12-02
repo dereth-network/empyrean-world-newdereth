@@ -1,0 +1,107 @@
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD00
+class = 2540912
+cell = 0xFE5C015E
+at = [238.27, 495.42, -48.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD01
+class = 2540913
+cell = 0xFE5C020A
+at = [267.49, 468.21, -48.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD02
+class = 2540914
+cell = 0xFE5C015B
+at = [210.57, 410.15, -51.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD03
+class = 2540915
+cell = 0xFE5C011D
+at = [167.38, 275.38, -58.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD04
+class = 2540916
+cell = 0xFE5C011E
+at = [167.38, 235.38, -58.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD05
+class = 2540917
+cell = 0xFE5C011C
+at = [167.38, 295.38, -58.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD06
+class = 2540916
+cell = 0xFE5C010F
+at = [87.97, 215.63, -56.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD07
+class = 2540918
+cell = 0xFE5C0103
+at = [55.79, 41.69, -68.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD08
+class = 2540914
+cell = 0xFE5C0104
+at = [15.79, 41.69, -68.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD09
+class = 2540919
+cell = 0xFE5C0103
+at = [75.79, 41.69, -68.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD0A
+class = 2540920
+cell = 0xFE5C013D
+at = [16.31, -81.03, -79.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Inner Sanctum, band 6
+guid = 0x7FE5CD0B
+class = 2540921
+cell = 0xFE5C013B
+at = [16.31, -61.03, -79.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,47 @@
+[[weenie]]
+class = 2509014
+class_name = "ndc-essence-beetle-200"
+type = "PetDevice"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+ItemUseable = 8
+UiEffects = 32
+Value = 10000
+Bonded = 0
+MaxStructure = 50
+Structure = 50
+PhysicsState = 1044
+TargetType = 16
+Attuned = 0
+Version = 2
+SharedCooldown = 213
+SummoningMastery = 2
+UseRequiresSkill = 54
+UseRequiresSkillLevel = 570
+UseRequiresSkillSpec = 54
+UseRequiresLevel = 185
+PetClass = 2509015
+
+[weenie.bool]
+Inscribable = true
+IsSellable = true
+
+[weenie.float]
+DefaultScale = 0.4
+CooldownDuration = 45.0
+
+[weenie.string]
+Name = "Beetle Essence (200)"
+Use = "Use this essence to call up a beetle to fight beside you, or to send it away."
+
+[weenie.did]
+Setup = 0x02000181
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x0600B1FF
+PhysicsEffectTable = 0x3400002B
+IconOverlay = 0x06007428
+IconUnderlay = 0x06007420

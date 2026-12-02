@@ -1,0 +1,6 @@
+[[quest]]
+name = "ndq_kill_tyrant_b5"
+min_delta = 0
+max_solves = 20
+message = "Kills counted toward a task"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

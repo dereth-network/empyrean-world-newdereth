@@ -1,0 +1,80 @@
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D00
+class = 2530812
+cell = 0x2F850001
+at = [1.7, 4.5, 54.4649]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D01
+class = 2530799
+cell = 0x2F850004
+at = [8.4, 75.5, 35.1717]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D02
+class = 2530803
+cell = 0x2F85000A
+at = [47.6, 37.9, 63.0023]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D03
+class = 2530798
+cell = 0x2F850016
+at = [68.6, 131.5, 44.6106]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D04
+class = 2530831
+cell = 0x2F85002F
+at = [120.0, 165.2, 41.6963]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D05
+class = 2530835
+cell = 0x2F85002D
+at = [136.5, 105.7, 84.3037]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D06
+class = 2530837
+cell = 0x2F85002D
+at = [139.5, 96.8, 84.9109]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D07
+class = 2530838
+cell = 0x2F85002D
+at = [139.5, 96.8, 84.9109]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Arramora camp, band 6
+guid = 0x72F85D08
+class = 2530848
+cell = 0x2F85003F
+at = [185.1, 145.5, 62.053]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

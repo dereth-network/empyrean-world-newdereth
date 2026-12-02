@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal olthoi-tunnels-door@9D28
+guid = 0x78321A00
+class = 2700656
+cell = 0x8321000F
+at = [42.3200, 160.7000, 16.9170]
+rotation = [0.991445, 0.000000, 0.000000, -0.130526]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

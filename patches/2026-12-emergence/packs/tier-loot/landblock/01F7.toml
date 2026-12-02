@@ -1,0 +1,17 @@
+[[placement]]
+# Shoushi Grotto: band 1 chest, where retail kept a chest
+guid = 0x701F7B00
+class = 2610001
+cell = 0x01F70175
+at = [139.38, -74.075, -30.0]
+rotation = [0.0, 0.0, 0.0, 1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shoushi Grotto: band 1 chest, where retail kept a chest
+guid = 0x701F7B01
+class = 2610001
+cell = 0x01F701ED
+at = [96.1736, -124.08, -6.0]
+rotation = [0.0, 0.0, 0.0, -1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

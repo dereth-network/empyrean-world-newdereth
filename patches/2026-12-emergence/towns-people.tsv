@@ -1,0 +1,246 @@
+town	who	class	cell
+Palisade	Aldric the Provisioner	2720000	0x2864001E
+Palisade	Bera the Weaponsmith	2720001	0x2864001E
+Palisade	Cadmon the Bowyer	2720002	0x2864001E
+Palisade	Dalia the Healer	2720003	0x28640016
+Palisade	Edric the Archmage	2720004	0x28640016
+Palisade	Fenna the Tailor	2720005	0x28640016
+Palisade	Gorran the Armorer	2720006	0x28640015
+Palisade	Hesta the Jeweler	2720007	0x2864001D
+Palisade	Dalia Ashby	2730000	0x2864001D
+Palisade	Ivor Dunmere	2730001	0x2864001E
+Arhovas	Hesta the Provisioner	2720008	0x3A65002A
+Arhovas	Ivor the Weaponsmith	2720009	0x3A64003E
+Arhovas	Jessa the Bowyer	2720010	0x3A64003E
+Arhovas	Kell the Healer	2720011	0x3A64003E
+Arhovas	Lirien the Archmage	2720012	0x3A64003E
+Arhovas	Marro the Tailor	2720013	0x3A640036
+Arhovas	Nessa the Armorer	2720014	0x3A640035
+Arhovas	Orvin the Jeweler	2720015	0x3A64003D
+Arhovas	Orvin Fallow	2730002	0x3A64003D
+Arhovas	Tobin Ironwood	2730003	0x3A64003D
+Gurokora	Orvin the Provisioner	2720016	0x414C0003
+Gurokora	Petra the Weaponsmith	2720017	0x414C0029
+Gurokora	Quill the Bowyer	2720018	0x414C0021
+Gurokora	Rosk the Healer	2720019	0x414C0022
+Gurokora	Selda the Archmage	2720020	0x414C0021
+Gurokora	Tobin the Tailor	2720021	0x414C0021
+Gurokora	Ulla the Armorer	2720022	0x414C0021
+Gurokora	Varn the Jeweler	2720023	0x414C0021
+Gurokora	Abran Larkmoor	2730004	0x414C0021
+Gurokora	Faro Oakhart	2730005	0x414C0021
+Ondekodo	Varn the Provisioner	2720024	0x4955000E
+Ondekodo	Wenna the Weaponsmith	2720025	0x4955000D
+Ondekodo	Yorick the Bowyer	2720026	0x49550005
+Ondekodo	Zana the Healer	2720027	0x4955000C
+Ondekodo	Abran the Archmage	2720028	0x4955001C
+Ondekodo	Brisa the Tailor	2720029	0x4955000B
+Ondekodo	Corwin the Armorer	2720030	0x49550002
+Ondekodo	Desta the Jeweler	2720031	0x49550009
+Ondekodo	Lessa Quarry	2730006	0x49540008
+Ondekodo	Renna Thistle	2730007	0x4956000A
+Linvak Tukal	Desta the Provisioner	2720032	0x4A5F0014
+Linvak Tukal	Elowen the Weaponsmith	2720033	0x4A5F000D
+Linvak Tukal	Faro the Bowyer	2720034	0x4A5F001D
+Linvak Tukal	Gilda the Healer	2720035	0x4A5E001B
+Linvak Tukal	Hollin the Archmage	2720036	0x4A5E0013
+Linvak Tukal	Isra the Tailor	2720037	0x4A5E0013
+Linvak Tukal	Joran the Armorer	2720038	0x4A5E0013
+Linvak Tukal	Kira the Jeweler	2720039	0x4A5E0013
+Linvak Tukal	Ysolde Vane	2730008	0x4A5E0013
+Linvak Tukal	Fara Amberly	2730009	0x4A5E0012
+Millstone	Kira the Archmage	2720040	0x55910010
+Millstone	Lessa the Tailor	2720041	0x55910010
+Millstone	Mott the Armorer	2720042	0x55910008
+Millstone	Niall the Jeweler	2720043	0x55910008
+Keidelur	Sorin the Provisioner	2720044	0x5A56003F
+Keidelur	Talla the Weaponsmith	2720045	0x5B560007
+Keidelur	Uther the Bowyer	2720046	0x5A56003E
+Keidelur	Vessa the Healer	2720047	0x5A56003E
+Keidelur	Wyn the Archmage	2720048	0x5A56003E
+Keidelur	Ysolde the Tailor	2720049	0x5A56003E
+Keidelur	Bram the Armorer	2720050	0x5A560036
+Keidelur	Calla the Jeweler	2720051	0x5A560035
+Keidelur	Jessa Greaves	2730010	0x5A56003D
+Keidelur	Orvin Kestrel	2730011	0x5A56003D
+Cragstone	Calla the Archmage	2720052	0x5C8D003A
+Cragstone	Doran the Tailor	2720053	0x5D8D002A
+Cragstone	Embry the Armorer	2720054	0x5D8D002A
+Cragstone	Fara the Jeweler	2720055	0x5D8D0022
+Arwic	Jaro the Tailor	2720056	0x6498002C
+Arwic	Kesta the Armorer	2720057	0x6498002C
+Arwic	Lorne the Jeweler	2720058	0x6498002C
+Whitebay	Dalia the Provisioner	2720059	0x65540019
+Whitebay	Edric the Weaponsmith	2720060	0x6553000E
+Whitebay	Fenna the Bowyer	2720061	0x65530014
+Whitebay	Gorran the Healer	2720062	0x6553001C
+Whitebay	Hesta the Archmage	2720063	0x6554001B
+Whitebay	Ivor the Tailor	2720064	0x6554001B
+Whitebay	Jessa the Armorer	2720065	0x6554001B
+Whitebay	Kell the Jeweler	2720066	0x65540013
+Whitebay	Sorin Westmarch	2730012	0x65540013
+Whitebay	Ysolde Ashby	2730013	0x65540012
+Molwirth	Kell the Provisioner	2720067	0x6A79003A
+Molwirth	Lirien the Weaponsmith	2720068	0x6A780028
+Molwirth	Marro the Bowyer	2720069	0x6B790009
+Molwirth	Nessa the Healer	2720070	0x6B790009
+Molwirth	Orvin the Archmage	2720071	0x6B790001
+Molwirth	Petra the Tailor	2720072	0x6B790001
+Molwirth	Quill the Armorer	2720073	0x6B790001
+Molwirth	Rosk the Jeweler	2720074	0x6B780008
+Molwirth	Garet Coldbrook	2730014	0x6B780008
+Molwirth	Lorne Fallow	2730015	0x6B780008
+Rithwic	Rosk the Provisioner	2720075	0x6E830036
+Rithwic	Selda the Weaponsmith	2720076	0x6F830006
+Rithwic	Tobin the Bowyer	2720077	0x6E83003E
+Rithwic	Ulla the Healer	2720078	0x6E83003F
+Rithwic	Varn the Archmage	2720079	0x6E83003F
+Rithwic	Wenna the Tailor	2720080	0x6E83003F
+Rithwic	Yorick the Armorer	2720081	0x6E830036
+Rithwic	Zana the Jeweler	2720082	0x6E83003E
+Rithwic	Edric Hollow	2730016	0x6E83003E
+Rithwic	Jessa Larkmoor	2730017	0x6E83003E
+Kehan	Zana the Archmage	2720083	0x76970030
+Kehan	Abran the Tailor	2720084	0x76970030
+Kehan	Brisa the Armorer	2720085	0x76970028
+Kehan	Corwin the Jeweler	2720086	0x76970028
+Shoushi	Gilda the Provisioner	2720087	0x80750033
+Shoushi	Hollin the Weaponsmith	2720088	0x81750002
+Shoushi	Isra the Bowyer	2720089	0x81750002
+Shoushi	Joran the Healer	2720090	0x80750021
+Shoushi	Kira the Archmage	2720091	0x81740008
+Shoushi	Lessa the Tailor	2720092	0x81740018
+Shoushi	Mott the Armorer	2720093	0x81740028
+Shoushi	Niall the Jeweler	2720094	0x81760001
+Shoushi	Brisa Stonebridge	2730018	0x8076003A
+Shoushi	Gilda Vane	2730019	0x8076003A
+Cavendo	Niall the Provisioner	2720095	0x887B0033
+Cavendo	Odra the Weaponsmith	2720096	0x887B0024
+Cavendo	Pell the Bowyer	2720097	0x887B003A
+Cavendo	Renna the Healer	2720098	0x897B0006
+Cavendo	Sorin the Archmage	2720099	0x887B000B
+Cavendo	Talla the Tailor	2720100	0x887B000D
+Cavendo	Uther the Armorer	2720101	0x877B003D
+Cavendo	Vessa the Jeweler	2720102	0x887B0035
+Cavendo	Mott Yarrow	2730020	0x887B0035
+Cavendo	Sorin Brightwater	2730021	0x887B0035
+Caerlin Skyport	Vessa the Provisioner	2720103	0x8F49000F
+Caerlin Skyport	Wyn the Weaponsmith	2720104	0x8F49000F
+Caerlin Skyport	Ysolde the Bowyer	2720105	0x8F490006
+Caerlin Skyport	Bram the Healer	2720106	0x8F490006
+Caerlin Skyport	Calla the Archmage	2720107	0x8E490036
+Caerlin Skyport	Doran the Tailor	2720108	0x8F490007
+Caerlin Skyport	Embry the Armorer	2720109	0x8E49003F
+Caerlin Skyport	Fara the Jeweler	2720110	0x90490006
+Caerlin Skyport	Bram Dunmere	2730022	0x8E490024
+Caerlin Skyport	Garet Greaves	2730023	0x8E490030
+Yaosenji	Fara the Provisioner	2720111	0x90450019
+Yaosenji	Garet the Weaponsmith	2720112	0x9044000C
+Yaosenji	Hanna the Bowyer	2720113	0x90440034
+Yaosenji	Ilse the Healer	2720114	0x8F45003A
+Yaosenji	Jaro the Archmage	2720115	0x91440014
+Yaosenji	Kesta the Tailor	2720116	0x90430037
+Yaosenji	Lorne the Armorer	2720117	0x91430010
+Yaosenji	Mira the Jeweler	2720118	0x9044001F
+Yaosenji	Mira Ironwood	2730024	0x9044001F
+Yaosenji	Edric Mossgrave	2730025	0x9044001F
+Mayoi	Mira the Provisioner	2720119	0x99640027
+Mayoi	Aldric the Weaponsmith	2720120	0x99650034
+Mayoi	Bera the Bowyer	2720121	0x99640036
+Mayoi	Cadmon the Healer	2720122	0x9964000F
+Mayoi	Dalia the Archmage	2720123	0x99640026
+Mayoi	Edric the Tailor	2720124	0x9964002D
+Mayoi	Fenna the Armorer	2720125	0x9964003E
+Mayoi	Gorran the Jeweler	2720126	0x99640032
+Mayoi	Kell Oakhart	2730026	0x9965002A
+Mayoi	Petra Redfern	2730027	0x99650022
+The Aerie	Gorran the Provisioner	2720127	0x9A41001A
+The Aerie	Hesta the Weaponsmith	2720128	0x9A41003C
+The Aerie	Ivor the Bowyer	2720129	0x9A400036
+The Aerie	Jessa the Healer	2720130	0x9A40002B
+The Aerie	Kell the Archmage	2720131	0x9A3F0038
+The Aerie	Lirien the Tailor	2720132	0x9A410022
+The Aerie	Marro the Armorer	2720133	0x9A410022
+The Aerie	Nessa the Jeweler	2720134	0x9A410022
+The Aerie	Varn Thistle	2730028	0x9A41001A
+The Aerie	Brisa Westmarch	2730029	0x9A41001A
+Greenstone	Nessa the Provisioner	2720135	0xA0340010
+Greenstone	Orvin the Weaponsmith	2720136	0x9F35003C
+Greenstone	Petra the Bowyer	2720137	0x9F35001B
+Greenstone	Quill the Healer	2720138	0x9F350012
+Greenstone	Rosk the Archmage	2720139	0xA035000C
+Greenstone	Selda the Tailor	2720140	0xA0340028
+Greenstone	Tobin the Armorer	2720141	0x9F35003E
+Greenstone	Ulla the Jeweler	2720142	0xA0350023
+Greenstone	Hollin Amberly	2730030	0x9F35001E
+Greenstone	Mott Coldbrook	2730031	0x9F350015
+Rakani	Ulla the Provisioner	2720143	0xA685002F
+Rakani	Varn the Weaponsmith	2720144	0xA685002F
+Rakani	Wenna the Bowyer	2720145	0xA685002F
+Rakani	Yorick the Healer	2720146	0xA6850027
+Rakani	Zana the Archmage	2720147	0xA6850027
+Rakani	Abran the Tailor	2720148	0xA6850027
+Rakani	Brisa the Armorer	2720149	0xA6850027
+Rakani	Corwin the Jeweler	2720150	0xA685002F
+Rakani	Talla Elmstead	2730032	0xA685002F
+Rakani	Bram Hollow	2730033	0xA685002F
+Vothardun	Corwin the Provisioner	2720151	0xA9460017
+Vothardun	Desta the Weaponsmith	2720152	0xA8460027
+Vothardun	Elowen the Bowyer	2720153	0xA8460027
+Vothardun	Faro the Healer	2720154	0xA846001F
+Vothardun	Gilda the Archmage	2720155	0xA846001F
+Vothardun	Hollin the Tailor	2720156	0xA846001F
+Vothardun	Isra the Armorer	2720157	0xA846001F
+Vothardun	Joran the Jeweler	2720158	0xA846001E
+Vothardun	Hanna Kestrel	2730034	0xA846001E
+Vothardun	Mira Northcote	2730035	0xA8460026
+Ikeras	Joran the Provisioner	2720159	0xAB740020
+Ikeras	Kira the Weaponsmith	2720160	0xAA740025
+Ikeras	Lessa the Bowyer	2720161	0xAA740025
+Ikeras	Mott the Healer	2720162	0xAA74001D
+Ikeras	Niall the Archmage	2720163	0xAA74001D
+Ikeras	Odra the Tailor	2720164	0xAA74001D
+Ikeras	Pell the Armorer	2720165	0xAA74001C
+Ikeras	Renna the Jeweler	2720166	0xAA74001C
+Ikeras	Fenna Pell	2730036	0xAA74001C
+Ikeras	Kell Stonebridge	2730037	0xAA740024
+Shinoko	Renna the Provisioner	2720167	0xB365002A
+Shinoko	Sorin the Weaponsmith	2720168	0xB365003A
+Shinoko	Talla the Bowyer	2720169	0xB365001A
+Shinoko	Uther the Healer	2720170	0xB4650004
+Shinoko	Vessa the Archmage	2720171	0xB4640018
+Shinoko	Wyn the Tailor	2720172	0xB465002D
+Shinoko	Ysolde the Armorer	2720173	0xB465002C
+Shinoko	Bram the Jeweler	2720174	0xB465002D
+Shinoko	Quill Underhill	2730038	0xB465002D
+Shinoko	Varn Yarrow	2730039	0xB465002C
+Ankoro	Bram the Provisioner	2720175	0xB58A003D
+Ankoro	Calla the Weaponsmith	2720176	0xB58A003D
+Ankoro	Doran the Bowyer	2720177	0xB58A0035
+Ankoro	Embry the Healer	2720178	0xB58A0035
+Ankoro	Fara the Archmage	2720179	0xB58A0035
+Ankoro	Garet the Tailor	2720180	0xB58A0034
+Ankoro	Hanna the Armorer	2720181	0xB58A0034
+Ankoro	Ilse the Jeweler	2720182	0xB58A0034
+Ankoro	Corwin Ashby	2730040	0xB58A003C
+Ankoro	Hollin Dunmere	2730041	0xB58A003C
+Zu	Ilse the Provisioner	2720183	0xB7790017
+Zu	Jaro the Weaponsmith	2720184	0xB77A002A
+Zu	Kesta the Bowyer	2720185	0xB67A0022
+Zu	Lorne the Healer	2720186	0xB67A0023
+Zu	Mira the Archmage	2720187	0xB67A001B
+Zu	Aldric the Tailor	2720188	0xB67A001B
+Zu	Bera the Armorer	2720189	0xB67A001A
+Zu	Cadmon the Jeweler	2720190	0xB67A001A
+Zu	Niall Fallow	2730042	0xB67A001A
+Zu	Talla Ironwood	2730043	0xB67A001A
+Hakata	Cadmon the Provisioner	2720191	0xBB730014
+Hakata	Dalia the Weaponsmith	2720192	0xBB730013
+Hakata	Edric the Bowyer	2720193	0xBA730034
+Hakata	Fenna the Healer	2720194	0xBA730034
+Hakata	Gorran the Archmage	2720195	0xBB730019
+Hakata	Hesta the Tailor	2720196	0xBB730002
+Hakata	Ivor the Armorer	2720197	0xBA740025
+Hakata	Jessa the Jeweler	2720198	0xBB730009
+Hakata	Calla Larkmoor	2730044	0xBA740025
+Hakata	Hanna Oakhart	2730045	0xBA740025

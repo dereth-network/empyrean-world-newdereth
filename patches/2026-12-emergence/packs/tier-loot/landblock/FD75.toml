@@ -1,0 +1,8 @@
+[[placement]]
+# Dominion Citadel: band 4 chest, at the spawn point that scatters widest
+guid = 0x7FD75B00
+class = 2610004
+cell = 0xFD750113
+at = [-54.3, 194.4, 68.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

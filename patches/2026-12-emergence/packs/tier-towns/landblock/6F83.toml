@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal s-23@859D
+guid = 0x76F83A00
+class = 2700262
+cell = 0x6F83000C
+at = [32.1310, 90.4280, 25.9740]
+rotation = [0.923900, 0.000000, 0.000000, -0.382700]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-22@859D
+guid = 0x76F83A01
+class = 2700263
+cell = 0x6F830014
+at = [51.0737, 81.5401, 26.2730]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Selda the Weaponsmith, Rithwic
+guid = 0x76F83A02
+class = 2720076
+cell = 0x6F830006
+at = [10.4070, 133.7640, 35.5620]
+rotation = [0.555570, 0.000000, 0.000000, -0.831470]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

@@ -1,0 +1,116 @@
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD00
+class = 2540928
+cell = 0xFE5F015E
+at = [71.57, -19.33, 22.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD01
+class = 2540929
+cell = 0xFE5F0160
+at = [53.66, 3.38, 10.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD02
+class = 2540928
+cell = 0xFE5F0162
+at = [60.01, 34.96, 7.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD03
+class = 2540930
+cell = 0xFE5F0164
+at = [38.94, 49.91, 7.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD04
+class = 2540928
+cell = 0xFE5F016C
+at = [12.87, 43.45, 7.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD05
+class = 2540929
+cell = 0xFE5F0176
+at = [3.13, 73.43, 7.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD06
+class = 2540928
+cell = 0xFE5F01D4
+at = [113.06, 129.77, 7.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD07
+class = 2540933
+cell = 0xFE5F02D3
+at = [56.28, -59.06, -67.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD08
+class = 2540936
+cell = 0xFE5F02C5
+at = [50.28, -59.06, -67.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD09
+class = 2540937
+cell = 0xFE5F02DA
+at = [68.28, -59.06, -67.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD0A
+class = 2540933
+cell = 0xFE5F0125
+at = [56.28, 21.04, -67.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD0B
+class = 2540936
+cell = 0xFE5F011E
+at = [50.28, 21.04, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yokketh Bell Tower Dungeon Entrance, band 5
+guid = 0x7FE5FD0C
+class = 2540937
+cell = 0xFE5F0126
+at = [68.28, 21.04, -67.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

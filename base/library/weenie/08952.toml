@@ -1,0 +1,31 @@
+[[weenie]]
+class = 8952
+class_name = "scrollshockwavestreak6"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Shock Wave Streak VI"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell sends a shock wave streaking towards the target. The wave does 32-60 points of bludgeoning damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003590
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000721

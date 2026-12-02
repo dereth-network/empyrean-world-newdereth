@@ -1,0 +1,116 @@
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED00
+class = 2550346
+cell = 0xFD0E010C
+at = [9.74, 62.01, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED01
+class = 2550346
+cell = 0xFD0E010C
+at = [22.69, 62.22, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED02
+class = 2550346
+cell = 0xFD0E010C
+at = [15.84, 55.18, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED03
+class = 2550346
+cell = 0xFD0E010C
+at = [9.54, 48.31, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED04
+class = 2550346
+cell = 0xFD0E010B
+at = [16.47, 35.64, 45.39]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED05
+class = 2550351
+cell = 0xFD0E0103
+at = [35.1, 11.57, 45.43]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED06
+class = 2550346
+cell = 0xFD0E010A
+at = [60.02, -6.0, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED07
+class = 2550346
+cell = 0xFD0E010A
+at = [72.82, -6.02, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED08
+class = 2550346
+cell = 0xFD0E0105
+at = [16.92, -15.2, 45.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED09
+class = 2550346
+cell = 0xFD0E010A
+at = [49.31, -13.34, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED0A
+class = 2550348
+cell = 0xFD0E010A
+at = [66.29, -12.15, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED0B
+class = 2550346
+cell = 0xFD0E0108
+at = [36.89, -32.45, 45.42]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Officer's Quarters, band 5
+guid = 0x7FD0ED0C
+class = 2550352
+cell = 0xFD0E010A
+at = [69.0, -16.0, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

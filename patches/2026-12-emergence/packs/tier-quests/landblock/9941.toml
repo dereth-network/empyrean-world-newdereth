@@ -1,0 +1,26 @@
+[[placement]]
+# The Aerie: Smoldering Vent 4
+guid = 0x79941C00
+class = 2870203
+cell = 0x9941002C
+at = [120.133, 76.587, 1.872]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Aerie: Ash Crystal Cluster 4
+guid = 0x79941C01
+class = 2880203
+cell = 0x99410035
+at = [155.436, 110.0, 2.3]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Aerie: Signal Stone 2 (The Rampart Watch)
+guid = 0x79941C02
+class = 2870211
+cell = 0x99410037
+at = [166.721, 157.279, 5.658]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

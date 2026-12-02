@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal ikeras-tool-exit@FCFB
+guid = 0x7FD9FA00
+class = 2700696
+cell = 0xFD9F0100
+at = [-122.4490, 114.4540, -83.1090]
+rotation = [0.061050, 0.000000, 0.000000, 0.998130]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Joran the Provisioner, Ikeras
+guid = 0x7FD9FA01
+class = 2720159
+cell = 0xFD9F0100
+at = [-125.3360, 107.4780, -83.0200]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

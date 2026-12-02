@@ -1,0 +1,8 @@
+[[placement]]
+# Outer Gate: band 8 chest, on the floor of a room its creatures leave free
+guid = 0x7FE90B00
+class = 2610008
+cell = 0xFE90017F
+at = [-40.094, 356.304, -0.644]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

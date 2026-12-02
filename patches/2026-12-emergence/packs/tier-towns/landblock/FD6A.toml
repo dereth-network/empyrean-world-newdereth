@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal darkenfowl-roosts-exit@09FD
+guid = 0x7FD6AA00
+class = 2700391
+cell = 0xFD6A0150
+at = [50.0000, 56.0000, -92.8600]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved on its floor, owner #1529" }
+

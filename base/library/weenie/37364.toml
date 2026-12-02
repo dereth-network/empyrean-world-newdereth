@@ -1,0 +1,31 @@
+[[weenie]]
+class = 37364
+class_name = "ace37364-quillofintrospection"
+type = "CraftTool"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 4
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 4
+StackUnitValue = 30000
+ItemUseable = 524296
+Value = 30000
+PhysicsState = 1044
+TargetType = 4201088
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.string]
+Name = "Quill of Introspection"
+PluralName = "Quills of Introspection"
+
+[weenie.did]
+Setup = 0x02001440
+Icon = 0x06006915

@@ -1,0 +1,98 @@
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D00
+class = 2550404
+cell = 0xFD330102
+at = [15.5, -25.8, -75.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D01
+class = 2550405
+cell = 0xFD33010B
+at = [15.4, -103.1, -75.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D02
+class = 2550405
+cell = 0xFD33010D
+at = [-42.0, -65.7, -75.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D03
+class = 2550406
+cell = 0xFD330110
+at = [-58.4, -134.2, -75.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D04
+class = 2550407
+cell = 0xFD330114
+at = [-104.3, -88.5, -90.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D05
+class = 2550408
+cell = 0xFD330116
+at = [-143.2, -46.4, -92.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D06
+class = 2550409
+cell = 0xFD33011C
+at = [-223.0, -32.4, -90.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D07
+class = 2550410
+cell = 0xFD330119
+at = [-205.300, -73.200, -89.983]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D08
+class = 2550411
+cell = 0xFD330122
+at = [-329.6, -72.6, -98.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout, band 2
+guid = 0x7FD33D09
+class = 2550412
+cell = 0xFD330120
+at = [-288.7, -74.6, -90.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Warder Hideout boss, band 2
+guid = 0x7FD33D0A
+class = 2550413
+cell = 0xFD330122
+at = [-329.6, -72.6, -98.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,17 @@
+# Band 4 (levels 50-80): the common creatures' death treasure, tier 4.
+[[treasure_death]]
+type = 2604
+tier = 4
+unknown_chances = 19
+item_chance = 100
+item_min_amount = 1
+item_max_amount = 2
+item_treasure_type_selection_chances = 9
+magic_item_chance = 100
+magic_item_min_amount = 1
+magic_item_max_amount = 2
+magic_item_treasure_type_selection_chances = 9
+mundane_item_chance = 100
+mundane_item_max_amount = 1
+mundane_item_type_selection_chances = 7
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "end-of-retail type 448, as New Dereth's band 4 death treasure" }

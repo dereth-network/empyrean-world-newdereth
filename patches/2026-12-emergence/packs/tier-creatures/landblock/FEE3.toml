@@ -1,0 +1,188 @@
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D00
+class = 2550228
+cell = 0xFEE30118
+at = [14.762, -80.010, -87.724]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D01
+class = 2550229
+cell = 0xFEE30106
+at = [52.5, -26.7, -84.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D02
+class = 2550230
+cell = 0xFEE3013E
+at = [17.3, -210.5, -87.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D03
+class = 2550231
+cell = 0xFEE3016F
+at = [41.6, -279.0, -87.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D04
+class = 2550232
+cell = 0xFEE30177
+at = [17.2, -354.4, -87.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D05
+class = 2550233
+cell = 0xFEE30127
+at = [14.9, -154.8, -87.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D06
+class = 2550234
+cell = 0xFEE30143
+at = [9.9, -234.1, -87.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D07
+class = 2550234
+cell = 0xFEE30170
+at = [18.7, -295.0, -87.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D08
+class = 2550235
+cell = 0xFEE30195
+at = [11.9, -412.5, -77.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D09
+class = 2550236
+cell = 0xFEE30295
+at = [80.5, -414.5, -77.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D0A
+class = 2550236
+cell = 0xFEE302A5
+at = [80.3, -459.2, -77.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D0B
+class = 2550237
+cell = 0xFEE301E2
+at = [36.4, -456.3, -77.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D0C
+class = 2550236
+cell = 0xFEE3026D
+at = [-48.9, -459.2, -77.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D0D
+class = 2550238
+cell = 0xFEE30126
+at = [14.1, -153.1, -87.74]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D0E
+class = 2550239
+cell = 0xFEE30152
+at = [15.4, -257.7, -87.74]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D0F
+class = 2550240
+cell = 0xFEE30171
+at = [34.8, -306.4, -87.70]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D10
+class = 2550241
+cell = 0xFEE301D1
+at = [-2.700, -372.800, -87.668]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D11
+class = 2550238
+cell = 0xFEE30288
+at = [38.4, -386.2, -77.74]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D12
+class = 2550242
+cell = 0xFEE30206
+at = [47.800, -458.900, -67.711]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D13
+class = 2550243
+cell = 0xFEE301D7
+at = [14.9, -438.0, -77.74]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Fiery Crypt, band 2
+guid = 0x7FEE3D14
+class = 2550242
+cell = 0xFEE3024E
+at = [-16.1, -458.7, -67.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,84 @@
+[[weenie]]
+class = 30304
+class_name = "bowrareblackcloudbow"
+type = "MissileLauncher"
+last_modified = "2022-03-06 02:38:19"
+
+[weenie.int]
+ItemType = 256
+EncumbranceVal = 900
+Mass = 140
+ValidLocations = 4194304
+ItemUseable = 1
+RareId = 243
+Value = 50000
+AccountRequirements = 1
+DamageType = 8
+DefaultCombatStyle = 16
+WeaponSkill = 47
+WeaponTime = 70
+AmmoType = 1
+CombatUse = 2
+ParentLocation = 2
+PlacementPosition = 3
+WeaponRange = 175
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 2800
+ItemMaxMana = 2800
+ItemDifficulty = 0
+HookPlacement = 103
+HookType = 2
+SlayerCreatureType = 31
+ImbuedEffect = 128
+ElementalDamageBonus = 16
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 8
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.0
+DamageVariance = 0.0
+MaximumVelocity = 50.0
+WeaponDefense = 1.18
+DefaultScale = 1.5
+WeaponOffense = 1.0
+DamageMod = 2.7
+SlayerDamageBonus = 1.2
+IgnoreShield = 1.0
+
+[weenie.string]
+Name = "Black Cloud Bow"
+ShortDesc = "Once every century the winds of the Great Ice Fields of Ispar undergo a sudden change in pattern. Violent storms will erupt upon the land, vastly changing the frozen landscape. It is only then that the fabled Black Isle of the Frozen Waste appears and it is the only on this isle that Black Ice may be harvested. Hard as stone and supple as wood, Black Ice is the choice building material for all sorts of magical weapons. It is quite rare to see Black Ice. Rarer still to see so much Black Ice used in one item."
+
+[weenie.did]
+Setup = 0x02001348
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000860
+Icon = 0x06005B7F
+PhysicsEffectTable = 0x3400002B
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4297 = 2.0
+4395 = 2.0
+4400 = 2.0
+4417 = 2.0
+4522 = 2.0
+4661 = 2.0
+4687 = 2.0

@@ -62,6 +62,7 @@ Name = "Fledgling Scraven (look 4)"
 [weenie.did]
 Setup = 0x0200B900
 MotionTable = 0x0900B900
+SoundTable = 0x2000B900
 CombatTable = 0x3000B900
 Icon = 0x0600B9FF
 

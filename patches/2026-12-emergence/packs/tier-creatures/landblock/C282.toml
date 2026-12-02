@@ -1,0 +1,71 @@
+[[placement]]
+# Farali Wasteland camp, band 3
+guid = 0x7C282D00
+class = 2510745
+cell = 0xC282002D
+at = [136.0, 99.9, 1.4537]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7C282D01
+class = 2510843
+cell = 0xC2820007
+at = [16.8, 158.7, 1.6015]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7C282D02
+class = 2510858
+cell = 0xC282000B
+at = [44.1, 54.9, 5.6188]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7C282D03
+class = 2510862
+cell = 0xC282001C
+at = [77.6, 73.5, 4.3192]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7C282D04
+class = 2510865
+cell = 0xC2820030
+at = [132.4, 169.3, 4.731]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 5
+guid = 0x7C282D05
+class = 2510970
+cell = 0xC2820008
+at = [0.7, 176.5, 4.0123]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 5
+guid = 0x7C282D06
+class = 2510968
+cell = 0xC282001D
+at = [94.0, 108.5, 4.5776]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Farali Wasteland camp, band 4
+guid = 0x7C282D07
+class = 2540661
+cell = 0xC2820040
+at = [177.4, 179.3, 1.8475]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

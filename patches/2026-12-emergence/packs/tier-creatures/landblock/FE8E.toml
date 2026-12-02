@@ -1,0 +1,35 @@
+[[placement]]
+# Vault Door, band 7
+guid = 0x7FE8ED00
+class = 2550002
+cell = 0xFE8E0105
+at = [76.2, 53.6, 29.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vault Door, band 7
+guid = 0x7FE8ED01
+class = 2550002
+cell = 0xFE8E0112
+at = [76.6, 16.0, 29.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vault Door, band 7
+guid = 0x7FE8ED02
+class = 2550002
+cell = 0xFE8E011C
+at = [156.0, 48.5, 29.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Vault Door, band 7
+guid = 0x7FE8ED03
+class = 2550002
+cell = 0xFE8E0114
+at = [156.6, 96.0, 29.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

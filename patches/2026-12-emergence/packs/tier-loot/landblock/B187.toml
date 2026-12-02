@@ -1,0 +1,8 @@
+[[placement]]
+# Burun camp, Tou-Tou Peninsula: band 4 chest, at its spawn point
+guid = 0x7B187B00
+class = 2610004
+cell = 0xB187003A
+at = [174.2, 33.7, 8.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,80 @@
+[[weenie]]
+class = 45439
+class_name = "ace45439-smite"
+type = "MeleeWeapon"
+last_modified = "2023-06-05 00:31:03"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 750
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+RareId = 282
+Value = 50000
+AccountRequirements = 1
+Damage = 72
+DamageType = 1
+DefaultCombatStyle = 2
+AttackType = 4
+WeaponSkill = 44
+WeaponTime = 50
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 400
+ItemCurMana = 3500
+ItemMaxMana = 3500
+ItemDifficulty = 0
+Version = 2
+HookType = 2
+ImbuedEffect = 8
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 3
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.05
+WeaponLength = 0.0
+DamageVariance = 0.4
+MaximumVelocity = 0.0
+WeaponDefense = 1.18
+DefaultScale = 1.1
+WeaponOffense = 1.18
+DamageMod = 1.0
+CriticalMultiplier = 3.0
+
+[weenie.string]
+Name = "Smite"
+LongDesc = "When Sir Borlac di Lotila led the knights of the Bull against the Souia-Vey warriors of Vessenjhe, he did so with an ancient weapon at his side - a weapon rumored to be carved from the very bones of the fabled Weyrava. The axe had known many names throughout the years, names both poetic and bloody. But those names were lost to Sir Borlac. He simply called it Smite, for that is what it did. Sir Borlac met the Vessenjhe on the plains of northwest of Gharu'n, and though he was well past the prime of his life at that time, he wielded Smite with a ferocity and skill envied by the younger and harder knights at his side, and single-handedly slew every last Vessenjhe himself... or so the tales say. "
+
+[weenie.did]
+Setup = 0x0200131A
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000860
+Icon = 0x06005BCD
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+3963 = 2.0
+3965 = 2.0
+4226 = 2.0
+4395 = 2.0
+4405 = 2.0
+4417 = 2.0
+4498 = 2.0
+4624 = 2.0
+4661 = 2.0
+4682 = 2.0
+4712 = 2.0

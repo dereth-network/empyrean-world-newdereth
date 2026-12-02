@@ -1,0 +1,8 @@
+[[placement]]
+# Dungeon 06EB, band 7
+guid = 0x7FEF9D00
+class = 2550285
+cell = 0xFEF90146
+at = [45.0, -57.86, -11.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,9 @@
+# Lane Q: quests and kill tasks.
+format_version = 1
+name = "tier-quests"
+version = "0.1.0"
+game = "ac1"
+license = "AGPL-3.0-only"
+authors = ["Dereth Network"]
+description = "AC2's quests adapted to AC1: kill tasks, collection and multi-step quests by level band."
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

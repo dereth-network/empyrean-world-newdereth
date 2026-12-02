@@ -1,0 +1,17 @@
+[[placement]]
+# Darkenfowl Pens: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FD0AB00
+class = 2610002
+cell = 0xFD0A01BF
+at = [-45.43, -97.6, -109.986]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FD0AB01
+class = 2610002
+cell = 0xFD0A01D7
+at = [115.946, -143.838, -90.915]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,26 @@
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B078D00
+class = 2520429
+cell = 0xB0780012
+at = [65.15, 40.35, 44.2601]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B078D01
+class = 2510461
+cell = 0xB078003B
+at = [188.2, 65.4, 21.9166]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tou-Tou Peninsula camp, band 3
+guid = 0x7B078D02
+class = 2520421
+cell = 0xB078003F
+at = [191.7, 151.9, 16.5833]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

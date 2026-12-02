@@ -1,0 +1,116 @@
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD00
+class = 2550646
+cell = 0xFD6C0155
+at = [-49.32, 617.47, -35.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD01
+class = 2550646
+cell = 0xFD6C01B4
+at = [-318.83, 352.91, -25.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD02
+class = 2550646
+cell = 0xFD6C0188
+at = [120.77, 289.71, -20.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD03
+class = 2550646
+cell = 0xFD6C016E
+at = [-113.59, 236.05, -5.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD04
+class = 2550646
+cell = 0xFD6C0124
+at = [-62.77, 412.83, -35.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD05
+class = 2550646
+cell = 0xFD6C0111
+at = [16.37, 132.5, 4.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD06
+class = 2550646
+cell = 0xFD6C0154
+at = [-215.44, 483.57, -35.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD07
+class = 2550647
+cell = 0xFD6C0198
+at = [-4.27, 271.2, -55.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD08
+class = 2550646
+cell = 0xFD6C01C2
+at = [-241.68, 234.63, -25.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD09
+class = 2550646
+cell = 0xFD6C0169
+at = [-211.970, 311.270, 14.537]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD0A
+class = 2550646
+cell = 0xFD6C011E
+at = [-5.17, 320.93, -5.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex, band 8
+guid = 0x7FD6CD0B
+class = 2550647
+cell = 0xFD6C010D
+at = [-144.45, 107.85, 4.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Xaopitil Complex boss, band 8
+guid = 0x7FD6CD0C
+class = 2550648
+cell = 0xFD6C0155
+at = [-49.32, 617.47, -35.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

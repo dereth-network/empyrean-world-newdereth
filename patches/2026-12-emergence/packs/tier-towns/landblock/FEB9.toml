@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal breach-1-out@04BB
+guid = 0x7FEB9A00
+class = 2700331
+cell = 0xFEB90100
+at = [18.6000, 17.2900, -81.5500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal breach-2-out@04BB
+guid = 0x7FEB9A01
+class = 2700331
+cell = 0xFEB90154
+at = [-206.3100, -246.2700, -137.7500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

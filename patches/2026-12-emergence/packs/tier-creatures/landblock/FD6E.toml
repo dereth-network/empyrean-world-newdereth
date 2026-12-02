@@ -1,0 +1,143 @@
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED00
+class = 2550652
+cell = 0xFD6E0179
+at = [-377.07, 26.45, 32.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED01
+class = 2550653
+cell = 0xFD6E0160
+at = [150.86, -109.77, 31.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED02
+class = 2550653
+cell = 0xFD6E0188
+at = [-9.13, 182.44, 53.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED03
+class = 2550653
+cell = 0xFD6E0183
+at = [-131.33, -184.07, 11.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED04
+class = 2550653
+cell = 0xFD6E0173
+at = [-214.23, 192.81, 11.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED05
+class = 2550654
+cell = 0xFD6E0144
+at = [-143.85, 4.14, 51.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED06
+class = 2550653
+cell = 0xFD6E0100
+at = [26.52, 19.78, 31.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED07
+class = 2550655
+cell = 0xFD6E013A
+at = [-34.09, -93.78, 50.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED08
+class = 2550653
+cell = 0xFD6E0169
+at = [-244.82, 41.32, 11.08]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED09
+class = 2550653
+cell = 0xFD6E0130
+at = [-105.58, 117.3, 30.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED0A
+class = 2550655
+cell = 0xFD6E0156
+at = [-132.16, -91.6, 31.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED0B
+class = 2550656
+cell = 0xFD6E0160
+at = [146.71, -112.57, 31.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED0C
+class = 2550656
+cell = 0xFD6E0188
+at = [-4.23, 182.44, 51.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED0D
+class = 2550657
+cell = 0xFD6E0183
+at = [-126.47, -183.4, 11.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels, band 7
+guid = 0x7FD6ED0E
+class = 2550658
+cell = 0xFD6E0173
+at = [-215.35, 187.93, 11.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Tunnels boss, band 7
+guid = 0x7FD6ED0F
+class = 2550659
+cell = 0xFD6E0179
+at = [-377.07, 26.45, 32.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

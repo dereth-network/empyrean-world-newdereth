@@ -1,0 +1,31 @@
+[[weenie]]
+class = 28942
+class_name = "scrollarcanumsalvagingother3"
+type = "Scroll"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 10
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Arcanum Enlightenment III"
+ShortDesc = "A scroll imbued with the power of the spell Scroll of Arcanum Enlightenment III."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600337D
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000DB4

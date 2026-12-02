@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal darkenfowl-pens@BF8B
+guid = 0x79F74A00
+class = 2700393
+cell = 0x9F740029
+at = [137.3200, 2.0300, 0.9740]
+rotation = [0.965926, 0.000000, 0.000000, -0.258819]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

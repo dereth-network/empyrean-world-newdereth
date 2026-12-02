@@ -1,0 +1,44 @@
+[[placement]]
+# Ariaki River Basin camp, band 2
+guid = 0x79A79D00
+class = 2510332
+cell = 0x9A790017
+at = [58.6, 151.5, 15.5098]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 2
+guid = 0x79A79D01
+class = 2510288
+cell = 0x9A790014
+at = [60.1, 90.2, 12.903]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x79A79D02
+class = 2510465
+cell = 0x9A790026
+at = [106.4, 121.5, 14.0477]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x79A79D03
+class = 2510598
+cell = 0x9A790035
+at = [145.7, 110.1, 14.3451]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Ariaki River Basin camp, band 3
+guid = 0x79A79D04
+class = 2510375
+cell = 0x9A790036
+at = [153.4, 143.0, 14.3813]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,134 @@
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD00
+class = 2550474
+cell = 0xFD3C0178
+at = [137.31, -15.9, -94.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD01
+class = 2550475
+cell = 0xFD3C0154
+at = [-10.33, -51.46, -113.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD02
+class = 2550475
+cell = 0xFD3C0128
+at = [78.41, 37.36, -85.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD03
+class = 2550475
+cell = 0xFD3C0125
+at = [32.41, -42.31, -94.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD04
+class = 2550475
+cell = 0xFD3C015E
+at = [-0.14, 12.32, -107.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD05
+class = 2550475
+cell = 0xFD3C01B4
+at = [57.92, -32.83, -113.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD06
+class = 2550475
+cell = 0xFD3C0136
+at = [78.19, -12.55, -94.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD07
+class = 2550475
+cell = 0xFD3C0100
+at = [17.97, -4.83, -69.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD08
+class = 2550475
+cell = 0xFD3C012F
+at = [33.58, 56.86, -84.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD09
+class = 2550475
+cell = 0xFD3C010B
+at = [41.87, 20.0, -94.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD0A
+class = 2550475
+cell = 0xFD3C014D
+at = [10.38, -69.33, -103.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD0B
+class = 2550475
+cell = 0xFD3C0126
+at = [23.59, -9.41, -98.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD0C
+class = 2550475
+cell = 0xFD3C0104
+at = [-3.79, 39.24, -75.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD0D
+class = 2550475
+cell = 0xFD3C01B5
+at = [-9.14, -16.34, -113.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Banderling Delve, band 5
+guid = 0x7FD3CD0E
+class = 2550476
+cell = 0xFD3C01B6
+at = [25.51, -32.83, -113.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal bi-concealed-portal@E58E
+guid = 0x7BF76A00
+class = 2700572
+cell = 0xBF76001C
+at = [92.1400, 77.6900, 54.7420]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

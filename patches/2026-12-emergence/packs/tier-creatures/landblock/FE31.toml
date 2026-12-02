@@ -1,0 +1,116 @@
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D00
+class = 2540848
+cell = 0xFE310126
+at = [-46.3, 145.1, -109.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D01
+class = 2540848
+cell = 0xFE310129
+at = [-30.900, 9.600, -107.782]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D02
+class = 2540848
+cell = 0xFE31012A
+at = [-69.300, 70.400, -117.320]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D03
+class = 2540848
+cell = 0xFE310105
+at = [-20.400, 270.800, -157.389]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D04
+class = 2540848
+cell = 0xFE310112
+at = [-140.800, 59.300, -167.572]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D05
+class = 2540848
+cell = 0xFE31012A
+at = [-93.3, 23.1, -150.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D06
+class = 2540848
+cell = 0xFE31010F
+at = [-141.1, 98.7, -167.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D07
+class = 2540849
+cell = 0xFE310129
+at = [-17.6, -6.4, -107.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D08
+class = 2540849
+cell = 0xFE310123
+at = [-18.300, 165.700, -107.427]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D09
+class = 2540849
+cell = 0xFE31011A
+at = [-63.7, 87.8, -117.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D0A
+class = 2540850
+cell = 0xFE310105
+at = [-20.3, 247.7, -157.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon, band 3
+guid = 0x7FE31D0B
+class = 2540851
+cell = 0xFE310113
+at = [-132.368, 70.468, -168.563]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches Vault Dungeon boss, band 3
+guid = 0x7FE31D0C
+class = 2540852
+cell = 0xFE310105
+at = [-20.400, 270.800, -157.389]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -3,6 +3,6 @@
 guid = 0x75F96800
 class = 2103022
 cell = 0x5F96000B
-at = [47.2, 64.4, 46.55]
+at = [47.2, 64.4, 45.762]
 rotation = [1.0, 0.0, 0.0, 0.0]
 prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence" }

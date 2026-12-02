@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-inquisitor-exit@07BA
+guid = 0x7FD0DA00
+class = 2700383
+cell = 0xFD0D0100
+at = [18.0700, 2.4500, 69.2200]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal inquisitor-trap-door@07BA
+guid = 0x7FD0DA01
+class = 2700426
+cell = 0xFD0D0100
+at = [12.0700, 2.4500, 69.2200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal inquisitor-basement-exit@07BA
+guid = 0x7FD0DA02
+class = 2700383
+cell = 0xFD0D014C
+at = [18.0300, 6.1600, 45.2200]
+rotation = [-1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,80 @@
+[[placement]]
+# Knorr loop, Yaosenji to Caerlin Skyport
+guid = 0x79044A00
+class = 2710016
+cell = 0x9044001F
+at = [79.1958, 164.6366, 22.5480]
+rotation = [0.128532, 0.000000, 0.000000, -0.991705]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Knorr loop, Yaosenji to The Aerie
+guid = 0x79044A01
+class = 2710019
+cell = 0x9044001F
+at = [73.4236, 160.8881, 22.5480]
+rotation = [0.432326, 0.000000, 0.000000, -0.901718]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Garet the Weaponsmith, Yaosenji
+guid = 0x79044A02
+class = 2720112
+cell = 0x90440018
+at = [53.2500, 179.2500, 23.1600]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hanna the Bowyer, Yaosenji
+guid = 0x79044A03
+class = 2720113
+cell = 0x90440010
+at = [32.2500, 168.2500, 22.5650]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Mira the Jeweler, Yaosenji
+guid = 0x79044A04
+class = 2720118
+cell = 0x9044000D
+at = [42.2500, 117.2500, 4.8000]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Mira Ironwood, Yaosenji
+guid = 0x79044A05
+class = 2730024
+cell = 0x90440016
+at = [64.2500, 125.2500, 4.8000]
+rotation = [1.000000, 0.000000, 0.000000, -0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Edric Mossgrave, Yaosenji
+guid = 0x79044A06
+class = 2730025
+cell = 0x90440028
+at = [111.2500, 188.2500, 22.5710]
+rotation = [0.195090, 0.000000, 0.000000, -0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Fara the Provisioner, Yaosenji
+guid = 0x79044A07
+class = 2720111
+cell = 0x90440027
+at = [96.0000, 154.0000, 25.1000]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved into its town by its life stone, owner #1507" }
+
+[[placement]]
+# Ilse the Healer, Yaosenji
+guid = 0x79044A08
+class = 2720114
+cell = 0x9044001F
+at = [94.9340, 159.3580, 24.1350]
+rotation = [0.555570, 0.000000, 0.000000, 0.831470]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved into its town by its life stone, owner #1507" }

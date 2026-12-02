@@ -1,0 +1,98 @@
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D00
+class = 2540891
+cell = 0xFE460129
+at = [89.0, -23.0, -22.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D01
+class = 2500117
+cell = 0xFE460151
+at = [56.1, -19.1, -22.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D02
+class = 2540891
+cell = 0xFE460174
+at = [41.0, -46.0, -22.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D03
+class = 2540891
+cell = 0xFE46017A
+at = [-5.0, -23.0, -25.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D04
+class = 2540891
+cell = 0xFE460179
+at = [-23.8, 17.5, -31.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D05
+class = 2540891
+cell = 0xFE460183
+at = [-22.0, -60.0, -31.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D06
+class = 2540892
+cell = 0xFE46026D
+at = [-117.300, -7.600, -67.240]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D07
+class = 2540891
+cell = 0xFE460228
+at = [-112.0, -57.0, -53.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D08
+class = 2540893
+cell = 0xFE46023B
+at = [-120.6, 39.0, -67.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon, band 2
+guid = 0x7FE46D09
+class = 2540894
+cell = 0xFE46020A
+at = [-156.5, 64.0, -61.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mad Crone Vault Dungeon boss, band 2
+guid = 0x7FE46D0A
+class = 2540895
+cell = 0xFE46020A
+at = [-156.5, 64.0, -61.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

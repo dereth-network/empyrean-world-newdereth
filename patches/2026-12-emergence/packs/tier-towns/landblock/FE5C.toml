@@ -1,0 +1,72 @@
+[[placement]]
+# AC2 portal rift-0105@037D
+guid = 0x7FE5CA00
+class = 2700536
+cell = 0xFE5C0105
+at = [-7.6800, 47.6100, -67.7500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0118@037D
+guid = 0x7FE5CA01
+class = 2700537
+cell = 0xFE5C0118
+at = [144.6900, 206.5000, -57.9200]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal way-out-0135@037D
+guid = 0x7FE5CA02
+class = 2700069
+cell = 0xFE5C0135
+at = [51.4900, -83.9700, -79.4500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0165@037D
+guid = 0x7FE5CA03
+class = 2700538
+cell = 0xFE5C0165
+at = [325.5600, 415.5600, -48.0100]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal way-out-016b@037D
+guid = 0x7FE5CA04
+class = 2700069
+cell = 0xFE5C016B
+at = [219.4200, 618.9300, -47.0000]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0209@037D
+guid = 0x7FE5CA05
+class = 2700539
+cell = 0xFE5C0209
+at = [199.7000, 618.1000, -46.9300]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-0228@037D
+guid = 0x7FE5CA06
+class = 2700540
+cell = 0xFE5C0228
+at = [236.6000, 317.4600, -56.8000]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal rift-022a@037D
+guid = 0x7FE5CA07
+class = 2700541
+cell = 0xFE5C022A
+at = [92.4000, 94.7900, -71.5900]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

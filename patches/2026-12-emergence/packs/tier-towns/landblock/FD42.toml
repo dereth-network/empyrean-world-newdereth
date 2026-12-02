@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal cerulean-exit@08C6
+guid = 0x7FD42A00
+class = 2700494
+cell = 0xFD420100
+at = [18.5400, 15.9700, 30.2100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

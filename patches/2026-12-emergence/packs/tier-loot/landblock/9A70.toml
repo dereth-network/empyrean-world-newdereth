@@ -1,0 +1,8 @@
+[[placement]]
+# Skeleton camp, Kydi Delta: band 4 chest, at its spawn point
+guid = 0x79A70B00
+class = 2610004
+cell = 0x9A700038
+at = [167.8667, 175.8667, 134.4]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

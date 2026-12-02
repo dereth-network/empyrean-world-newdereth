@@ -1,0 +1,89 @@
+[[placement]]
+# The Aerie: Commander Halvard
+guid = 0x79A41C00
+class = 2870000
+cell = 0x9A410022
+at = [109.2500, 43.2500, 122.8230]
+rotation = [0.994791, 0.000000, 0.000000, -0.101932]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Serrin Ashby
+guid = 0x79A41C01
+class = 2880000
+cell = 0x9A410023
+at = [109.2500, 53.2500, 122.8270]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Bryn Holloway
+guid = 0x79A41C02
+class = 2870001
+cell = 0x9A410023
+at = [111.2500, 66.2500, 122.8270]
+rotation = [0.980785, 0.000000, 0.000000, 0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Rook Callan
+guid = 0x79A41C03
+class = 2880001
+cell = 0x9A41001B
+at = [92.2500, 51.2500, 122.8270]
+rotation = [0.923880, 0.000000, 0.000000, 0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Tamsin Kell
+guid = 0x79A41C04
+class = 2870010
+cell = 0x9A410033
+at = [146.2500, 50.2500, 117.6140]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Odile Marsh
+guid = 0x79A41C05
+class = 2880010
+cell = 0x9A41002B
+at = [127.2500, 61.2500, 122.8270]
+rotation = [0.968854, 0.000000, 0.000000, -0.247634]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Warden Osric
+guid = 0x79A41C06
+class = 2870020
+cell = 0x9A410023
+at = [101.2500, 49.2500, 122.8270]
+rotation = [0.968854, 0.000000, 0.000000, 0.247634]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Captain Vey
+guid = 0x79A41C07
+class = 2880020
+cell = 0x9A41002A
+at = [127.2500, 29.2500, 122.3550]
+rotation = [0.717527, 0.000000, 0.000000, 0.696531]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# The Aerie: Line Stone 2 (The Desolation Line)
+guid = 0x79A41C08
+class = 2880211
+cell = 0x9A410008
+at = [12.0, 185.885, 15.236]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Aerie: Marshal Ingrid
+guid = 0x79A41C09
+class = 2870030
+cell = 0x9A41002A
+at = [128.2500, 44.2500, 123.3270]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

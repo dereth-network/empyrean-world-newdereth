@@ -1,0 +1,36 @@
+[[placement]]
+# AC2 portal s-1@DE95
+guid = 0x7B97CA00
+class = 2700350
+cell = 0xB97C002F
+at = [135.4490, 149.9110, 9.9460]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-5@DE95
+guid = 0x7B97CA01
+class = 2700351
+cell = 0xB97C0016
+at = [67.5350, 125.1780, 92.4680]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: stands on the floor AC2 stands it on, owner #1515" }
+
+[[placement]]
+# AC2 portal s-2@DE95
+guid = 0x7B97CA02
+class = 2700352
+cell = 0xB97C001B
+at = [90.3428, 56.4038, 10.5090]
+rotation = [0.965900, 0.000000, 0.000000, -0.258800]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-4@DE95
+guid = 0x7B97CA03
+class = 2700353
+cell = 0xB97C0006
+at = [20.1193, 141.2623, 14.3250]
+rotation = [0.382700, 0.000000, 0.000000, 0.923900]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

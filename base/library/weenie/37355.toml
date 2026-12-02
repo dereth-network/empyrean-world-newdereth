@@ -1,0 +1,32 @@
+[[weenie]]
+class = 37355
+class_name = "ace37355-inkofobjectification"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 30
+MaxStackSize = 1000
+StackSize = 1
+StackUnitEncumbrance = 30
+StackUnitValue = 30000
+ItemUseable = 1
+Value = 30000
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+
+[weenie.string]
+Name = "Ink of Objectification"
+PluralName = "Inks of Objectification"
+
+[weenie.did]
+Setup = 0x020000AA
+SoundTable = 0x20000014
+Icon = 0x0600690C
+PhysicsEffectTable = 0x3400002B

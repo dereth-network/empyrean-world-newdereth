@@ -1,0 +1,59 @@
+[[weenie]]
+class = 2510623
+class_name = "ndc-gen-2510623"
+type = "Generic"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+MaxGeneratedObjects = 3
+InitGeneratedObjects = 3
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = true
+Visibility = true
+
+[weenie.float]
+RegenerationInterval = 240.0
+GeneratorRadius = 17.0
+
+[weenie.string]
+Name = "Carenzi Camp"
+
+[weenie.did]
+Setup = 0x0200026B
+Icon = 0x06001066
+
+[[weenie.generator]]
+probability = 0.3333
+weenie_class_id = 2519036
+delay = 240.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 0.6667
+weenie_class_id = 2519037
+delay = 240.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0
+
+[[weenie.generator]]
+probability = 1.0
+weenie_class_id = 2519369
+delay = 240.0
+init_create = 1
+max_create = 1
+when_create = 1
+where_create = 2
+stack_size = -1
+angles_w = 1.0

@@ -1,0 +1,80 @@
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD00
+class = 2550660
+cell = 0xFD6F014F
+at = [-62.18, -84.3, 49.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD01
+class = 2550660
+cell = 0xFD6F0143
+at = [-104.79, 116.24, 30.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD02
+class = 2550661
+cell = 0xFD6F0132
+at = [124.29, -83.62, 51.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD03
+class = 2550661
+cell = 0xFD6F0100
+at = [29.25, 23.47, 31.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD04
+class = 2550661
+cell = 0xFD6F0138
+at = [-234.91, 143.23, 51.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD05
+class = 2550661
+cell = 0xFD6F0157
+at = [-144.29, 13.25, 51.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD06
+class = 2550662
+cell = 0xFD6F0170
+at = [-152.35, -72.32, 30.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery, band 7
+guid = 0x7FD6FD07
+class = 2550661
+cell = 0xFD6F010C
+at = [-44.09, 61.41, 51.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Olthoi Nursery boss, band 7
+guid = 0x7FD6FD08
+class = 2550659
+cell = 0xFD6F0138
+at = [-234.91, 143.23, 51.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

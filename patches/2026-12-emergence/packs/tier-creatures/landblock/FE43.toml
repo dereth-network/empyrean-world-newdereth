@@ -1,0 +1,44 @@
+[[placement]]
+# Cobalt Sweeps Vault Dungeon, band 2
+guid = 0x7FE43D00
+class = 2540886
+cell = 0xFE430105
+at = [7.800, 23.200, -18.703]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps Vault Dungeon, band 2
+guid = 0x7FE43D01
+class = 2540887
+cell = 0xFE430120
+at = [-29.6, -0.8, -28.47]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps Vault Dungeon, band 2
+guid = 0x7FE43D02
+class = 2540888
+cell = 0xFE43012E
+at = [8.0, 24.7, -14.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps Vault Dungeon, band 2
+guid = 0x7FE43D03
+class = 2540881
+cell = 0xFE43011F
+at = [51.2, 50.4, -28.47]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Cobalt Sweeps Vault Dungeon boss, band 2
+guid = 0x7FE43D04
+class = 2540889
+cell = 0xFE43011F
+at = [51.2, 50.4, -28.47]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

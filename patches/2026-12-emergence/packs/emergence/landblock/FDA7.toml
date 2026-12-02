@@ -1,0 +1,8 @@
+[[placement]]
+# Cragstone Provisioner
+guid = 0x7FDA7800
+class = 2013262
+cell = 0xFDA70100
+at = [20.0000, 20.2000, 29.2100]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: keeps its shop, owner #1517" }

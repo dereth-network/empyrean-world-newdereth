@@ -1,0 +1,54 @@
+[[placement]]
+# AC2 portal bell-tower-exit@0384
+guid = 0x7FE5FA00
+class = 2700554
+cell = 0xFE5F0290
+at = [-16.0700, 62.6000, 7.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal bell-tower-to-lair-a@0384
+guid = 0x7FE5FA01
+class = 2700555
+cell = 0xFE5F01D4
+at = [115.8900, 127.6000, 7.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal bell-tower-to-lair-b@0384
+guid = 0x7FE5FA02
+class = 2700556
+cell = 0xFE5F01D2
+at = [124.8900, 127.7300, 7.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal bell-tower-crypt-a@0384
+guid = 0x7FE5FA03
+class = 2700557
+cell = 0xFE5F02AB
+at = [30.9900, -58.3500, -67.7500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal bell-tower-crypt-b@0384
+guid = 0x7FE5FA04
+class = 2700557
+cell = 0xFE5F011D
+at = [30.9900, 23.1600, -67.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal bell-tower-crypt-exit@0384
+guid = 0x7FE5FA05
+class = 2700554
+cell = 0xFE5F028E
+at = [60.0900, 32.1500, -25.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

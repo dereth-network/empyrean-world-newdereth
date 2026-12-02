@@ -1,0 +1,45 @@
+[[placement]]
+# Marro the Bowyer, Molwirth
+guid = 0x76B79A00
+class = 2720069
+cell = 0x6B790002
+at = [22.0040, 35.3200, 101.7830]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Nessa the Healer, Molwirth
+guid = 0x76B79A01
+class = 2720070
+cell = 0x6B790001
+at = [18.0040, 11.3200, 101.4850]
+rotation = [0.137466, 0.000000, 0.000000, -0.990506]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Orvin the Archmage, Molwirth
+guid = 0x76B79A02
+class = 2720071
+cell = 0x6B790012
+at = [58.0040, 42.3200, 77.5460]
+rotation = [0.980785, 0.000000, 0.000000, 0.195090]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Petra the Tailor, Molwirth
+guid = 0x76B79A03
+class = 2720072
+cell = 0x6B790001
+at = [5.0040, 23.3200, 102.6120]
+rotation = [0.000000, 0.000000, 0.000000, -1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Quill the Armorer, Molwirth
+guid = 0x76B79A04
+class = 2720073
+cell = 0x6B790003
+at = [4.0040, 70.3200, 104.7500]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

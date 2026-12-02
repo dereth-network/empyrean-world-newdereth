@@ -1,0 +1,17 @@
+[[placement]]
+# Sluice Gates, band 6
+guid = 0x7FD19D00
+class = 2550375
+cell = 0xFD19010A
+at = [36.490, 16.098, 29.337]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sluice Gates boss, band 6
+guid = 0x7FD19D01
+class = 2550376
+cell = 0xFD19010A
+at = [36.490, 16.098, 29.337]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

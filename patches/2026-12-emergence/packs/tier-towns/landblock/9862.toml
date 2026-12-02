@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal atl-bridge-across@B675
+guid = 0x79862A00
+class = 2700603
+cell = 0x98620012
+at = [60.4300, 37.2800, 244.8280]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal atl-way-down@B776
+guid = 0x79862A01
+class = 2700594
+cell = 0x98620034
+at = [147.4500, 79.2900, 266.9870]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

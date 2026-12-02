@@ -1,0 +1,71 @@
+[[placement]]
+# AC2 portal d-trait@5766
+guid = 0x74955A00
+class = 2700372
+cell = 0x49550002
+at = [2.1000, 27.9500, 119.5500]
+rotation = [0.737300, 0.000000, 0.000000, -0.675600]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal ondekodo-armor-door@5766
+guid = 0x74955A01
+class = 2700669
+cell = 0x4955000E
+at = [28.4100, 137.5300, 119.5500]
+rotation = [0.675590, 0.000000, 0.000000, 0.737277]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal ondekodo-weapon-door@5866
+guid = 0x74955A02
+class = 2700671
+cell = 0x4955001C
+at = [89.7100, 80.9100, 109.5550]
+rotation = [0.675591, 0.000000, 0.000000, 0.737277]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Varn the Provisioner, Ondekodo
+guid = 0x74955A03
+class = 2720024
+cell = 0x49550008
+at = [23.2500, 188.2500, 113.7640]
+rotation = [0.994401, 0.000000, 0.000000, -0.105668]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Yorick the Bowyer, Ondekodo
+guid = 0x74955A05
+class = 2720026
+cell = 0x4955000C
+at = [47.2500, 95.2500, 119.7070]
+rotation = [0.195090, 0.000000, 0.000000, 0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Zana the Healer, Ondekodo
+guid = 0x74955A06
+class = 2720027
+cell = 0x49550010
+at = [46.2500, 188.2500, 114.3470]
+rotation = [0.959274, 0.000000, 0.000000, 0.282478]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Abran the Archmage, Ondekodo
+guid = 0x74955A07
+class = 2720028
+cell = 0x49550015
+at = [54.2500, 119.2500, 119.5500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Brisa the Tailor, Ondekodo
+guid = 0x74955A08
+class = 2720029
+cell = 0x49550016
+at = [54.2500, 143.2500, 119.5320]
+rotation = [0.382683, 0.000000, 0.000000, -0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

@@ -1,0 +1,143 @@
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D00
+class = 2550515
+cell = 0xFD530104
+at = [17.253, 4.239, -35.603]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D01
+class = 2550515
+cell = 0xFD53010C
+at = [12.422, 74.470, -40.470]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D02
+class = 2550515
+cell = 0xFD530114
+at = [-59.660, 23.747, -15.424]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D03
+class = 2550515
+cell = 0xFD53011C
+at = [107.340, -36.253, -36.622]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D04
+class = 2550515
+cell = 0xFD530170
+at = [-44.160, 143.747, -15.602]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D05
+class = 2550515
+cell = 0xFD53012C
+at = [135.194, 191.148, -35.842]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D06
+class = 2550515
+cell = 0xFD530134
+at = [-92.660, 63.747, 43.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D07
+class = 2550515
+cell = 0xFD53013C
+at = [-52.660, 63.747, 43.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D08
+class = 2550515
+cell = 0xFD530144
+at = [67.340, 163.747, 23.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D09
+class = 2550515
+cell = 0xFD53014C
+at = [147.340, 3.747, 23.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D0A
+class = 2550515
+cell = 0xFD530154
+at = [107.340, -36.253, 23.378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D0B
+class = 2550515
+cell = 0xFD53015C
+at = [-2.660, -36.253, -16.062]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D0C
+class = 2550515
+cell = 0xFD530164
+at = [-22.660, -16.253, -16.062]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D0D
+class = 2550515
+cell = 0xFD53016C
+at = [-2.660, 163.747, -16.062]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile, band 5
+guid = 0x7FD53D0E
+class = 2550515
+cell = 0xFD530174
+at = [-3.994, 25.072, -35.452]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shaper's Iron Stockpile boss, band 5
+guid = 0x7FD53D0F
+class = 2560104
+cell = 0xFD53012C
+at = [135.194, 191.148, -35.842]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

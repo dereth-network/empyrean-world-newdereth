@@ -1,0 +1,33 @@
+[[weenie]]
+class = 41403
+class_name = "ace41403-jewelerssawframe"
+type = "Stackable"
+last_modified = "2021-11-01 00:00:00"
+
+[weenie.int]
+ItemType = 67108864
+EncumbranceVal = 150
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 150
+StackUnitValue = 10
+ItemUseable = 1
+Value = 10
+PhysicsState = 1044
+HookType = 9
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.2
+
+[weenie.string]
+Name = "Jeweler's Saw Frame"
+
+[weenie.did]
+Setup = 0x0200090E
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+Icon = 0x06006A9E
+PhysicsEffectTable = 0x3400002B

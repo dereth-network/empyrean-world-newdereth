@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal linvak-tukal-curiosity-exit@FAFA
+guid = 0x7FD96A00
+class = 2700688
+cell = 0xFD960100
+at = [18.8500, 28.1500, -68.4600]
+rotation = [-0.173637, 0.000000, 0.000000, 0.984746]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where the recorded room of its shape and town has it, owner #1531" }
+
+[[placement]]
+# Hollin the Archmage, Linvak Tukal
+guid = 0x7FD96A01
+class = 2720036
+cell = 0xFD960100
+at = [25.0000, 26.5000, -68.4720]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

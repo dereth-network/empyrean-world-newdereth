@@ -1,0 +1,71 @@
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D00
+class = 2510199
+cell = 0x74780018
+at = [60.1667, 191.4667, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D01
+class = 2510200
+cell = 0x7478001E
+at = [72.3, 142.9, 5.322]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D02
+class = 2510202
+cell = 0x7478001C
+at = [81.05, 95.55, 0.5]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D03
+class = 2510203
+cell = 0x74780028
+at = [100.9, 170.0, 10.1057]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D04
+class = 2500043
+cell = 0x74780025
+at = [107.0, 101.3, 2.5225]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D05
+class = 2510205
+cell = 0x74780035
+at = [159.55, 96.35, 14.6554]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D06
+class = 2510206
+cell = 0x74780033
+at = [165.5, 57.3667, 3.0403]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Prosper Marches camp, band 5
+guid = 0x77478D07
+class = 2510207
+cell = 0x7478003F
+at = [181.5, 146.4, 20.7619]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

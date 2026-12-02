@@ -1,0 +1,31 @@
+[[weenie]]
+class = 631
+class_name = "healingkitexcellent"
+type = "Healer"
+
+[weenie.int]
+ItemType = 128
+EncumbranceVal = 50
+Mass = 25
+ValidLocations = 0
+ItemUseable = 2228232
+Value = 500
+BoosterEnum = 2
+BoostValue = 10
+MaxStructure = 35
+Structure = 35
+PhysicsState = 1044
+TargetType = 16
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+HealkitMod = 1.5
+
+[weenie.string]
+Name = "Excellent Healing Kit"
+
+[weenie.did]
+Setup = 0x020002FA
+Icon = 0x060032F2

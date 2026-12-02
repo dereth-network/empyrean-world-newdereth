@@ -1,0 +1,35 @@
+[[placement]]
+# AC2 portal hakata-armor-door@DF8A
+guid = 0x7BA73A00
+class = 2700683
+cell = 0xBA730014
+at = [69.4400, 77.5000, 47.5500]
+rotation = [0.544639, 0.000000, 0.000000, 0.838671]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal hakata-trait-door@DF8A
+guid = 0x7BA73A01
+class = 2700684
+cell = 0xBA73000C
+at = [43.8500, 76.2500, 46.9850]
+rotation = [0.999048, 0.000000, 0.000000, 0.043620]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal hakata-weapon-door@DF8A
+guid = 0x7BA73A02
+class = 2700685
+cell = 0xBA730004
+at = [11.9600, 86.3400, 46.5520]
+rotation = [0.887011, 0.000000, 0.000000, -0.461749]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Edric the Bowyer, Hakata
+guid = 0x7BA73A03
+class = 2720193
+cell = 0xBA73003E
+at = [170.8780, 123.4770, 67.5260]
+rotation = [0.892226, 0.000000, 0.000000, -0.451589]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }

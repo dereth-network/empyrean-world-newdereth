@@ -3,6 +3,6 @@ title = "Emergence"
 date = "2026-12-01"
 after = ""
 # The prototype of New Dereth's first day, over the base's land and library: its people, camps, quests,
-# portals, dungeons and starts.
-packs = ["emergence"]
+# portals, dungeons and starts; and New Dereth's levels 1 to 275, one pack a lane (NOTES.md).
+packs = ["emergence", "tier-towns", "tier-creatures", "tier-loot", "tier-quests"]
 status = "written"

@@ -1,0 +1,33 @@
+[[weenie]]
+class = 2700341
+class_name = "ndtportal2700341"
+type = "Portal"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 65536
+ItemUseable = 32
+PhysicsState = 3084
+PortalBitmask = 1
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+LightsStatus = true
+
+[weenie.float]
+UseRadius = -0.1
+
+[weenie.string]
+Name = "Portal to Tou-Tou Lighthouse"
+
+[weenie.did]
+Setup = 0x020001B3
+MotionTable = 0x09000003
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0xB97C002C, at = [126.170, 81.570, 7.225], rotation = [1.000000, 0.000000, 0.000000, -0.000000] }

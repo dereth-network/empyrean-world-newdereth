@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal eh-quick-exit@03D8
+guid = 0x7FE67A00
+class = 2700068
+cell = 0xFE670227
+at = [-14.2671, -46.0756, -58.3285]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal eh-portal-up@03D8
+guid = 0x7FE67A01
+class = 2700706
+cell = 0xFE670223
+at = [3.9674, 8.9577, -5.4452]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

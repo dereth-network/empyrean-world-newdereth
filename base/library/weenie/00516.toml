@@ -1,0 +1,30 @@
+[[weenie]]
+class = 516
+class_name = "lockpickpeer"
+type = "Lockpick"
+
+[weenie.int]
+ItemType = 16384
+EncumbranceVal = 50
+ItemUseable = 2097160
+Value = 3000
+LockpickMod = 20
+MaxStructure = 50
+Structure = 50
+PhysicsState = 1044
+TargetType = 640
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 2.0
+LockpickMod = 1.0
+
+[weenie.string]
+Name = "Peerless Lockpick"
+Use = "Use this item on a locked door or chest to pick the lock."
+
+[weenie.did]
+Setup = 0x02000166
+Icon = 0x06001D6B

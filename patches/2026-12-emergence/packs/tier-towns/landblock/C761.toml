@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 life stone s-1
+guid = 0x7C761A00
+class = 509
+cell = 0xC761003C
+at = [177.7780, 86.1460, 109.5550]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-2@EF74
+guid = 0x7C761A01
+class = 2700364
+cell = 0xC7610039
+at = [173.3528, 5.5795, 102.5550]
+rotation = [0.707100, 0.000000, 0.000000, 0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

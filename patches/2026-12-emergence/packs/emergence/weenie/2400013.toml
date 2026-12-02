@@ -62,6 +62,7 @@ Name = "Fledgling Beetle (look 7)"
 [weenie.did]
 Setup = 0x0200B100
 MotionTable = 0x0900B100
+SoundTable = 0x2000B100
 CombatTable = 0x3000B100
 Icon = 0x0600B1FF
 

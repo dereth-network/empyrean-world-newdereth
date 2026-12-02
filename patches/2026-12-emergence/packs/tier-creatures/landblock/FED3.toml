@@ -1,0 +1,107 @@
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D00
+class = 2550192
+cell = 0xFED30300
+at = [182.019, 134.405, -47.898]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D01
+class = 2550193
+cell = 0xFED301AC
+at = [293.0, 165.0, -32.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D02
+class = 2550194
+cell = 0xFED301B2
+at = [328.4, 117.4, -32.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D03
+class = 2550194
+cell = 0xFED30272
+at = [365.0, 134.0, -42.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D04
+class = 2550193
+cell = 0xFED301B3
+at = [329.0, 194.0, -32.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D05
+class = 2550195
+cell = 0xFED301A4
+at = [249.1, 134.4, -35.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D06
+class = 2550196
+cell = 0xFED301B0
+at = [316.5, 122.5, -32.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D07
+class = 2550197
+cell = 0xFED301A8
+at = [273.1, 181.5, -32.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D08
+class = 2550198
+cell = 0xFED301C7
+at = [356.2, 150.4, -42.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D09
+class = 2550199
+cell = 0xFED3027F
+at = [442.8, 117.1, -52.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory, band 4
+guid = 0x7FED3D0A
+class = 2550200
+cell = 0xFED3029B
+at = [482.1, 118.1, -52.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Omishan Armory boss, band 4
+guid = 0x7FED3D0B
+class = 2550201
+cell = 0xFED3029B
+at = [482.1, 118.1, -52.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

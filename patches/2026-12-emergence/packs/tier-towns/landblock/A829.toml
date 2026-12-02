@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal estate-quartus@CA32
+guid = 0x7A829A00
+class = 2700447
+cell = 0xA8290030
+at = [133.9100, 176.5600, 6.6180]
+rotation = [0.965926, 0.000000, 0.000000, -0.258819]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-quartus@CA32
+guid = 0x7A829A01
+class = 2700662
+cell = 0xA8290030
+at = [132.9100, 178.5600, 6.6250]
+rotation = [0.965926, 0.000000, 0.000000, -0.258819]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

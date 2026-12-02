@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal ghost-mines@C985
+guid = 0x7A76FA00
+class = 2700534
+cell = 0xA76F0031
+at = [160.5500, 0.2800, 85.2250]
+rotation = [-0.250380, 0.000000, 0.000000, 0.968148]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

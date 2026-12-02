@@ -1,0 +1,104 @@
+[[weenie]]
+class = 2519046
+class_name = "ndc-knight-doppelganger-b7-46"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 59
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 130
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 125000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 26.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.0
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.0
+ResistCold = 1.0
+ResistAcid = 1.0
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Knight Doppelganger"
+
+[weenie.did]
+Setup = 0x0200004E
+MotionTable = 0x090000C5
+SoundTable = 0x20000085
+CombatTable = 0x30000000
+PaletteBase = 0x0400007E
+Icon = 0x06001036
+PhysicsEffectTable = 0x34000095
+DeathTreasureType = 0x00000A2F
+
+[weenie.attribute]
+Strength = { init_level = 230 }
+Endurance = { init_level = 250 }
+Quickness = { init_level = 210 }
+Coordination = { init_level = 200 }
+Focus = { init_level = 175 }
+Self = { init_level = 175 }
+
+[weenie.vital]
+MaxHealth = { init_level = 490, current_level = 615 }
+MaxStamina = { init_level = 490, current_level = 740 }
+MaxMana = { init_level = 200, current_level = 375 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 305 }
+MissileDefense = { sac = 3, init_level = 400 }
+MagicDefense = { sac = 3, init_level = 265 }
+Run = { sac = 3, init_level = 110 }
+UnarmedCombat = { sac = 3, init_level = 290 }
+HeavyWeapons = { sac = 3, init_level = 290 }
+LightWeapons = { sac = 3, init_level = 290 }
+FinesseWeapons = { sac = 3, init_level = 290 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 370, armor_vs_slash = 370, armor_vs_pierce = 370, armor_vs_bludgeon = 370, armor_vs_cold = 370, armor_vs_fire = 370, armor_vs_acid = 370, armor_vs_electric = 370, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 360, armor_vs_slash = 360, armor_vs_pierce = 360, armor_vs_bludgeon = 360, armor_vs_cold = 360, armor_vs_fire = 360, armor_vs_acid = 360, armor_vs_electric = 360, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 360, armor_vs_slash = 360, armor_vs_pierce = 360, armor_vs_bludgeon = 360, armor_vs_cold = 360, armor_vs_fire = 360, armor_vs_acid = 360, armor_vs_electric = 360, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 350, armor_vs_slash = 350, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 350, armor_vs_slash = 350, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 80, d_var = 0.75, base_armor = 350, armor_vs_slash = 350, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 350, armor_vs_slash = 350, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 350, armor_vs_slash = 350, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 80, d_var = 0.75, base_armor = 350, armor_vs_slash = 350, armor_vs_pierce = 350, armor_vs_bludgeon = 350, armor_vs_cold = 350, armor_vs_fire = 350, armor_vs_acid = 350, armor_vs_electric = 350, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }

@@ -1,0 +1,54 @@
+[[weenie]]
+class = 45120
+class_name = "ace45120-lightninghandwraps"
+type = "MeleeWeapon"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 1
+PaletteTemplate = 82
+EncumbranceVal = 70
+ValidLocations = 1048576
+ItemUseable = 1
+UiEffects = 64
+Value = 160
+Damage = 4
+DamageType = 64
+DefaultCombatStyle = 1
+AttackType = 1
+WeaponSkill = 46
+WeaponTime = 15
+CombatUse = 1
+PhysicsState = 1044
+HookType = 2
+TsysMutationData = 101189392
+WeaponType = 1
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+WeaponLength = 0.0
+DamageVariance = 0.75
+MaximumVelocity = 0.0
+WeaponDefense = 1.0
+DefaultScale = 0.8
+WeaponOffense = 1.0
+DamageMod = 1.0
+WeaponMissileDefense = 1.0
+WeaponMagicDefense = 1.0
+
+[weenie.string]
+Name = "Lightning Hand Wraps"
+
+[weenie.did]
+Setup = 0x02001B44
+SoundTable = 0x20000014
+PaletteBase = 0x04001A24
+ClothingBase = 0x10000820
+Icon = 0x0600715D
+PhysicsEffectTable = 0x3400002B

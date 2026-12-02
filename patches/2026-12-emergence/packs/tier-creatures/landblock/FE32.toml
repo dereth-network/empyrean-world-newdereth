@@ -1,0 +1,8 @@
+[[placement]]
+# Lost Wish Vault Vestibule, band 1
+guid = 0x7FE32D00
+class = 2540853
+cell = 0xFE320102
+at = [9.6, -43.0, -49.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,135 @@
+[[weenie]]
+class = 2974901
+class_name = "ndc-burun-plaguepriest-b4-901"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 75
+PaletteTemplate = 58
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 56
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 80000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ArmorModVsSlash = 0.85
+ArmorModVsPierce = 1.05
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 0.6
+ArmorModVsAcid = 1.25
+ArmorModVsElectric = 0.9
+ResistSlash = 0.75
+ResistPierce = 0.95
+ResistBludgeon = 0.6
+ResistFire = 0.75
+ResistCold = 0.9
+ResistAcid = 0.4
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Burun Plaguepriest"
+
+[weenie.did]
+Setup = 0x02001036
+MotionTable = 0x09000148
+SoundTable = 0x200000AB
+CombatTable = 0x3000003B
+PaletteBase = 0x040017A7
+ClothingBase = 0x10000535
+Icon = 0x060030B1
+PhysicsEffectTable = 0x340000AA
+DeathTreasureType = 0x00000A40
+
+[weenie.attribute]
+Strength = { init_level = 176 }
+Endurance = { init_level = 165 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 154 }
+Focus = { init_level = 129 }
+Self = { init_level = 132 }
+
+[weenie.vital]
+MaxHealth = { init_level = 998, current_level = 1080 }
+MaxStamina = { init_level = 150, current_level = 315 }
+MaxMana = { init_level = 40, current_level = 172 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 154 }
+MissileDefense = { sac = 3, init_level = 286 }
+MagicDefense = { sac = 3, init_level = 170 }
+Run = { sac = 3, init_level = 80 }
+UnarmedCombat = { sac = 3, init_level = 154 }
+HeavyWeapons = { sac = 3, init_level = 154 }
+LightWeapons = { sac = 3, init_level = 154 }
+FinesseWeapons = { sac = 3, init_level = 154 }
+
+[weenie.body_part]
+Head = { d_type = 4, base_armor = 161, armor_vs_slash = 136, armor_vs_pierce = 168, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 97, armor_vs_acid = 201, armor_vs_electric = 146, bh = 1, hlf = 0.33, hrf = 0.33, hlb = 0.33, hrb = 0.33 }
+Chest = { d_type = 4, base_armor = 149, armor_vs_slash = 127, armor_vs_pierce = 156, armor_vs_bludgeon = 149, armor_vs_cold = 149, armor_vs_fire = 89, armor_vs_acid = 186, armor_vs_electric = 134, bh = 2, hlf = 0.44, mlf = 0.17, hrf = 0.44, mrf = 0.17, hlb = 0.44, mlb = 0.17, hrb = 0.44, mrb = 0.17 }
+Abdomen = { d_type = 4, base_armor = 161, armor_vs_slash = 136, armor_vs_pierce = 168, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 97, armor_vs_acid = 201, armor_vs_electric = 146, bh = 3, mlf = 0.17, mrf = 0.17, mlb = 0.17, mrb = 0.17 }
+UpperArm = { d_type = 4, base_armor = 124, armor_vs_slash = 107, armor_vs_pierce = 131, armor_vs_bludgeon = 124, armor_vs_cold = 124, armor_vs_fire = 74, armor_vs_acid = 156, armor_vs_electric = 112, bh = 1, hlf = 0.23, mlf = 0.03, hrf = 0.23, mrf = 0.03, hlb = 0.23, mlb = 0.03, hrb = 0.23, mrb = 0.03 }
+LowerArm = { d_type = 4, base_armor = 173, armor_vs_slash = 148, armor_vs_pierce = 183, armor_vs_bludgeon = 173, armor_vs_cold = 173, armor_vs_fire = 104, armor_vs_acid = 217, armor_vs_electric = 156, bh = 2, mlf = 0.3, mrf = 0.3, mlb = 0.3, mrb = 0.3 }
+Hand = { d_type = 4, d_val = 27, d_var = 0.75, base_armor = 161, armor_vs_slash = 136, armor_vs_pierce = 168, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 97, armor_vs_acid = 201, armor_vs_electric = 146, bh = 2, mlf = 0.2, mrf = 0.2, mlb = 0.2, mrb = 0.2 }
+UpperLeg = { d_type = 4, base_armor = 161, armor_vs_slash = 136, armor_vs_pierce = 168, armor_vs_bludgeon = 161, armor_vs_cold = 161, armor_vs_fire = 97, armor_vs_acid = 201, armor_vs_electric = 146, bh = 3, mlf = 0.13, llf = 0.18, mrf = 0.13, lrf = 0.18, mlb = 0.13, llb = 0.18, mrb = 0.13, lrb = 0.18 }
+LowerLeg = { d_type = 4, base_armor = 136, armor_vs_slash = 116, armor_vs_pierce = 143, armor_vs_bludgeon = 136, armor_vs_cold = 136, armor_vs_fire = 82, armor_vs_acid = 171, armor_vs_electric = 124, bh = 3, llf = 0.6, lrf = 0.6, llb = 0.6, lrb = 0.6 }
+Foot = { d_type = 4, d_val = 32, d_var = 0.75, base_armor = 136, armor_vs_slash = 116, armor_vs_pierce = 143, armor_vs_bludgeon = 136, armor_vs_cold = 136, armor_vs_fire = 82, armor_vs_acid = 171, armor_vs_electric = 124, bh = 3, llf = 0.22, lrf = 0.22, llb = 0.22, lrb = 0.22 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 2509040
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7299
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7581
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75

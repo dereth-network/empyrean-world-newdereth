@@ -196,6 +196,18 @@ order = 4
 extent = 1.0
 message = "FindArwicOverseer"
 
+[[weenie.emote.action]]
+type = "AddContract"
+order = 5
+extent = 1.0
+stat = 2701
+
+[[weenie.emote.action]]
+type = "AddContract"
+order = 6
+extent = 1.0
+stat = 2702
+
 [[weenie.emote]]
 category = "QuestSuccess"
 probability = 1.0

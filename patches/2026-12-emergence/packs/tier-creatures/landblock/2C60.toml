@@ -1,0 +1,8 @@
+[[placement]]
+# Gevoth camp, band 6
+guid = 0x72C60D00
+class = 2530763
+cell = 0x2C60002F
+at = [123.5, 156.9, 73.9131]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

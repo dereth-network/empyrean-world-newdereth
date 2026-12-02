@@ -1,0 +1,143 @@
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D00
+class = 2550606
+cell = 0xFD670107
+at = [35.0, 77.2, -78.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D01
+class = 2550607
+cell = 0xFD67010B
+at = [76.1, 101.6, -88.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D02
+class = 2550608
+cell = 0xFD670112
+at = [88.600, 150.900, -89.850]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D03
+class = 2550609
+cell = 0xFD670115
+at = [36.8, 174.2, -98.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D04
+class = 2550610
+cell = 0xFD670138
+at = [71.9, 195.8, -103.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D05
+class = 2550611
+cell = 0xFD670165
+at = [-7.7, 195.9, -94.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D06
+class = 2550612
+cell = 0xFD67013C
+at = [119.800, 191.800, -108.441]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D07
+class = 2550613
+cell = 0xFD670167
+at = [-23.8, 168.3, -94.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D08
+class = 2550613
+cell = 0xFD67016D
+at = [-84.0, 158.6, -83.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D09
+class = 2550614
+cell = 0xFD670149
+at = [115.2, 260.2, -128.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D0A
+class = 2550612
+cell = 0xFD670142
+at = [157.1, 233.0, -118.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D0B
+class = 2550615
+cell = 0xFD670146
+at = [156.7, 269.0, -123.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D0C
+class = 2550616
+cell = 0xFD67014E
+at = [96.2, 345.0, -133.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D0D
+class = 2550617
+cell = 0xFD670155
+at = [35.2, 328.1, -143.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto, band 4
+guid = 0x7FD67D0E
+class = 2550618
+cell = 0xFD67015B
+at = [30.400, 283.400, -144.738]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Mucor Mushroom Grotto boss, band 4
+guid = 0x7FD67D0F
+class = 2550619
+cell = 0xFD67014E
+at = [96.2, 345.0, -133.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

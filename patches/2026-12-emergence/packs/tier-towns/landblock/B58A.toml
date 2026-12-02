@@ -1,0 +1,108 @@
+[[placement]]
+# Omishan loop, Ankoro to Rakani
+guid = 0x7B58AA00
+class = 2710021
+cell = 0xB58A003C
+at = [174.9909, 90.9697, 6.0310]
+rotation = [0.770019, 0.000000, 0.000000, 0.638020]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Omishan loop, Ankoro to Zu
+guid = 0x7B58AA01
+class = 2710026
+cell = 0xB58A003D
+at = [174.2695, 97.8330, 5.9830]
+rotation = [0.554036, 0.000000, 0.000000, 0.832492]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Bram the Provisioner, Ankoro
+guid = 0x7B58AA02
+class = 2720175
+cell = 0xB58A0034
+at = [150.4500, 87.4500, 6.0880]
+rotation = [0.839973, 0.000000, 0.000000, -0.542629]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Calla the Weaponsmith, Ankoro
+guid = 0x7B58AA03
+class = 2720176
+cell = 0xB58A0032
+at = [158.4500, 43.4500, 9.3510]
+rotation = [0.998868, 0.000000, 0.000000, -0.047576]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Doran the Bowyer, Ankoro
+guid = 0x7B58AA04
+class = 2720177
+cell = 0xB58A003E
+at = [185.4500, 121.4500, 5.0000]
+rotation = [0.327419, 0.000000, 0.000000, 0.944879]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Embry the Healer, Ankoro
+guid = 0x7B58AA05
+class = 2720178
+cell = 0xB58A0035
+at = [156.4500, 105.4500, 6.0570]
+rotation = [0.249160, 0.000000, 0.000000, -0.968462]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Fara the Archmage, Ankoro
+guid = 0x7B58AA06
+class = 2720179
+cell = 0xB58A0036
+at = [161.4500, 138.4500, 5.3010]
+rotation = [0.019326, 0.000000, 0.000000, -0.999813]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Garet the Tailor, Ankoro
+guid = 0x7B58AA07
+class = 2720180
+cell = 0xB58A002B
+at = [135.4500, 53.4500, 8.2070]
+rotation = [0.953928, 0.000000, 0.000000, -0.300035]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hanna the Armorer, Ankoro
+guid = 0x7B58AA08
+class = 2720181
+cell = 0xB58A002D
+at = [126.4500, 99.4500, 7.5530]
+rotation = [0.645112, 0.000000, 0.000000, -0.764088]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ilse the Jeweler, Ankoro
+guid = 0x7B58AA09
+class = 2720182
+cell = 0xB58A002E
+at = [124.4500, 123.4500, 7.7220]
+rotation = [0.438550, 0.000000, 0.000000, -0.898707]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Corwin Ashby, Ankoro
+guid = 0x7B58AA0A
+class = 2730040
+cell = 0xB58A0033
+at = [161.4500, 66.4500, 7.0590]
+rotation = [0.999467, 0.000000, 0.000000, -0.032658]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hollin Dunmere, Ankoro
+guid = 0x7B58AA0B
+class = 2730041
+cell = 0xB58A003A
+at = [182.4500, 42.4500, 9.2880]
+rotation = [0.983615, 0.000000, 0.000000, 0.180281]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

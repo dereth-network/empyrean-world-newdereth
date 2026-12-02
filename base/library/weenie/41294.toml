@@ -1,0 +1,32 @@
+[[weenie]]
+class = 41294
+class_name = "ace41294-scrollofgreasedpalms"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 2000
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Greased Palms"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "When learned, This spell decreases the target's Two Handed Combat skill by 40 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06006AD4
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000013D9

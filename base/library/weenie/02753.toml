@@ -1,0 +1,32 @@
+[[weenie]]
+class = 2753
+class_name = "scrollwillpowerother3"
+type = "Scroll"
+last_modified = "2022-04-12 04:33:53"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Willpower Other III"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell increases the target's Self by 30 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003377
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000005AD

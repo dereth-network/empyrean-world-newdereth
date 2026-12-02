@@ -1,0 +1,8 @@
+[[placement]]
+# Silva's Lair: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FE78B00
+class = 2610006
+cell = 0xFE780172
+at = [161.762, -201.298, -70.17]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

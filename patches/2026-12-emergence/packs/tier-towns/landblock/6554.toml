@@ -1,0 +1,116 @@
+[[placement]]
+# AC2 portal s-4@7965
+guid = 0x76554A00
+class = 2700245
+cell = 0x6554000B
+at = [45.0000, 51.0000, 67.2500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-3@7965
+guid = 0x76554A01
+class = 2700246
+cell = 0x65540003
+at = [15.0000, 52.0000, 67.4110]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-1@7965
+guid = 0x76554A02
+class = 2700247
+cell = 0x65540023
+at = [99.1747, 71.5807, 68.2990]
+rotation = [0.866000, 0.000000, 0.000000, 0.500000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak loop, Whitebay to Keidelur
+guid = 0x76554A03
+class = 2710007
+cell = 0x65540012
+at = [67.1219, 41.6336, 66.4660]
+rotation = [0.943311, 0.000000, 0.000000, -0.331910]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Linvak loop, Whitebay to Caerlin Skyport
+guid = 0x76554A04
+class = 2710016
+cell = 0x65540012
+at = [63.3734, 47.4058, 66.1160]
+rotation = [0.792127, 0.000000, 0.000000, -0.610356]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Dalia the Provisioner, Whitebay
+guid = 0x76554A05
+class = 2720059
+cell = 0x6554001B
+at = [83.2600, 60.4600, 66.9680]
+rotation = [0.358892, 0.000000, 0.000000, 0.933379]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Hesta the Archmage, Whitebay
+guid = 0x76554A06
+class = 2720063
+cell = 0x65540003
+at = [10.2600, 54.4600, 65.4710]
+rotation = [0.860186, 0.000000, 0.000000, 0.509980]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ivor the Tailor, Whitebay
+guid = 0x76554A07
+class = 2720064
+cell = 0x65540003
+at = [23.2600, 48.4600, 65.8380]
+rotation = [0.831470, 0.000000, 0.000000, -0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Jessa the Armorer, Whitebay
+guid = 0x76554A08
+class = 2720065
+cell = 0x6554000B
+at = [37.2600, 48.4600, 65.7540]
+rotation = [0.831470, 0.000000, 0.000000, 0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Kell the Jeweler, Whitebay
+guid = 0x76554A09
+class = 2720066
+cell = 0x65540013
+at = [50.2600, 55.4600, 66.2420]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Sorin Westmarch, Whitebay
+guid = 0x76554A0A
+class = 2730012
+cell = 0x65540019
+at = [81.2600, 21.4600, 70.8270]
+rotation = [0.992382, 0.000000, 0.000000, 0.123198]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ysolde Ashby, Whitebay
+guid = 0x76554A0B
+class = 2730013
+cell = 0x65540012
+at = [48.2600, 27.4600, 67.5540]
+rotation = [0.911620, 0.000000, 0.000000, -0.411034]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Gorran the Healer, Whitebay
+guid = 0x76554A0C
+class = 2720062
+cell = 0x6554001B
+at = [88.0100, 50.2100, 67.8440]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved into its town by its life stone, owner #1507" }

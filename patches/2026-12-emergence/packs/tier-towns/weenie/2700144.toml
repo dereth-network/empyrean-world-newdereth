@@ -1,0 +1,32 @@
+[[weenie]]
+class = 2700144
+class_name = "ndtportal2700144"
+type = "Portal"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 65536
+ItemUseable = 32
+PhysicsState = 3084
+PortalBitmask = 1
+ShowableOnRadar = 4
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = true
+LightsStatus = true
+
+[weenie.float]
+UseRadius = 2.0
+
+[weenie.string]
+Name = "Portal to Ruins of Old Cragstone"
+
+[weenie.did]
+Setup = 0x0200BF03
+Icon = 0x0600106B
+
+[weenie.position]
+Destination = { cell = 0x6189003F, at = [188.500, 155.500, 79.600], rotation = [0.389928, 0.000000, 0.000000, -0.920845] }

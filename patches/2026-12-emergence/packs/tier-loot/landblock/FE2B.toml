@@ -1,0 +1,8 @@
+[[placement]]
+# Tou-Tou Peninsula Vault Dungeon: band 3 chest, at the spawn point that scatters widest
+guid = 0x7FE2BB00
+class = 2610003
+cell = 0xFE2B010C
+at = [-5.1, 14.0, -113.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

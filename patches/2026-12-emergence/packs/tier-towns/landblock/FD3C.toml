@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal banderling-delve-exit@07FD
+guid = 0x7FD3CA00
+class = 2700532
+cell = 0xFD3C016C
+at = [4.0700, 18.0700, -84.9500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

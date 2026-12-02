@@ -1,0 +1,71 @@
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD00
+class = 2540905
+cell = 0xFE5B0116
+at = [-14.23, 33.67, 71.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD01
+class = 2540906
+cell = 0xFE5B038F
+at = [-44.09, 16.34, 90.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD02
+class = 2540907
+cell = 0xFE5B0391
+at = [-88.68, 35.86, 60.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD03
+class = 2540908
+cell = 0xFE5B01CE
+at = [-184.43, 37.95, 72.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD04
+class = 2540909
+cell = 0xFE5B0216
+at = [-184.47, -61.84, 72.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD05
+class = 2540905
+cell = 0xFE5B01F9
+at = [-124.23, 41.36, 36.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber, band 5
+guid = 0x7FE5BD06
+class = 2540910
+cell = 0xFE5B031A
+at = [-188.92, 164.84, 158.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Power Convergence Chamber boss, band 5
+guid = 0x7FE5BD07
+class = 2540911
+cell = 0xFE5B031A
+at = [-188.92, 164.84, 158.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

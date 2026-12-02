@@ -1,0 +1,8 @@
+[[placement]]
+# Shadow Stronghold: band 3 chest, on the floor of a room its creatures leave free
+guid = 0x7FD77B00
+class = 2610003
+cell = 0xFD770125
+at = [1.0, 12.49, -69.942]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

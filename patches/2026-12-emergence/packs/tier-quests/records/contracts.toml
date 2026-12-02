@@ -1,0 +1,515 @@
+# The contracts the tier's quests and tasks show in the Journal: each giver hands its own out
+# (AddContract), and the server follows the quest flags each names.
+
+[[contract]]
+id = 2810
+name = "Hunting Vermin for Hanne Tallow"
+description = "Hanne Tallow in Millstone pays for 10 vermin killed. You will find them in the slopes below Mount Esper."
+progress = "%d of 10 vermin killed"
+npc_start = "Hanne Tallow"
+npc_start_at = { cell = 0x55920009, at = [46.634, 1.333, 99.566] }
+started = "ndq_kill_vermin_b1"
+counter = "ndq_kill_vermin_b1"
+repeat = "ndq_b1_hunt_vermin_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2811
+name = "Hunting Beetles for Orrin Dask"
+description = "Orrin Dask in Kehan pays for 10 beetles killed. You will find them in the fields around Lost Wish."
+progress = "%d of 10 beetles killed"
+npc_start = "Orrin Dask"
+npc_start_at = { cell = 0x76970030, at = [135.853, 186.39, 36.706] }
+started = "ndq_kill_beetle_b1"
+counter = "ndq_kill_beetle_b1"
+repeat = "ndq_b1_hunt_beetle_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2812
+name = "Sprigs of Hearthmint for Wenna Brightwater"
+description = "Wenna Brightwater in Cragstone wants 8 Sprigs of Hearthmint. You will find them in the meadows around Cragstone."
+npc_start = "Wenna Brightwater"
+npc_start_at = { cell = 0x5D8D002B, at = [128.141, 54.853, 29.563] }
+repeat = "ndq_b1_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2813
+name = "The Esper Cairns"
+description = "Aldous Penwright in Millstone asks: \"Before the land changed, surveyors raised cairns on the hills around Millstone. Find three of them, set your hand on each, then deal with the grutts that dig them up: six of them.\""
+progress = "%d of 6 grutts killed"
+npc_start = "Aldous Penwright"
+npc_start_at = { cell = 0x55910018, at = [54.159, 172.66, 98.811] }
+started = "ndq_b1_cairns_started"
+counter = "ndq_kill_grutt_b1"
+finished = "ndq_b1_cairns_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2814
+name = "Flour Run to Cragstone"
+description = "Tobin Miller in Kehan asks: \"Greta Pell runs the kitchen in Cragstone, and she is waiting on this flour. Take it to her, would you? The road is short, but watch for scraven.\""
+progress = "%d of 6 scraven killed for Greta Pell"
+npc_start = "Tobin Miller"
+npc_start_at = { cell = 0x7697002F, at = [143.378, 165.717, 36.553] }
+area_at = { cell = 0x5D8D002A, at = [135.666, 34.18, 29.377] }
+started = "ndq_b1_flour_started"
+counter = "ndq_kill_scraven_b1"
+finished = "ndq_b1_flour_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2820
+name = "Hunting Scraven for Jessa Corvane"
+description = "Jessa Corvane in Mayoi pays for 12 scraven killed. You will find them in the banks of the Kydi Delta."
+progress = "%d of 12 scraven killed"
+npc_start = "Jessa Corvane"
+npc_start_at = { cell = 0x99650021, at = [103.562, 8.074, 39.548] }
+started = "ndq_kill_scraven_b2"
+counter = "ndq_kill_scraven_b2"
+repeat = "ndq_b2_hunt_scraven_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2821
+name = "Hunting Crones for Talib Ourem"
+description = "Talib Ourem in Cavendo pays for 12 crones killed. You will find them in the crags past the Cavendo road."
+progress = "%d of 12 crones killed"
+npc_start = "Talib Ourem"
+npc_start_at = { cell = 0x887B0035, at = [164.718, 107.801, 17.3] }
+started = "ndq_kill_crone_b2"
+counter = "ndq_kill_crone_b2"
+repeat = "ndq_b2_hunt_crone_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2822
+name = "Mist Opal Chips for Corbin Ashgrove"
+description = "Corbin Ashgrove in Molwirth wants 8 Mist Opal Chips. You will find them in the rocks outside Molwirth."
+npc_start = "Corbin Ashgrove"
+npc_start_at = { cell = 0x6B780010, at = [43.42, 186.25, 100.585] }
+repeat = "ndq_b2_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2823
+name = "The Thornling Blight"
+description = "Mirela Oakhart in Cavendo asks: \"Thornlings have taken root in the farmland around Cavendo, and the ground sickens where they grow. Their roots spread from the old waystones. Burn the roots off three of them, then kill eight thornlings.\""
+progress = "%d of 8 thornlings killed"
+npc_start = "Mirela Oakhart"
+npc_start_at = { cell = 0x887B003C, at = [169.531, 89.84, 17.3] }
+started = "ndq_b2_blight_started"
+counter = "ndq_kill_thornling_b2"
+finished = "ndq_b2_blight_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2824
+name = "Tea Trade to Mayoi"
+description = "Ama Kiyoshi in Shoushi asks: \"Edwin Carr in Mayoi buys our tea every season. This chest is his. Carry it to him and bring back his trade seal.\""
+progress = "%d of 8 drudges killed for Edwin Carr"
+npc_start = "Ama Kiyoshi"
+npc_start_at = { cell = 0x81760002, at = [5.141, 33.853, 58.091] }
+area_at = { cell = 0x99650023, at = [107.266, 50.413, 39.742] }
+started = "ndq_b2_tea_started"
+counter = "ndq_kill_drudge_b2"
+finished = "ndq_b2_tea_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2830
+name = "Hunting Mimbu for Sora Ikemi"
+description = "Sora Ikemi in Ikeras pays for 15 mimbu killed. You will find them in the reed beds of the Ariaki River."
+progress = "%d of 15 mimbu killed"
+npc_start = "Sora Ikemi"
+npc_start_at = { cell = 0xAA740025, at = [108.738, 114.736, 4.935] }
+started = "ndq_kill_mimbu_b3"
+counter = "ndq_kill_mimbu_b3"
+repeat = "ndq_b3_hunt_mimbu_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2831
+name = "Hunting Darkenfowl for Kenzo Arata"
+description = "Kenzo Arata in Zu pays for 15 darkenfowl killed. You will find them in the marshes of the Tou-Tou peninsula."
+progress = "%d of 15 darkenfowl killed"
+npc_start = "Kenzo Arata"
+npc_start_at = { cell = 0xB67A0023, at = [107.841, 60.853, 10.754] }
+started = "ndq_kill_darkenfowl_b3"
+counter = "ndq_kill_darkenfowl_b3"
+repeat = "ndq_b3_hunt_darkenfowl_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2832
+name = "Spill Glass Shards for Hoshi Natsume"
+description = "Hoshi Natsume in Shinoko wants 10 Spill Glass Shards. You will find them on the shores of the Lumari Spill."
+npc_start = "Hoshi Natsume"
+npc_start_at = { cell = 0xB3650032, at = [163.129, 47.313, 2.408] }
+repeat = "ndq_b3_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2833
+name = "The Ariaki Vents"
+description = "Yuna Sakai in Ikeras asks: \"Spore vents have opened in the river valley around Ikeras, and mucor crawl out of them. Old pillars stand by three of the vents. Wake each one to close its vent, then destroy ten mucor.\""
+progress = "%d of 10 mucor killed"
+npc_start = "Yuna Sakai"
+npc_start_at = { cell = 0xAA740024, at = [116.263, 94.063, 1.472] }
+started = "ndq_b3_vents_started"
+counter = "ndq_kill_mucor_b3"
+finished = "ndq_b3_vents_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2834
+name = "Lantern Order to Rakani"
+description = "Rika Tanabe in Shinoko asks: \"Haru Ishida in Rakani ordered these lanterns for the festival. Take the crate to him. He will send reeds back for my kiln.\""
+progress = "%d of 10 thornlings killed for Haru Ishida"
+npc_start = "Rika Tanabe"
+npc_start_at = { cell = 0xB365003A, at = [170.654, 26.64, 0.561] }
+area_at = { cell = 0xA6850030, at = [139.641, 172.453, 56.772] }
+started = "ndq_b3_lanterns_started"
+counter = "ndq_kill_thornling_b3"
+finished = "ndq_b3_lanterns_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2840
+name = "Hunting Mucor for Ren Tashiro"
+description = "Ren Tashiro in Hakata pays for 15 mucor killed. You will find them in the wet ground of the Vesayen Isles."
+progress = "%d of 15 mucor killed"
+npc_start = "Ren Tashiro"
+npc_start_at = { cell = 0xBB740019, at = [93.955, 23.703, 14.472] }
+started = "ndq_kill_mucor_b4"
+counter = "ndq_kill_mucor_b4"
+repeat = "ndq_b4_hunt_mucor_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2841
+name = "Hunting Burun for Mika Hollen"
+description = "Mika Hollen in Hakata pays for 15 burun killed. You will find them in the hills of the Vesayen Isles."
+progress = "%d of 15 burun killed"
+npc_start = "Mika Hollen"
+npc_start_at = { cell = 0xBB74001A, at = [95.575, 42.227, 13.548] }
+started = "ndq_kill_burun_b4"
+counter = "ndq_kill_burun_b4"
+repeat = "ndq_b4_hunt_burun_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2842
+name = "Hunting Thornlings for Eadric Vane"
+description = "Eadric Vane in Caerlin Skyport pays for 15 thornlings killed. You will find them in the wilds below the skyport."
+progress = "%d of 15 thornlings killed"
+npc_start = "Eadric Vane"
+npc_start_at = { cell = 0x8F49001B, at = [82.893, 49.568, 99.606] }
+started = "ndq_kill_thornling_b4"
+counter = "ndq_kill_thornling_b4"
+repeat = "ndq_b4_hunt_thornling_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2843
+name = "Hunting Giguraths for Lisbet Marrow"
+description = "Lisbet Marrow in Caerlin Skyport pays for 15 giguraths killed. You will find them in the ridges of the Knorr Wilds."
+progress = "%d of 15 giguraths killed"
+npc_start = "Lisbet Marrow"
+npc_start_at = { cell = 0x8F49001B, at = [93.284, 51.019, 103.949] }
+started = "ndq_kill_gigurath_b4"
+counter = "ndq_kill_gigurath_b4"
+repeat = "ndq_b4_hunt_gigurath_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2844
+name = "Skyiron Nuggets for Petra Holm"
+description = "Petra Holm in Yaosenji wants 10 Skyiron Nuggets. You will find them from the outcrops around Yaosenji."
+npc_start = "Petra Holm"
+npc_start_at = { cell = 0x90440028, at = [96.141, 170.853, 23.031] }
+repeat = "ndq_b4_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2845
+name = "Idols of the Farali"
+description = "Tomas Reyne in Ankoro asks: \"The mimbu of the Farali Wastes rally around crude idols they set up out in the sand. Deface three of their idol stones, then kill ten mimbu so they lose heart.\""
+progress = "%d of 10 mimbu killed"
+npc_start = "Tomas Reyne"
+npc_start_at = { cell = 0xB58A003D, at = [177.341, 110.053, 5.925] }
+started = "ndq_b4_idols_started"
+counter = "ndq_kill_mimbu_b4"
+finished = "ndq_b4_idols_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2846
+name = "Medicine Run to Hakata"
+description = "Saya Moriko in Ankoro asks: \"A fever has broken out in Hakata. Doctor Ilyan needs this medicine from our stores. Hurry it to him. The Farali road is long.\""
+progress = "%d of 10 darkenfowl killed for Doctor Ilyan"
+npc_start = "Saya Moriko"
+npc_start_at = { cell = 0xB58A003C, at = [184.866, 89.38, 5.924] }
+area_at = { cell = 0xBB740023, at = [110.808, 52.893, 14.969] }
+started = "ndq_b4_medicine_started"
+counter = "ndq_kill_darkenfowl_b4"
+finished = "ndq_b4_medicine_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2850
+name = "Hunting Tyrants for Grushak"
+description = "Grushak in Linvak Tukal pays for 20 tyrants killed. You will find them in the high ground around Linvak Tukal."
+progress = "%d of 20 tyrants killed"
+npc_start = "Grushak"
+npc_start_at = { cell = 0x4A5E001A, at = [75.313, 36.684, 91.881] }
+started = "ndq_kill_tyrant_b5"
+counter = "ndq_kill_tyrant_b5"
+repeat = "ndq_b5_hunt_tyrant_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2851
+name = "Hunting Gurogs for Adda Fernreach"
+description = "Adda Fernreach in Linvak Tukal pays for 20 gurogs killed. You will find them in the passes below the fortress."
+progress = "%d of 20 gurogs killed"
+npc_start = "Adda Fernreach"
+npc_start_at = { cell = 0x4A5E0014, at = [71.837, 76.41, 89.653] }
+started = "ndq_kill_gurog_b5"
+counter = "ndq_kill_gurog_b5"
+repeat = "ndq_b5_hunt_gurog_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2852
+name = "Frostroots for Brannoc Hale"
+description = "Brannoc Hale in Gurokora wants 12 Frostroots. You will find them in the cold ground around Gurokora."
+npc_start = "Brannoc Hale"
+npc_start_at = { cell = 0x414C0022, at = [108.992, 35.933, 24.057] }
+repeat = "ndq_b5_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2853
+name = "The Whitebay Beacons"
+description = "Halla Greyson in Whitebay asks: \"The old beacons around Whitebay went dark when the land shifted. Light three of them again, then clear twelve of the beetles that nest in their bases.\""
+progress = "%d of 12 beetles killed"
+npc_start = "Halla Greyson"
+npc_start_at = { cell = 0x6554001B, at = [88.151, 67.063, 66.869] }
+started = "ndq_b5_beacons_started"
+counter = "ndq_kill_beetle_b5"
+finished = "ndq_b5_beacons_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2854
+name = "The Ondekodo Wards"
+description = "Vesna Krell in Ondekodo asks: \"Ward stones ring Ondekodo, but grutts have gouged the sigils off them. Carve the sigils on three of them again, then kill twelve grutts so they leave them be.\""
+progress = "%d of 12 grutts killed"
+npc_start = "Vesna Krell"
+npc_start_at = { cell = 0x4956000A, at = [43.141, 39.853, 119.543] }
+started = "ndq_b5_wards_started"
+counter = "ndq_kill_grutt_b5"
+finished = "ndq_b5_wards_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2855
+name = "Sea Charts to Whitebay"
+description = "Sten Halvor in Keidelur asks: \"Captain Merrow in Whitebay is waiting on new charts of the coast. Take them to her. She will give you her token to bring back.\""
+progress = "%d of 12 crones killed for Captain Merrow"
+npc_start = "Sten Halvor"
+npc_start_at = { cell = 0x5A56003E, at = [190.141, 133.853, 165.55] }
+area_at = { cell = 0x6554001A, at = [95.676, 46.39, 68.922] }
+started = "ndq_b5_charts_started"
+counter = "ndq_kill_crone_b5"
+finished = "ndq_b5_charts_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2856
+name = "Sealed Orders to Arhovas"
+description = "Captain Roderic in Palisade asks: \"These orders must reach Sergeant Hale at Arhovas. Deliver them and bring her report back.\""
+progress = "%d of 12 giguraths killed for Sergeant Hale"
+npc_start = "Captain Roderic"
+npc_start_at = { cell = 0x2864001E, at = [91.641, 143.653, 41.404] }
+area_at = { cell = 0x3B640006, at = [0.131, 135.549, 44.545] }
+started = "ndq_b5_orders_started"
+counter = "ndq_kill_gigurath_b5"
+finished = "ndq_b5_orders_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2860
+name = "Hunting Flayers for Marus Thale"
+description = "Marus Thale in Greenstone pays for 20 flayers killed. You will find them in the gardens of Knorr."
+progress = "%d of 20 flayers killed"
+npc_start = "Marus Thale"
+npc_start_at = { cell = 0x9F340040, at = [176.141, 182.853, 49.554] }
+started = "ndq_kill_flayer_b6"
+counter = "ndq_kill_flayer_b6"
+repeat = "ndq_b6_hunt_flayer_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2861
+name = "Hunting Giguraths for Ysolde Brand"
+description = "Ysolde Brand in Greenstone pays for 20 giguraths killed. You will find them in the islands south of Greenstone."
+progress = "%d of 20 giguraths killed"
+npc_start = "Ysolde Brand"
+npc_start_at = { cell = 0x9F34003F, at = [183.666, 162.18, 49.939] }
+started = "ndq_kill_gigurath_b6"
+counter = "ndq_kill_gigurath_b6"
+repeat = "ndq_b6_hunt_gigurath_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2862
+name = "Lumps of Foundry Slag for Ilse Varga"
+description = "Ilse Varga in Vothardun wants 12 Lumps of Foundry Slag. You will find them from the old slag heaps around Vothardun."
+npc_start = "Ilse Varga"
+npc_start_at = { cell = 0xA8460027, at = [108.141, 166.853, 137.55] }
+repeat = "ndq_b6_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2863
+name = "The Cold Forges"
+description = "Garrick Holt in Vothardun asks: \"The outlying forges of Vothardun went cold when the dead rose around them. The rune stones that fed them still stand. Strike three awake, then put down twelve of the undead.\""
+progress = "%d of 12 undead killed"
+npc_start = "Garrick Holt"
+npc_start_at = { cell = 0xA8460026, at = [105.0, 130.947, 137.55] }
+started = "ndq_b6_forges_started"
+counter = "ndq_kill_undead_b6"
+finished = "ndq_b6_forges_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2864
+name = "Blade Order to Greenstone"
+description = "Brekka Stone in Vothardun asks: \"Quartermaster Dain at Greenstone ordered these blades for his garrison. Take them to him and bring back his chit.\""
+progress = "%d of 12 mucor killed for Quartermaster Dain"
+npc_start = "Brekka Stone"
+npc_start_at = { cell = 0xA846001E, at = [86.476, 129.327, 137.555] }
+area_at = { cell = 0x9F34003F, at = [173.0, 146.947, 49.472] }
+started = "ndq_b6_blades_started"
+counter = "ndq_kill_mucor_b6"
+finished = "ndq_b6_blades_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2870
+name = "Hunting Tyrants for Commander Halvard"
+description = "Commander Halvard in The Aerie pays for 25 tyrants killed. You will find them in the Knorr Ramparts."
+progress = "%d of 25 tyrants killed"
+npc_start = "Commander Halvard"
+npc_start_at = { cell = 0x9A410022, at = [116.141, 46.853, 122.868] }
+started = "ndq_kill_tyrant_b7"
+counter = "ndq_kill_tyrant_b7"
+repeat = "ndq_b7_hunt_tyrant_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2871
+name = "Hunting Golems for Bryn Holloway"
+description = "Bryn Holloway in The Aerie pays for 25 golems killed. You will find them in the Knorr Ramparts."
+progress = "%d of 25 golems killed"
+npc_start = "Bryn Holloway"
+npc_start_at = { cell = 0x9A410021, at = [113.0, 10.947, 122.545] }
+started = "ndq_kill_golem_b7"
+counter = "ndq_kill_golem_b7"
+repeat = "ndq_b7_hunt_golem_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2872
+name = "Rampart Embers for Tamsin Kell"
+description = "Tamsin Kell in The Aerie wants 12 Rampart Embers. You will find them from the vents along the Ramparts."
+npc_start = "Tamsin Kell"
+npc_start_at = { cell = 0x9A41002A, at = [122.673, 37.524, 122.375] }
+repeat = "ndq_b7_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2873
+name = "The Rampart Watch"
+description = "Warden Osric in The Aerie asks: \"Our watch on the Ramparts fell back when the giguraths overran it. Light three of the old signal stones, then kill fifteen giguraths so the watch can return.\""
+progress = "%d of 15 giguraths killed"
+npc_start = "Warden Osric"
+npc_start_at = { cell = 0x9A410021, at = [106.515, 4.395, 122.087] }
+started = "ndq_b7_posts_started"
+counter = "ndq_kill_gigurath_b7"
+finished = "ndq_b7_posts_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2874
+name = "Relief Bundle to Greenstone"
+description = "Marshal Ingrid in The Aerie asks: \"Greenstone sent us food through the worst of the winter. This bundle repays them. Take it to Elder Fenwick, and bring back his word.\""
+progress = "%d of 15 darkenfowl killed for Elder Fenwick"
+npc_start = "Marshal Ingrid"
+npc_start_at = { cell = 0x9A410021, at = [96.791, 0.456, 121.597] }
+area_at = { cell = 0x9F340037, at = [154.476, 145.327, 50.823] }
+started = "ndq_b7_relief_started"
+counter = "ndq_kill_darkenfowl_b7"
+finished = "ndq_b7_relief_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2880
+name = "Hunting Olthoi for Serrin Ashby"
+description = "Serrin Ashby in The Aerie pays for 25 olthoi killed. You will find them in the wastes of the Knorr Desolation."
+progress = "%d of 25 olthoi killed"
+npc_start = "Serrin Ashby"
+npc_start_at = { cell = 0x9A41002A, at = [123.666, 26.18, 122.432] }
+started = "ndq_kill_olthoi_b8"
+counter = "ndq_kill_olthoi_b8"
+repeat = "ndq_b8_hunt_olthoi_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2881
+name = "Hunting Flayers for Rook Callan"
+description = "Rook Callan in The Aerie pays for 25 flayers killed. You will find them in the wastes of the Knorr Desolation."
+progress = "%d of 25 flayers killed"
+npc_start = "Rook Callan"
+npc_start_at = { cell = 0x9A410019, at = [94.476, 9.327, 122.379] }
+started = "ndq_kill_flayer_b8"
+counter = "ndq_kill_flayer_b8"
+repeat = "ndq_b8_hunt_flayer_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2882
+name = "Ash Crystals for Odile Marsh"
+description = "Odile Marsh in The Aerie wants 12 Ash Crystals. You will find them on the slopes below the Aerie, where the Desolation's ash settles."
+npc_start = "Odile Marsh"
+npc_start_at = { cell = 0x9A410029, at = [124.517, 17.0, 122.576] }
+repeat = "ndq_b8_gather_wait"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2883
+name = "The Desolation Line"
+description = "Captain Vey in The Aerie asks: \"Old line stones mark where the Desolation begins, and the dead walk past them now. Wake three of the stones, then put down fifteen of the undead that crossed.\""
+progress = "%d of 15 undead killed"
+npc_start = "Captain Vey"
+npc_start_at = { cell = 0x9A410019, at = [85.288, 10.083, 122.06] }
+started = "ndq_b8_line_started"
+counter = "ndq_kill_undead_b8"
+finished = "ndq_b8_line_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[contract]]
+id = 2884
+name = "Scouting Report to Vothardun"
+description = "Scout-Captain Lira in The Aerie asks: \"Our scouts found colossi walking out of the Desolation. Foundry Master Ulden in Vothardun must see this report. Take it to him, and bring back his seal so I know he read it.\""
+progress = "%d of 15 golems killed for Foundry Master Ulden"
+npc_start = "Scout-Captain Lira"
+npc_start_at = { cell = 0x9A400028, at = [113.629, 190.05, 121.359] }
+area_at = { cell = 0xA846001E, at = [73.327, 142.476, 137.553] }
+started = "ndq_b8_scouting_started"
+counter = "ndq_kill_golem_b8"
+finished = "ndq_b8_scouting_done"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal house-tinker-exit@07BC
+guid = 0x7FD0FA00
+class = 2700385
+cell = 0xFD0F0100
+at = [-2.0400, 48.0000, 69.3700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tinker-trap-door@07BC
+guid = 0x7FD0FA01
+class = 2700428
+cell = 0xFD0F0100
+at = [-8.0400, 48.0000, 69.3700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tinker-basement-exit@07BC
+guid = 0x7FD0FA02
+class = 2700385
+cell = 0xFD0F0108
+at = [-2.0000, 46.3800, 45.2100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

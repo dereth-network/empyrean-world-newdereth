@@ -1,0 +1,53 @@
+[[placement]]
+# Library, band 5
+guid = 0x7FD14D00
+class = 2550361
+cell = 0xFD140109
+at = [16.0, 39.0, 45.29]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Library, band 5
+guid = 0x7FD14D01
+class = 2550358
+cell = 0xFD140109
+at = [12.54, 29.52, 45.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Library, band 5
+guid = 0x7FD14D02
+class = 2550359
+cell = 0xFD140109
+at = [13.83, 18.17, 45.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Library, band 5
+guid = 0x7FD14D03
+class = 2550362
+cell = 0xFD140107
+at = [27.33, -16.7, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Library, band 5
+guid = 0x7FD14D04
+class = 2550358
+cell = 0xFD140100
+at = [27.87, -30.92, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Library, band 5
+guid = 0x7FD14D05
+class = 2550358
+cell = 0xFD140105
+at = [16.12, -43.94, 45.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

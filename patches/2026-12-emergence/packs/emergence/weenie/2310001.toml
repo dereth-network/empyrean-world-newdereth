@@ -1,0 +1,14 @@
+[[weenie]]
+class = 2310001
+class_name = "start-kehan-2"
+type = "Portal"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, Emergence: Kehan and Millstone starts" }
+
+[weenie.string]
+Name = "Start: Kehan #2"
+
+[weenie.did]
+Setup = 0x020001B3
+
+[weenie.position]
+Destination = { at = [132.712, 158.537, 36.554], cell = 0x7697002F, rotation = [0.9238795, 0.0, 0.0, 0.3826834] }

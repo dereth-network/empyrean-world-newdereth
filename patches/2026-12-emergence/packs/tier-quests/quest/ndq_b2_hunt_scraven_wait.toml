@@ -1,0 +1,6 @@
+[[quest]]
+name = "ndq_b2_hunt_scraven_wait"
+min_delta = 72000
+max_solves = -1
+message = "Finished a scraven hunt in Mayoi"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,17 @@
+[[placement]]
+# Spirit Portal, band 8
+guid = 0x7FD4AD00
+class = 2550495
+cell = 0xFD4A0117
+at = [96.0, 136.0, 29.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Spirit Portal boss, band 8
+guid = 0x7FD4AD01
+class = 2550496
+cell = 0xFD4A0117
+at = [96.0, 136.0, 29.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

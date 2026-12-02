@@ -1,0 +1,34 @@
+[[weenie]]
+class = 45293
+class_name = "ace45293-scrollofrecklessnessmasteryotherii"
+type = "Scroll"
+last_modified = "2022-12-28 05:57:21"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 5
+PhysicsState = 1044
+
+[weenie.bool]
+Stuck = false
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Recklessness Mastery Other II"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "Inscribed spell: Recklessness Mastery Other II\nIncreases the target's Recklessness skill by 15 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003361
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000016BC

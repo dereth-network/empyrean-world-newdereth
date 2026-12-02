@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal hod-east-exit@06DB
+guid = 0x7FEEEA00
+class = 2700634
+cell = 0xFEEE0101
+at = [18.0000, -13.0000, 31.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

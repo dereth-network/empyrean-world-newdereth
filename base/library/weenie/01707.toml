@@ -1,0 +1,31 @@
+[[weenie]]
+class = 1707
+class_name = "scrollitemexpertiseself"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Item Tinkering Expertise Self"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell increases the caster's Item Tinkering skill by 10%."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600337D
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000002D6

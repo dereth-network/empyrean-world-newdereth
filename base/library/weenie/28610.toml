@@ -1,0 +1,48 @@
+[[weenie]]
+class = 28610
+class_name = "shoesviamontloafers"
+type = "Clothing"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 4
+PaletteTemplate = 18
+ClothingPriority = 65536
+EncumbranceVal = 90
+ValidLocations = 256
+ItemUseable = 1
+Value = 40
+ArmorType = 1
+ArmorLevel = 20
+PhysicsState = 1044
+TsysMutationData = 301991182
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+Dyable = true
+
+[weenie.float]
+ArmorModVsSlash = 1.2
+ArmorModVsPierce = 0.8
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 0.5
+ArmorModVsFire = 0.5
+ArmorModVsAcid = 0.3
+ArmorModVsElectric = 0.8
+ArmorModVsNether = 1.0
+
+[weenie.string]
+Name = "Loafers"
+
+[weenie.did]
+Setup = 0x0200131C
+SoundTable = 0x20000014
+PaletteBase = 0x0400007E
+ClothingBase = 0x100005B4
+Icon = 0x06004AAC
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

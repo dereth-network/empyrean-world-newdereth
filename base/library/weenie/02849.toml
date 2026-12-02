@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2849
+class_name = "scrollleadenweapon4"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 100
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Leaden Weapon IV"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell worsens a weapon's speed by 60 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003436
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000065F

@@ -1,0 +1,9 @@
+[[placement]]
+# Fara the Jeweler, Caerlin Skyport
+guid = 0x79049A00
+class = 2720110
+cell = 0x90490006
+at = [12.2500, 128.2500, 131.6660]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

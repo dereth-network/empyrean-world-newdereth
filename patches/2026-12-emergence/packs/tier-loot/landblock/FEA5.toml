@@ -1,0 +1,17 @@
+[[placement]]
+# Shadow of Black Ferah: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FEA5B00
+class = 2610007
+cell = 0xFEA5019B
+at = [165.737, -453.211, 30.991]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Shadow of Black Ferah: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FEA5B01
+class = 2610007
+cell = 0xFEA50105
+at = [95.863, 57.35, 30.757]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

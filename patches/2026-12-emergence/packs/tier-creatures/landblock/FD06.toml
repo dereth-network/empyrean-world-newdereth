@@ -1,0 +1,143 @@
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D00
+class = 2550307
+cell = 0xFD060112
+at = [75.400, 1.400, -39.012]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D01
+class = 2550308
+cell = 0xFD060113
+at = [84.100, 42.500, -40.755]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D02
+class = 2550309
+cell = 0xFD06010F
+at = [60.0, -32.3, -37.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D03
+class = 2550310
+cell = 0xFD06011C
+at = [121.4, -85.1, -45.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D04
+class = 2550311
+cell = 0xFD06012B
+at = [-32.000, -97.300, -40.124]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D05
+class = 2550312
+cell = 0xFD060128
+at = [189.400, -50.100, -55.591]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D06
+class = 2550313
+cell = 0xFD060104
+at = [2.5, -198.0, -47.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D07
+class = 2550314
+cell = 0xFD06010E
+at = [25.400, -21.900, -36.553]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D08
+class = 2550315
+cell = 0xFD060137
+at = [128.500, -158.600, -60.856]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D09
+class = 2550316
+cell = 0xFD060113
+at = [59.200, 68.000, -40.225]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D0A
+class = 2550317
+cell = 0xFD06013E
+at = [193.8, -193.8, -67.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D0B
+class = 2550318
+cell = 0xFD060156
+at = [144.300, -243.000, -68.257]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D0C
+class = 2550318
+cell = 0xFD06011B
+at = [33.600, 94.200, -40.550]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D0D
+class = 2550319
+cell = 0xFD0601BC
+at = [-85.1, -131.1, -46.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D0E
+class = 2550320
+cell = 0xFD06012C
+at = [-137.400, -82.000, -48.253]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Inner Darkness, band 3
+guid = 0x7FD06D0F
+class = 2550321
+cell = 0xFD06014C
+at = [143.68, -399.51, -108.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

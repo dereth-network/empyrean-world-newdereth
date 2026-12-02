@@ -1,0 +1,44 @@
+[[placement]]
+# Holding, band 5
+guid = 0x7FE77D00
+class = 2540990
+cell = 0xFE770210
+at = [-52.000, 43.000, -53.390]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Holding, band 5
+guid = 0x7FE77D01
+class = 2540991
+cell = 0xFE7701A0
+at = [-86.9, -43.8, -62.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Holding, band 5
+guid = 0x7FE77D02
+class = 2540992
+cell = 0xFE770164
+at = [-31.8, -12.6, -65.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Holding, band 5
+guid = 0x7FE77D03
+class = 2540989
+cell = 0xFE7701AB
+at = [-75.622, -83.384, -72.430]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Holding boss, band 5
+guid = 0x7FE77D04
+class = 2540993
+cell = 0xFE7701AB
+at = [-75.622, -83.384, -72.430]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

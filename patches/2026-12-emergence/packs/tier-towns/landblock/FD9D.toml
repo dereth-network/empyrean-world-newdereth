@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal hakata-trait-exit@FBFE
+guid = 0x7FD9DA00
+class = 2700694
+cell = 0xFD9D0100
+at = [16.5510, 38.4540, 31.8910]
+rotation = [0.061050, 0.000000, 0.000000, 0.998130]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where the recorded room of its shape and town has it, owner #1531" }
+
+[[placement]]
+# Jessa the Jeweler, Hakata
+guid = 0x7FD9DA01
+class = 2720198
+cell = 0xFD9D0100
+at = [13.1720, 21.1720, 29.0400]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

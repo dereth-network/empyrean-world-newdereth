@@ -1,0 +1,144 @@
+[[placement]]
+# AC2 portal s-4@4E5B
+guid = 0x7414CA00
+class = 2700183
+cell = 0x414C0025
+at = [104.7990, 97.4450, 16.7150]
+rotation = [0.707100, 0.000000, 0.000000, 0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-2@4E5B
+guid = 0x7414CA01
+class = 2700184
+cell = 0x414C002D
+at = [135.4368, 107.4518, 19.9520]
+rotation = [0.130500, 0.000000, 0.000000, 0.991400]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-6@4E5C
+guid = 0x7414CA02
+class = 2700182
+cell = 0x414C001F
+at = [93.5675, 144.1904, 12.1590]
+rotation = [0.707100, 0.000000, 0.000000, -0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-7@4E5C
+guid = 0x7414CA03
+class = 2700160
+cell = 0x414C000F
+at = [38.3662, 148.9940, 17.4460]
+rotation = [0.707100, 0.000000, 0.000000, -0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Linvak loop, Gurokora to Palisade
+guid = 0x7414CA04
+class = 2710001
+cell = 0x414C0022
+at = [108.7646, 25.5639, 24.8450]
+rotation = [0.171166, 0.000000, 0.000000, -0.985242]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Linvak loop, Gurokora to Ondekodo
+guid = 0x7414CA05
+class = 2710004
+cell = 0x414C0022
+at = [115.6564, 25.9250, 25.4250]
+rotation = [0.119368, 0.000000, 0.000000, 0.992850]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Orvin the Provisioner, Gurokora
+guid = 0x7414CA06
+class = 2720016
+cell = 0x414C0029
+at = [122.0620, 3.5170, 27.4760]
+rotation = [0.937553, 0.000000, 0.000000, 0.347843]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Petra the Weaponsmith, Gurokora
+guid = 0x7414CA07
+class = 2720017
+cell = 0x414C002D
+at = [129.0620, 109.5170, 19.0130]
+rotation = [0.775501, 0.000000, 0.000000, 0.631347]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Quill the Bowyer, Gurokora
+guid = 0x7414CA08
+class = 2720018
+cell = 0x414C0024
+at = [97.0620, 92.5170, 15.2840]
+rotation = [0.195090, 0.000000, 0.000000, 0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Rosk the Healer, Gurokora
+guid = 0x7414CA09
+class = 2720019
+cell = 0x414C0021
+at = [101.0620, 6.5170, 23.5560]
+rotation = [0.880510, 0.000000, 0.000000, -0.474028]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Selda the Archmage, Gurokora
+guid = 0x7414CA0A
+class = 2720020
+cell = 0x414C002C
+at = [121.0620, 86.5170, 21.0800]
+rotation = [0.056817, 0.000000, 0.000000, 0.998385]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Tobin the Tailor, Gurokora
+guid = 0x7414CA0B
+class = 2720021
+cell = 0x414C001E
+at = [94.0620, 137.5170, 11.4430]
+rotation = [0.195090, 0.000000, 0.000000, -0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ulla the Armorer, Gurokora
+guid = 0x7414CA0C
+class = 2720022
+cell = 0x414C0014
+at = [70.0620, 83.5170, 17.3820]
+rotation = [0.631347, 0.000000, 0.000000, -0.775501]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Varn the Jeweler, Gurokora
+guid = 0x7414CA0D
+class = 2720023
+cell = 0x414C002D
+at = [141.0620, 110.5170, 18.7380]
+rotation = [0.831470, 0.000000, 0.000000, -0.555570]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Abran Larkmoor, Gurokora
+guid = 0x7414CA0E
+class = 2730004
+cell = 0x414C001A
+at = [95.0620, 46.5170, 22.7610]
+rotation = [0.248925, 0.000000, 0.000000, -0.968523]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Faro Oakhart, Gurokora
+guid = 0x7414CA0F
+class = 2730005
+cell = 0x414C0025
+at = [109.0620, 103.5170, 16.1610]
+rotation = [0.923880, 0.000000, 0.000000, -0.382683]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

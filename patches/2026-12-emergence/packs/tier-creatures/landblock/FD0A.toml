@@ -1,0 +1,296 @@
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD00
+class = 2550334
+cell = 0xFD0A01B2
+at = [54.91, -0.66, -75.69]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD01
+class = 2550334
+cell = 0xFD0A01A2
+at = [96.18, -21.09, -75.69]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD02
+class = 2550334
+cell = 0xFD0A01A1
+at = [82.33, -24.17, -75.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD03
+class = 2550334
+cell = 0xFD0A0102
+at = [73.55, -46.63, -85.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD04
+class = 2550334
+cell = 0xFD0A0103
+at = [77.620, -59.550, -85.750]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD05
+class = 2550334
+cell = 0xFD0A01D6
+at = [77.12, -124.47, -75.7]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD06
+class = 2550334
+cell = 0xFD0A01AA
+at = [104.94, -123.85, -75.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD07
+class = 2550334
+cell = 0xFD0A01AE
+at = [117.92, -123.57, -75.69]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD08
+class = 2550334
+cell = 0xFD0A01D9
+at = [85.9, -143.75, -93.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD09
+class = 2550334
+cell = 0xFD0A01D8
+at = [96.1, -143.53, -93.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD0A
+class = 2550334
+cell = 0xFD0A01D8
+at = [105.37, -143.32, -93.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD0B
+class = 2550335
+cell = 0xFD0A01C3
+at = [-33.31, -100.55, -109.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD0C
+class = 2550336
+cell = 0xFD0A01C2
+at = [-42.52, -101.96, -109.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD0D
+class = 2550334
+cell = 0xFD0A01C1
+at = [-51.77, -103.48, -109.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD0E
+class = 2550334
+cell = 0xFD0A0190
+at = [-4.19, -123.67, -109.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD0F
+class = 2550334
+cell = 0xFD0A0190
+at = [-3.36, -133.63, -109.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD10
+class = 2550336
+cell = 0xFD0A0184
+at = [-9.94, -147.85, -109.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD11
+class = 2550336
+cell = 0xFD0A0178
+at = [33.56, -157.16, -109.69]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD12
+class = 2550336
+cell = 0xFD0A01EA
+at = [-41.42, -159.72, -109.69]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD13
+class = 2550335
+cell = 0xFD0A01E2
+at = [69.87, -164.46, -93.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD14
+class = 2550334
+cell = 0xFD0A01A9
+at = [-26.07, -180.92, -99.69]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD15
+class = 2550335
+cell = 0xFD0A01E4
+at = [70.22, -182.85, -93.76]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD16
+class = 2550334
+cell = 0xFD0A01A7
+at = [-3.45, -191.57, -99.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD17
+class = 2550334
+cell = 0xFD0A01DA
+at = [-5.09, -200.47, -99.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD18
+class = 2550334
+cell = 0xFD0A01E1
+at = [17.6, -206.58, -93.7]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD19
+class = 2550334
+cell = 0xFD0A01E5
+at = [75.18, -211.73, -93.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD1A
+class = 2550334
+cell = 0xFD0A01E7
+at = [75.2, -220.4, -93.71]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD1B
+class = 2550334
+cell = 0xFD0A01A4
+at = [36.41, -223.69, -93.94]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD1C
+class = 2550334
+cell = 0xFD0A01A3
+at = [54.63, -223.36, -93.94]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD1D
+class = 2550334
+cell = 0xFD0A01E0
+at = [17.730, -243.270, -93.312]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD1E
+class = 2550334
+cell = 0xFD0A01DE
+at = [35.920, -243.840, -93.311]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD1F
+class = 2550334
+cell = 0xFD0A01DD
+at = [53.91, -244.32, -93.7]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Darkenfowl Pens, band 2
+guid = 0x7FD0AD20
+class = 2550337
+cell = 0xFD0A01EB
+at = [-45.730, -103.980, -118.950]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

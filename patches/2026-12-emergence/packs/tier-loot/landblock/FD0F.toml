@@ -1,0 +1,8 @@
+[[placement]]
+# Tinker's Workshop: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FD0FB00
+class = 2610005
+cell = 0xFD0F0117
+at = [16.0, -34.0, 44.86]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

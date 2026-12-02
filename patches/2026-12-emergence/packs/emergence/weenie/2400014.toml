@@ -62,6 +62,7 @@ Name = "Fledgling Crone"
 [weenie.did]
 Setup = 0x0200B200
 MotionTable = 0x0900B200
+SoundTable = 0x2000B200
 CombatTable = 0x3000B200
 Icon = 0x0600B2FF
 

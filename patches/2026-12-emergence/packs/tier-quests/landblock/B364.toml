@@ -1,0 +1,8 @@
+[[placement]]
+# Shinoko: Spill Glass Bed 3
+guid = 0x7B364C00
+class = 2830202
+cell = 0xB364000A
+at = [38.988, 31.934, 7.406]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

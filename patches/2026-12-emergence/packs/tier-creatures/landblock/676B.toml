@@ -1,0 +1,26 @@
+[[placement]]
+# southern Osteth (zone 9) camp, band 2
+guid = 0x7676BD00
+class = 2510210
+cell = 0x676B0008
+at = [2.2, 180.5, 101.9569]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# southern Osteth (zone 9) camp, band 2
+guid = 0x7676BD01
+class = 2510211
+cell = 0x676B0011
+at = [52.1, 14.5, 108.7626]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# southern Osteth (zone 9) camp, band 2
+guid = 0x7676BD02
+class = 2510211
+cell = 0x676B0029
+at = [129.4, 20.6, 137.2476]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

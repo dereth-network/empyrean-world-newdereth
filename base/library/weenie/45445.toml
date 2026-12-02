@@ -1,0 +1,79 @@
+[[weenie]]
+class = 45445
+class_name = "ace45445-zharalimcrookblade"
+type = "MeleeWeapon"
+last_modified = "2023-06-05 00:31:03"
+
+[weenie.int]
+ItemType = 1
+EncumbranceVal = 200
+Mass = 90
+ValidLocations = 1048576
+ItemUseable = 1
+RareId = 260
+Value = 50000
+AccountRequirements = 1
+Damage = 40
+DamageType = 3
+DefaultCombatStyle = 2
+AttackType = 6
+WeaponSkill = 46
+WeaponTime = 50
+CombatUse = 1
+PhysicsState = 1044
+ItemSpellcraft = 350
+ItemCurMana = 2500
+ItemMaxMana = 2500
+ItemDifficulty = 0
+Version = 2
+HookType = 2
+ImbuedEffect = 8
+EquipmentSetId = 41
+ItemMaxLevel = 50
+ItemXpStyle = 1
+WeaponType = 6
+
+[weenie.int64]
+ItemTotalXp = 0
+ItemBaseXp = 2000000000
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+ManaRate = -0.033
+WeaponLength = 0.0
+DamageVariance = 0.192
+MaximumVelocity = 0.0
+WeaponDefense = 1.18
+DefaultScale = 1.1
+WeaponOffense = 1.18
+DamageMod = 1.0
+CriticalFrequency = 0.33
+
+[weenie.string]
+Name = "Zharalim Crookblade"
+LongDesc = "This is a sacred blade of the Zharalim, carried only by Masters of the order. Its razor sharp blade is designed to create a wider, more deadly wound than an ordinary straight blade. It is said that Rafik ibn Jaraz, a legendary Master of the Zharalim, slew six Viamontian royal guards in six steps, wielding this blade and using his \"Wind and Smoke\" technique."
+
+[weenie.did]
+Setup = 0x0200134F
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000860
+Icon = 0x06005B8D
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000012
+TsysMutationFilter = 0x38000032
+IconUnderlay = 0x06005B0C
+
+[weenie.spell_book]
+4395 = 2.0
+4405 = 2.0
+4417 = 2.0
+4538 = 2.0
+4661 = 2.0
+4691 = 2.0

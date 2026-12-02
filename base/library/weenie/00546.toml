@@ -1,0 +1,32 @@
+[[weenie]]
+class = 546
+class_name = "egg"
+type = "Food"
+
+[weenie.int]
+ItemType = 32
+EncumbranceVal = 45
+Mass = 15
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 45
+StackUnitMass = 15
+StackUnitValue = 6
+ItemUseable = 8
+Value = 6
+BoosterEnum = 4
+BoostValue = 4
+PhysicsState = 1044
+HookPlacement = 103
+HookType = 15
+
+[weenie.string]
+Name = "Egg"
+Use = "Use this item to eat it."
+
+[weenie.did]
+Setup = 0x020000F1
+SoundTable = 0x20000014
+Icon = 0x06001044
+PhysicsEffectTable = 0x3400002B

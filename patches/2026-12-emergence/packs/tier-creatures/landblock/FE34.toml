@@ -1,0 +1,80 @@
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D00
+class = 2540854
+cell = 0xFE340115
+at = [-42.400, 15.000, 76.606]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D01
+class = 2540855
+cell = 0xFE340107
+at = [98.1, 4.8, -12.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D02
+class = 2540856
+cell = 0xFE340111
+at = [-127.9, 2.6, 17.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D03
+class = 2540738
+cell = 0xFE340106
+at = [24.852, -32.528, -23.575]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D04
+class = 2540739
+cell = 0xFE34011A
+at = [77.5, -61.3, 27.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D05
+class = 2540857
+cell = 0xFE340112
+at = [-11.100, -138.400, 46.304]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D06
+class = 2540857
+cell = 0xFE340101
+at = [14.800, 51.500, -2.570]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon, band 1
+guid = 0x7FE34D07
+class = 2540737
+cell = 0xFE340106
+at = [59.1, 6.4, -13.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Lost Wish Vault Dungeon boss, band 1
+guid = 0x7FE34D08
+class = 2540742
+cell = 0xFE340112
+at = [-11.100, -138.400, 46.304]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

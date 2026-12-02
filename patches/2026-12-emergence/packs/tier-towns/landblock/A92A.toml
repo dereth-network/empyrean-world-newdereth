@@ -1,0 +1,18 @@
+[[placement]]
+# AC2 portal estate-tertius@CB33
+guid = 0x7A92AA00
+class = 2700449
+cell = 0xA92A003E
+at = [176.2400, 128.3100, 4.9490]
+rotation = [0.866025, 0.000000, 0.000000, 0.500000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-tertius@CB33
+guid = 0x7A92AA01
+class = 2700664
+cell = 0xA92A003E
+at = [178.6500, 128.3100, 5.1380]
+rotation = [0.866025, 0.000000, 0.000000, 0.500000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

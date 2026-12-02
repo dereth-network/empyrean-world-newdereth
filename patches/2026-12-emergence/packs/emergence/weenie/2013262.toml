@@ -290,6 +290,26 @@ stack_size = -1
 
 [[weenie.create_list]]
 destination_type = 4
+weenie_class_id = 259
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 261
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 264
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
+weenie_class_id = 549
+stack_size = -1
+
+[[weenie.create_list]]
+destination_type = 4
 weenie_class_id = 23044
 stack_size = -1
 

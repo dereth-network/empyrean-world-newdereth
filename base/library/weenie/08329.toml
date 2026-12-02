@@ -1,0 +1,40 @@
+[[weenie]]
+class = 8329
+class_name = "peascarablead"
+type = "SpellComponent"
+
+[weenie.int]
+ItemType = 4096
+PaletteTemplate = 79
+EncumbranceVal = 10
+Mass = 50
+ValidLocations = 0
+MaxStackSize = 100
+StackSize = 1
+StackUnitEncumbrance = 10
+StackUnitMass = 50
+StackUnitValue = 500
+ItemUseable = 1
+Value = 500
+Bonded = 1
+PhysicsState = 1044
+
+[weenie.bool]
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 0.33
+
+[weenie.string]
+Name = "Lead Pea"
+ShortDesc = "A concentrated lead pea."
+LongDesc = "A concentrated lead pea."
+
+[weenie.did]
+Setup = 0x0200030B
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x10000109
+Icon = 0x06001E6B
+PhysicsEffectTable = 0x3400002B
+SpellComponent = 0x00000071

@@ -62,6 +62,7 @@ Name = "Fledgling Gigurath (look 2)"
 [weenie.did]
 Setup = 0x0200B500
 MotionTable = 0x0900B500
+SoundTable = 0x2000B500
 CombatTable = 0x3000B500
 Icon = 0x0600B5FF
 

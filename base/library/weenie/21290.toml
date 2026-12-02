@@ -1,0 +1,30 @@
+[[weenie]]
+class = 21290
+class_name = "scrollacidarc3"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 20
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Acid Arc III"
+ShortDesc = "When learned, this spell shoots a stream of acid at the target. The stream does 18-35 points of acid damage to the first thing it hits."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x060035A2
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000A99

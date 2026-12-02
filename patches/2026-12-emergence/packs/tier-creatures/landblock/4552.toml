@@ -1,0 +1,71 @@
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D00
+class = 2500537
+cell = 0x4552000E
+at = [24.5, 123.3, 120.4948]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D01
+class = 2530429
+cell = 0x4552001F
+at = [84.6, 154.15, 143.0061]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D02
+class = 2530430
+cell = 0x4552001A
+at = [86.3, 32.6, 124.8552]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D03
+class = 2530433
+cell = 0x45520037
+at = [145.75, 149.5, 166.9131]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D04
+class = 2530434
+cell = 0x45520038
+at = [145.8, 170.6, 170.5496]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D05
+class = 2530435
+cell = 0x45520031
+at = [155.8, 8.9333, 119.7684]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74552D06
+class = 2530420
+cell = 0x4552003C
+at = [169.8, 89.9, 147.7905]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 6
+guid = 0x74552D07
+class = 2530514
+cell = 0x4552001A
+at = [81.1, 34.4, 124.7966]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

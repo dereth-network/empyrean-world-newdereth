@@ -1,0 +1,8 @@
+[[placement]]
+# Cobalt Sweeps Vault Dungeon: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FE43B00
+class = 2610002
+cell = 0xFE43011E
+at = [31.369, 50.576, -28.698]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

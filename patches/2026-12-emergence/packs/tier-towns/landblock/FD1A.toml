@@ -1,0 +1,54 @@
+[[placement]]
+# AC2 portal factory-exit@07C7
+guid = 0x7FD1AA00
+class = 2700419
+cell = 0xFD1A0153
+at = [-39.3000, -88.0000, 33.5100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal control-rooms@07C7
+guid = 0x7FD1AA01
+class = 2700420
+cell = 0xFD1A014E
+at = [26.0000, -119.0000, 29.2400]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal factory-back@07C7
+guid = 0x7FD1AA02
+class = 2700421
+cell = 0xFD1A0106
+at = [16.5000, -17.0000, 29.1700]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal foremans-office@07C7
+guid = 0x7FD1AA03
+class = 2700422
+cell = 0xFD1A0105
+at = [16.0000, 49.0000, 29.1700]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal control-rooms-back@07C7
+guid = 0x7FD1AA04
+class = 2700423
+cell = 0xFD1A0148
+at = [232.5000, 113.0000, 29.0800]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal vent-shaft@07C7
+guid = 0x7FD1AA05
+class = 2700424
+cell = 0xFD1A0148
+at = [245.0000, 100.8000, 29.0600]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

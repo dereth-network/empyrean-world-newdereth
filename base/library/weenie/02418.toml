@@ -1,0 +1,36 @@
+[[weenie]]
+class = 2418
+class_name = "gemtigereye"
+type = "Gem"
+
+[weenie.int]
+ItemType = 2048
+PaletteTemplate = 83
+EncumbranceVal = 5
+Mass = 5
+ValidLocations = 0
+MaxStackSize = 1
+StackSize = 1
+StackUnitEncumbrance = 5
+StackUnitMass = 5
+StackUnitValue = 10
+ItemUseable = 1
+Value = 10
+PhysicsState = 1044
+MaterialType = 42
+TsysMutationData = 16777216
+
+[weenie.bool]
+Inscribable = true
+
+[weenie.string]
+Name = "Tiger Eye"
+
+[weenie.did]
+Setup = 0x02000179
+SoundTable = 0x20000014
+PaletteBase = 0x04000BEF
+ClothingBase = 0x1000010B
+Icon = 0x06002C9E
+PhysicsEffectTable = 0x3400002B
+MutateFilter = 0x0E000016

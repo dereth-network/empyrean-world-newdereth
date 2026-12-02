@@ -1,0 +1,8 @@
+[[placement]]
+# New Mage Academy: band 5 chest, on the floor of a room its creatures leave free
+guid = 0x7FD3AB00
+class = 2610005
+cell = 0xFD3A0169
+at = [-19.0, 15.0, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

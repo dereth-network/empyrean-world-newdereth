@@ -1,0 +1,125 @@
+[[weenie]]
+class = 2583900
+class_name = "ndc-creature-of-nightmare-b3-900"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 110
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 50
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 80000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 18.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.9
+ArmorModVsSlash = 1.0
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.0
+ArmorModVsAcid = 1.0
+ArmorModVsElectric = 1.0
+ResistSlash = 1.0
+ResistPierce = 1.0
+ResistBludgeon = 1.0
+ResistFire = 1.67
+ResistCold = 1.0
+ResistAcid = 0.56
+ResistElectric = 1.0
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+
+[weenie.string]
+Name = "Creature of Nightmare"
+
+[weenie.did]
+Setup = 0x0200B800
+MotionTable = 0x0900B800
+SoundTable = 0x2000B800
+CombatTable = 0x3000B800
+Icon = 0x0600B8FF
+DeathTreasureType = 0x00000A3F
+
+[weenie.attribute]
+Strength = { init_level = 176 }
+Endurance = { init_level = 165 }
+Quickness = { init_level = 160 }
+Coordination = { init_level = 154 }
+Focus = { init_level = 121 }
+Self = { init_level = 132 }
+
+[weenie.vital]
+MaxHealth = { init_level = 890, current_level = 972 }
+MaxStamina = { init_level = 129, current_level = 294 }
+MaxMana = { init_level = 30, current_level = 162 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 132 }
+MissileDefense = { sac = 3, init_level = 253 }
+MagicDefense = { sac = 3, init_level = 154 }
+Run = { sac = 3, init_level = 70 }
+UnarmedCombat = { sac = 3, init_level = 132 }
+HeavyWeapons = { sac = 3, init_level = 132 }
+LightWeapons = { sac = 3, init_level = 132 }
+FinesseWeapons = { sac = 3, init_level = 132 }
+
+[weenie.body_part]
+Head = { d_type = 32, d_val = 24, d_var = 0.5, base_armor = 155, armor_vs_slash = 124, armor_vs_pierce = 202, armor_vs_bludgeon = 140, armor_vs_cold = 155, armor_vs_fire = 93, armor_vs_acid = 279, armor_vs_electric = 155, bh = 1, hlf = 0.4, hrf = 0.4, hlb = 0.4, hrb = 0.4 }
+Chest = { d_type = 4, d_var = 0.5, base_armor = 155, armor_vs_slash = 124, armor_vs_pierce = 202, armor_vs_bludgeon = 140, armor_vs_cold = 155, armor_vs_fire = 93, armor_vs_acid = 279, armor_vs_electric = 155, bh = 2, hlf = 0.6, mlf = 0.5, hrf = 0.6, mrf = 0.5, hlb = 0.6, mlb = 0.5, hrb = 0.6, mrb = 0.5 }
+Abdomen = { d_type = 4, d_var = 0.5, base_armor = 155, armor_vs_slash = 124, armor_vs_pierce = 202, armor_vs_bludgeon = 140, armor_vs_cold = 155, armor_vs_fire = 93, armor_vs_acid = 279, armor_vs_electric = 155, bh = 3, mlf = 0.5, llf = 0.6, mrf = 0.5, lrf = 0.6, mlb = 0.5, llb = 0.6, mrb = 0.5, lrb = 0.6 }
+Claw = { d_type = 32, d_val = 32, d_var = 0.5, base_armor = 155, armor_vs_slash = 124, armor_vs_pierce = 202, armor_vs_bludgeon = 140, armor_vs_cold = 155, armor_vs_fire = 93, armor_vs_acid = 279, armor_vs_electric = 155, bh = 2, llf = 0.4, lrf = 0.4, llb = 0.4, lrb = 0.4 }
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 2509016
+shade = 0.2
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.8
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7299
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75
+
+[[weenie.create_list]]
+destination_type = 9
+weenie_class_id = 7581
+stack_size = 3
+shade = 0.25
+
+[[weenie.create_list]]
+destination_type = 9
+shade = 0.75

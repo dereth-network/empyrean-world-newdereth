@@ -1,0 +1,8 @@
+[[placement]]
+# The Heart of the Cacophos: band 7 chest, on the floor of a room its creatures leave free
+guid = 0x7FD2FB00
+class = 2610007
+cell = 0xFD2F0100
+at = [16.363, 6.356, 81.21]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

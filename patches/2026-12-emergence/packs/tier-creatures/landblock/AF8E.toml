@@ -1,0 +1,8 @@
+[[placement]]
+# Naderu Greenwood camp, band 4
+guid = 0x7AF8ED00
+class = 2520164
+cell = 0xAF8E0018
+at = [64.6, 189.8, 7.2342]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

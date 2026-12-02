@@ -1,0 +1,8 @@
+[[placement]]
+# Kydi Delta camp, band 3
+guid = 0x7956BD00
+class = 2510381
+cell = 0x956B0021
+at = [105.9, 17.0, 5.2025]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal gtomb-level-4-on@03C5
+guid = 0x7FE62A00
+class = 2700565
+cell = 0xFE620133
+at = [169.7900, -325.5300, 9.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

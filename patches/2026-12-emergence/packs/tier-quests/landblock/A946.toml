@@ -1,0 +1,8 @@
+[[placement]]
+# Vothardun: Slag Heap 2
+guid = 0x7A946C00
+class = 2860201
+cell = 0xA946001D
+at = [75.867, 103.413, 137.513]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

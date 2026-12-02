@@ -1,0 +1,31 @@
+[[weenie]]
+class = 2731
+class_name = "scrollrevitalizeself6"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1000
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Revitalize Self VI"
+ShortDesc = "A magic scroll."
+LongDesc = "When learned, this spell restores 76-150 points of the caster's Stamina."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003542
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000049E

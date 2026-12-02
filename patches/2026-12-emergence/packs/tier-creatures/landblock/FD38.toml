@@ -1,0 +1,26 @@
+[[placement]]
+# Icefire Gorge, band 5
+guid = 0x7FD38D00
+class = 2550443
+cell = 0xFD380103
+at = [56.000, 56.000, -70.120]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Icefire Gorge, band 5
+guid = 0x7FD38D01
+class = 2550443
+cell = 0xFD380109
+at = [56.000, 56.000, -10.900]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Icefire Gorge, band 5
+guid = 0x7FD38D02
+class = 2550443
+cell = 0xFD38010F
+at = [16.000, 16.000, -10.900]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

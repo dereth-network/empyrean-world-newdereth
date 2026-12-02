@@ -1,0 +1,26 @@
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x7827CD00
+class = 2500468
+cell = 0x827C0007
+at = [6.8333, 160.5333, 35.8727]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x7827CD01
+class = 2500469
+cell = 0x827C0005
+at = [6.0, 107.0, 42.0527]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x7827CD02
+class = 2500471
+cell = 0x827C000E
+at = [37.2, 142.8, 40.1998]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

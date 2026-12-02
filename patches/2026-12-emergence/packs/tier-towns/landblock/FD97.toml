@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal linvak-tukal-tool-exit@FAFB
+guid = 0x7FD97A00
+class = 2700689
+cell = 0xFD970100
+at = [17.8500, 27.1500, -69.4600]
+rotation = [-0.173637, 0.000000, 0.000000, 0.984746]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where the recorded room of its shape and town has it, owner #1531" }
+
+[[placement]]
+# Desta the Provisioner, Linvak Tukal
+guid = 0x7FD97A01
+class = 2720032
+cell = 0xFD970100
+at = [20.0000, 25.0000, -69.4720]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

@@ -1,0 +1,89 @@
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD00
+class = 2540922
+cell = 0xFE5D016C
+at = [111.300, 592.800, 24.082]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD01
+class = 2540923
+cell = 0xFE5D010A
+at = [134.7, 522.1, 25.85]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD02
+class = 2540924
+cell = 0xFE5D016B
+at = [126.8, 450.9, 29.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD03
+class = 2540916
+cell = 0xFE5D0129
+at = [142.3, 294.71, 22.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD04
+class = 2540925
+cell = 0xFE5D0133
+at = [205.17, 245.46, 18.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD05
+class = 2540916
+cell = 0xFE5D0132
+at = [171.27, 224.25, 18.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD06
+class = 2540914
+cell = 0xFE5D0144
+at = [330.55, 377.09, 25.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD07
+class = 2540926
+cell = 0xFE5D0153
+at = [440.73, 468.38, 23.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD08
+class = 2540927
+cell = 0xFE5D0149
+at = [447.28, 428.93, 24.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tyrant's Loft Dungeon Entrance, band 5
+guid = 0x7FE5DD09
+class = 2540917
+cell = 0xFE5D0153
+at = [440.73, 488.38, 23.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

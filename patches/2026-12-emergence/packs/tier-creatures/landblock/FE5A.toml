@@ -1,0 +1,35 @@
+[[placement]]
+# The Wasp Breeder's Hideout, band 5
+guid = 0x7FE5AD00
+class = 2540901
+cell = 0xFE5A0109
+at = [64.790, -8.643, 29.250]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Wasp Breeder's Hideout, band 5
+guid = 0x7FE5AD01
+class = 2540902
+cell = 0xFE5A010B
+at = [78.0, -65.3, 30.31]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Wasp Breeder's Hideout, band 5
+guid = 0x7FE5AD02
+class = 2540903
+cell = 0xFE5A0119
+at = [42.8, 50.1, 22.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# The Wasp Breeder's Hideout, band 5
+guid = 0x7FE5AD03
+class = 2540904
+cell = 0xFE5A011B
+at = [51.2, 75.3, 22.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

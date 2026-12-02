@@ -1,0 +1,98 @@
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD00
+class = 2540765
+cell = 0xFE0F0137
+at = [28.700, 13.800, -157.675]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD01
+class = 2540766
+cell = 0xFE0F0112
+at = [-33.100, -13.300, -178.900]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD02
+class = 2540767
+cell = 0xFE0F0126
+at = [39.4, -26.4, -157.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD03
+class = 2540768
+cell = 0xFE0F013B
+at = [-5.8, 83.5, -77.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD04
+class = 2540768
+cell = 0xFE0F0131
+at = [35.1, 82.1, -77.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD05
+class = 2540769
+cell = 0xFE0F0117
+at = [-94.2, -28.6, -188.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD06
+class = 2540765
+cell = 0xFE0F0117
+at = [-109.4, 17.1, -188.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD07
+class = 2540769
+cell = 0xFE0F0127
+at = [154.900, 68.700, -118.851]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD08
+class = 2540770
+cell = 0xFE0F0125
+at = [150.2, -8.4, -138.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon, band 5
+guid = 0x7FE0FD09
+class = 2540771
+cell = 0xFE0F0118
+at = [-160.0, -8.4, -188.55]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Gevoth Vault Dungeon boss, band 5
+guid = 0x7FE0FD0A
+class = 2540772
+cell = 0xFE0F0127
+at = [154.900, 68.700, -118.851]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

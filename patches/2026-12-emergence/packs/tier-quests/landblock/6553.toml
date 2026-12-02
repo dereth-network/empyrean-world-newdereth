@@ -1,0 +1,8 @@
+[[placement]]
+# Whitebay: Beacon Stone 1 (The Whitebay Beacons)
+guid = 0x76553C00
+class = 2850210
+cell = 0x6553000B
+at = [27.423, 68.343, 75.546]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

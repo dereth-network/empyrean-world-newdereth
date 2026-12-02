@@ -1,0 +1,8 @@
+[[placement]]
+# Cavendo: Blighted Waystone 3 (The Thornling Blight)
+guid = 0x7897BC00
+class = 2820212
+cell = 0x897B0014
+at = [55.865, 93.66, 22.067]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

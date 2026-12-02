@@ -1,0 +1,36 @@
+[[placement]]
+# AC2 portal s-2@66AF
+guid = 0x75592A00
+class = 2700216
+cell = 0x5592000D
+at = [30.2138, 101.3163, 85.2610]
+rotation = [-0.258800, 0.000000, 0.000000, 0.965900]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-17@66AF
+guid = 0x75592A01
+class = 2700218
+cell = 0x55920001
+at = [4.0991, 6.1113, 102.1860]
+rotation = [0.707100, 0.000000, 0.000000, -0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-19@66AF
+guid = 0x75592A02
+class = 2700219
+cell = 0x55920001
+at = [4.1391, 18.5082, 101.9440]
+rotation = [0.707100, 0.000000, 0.000000, -0.707100]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-1@66B0
+guid = 0x75592A03
+class = 2700220
+cell = 0x55920028
+at = [107.0500, 191.2500, 3.8640]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

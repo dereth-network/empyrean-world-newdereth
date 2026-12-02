@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal cragstone-weapon-exit@FEFD
+guid = 0x7FDA9A00
+class = 2700704
+cell = 0xFDA90100
+at = [23.1500, 22.2000, 29.0500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where the recorded room of its shape and town has it, owner #1531" }
+

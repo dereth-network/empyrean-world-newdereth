@@ -1,0 +1,71 @@
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D00
+class = 2550620
+cell = 0xFD680100
+at = [15.12, 14.87, -69.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D01
+class = 2550621
+cell = 0xFD680139
+at = [60.36, -139.06, -84.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D02
+class = 2550622
+cell = 0xFD680134
+at = [66.84, -92.57, -81.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D03
+class = 2550623
+cell = 0xFD680142
+at = [140.930, -158.730, -90.940]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D04
+class = 2550624
+cell = 0xFD68015F
+at = [311.5, -118.46, -105.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D05
+class = 2550625
+cell = 0xFD6801C6
+at = [454.8, -98.59, -95.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple, band 3
+guid = 0x7FD68D06
+class = 2550626
+cell = 0xFD6801C6
+at = [460.04, -98.95, -95.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Sclavus Hierophant Temple boss, band 3
+guid = 0x7FD68D07
+class = 2550627
+cell = 0xFD6801C6
+at = [460.04, -98.95, -95.75]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

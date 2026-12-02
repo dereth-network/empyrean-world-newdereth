@@ -1,0 +1,44 @@
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74854D00
+class = 2530468
+cell = 0x48540003
+at = [19.6, 65.8667, 119.6641]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74854D01
+class = 2530325
+cell = 0x48540002
+at = [20.0, 32.0, 114.4507]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74854D02
+class = 2530469
+cell = 0x48540010
+at = [33.0, 171.35, 115.8693]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74854D03
+class = 2530476
+cell = 0x48540022
+at = [109.725, 47.35, 109.1594]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Nepeth Strata camp, band 5
+guid = 0x74854D04
+class = 2530478
+cell = 0x48540028
+at = [119.92, 183.16, 115.8547]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -1,0 +1,8 @@
+[[placement]]
+# Cacophos island (zone 25) camp, band 7
+guid = 0x75470D00
+class = 2540342
+cell = 0x54700039
+at = [168.4, 22.7, 92.1356]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

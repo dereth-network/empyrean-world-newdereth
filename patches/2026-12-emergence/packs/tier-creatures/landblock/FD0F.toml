@@ -1,0 +1,116 @@
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD00
+class = 2550353
+cell = 0xFD0F010E
+at = [51.0, 66.0, 39.38]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD01
+class = 2550346
+cell = 0xFD0F0111
+at = [34.62, 90.8, 39.15]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD02
+class = 2550348
+cell = 0xFD0F0113
+at = [17.98, 62.98, 39.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD03
+class = 2550346
+cell = 0xFD0F0112
+at = [20.97, 44.8, 39.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD04
+class = 2550346
+cell = 0xFD0F010D
+at = [48.57, 45.75, 39.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD05
+class = 2550347
+cell = 0xFD0F010C
+at = [33.21, 26.74, 42.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD06
+class = 2550346
+cell = 0xFD0F0101
+at = [18.56, 24.77, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD07
+class = 2550346
+cell = 0xFD0F0103
+at = [15.22, 5.53, 45.05]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD08
+class = 2550348
+cell = 0xFD0F0105
+at = [29.35, -10.96, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD09
+class = 2550348
+cell = 0xFD0F010B
+at = [3.56, -11.06, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD0A
+class = 2550348
+cell = 0xFD0F0109
+at = [3.41, -33.62, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD0B
+class = 2550346
+cell = 0xFD0F0106
+at = [27.29, -35.55, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Tinker's Workshop, band 5
+guid = 0x7FD0FD0C
+class = 2550346
+cell = 0xFD0F0118
+at = [14.51, -49.77, 45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

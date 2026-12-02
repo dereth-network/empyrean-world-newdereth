@@ -1,0 +1,17 @@
+[[placement]]
+# Yanshi Tunnel: band 1 chest, where retail kept a chest
+guid = 0x701D0B00
+class = 2610001
+cell = 0x01D00114
+at = [20.0296, -73.5893, 0.0]
+rotation = [0.0, 0.0, 0.0, -1.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Yanshi Tunnel: band 1 chest, where retail kept a chest
+guid = 0x701D0B01
+class = 2610001
+cell = 0x01D0013E
+at = [65.8009, -62.7589, 0.0]
+rotation = [-0.707107, 0.0, 0.0, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

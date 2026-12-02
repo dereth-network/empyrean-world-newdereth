@@ -1,0 +1,63 @@
+[[placement]]
+# AC2 portal s-19@AA58
+guid = 0x78E49A00
+class = 2700297
+cell = 0x8E49000C
+at = [32.8694, 93.6846, 20.7970]
+rotation = [0.977231, 0.000000, 0.000000, -0.212178]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-1a@AA58
+guid = 0x78E49A01
+class = 2700298
+cell = 0x8E49000C
+at = [25.9749, 93.4874, 20.6370]
+rotation = [0.976296, 0.000000, 0.000000, 0.216440]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-17@AB58
+guid = 0x78E49A02
+class = 2700302
+cell = 0x8E490036
+at = [166.8138, 143.9078, 18.8040]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Calla the Archmage, Caerlin Skyport
+guid = 0x78E49A03
+class = 2720107
+cell = 0x8E49003B
+at = [188.2500, 55.2500, 42.9810]
+rotation = [0.785632, 0.000000, 0.000000, -0.618693]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Embry the Armorer, Caerlin Skyport
+guid = 0x78E49A04
+class = 2720109
+cell = 0x8E49003C
+at = [188.2500, 89.2500, 23.1840]
+rotation = [0.635423, 0.000000, 0.000000, -0.772164]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Bram Dunmere, Caerlin Skyport
+guid = 0x78E49A05
+class = 2730022
+cell = 0x8E49003D
+at = [188.2500, 113.2500, 22.0680]
+rotation = [0.524092, 0.000000, 0.000000, -0.851662]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Garet Greaves, Caerlin Skyport
+guid = 0x78E49A06
+class = 2730023
+cell = 0x8E49003E
+at = [173.2500, 142.2500, 18.7990]
+rotation = [0.451287, 0.000000, 0.000000, -0.892379]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

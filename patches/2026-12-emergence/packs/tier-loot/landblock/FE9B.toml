@@ -1,0 +1,8 @@
+[[placement]]
+# Throne Room: band 8 chest, at the spawn point that scatters widest
+guid = 0x7FE9BB00
+class = 2610008
+cell = 0xFE9B01DC
+at = [-108.161, -193.761, 346.770]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

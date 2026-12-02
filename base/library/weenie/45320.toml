@@ -1,0 +1,32 @@
+[[weenie]]
+class = 45320
+class_name = "ace45320-scrollofshieldmasteryotherv"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 200
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Shield Mastery Other V"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "When learned, This spell increases the target's Shield skill by 30 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x0600711C
+PhysicsEffectTable = 0x3400002B
+Spell = 0x000016D7

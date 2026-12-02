@@ -1,0 +1,26 @@
+[[placement]]
+# Dungeon 03C6, band 6
+guid = 0x7FE63D00
+class = 2540963
+cell = 0xFE630121
+at = [156.630, -18.770, 7.646]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 03C6, band 6
+guid = 0x7FE63D01
+class = 2540963
+cell = 0xFE63010F
+at = [180.68, -46.19, 7.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 03C6 boss, band 6
+guid = 0x7FE63D02
+class = 2540962
+cell = 0xFE630121
+at = [156.630, -18.770, 7.646]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

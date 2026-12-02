@@ -1,0 +1,116 @@
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D00
+class = 2540728
+cell = 0xFE010108
+at = [-30.0, -18.8, -93.65]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D01
+class = 2540729
+cell = 0xFE01010A
+at = [7.6, -46.1, -93.95]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D02
+class = 2540730
+cell = 0xFE01010F
+at = [34.6, -23.9, -99.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D03
+class = 2540731
+cell = 0xFE010117
+at = [-60.700, -95.900, -98.278]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D04
+class = 2540732
+cell = 0xFE010129
+at = [-108.600, -91.100, -115.411]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D05
+class = 2540730
+cell = 0xFE01011A
+at = [-83.9, -185.2, -116.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D06
+class = 2540730
+cell = 0xFE01011E
+at = [-120.6, -192.0, -96.45]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D07
+class = 2540730
+cell = 0xFE010137
+at = [-90.2, -220.4, -116.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D08
+class = 2540733
+cell = 0xFE01011C
+at = [-11.2, -183.2, -116.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D09
+class = 2540730
+cell = 0xFE010139
+at = [-63.7, -235.4, -116.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D0A
+class = 2540730
+cell = 0xFE010141
+at = [30.8, -215.3, -96.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels, band 1
+guid = 0x7FE01D0B
+class = 2540734
+cell = 0xFE01013A
+at = [1.4, -237.2, -116.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Underground Tunnels boss, band 1
+guid = 0x7FE01D0C
+class = 2540735
+cell = 0xFE01013A
+at = [1.4, -237.2, -116.41]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

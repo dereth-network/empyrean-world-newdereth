@@ -1,0 +1,26 @@
+[[placement]]
+# Dungeon 0BF1, band 4
+guid = 0x7FD72D00
+class = 2550669
+cell = 0xFD72010A
+at = [-64.0, 13.1, -45.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 0BF1, band 4
+guid = 0x7FD72D01
+class = 2550670
+cell = 0xFD720120
+at = [86.2, 15.5, -70.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Dungeon 0BF1, band 4
+guid = 0x7FD72D02
+class = 2550671
+cell = 0xFD72011D
+at = [-10.2, 21.9, -60.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

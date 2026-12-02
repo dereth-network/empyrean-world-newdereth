@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal s-b@CE8C
+guid = 0x7AC74A00
+class = 2700332
+cell = 0xAC740018
+at = [58.2000, 188.0000, 17.7250]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ikeras-curiosity-door@CF8C
+guid = 0x7AC74A01
+class = 2700679
+cell = 0xAC740037
+at = [164.5100, 161.4900, 22.5690]
+rotation = [0.917060, 0.000000, 0.000000, 0.398749]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# AC2 portal ikeras-weapon-door@CF8C
+guid = 0x7AC74A02
+class = 2700682
+cell = 0xAC740040
+at = [175.8900, 189.3100, 26.6330]
+rotation = [0.522498, 0.000000, 0.000000, 0.852640]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+

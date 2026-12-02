@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal siege-tunnels@A059
+guid = 0x7854AA00
+class = 2700465
+cell = 0x854A002F
+at = [143.1500, 160.7100, 26.2350]
+rotation = [-0.034899, 0.000000, 0.000000, 0.999391]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

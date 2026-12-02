@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal artefon-forgotten-out@09F5
+guid = 0x7FD63A00
+class = 2700591
+cell = 0xFD630100
+at = [-101.9800, 28.8900, 31.9500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

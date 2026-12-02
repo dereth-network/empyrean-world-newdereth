@@ -1,0 +1,30 @@
+[[weenie]]
+class = 20330
+class_name = "scrolldispelitembadother1"
+type = "Scroll"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+Mass = 90
+ValidLocations = 0
+ItemUseable = 8
+Value = 1
+PhysicsState = 1044
+
+[weenie.bool]
+Inscribable = true
+DestroyOnSell = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Evaporate Item Magic"
+ShortDesc = "When learned, this spell dispels 1-3 negative Item Magic enchantments of level 1 from the target."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003433
+PhysicsEffectTable = 0x3400002B
+Spell = 0x00000781

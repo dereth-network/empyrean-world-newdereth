@@ -1,0 +1,17 @@
+[[placement]]
+# Knorr Foundry camp, band 6
+guid = 0x7A24CD00
+class = 2540416
+cell = 0xA24C000C
+at = [42.8, 80.5, 33.1619]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Knorr Foundry camp, band 6
+guid = 0x7A24CD01
+class = 2540414
+cell = 0xA24C0017
+at = [57.6, 144.3, 39.4913]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

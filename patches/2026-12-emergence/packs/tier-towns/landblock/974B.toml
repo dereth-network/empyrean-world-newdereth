@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal mys-proto@B65A
+guid = 0x7974BA00
+class = 2700462
+cell = 0x974B003D
+at = [190.2000, 104.3800, 23.2680]
+rotation = [-0.130526, 0.000000, 0.000000, 0.991445]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

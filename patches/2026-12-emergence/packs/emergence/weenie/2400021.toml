@@ -62,6 +62,7 @@ Name = "Fledgling Darkenfowl (look 2)"
 [weenie.did]
 Setup = 0x0200B300
 MotionTable = 0x0900B300
+SoundTable = 0x2000B300
 CombatTable = 0x3000B300
 Icon = 0x0600B3FF
 

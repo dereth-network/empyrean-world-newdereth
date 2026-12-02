@@ -30,7 +30,7 @@ quests, shops and dungeons. It needs an Empyrean with the New Dereth era's rules
 | `world.toml` | The era, its calendar, the land's converter and hashes, the month it opens, the world's own ids, and the lineage: the patches, in order |
 | `land/start.toml` | Where the land's starting area goes, world meters east and north (the creation table's default; the world's own starting areas are its `Start:` points of interest) |
 | `land/vista.toml` | The views behind character select, one picked each launch: where each camera stands and which way it looks |
-| `land/recipes.tsv`, `land/vaults.txt`, `land/scenery-omit.tsv` | The recipe ledger (each recipe the land has been built from, numbered), the AC2 dungeons it writes under AC1 blocks, and the AC2 objects its scenery leaves out |
+| `land/recipes.tsv`, `land/vaults.txt`, `land/scenery-omit.tsv`, `land/objects.tsv` | The recipe ledger (each recipe the land has been built from, numbered), the AC2 dungeons it writes under AC1 blocks, the AC2 objects its scenery leaves out (and the stray statics), and the AC2 objects made into looks the world's rows wear (the market shop doors) |
 | `land/generations.tsv` | The ledger of the lands the world pinned exactly, before source format 2: provenance |
 | `base/` | Layer 0: what makes the land lives in `world.toml`; `base/library` is the AC1 rows beneath every layer (base/README.md) |
 | `patches/<yyyy-mm>-<name>/` | One update: its `patch.toml`, its player-facing `NOTES.md`, and its packs of rows. The first, `2026-12-emergence`, is the prototype of day one |
@@ -40,9 +40,10 @@ quests, shops and dungeons. It needs an Empyrean with the New Dereth era's rules
 The world at a patch is the base plus every patch up to it, folded in order, field by field. A later patch
 only says what it changes.
 
-`empyrean-import world check --world world.toml [--dats <folder>]` checks every layer: what each one's
-fold finds, the references to nothing it makes, its loot and, given the data files, the records it names
-that they lack. `empyrean-import world build --world world.toml [--layer <id>] --out
+`empyrean-import world check --world world.toml [--dats <folder>] [--land <folder>]` checks every layer: what
+each one's fold finds, the references to nothing it makes, its loot and, given the data files, the records it
+names that they lack; given the land as `lyceum publish` serves it too, those the land lacks, and whether a
+person stands at every place the world sends a player. `empyrean-import world build --world world.toml [--layer <id>] --out
 world.pack [--sql <folder>]` builds the world at a layer into Empyrean's pack and, with `--sql`, ACE's
 world SQL. FORMAT.md says what each does.
 

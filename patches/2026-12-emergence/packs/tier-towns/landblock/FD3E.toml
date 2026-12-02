@@ -1,0 +1,54 @@
+[[placement]]
+# AC2 portal ring-primus-exit@08C2
+guid = 0x7FD3EA00
+class = 2700437
+cell = 0xFD3E0100
+at = [-25.1200, 32.2200, 29.4500]
+rotation = [-0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-secundus-exit@08C2
+guid = 0x7FD3EA01
+class = 2700438
+cell = 0xFD3E01D7
+at = [76.2900, -263.7100, 29.4500]
+rotation = [-0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-tertius-exit@08C2
+guid = 0x7FD3EA02
+class = 2700439
+cell = 0xFD3E018C
+at = [674.4200, -304.8800, 29.4500]
+rotation = [0.923880, 0.000000, 0.000000, 0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-quartus-exit@08C2
+guid = 0x7FD3EA03
+class = 2700440
+cell = 0xFD3E017A
+at = [773.4000, -3.1300, 29.4500]
+rotation = [0.923880, 0.000000, 0.000000, 0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-quintus-exit@08C2
+guid = 0x7FD3EA04
+class = 2700441
+cell = 0xFD3E0168
+at = [675.3900, 295.4200, 29.4500]
+rotation = [0.923880, 0.000000, 0.000000, 0.382684]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal ring-sextus-exit@08C2
+guid = 0x7FD3EA05
+class = 2700442
+cell = 0xFD3E0112
+at = [76.7000, 336.6700, 29.4500]
+rotation = [-0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

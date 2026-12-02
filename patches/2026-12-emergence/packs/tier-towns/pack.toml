@@ -1,0 +1,9 @@
+# Lane T: travel and towns.
+format_version = 1
+name = "tier-towns"
+version = "0.1.0"
+game = "ac1"
+license = "AGPL-3.0-only"
+authors = ["Dereth Network"]
+description = "New Dereth's life stones and portals where AC2 stands them, its landmasses joined, and its towns' vendors and people."
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

@@ -78,7 +78,7 @@ ClothingBase = 0x10000206
 Icon = 0x06001035
 PhysicsEffectTable = 0x3400001A
 WieldedTreasureType = 0x00000050
-DeathTreasureType = 0x000001C5
+DeathTreasureType = 0x00000A29
 
 [weenie.attribute]
 Strength = { init_level = 70 }

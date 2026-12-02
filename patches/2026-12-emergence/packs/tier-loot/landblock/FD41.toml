@@ -1,0 +1,17 @@
+[[placement]]
+# Defense Portal Sextus: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FD41B00
+class = 2610006
+cell = 0xFD410183
+at = [69.502, 615.48, 131.109]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Defense Portal Sextus: band 6 chest, on the floor of a room its creatures leave free
+guid = 0x7FD41B01
+class = 2610006
+cell = 0xFD410165
+at = [16.069, -37.542, 131.114]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

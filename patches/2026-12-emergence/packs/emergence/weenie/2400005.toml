@@ -62,6 +62,7 @@ Name = "Fledgling Tyrant (look 6)"
 [weenie.did]
 Setup = 0x0200B000
 MotionTable = 0x0900B000
+SoundTable = 0x2000B000
 CombatTable = 0x3000B000
 Icon = 0x0600B0FF
 

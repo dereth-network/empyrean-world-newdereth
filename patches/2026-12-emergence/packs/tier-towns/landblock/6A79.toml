@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal s-3@7F91
+guid = 0x76A79A00
+class = 2700257
+cell = 0x6A790019
+at = [89.8106, 23.0877, 100.2630]
+rotation = [0.793400, 0.000000, 0.000000, -0.608800]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal s-4@7F91
+guid = 0x76A79A01
+class = 2700258
+cell = 0x6A79001A
+at = [87.2671, 44.1076, 96.2240]
+rotation = [0.608800, 0.000000, 0.000000, -0.793400]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Kell the Provisioner, Molwirth
+guid = 0x76A79A02
+class = 2720067
+cell = 0x6A790039
+at = [186.0040, 9.3200, 102.6050]
+rotation = [0.631347, 0.000000, 0.000000, -0.775501]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+

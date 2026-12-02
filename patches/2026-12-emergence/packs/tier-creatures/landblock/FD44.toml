@@ -1,0 +1,26 @@
+[[placement]]
+# Crypt Door, band 7
+guid = 0x7FD44D00
+class = 2550491
+cell = 0xFD440120
+at = [-57.0, -44.0, 25.59]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crypt Door, band 7
+guid = 0x7FD44D01
+class = 2550491
+cell = 0xFD440116
+at = [-87.0, 46.0, 25.59]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Crypt Door boss, band 7
+guid = 0x7FD44D02
+class = 2550492
+cell = 0xFD440120
+at = [-57.0, -44.0, 25.59]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

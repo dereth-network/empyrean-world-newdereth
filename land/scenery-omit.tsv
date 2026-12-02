@@ -1,4 +1,6 @@
 # AC2 objects New Dereth's land does not grow: one AC2 object a line, in hexadecimal, then a note.
+# A line naming one placement instead (XXYY/N: AC2 block XXYY's Nth placed entity) leaves out that
+# placement alone.
 # The grass, which the owner's art pack draws better, and the frills that lie along the ground or
 # stand off or sink into the converted land.
 47000006	the low mat
@@ -54,3 +56,20 @@
 47000406	red flowers
 47000407	red flowers
 47000408	red flowers
+# Strays AC2 places apart from everything they belong with, over its own sea with nothing under them
+# (owner #1526).
+65AE/5	Northwest Tou-Tou Outpost: one palisade piece 150 m west of the outpost, in the air over the lowland
+09E2/0	a causeway piece over the open sea at the world's west edge, 30 m up, toward the islands left out
+09E3/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09E4/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09E5/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09E6/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09E7/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09E8/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09E9/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09EA/0	a causeway piece over the open sea at the world's west edge, 30 m up
+09EB/0	a causeway piece over the open sea at the world's west edge, 30 m up
+1103/0	a walkway over the open sea in the world's south-west corner, 29 m up
+1303/0	a bridge over the open sea in the world's south-west corner, 29 m up
+1303/1	a bridge over the open sea in the world's south-west corner, 29 m up
+1503/4	a walkway over the open sea in the world's south-west corner, 29 m up

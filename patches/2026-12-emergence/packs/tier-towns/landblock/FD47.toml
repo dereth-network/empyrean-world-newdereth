@@ -1,0 +1,27 @@
+[[placement]]
+# AC2 portal fort-exit@09BE
+guid = 0x7FD47A00
+class = 2700477
+cell = 0xFD470127
+at = [-6.5000, 10.0000, 30.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal fort-stairs-down@09BE
+guid = 0x7FD47A01
+class = 2700478
+cell = 0xFD47011E
+at = [6.7600, 62.5100, 30.6500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal fort-stairs-up@09BE
+guid = 0x7FD47A02
+class = 2700479
+cell = 0xFD47012C
+at = [18.1900, 62.0400, 30.6500]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

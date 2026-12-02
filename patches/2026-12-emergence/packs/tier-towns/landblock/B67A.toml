@@ -1,0 +1,98 @@
+[[placement]]
+# Omishan loop, Zu to Ankoro
+guid = 0x7B67AA00
+class = 2710025
+cell = 0xB67A001B
+at = [82.6305, 48.6330, 8.5770]
+rotation = [0.554036, 0.000000, 0.000000, -0.832492]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Omishan loop, Zu to Hakata
+guid = 0x7B67AA01
+class = 2710027
+cell = 0xB67A001A
+at = [81.9091, 41.7697, 8.9910]
+rotation = [0.770019, 0.000000, 0.000000, -0.638020]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Kesta the Bowyer, Zu
+guid = 0x7B67AA02
+class = 2720185
+cell = 0xB67A0032
+at = [145.9500, 27.2500, 13.8090]
+rotation = [0.807859, 0.000000, 0.000000, 0.589376]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Lorne the Healer, Zu
+guid = 0x7B67AA03
+class = 2720186
+cell = 0xB67A0022
+at = [105.9500, 37.2500, 10.2730]
+rotation = [0.860989, 0.000000, 0.000000, 0.508623]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Mira the Archmage, Zu
+guid = 0x7B67AA04
+class = 2720187
+cell = 0xB67A003A
+at = [168.9500, 28.2500, 16.7940]
+rotation = [0.776165, 0.000000, 0.000000, 0.630530]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Aldric the Tailor, Zu
+guid = 0x7B67AA05
+class = 2720188
+cell = 0xB67A0033
+at = [157.9500, 54.2500, 17.4760]
+rotation = [0.649022, 0.000000, 0.000000, 0.760770]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Bera the Armorer, Zu
+guid = 0x7B67AA06
+class = 2720189
+cell = 0xB67A0031
+at = [162.9500, 6.2500, 12.8790]
+rotation = [0.195090, 0.000000, 0.000000, -0.980785]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Cadmon the Jeweler, Zu
+guid = 0x7B67AA07
+class = 2720190
+cell = 0xB67A0029
+at = [138.9500, 4.2500, 16.2320]
+rotation = [0.911036, 0.000000, 0.000000, 0.412327]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Niall Fallow, Zu
+guid = 0x7B67AA08
+class = 2730042
+cell = 0xB67A002A
+at = [129.9500, 45.2500, 15.5030]
+rotation = [0.694816, 0.000000, 0.000000, 0.719188]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Talla Ironwood, Zu
+guid = 0x7B67AA09
+class = 2730043
+cell = 0xB67A002B
+at = [136.9500, 69.2500, 15.9810]
+rotation = [0.497905, 0.000000, 0.000000, 0.867232]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved to spread the town, owner #1507" }
+
+[[placement]]
+# Ilse the Provisioner, Zu
+guid = 0x7B67AA0A
+class = 2720183
+cell = 0xB67A0022
+at = [107.7000, 44.0000, 10.6620]
+rotation = [0.707107, 0.000000, 0.000000, 0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: moved into its town by its life stone, owner #1507" }

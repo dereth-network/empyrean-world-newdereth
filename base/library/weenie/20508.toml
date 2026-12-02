@@ -1,0 +1,33 @@
+[[weenie]]
+class = 20508
+class_name = "scrollbowmasteryother7"
+type = "Scroll"
+last_modified = "2021-11-17 16:56:08"
+
+[weenie.int]
+ItemType = 8192
+EncumbranceVal = 30
+ItemUseable = 8
+Value = 2000
+PhysicsState = 1044
+
+[weenie.bool]
+IgnoreCollisions = true
+Ethereal = true
+GravityStatus = true
+Attackable = true
+Inscribable = true
+
+[weenie.float]
+DefaultScale = 1.5
+
+[weenie.string]
+Name = "Scroll of Missile Weapon Mastery Other VII"
+Use = "Use this item to attempt to learn its spell."
+LongDesc = "Inscribed spell: Missile Weapon Mastery Other VII\nIncreases the target's Missile Weapons skill by 40 points."
+
+[weenie.did]
+Setup = 0x0200018A
+Icon = 0x06003362
+PhysicsEffectTable = 0x3400002B
+Spell = 0x0000089E

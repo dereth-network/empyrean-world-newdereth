@@ -1,0 +1,108 @@
+[[weenie]]
+class = 2937010
+class_name = "ndc-swarm-drone-nymph-b7-10"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 1
+PaletteTemplate = 76
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 158
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 500000
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 26.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 0.8
+ArmorModVsSlash = 1.1
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 1.0
+ArmorModVsCold = 1.0
+ArmorModVsFire = 1.1
+ArmorModVsAcid = 1.1
+ArmorModVsElectric = 1.1
+ResistSlash = 0.65
+ResistPierce = 0.75
+ResistBludgeon = 0.75
+ResistFire = 0.75
+ResistCold = 0.75
+ResistAcid = 0.4
+ResistElectric = 0.4
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 0.5
+ResistStaminaBoost = 1.0
+ResistManaDrain = 0.5
+ResistManaBoost = 1.0
+ResistHealthDrain = 0.5
+AiUseMagicDelay = 3.0
+
+[weenie.string]
+Name = "Swarm Drone Nymph"
+
+[weenie.did]
+Setup = 0x02000FB3
+MotionTable = 0x09000135
+SoundTable = 0x200000A1
+CombatTable = 0x30000039
+PaletteBase = 0x04001606
+ClothingBase = 0x100004C7
+Icon = 0x06002D3E
+PhysicsEffectTable = 0x340000A8
+DeathTreasureType = 0x00000A2F
+
+[weenie.attribute]
+Strength = { init_level = 300 }
+Endurance = { init_level = 300 }
+Quickness = { init_level = 250 }
+Coordination = { init_level = 280 }
+Focus = { init_level = 240 }
+Self = { init_level = 260 }
+
+[weenie.vital]
+MaxHealth = { init_level = 1010, current_level = 1160 }
+MaxStamina = { init_level = 820, current_level = 1120 }
+MaxMana = { init_level = 440, current_level = 700 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 320 }
+MissileDefense = { sac = 3, init_level = 415 }
+MagicDefense = { sac = 3, init_level = 280 }
+Run = { sac = 3, init_level = 110 }
+UnarmedCombat = { sac = 3, init_level = 315 }
+HeavyWeapons = { sac = 3, init_level = 315 }
+LightWeapons = { sac = 3, init_level = 315 }
+FinesseWeapons = { sac = 3, init_level = 315 }
+WarMagic = { sac = 3, init_level = 210 }
+
+[weenie.body_part]
+Head = { d_type = 4, d_val = 4, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 420, armor_vs_bludgeon = 420, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 462, bh = 1, hlf = 0.1, hrf = 0.1, hlb = 0.1, hrb = 0.1 }
+Torso = { d_type = 4, d_val = 4, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 420, armor_vs_bludgeon = 420, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 462, bh = 2, hlf = 0.45, mlf = 0.4, llf = 0.45, hrf = 0.45, mrf = 0.4, lrf = 0.45, hlb = 0.45, mlb = 0.4, llb = 0.45, hrb = 0.45, mrb = 0.4, lrb = 0.45 }
+Arm = { d_type = 2, d_val = 100, d_var = 0.5, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 420, armor_vs_bludgeon = 420, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 462, bh = 2, mlf = 0.2, llf = 0.1, mrf = 0.2, lrf = 0.1, mlb = 0.2, llb = 0.1, mrb = 0.2, lrb = 0.1 }
+Leg = { d_type = 2, d_val = 100, d_var = 0.75, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 420, armor_vs_bludgeon = 420, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 462, bh = 3, mlf = 0.2, llf = 0.45, mrf = 0.2, lrf = 0.45, mlb = 0.2, llb = 0.45, mrb = 0.2, lrb = 0.45 }
+Claw = { d_type = 1, d_val = 100, d_var = 0.75, base_armor = 420, armor_vs_slash = 462, armor_vs_pierce = 420, armor_vs_bludgeon = 420, armor_vs_cold = 420, armor_vs_fire = 462, armor_vs_acid = 462, armor_vs_electric = 462, bh = 2, hlf = 0.45, mlf = 0.2, hrf = 0.45, mrf = 0.2, hlb = 0.45, mlb = 0.2, hrb = 0.45, mrb = 0.2 }
+Breath = { d_type = 32, d_val = 67, d_var = 0.5, base_armor = 420 }
+
+[weenie.spell_book]
+62 = 2.4

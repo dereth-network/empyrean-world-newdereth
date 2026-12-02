@@ -1,0 +1,17 @@
+[[placement]]
+# Carved Cave: band 2 chest, where retail kept a chest
+guid = 0x7018FB00
+class = 2610002
+cell = 0x018F014E
+at = [112.928, -130.299, -18.0]
+rotation = [0.707107, 0.0, 0.0, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Carved Cave: band 2 chest, where retail kept a chest
+guid = 0x7018FB01
+class = 2610002
+cell = 0x018F0215
+at = [139.91, -106.328, -5.988]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

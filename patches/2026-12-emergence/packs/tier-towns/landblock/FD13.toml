@@ -1,0 +1,99 @@
+[[placement]]
+# AC2 portal tower-trap-door@07C0
+guid = 0x7FD13A00
+class = 2700432
+cell = 0xFD130109
+at = [12.4600, 19.1800, 30.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-basement-exit@07C0
+guid = 0x7FD13A01
+class = 2700433
+cell = 0xFD130117
+at = [18.0000, 16.0000, 19.4100]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal house-tower-exit@07C0
+guid = 0x7FD13A02
+class = 2700433
+cell = 0xFD130109
+at = [18.0000, 16.0000, 30.0500]
+rotation = [0.707107, 0.000000, 0.000000, -0.707107]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-ladder-1@07C0
+guid = 0x7FD13A03
+class = 2700626
+cell = 0xFD130114
+at = [43.7100, 16.2900, 30.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-hatch-1@07C0
+guid = 0x7FD13A04
+class = 2700627
+cell = 0xFD13010D
+at = [43.7100, 16.7100, 40.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-ladder-2@07C0
+guid = 0x7FD13A05
+class = 2700628
+cell = 0xFD130100
+at = [16.2200, 43.8600, 40.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-hatch-2@07C0
+guid = 0x7FD13A06
+class = 2700629
+cell = 0xFD13011C
+at = [16.0000, 44.0000, 50.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-ladder-3@07C0
+guid = 0x7FD13A07
+class = 2700630
+cell = 0xFD130127
+at = [16.0000, -11.8300, 50.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-hatch-3@07C0
+guid = 0x7FD13A08
+class = 2700631
+cell = 0xFD130134
+at = [15.9700, -11.7600, 60.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-ladder-4@07C0
+guid = 0x7FD13A09
+class = 2700632
+cell = 0xFD13012B
+at = [-12.1300, 16.0100, 60.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal tower-hatch-4@07C0
+guid = 0x7FD13A0A
+class = 2700633
+cell = 0xFD13014A
+at = [-12.1500, 16.0000, 70.2500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

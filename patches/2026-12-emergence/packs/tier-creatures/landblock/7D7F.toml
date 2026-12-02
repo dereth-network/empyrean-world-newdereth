@@ -1,0 +1,71 @@
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x77D7FD00
+class = 2500426
+cell = 0x7D7F001E
+at = [72.1, 139.8, 100.8378]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x77D7FD01
+class = 2500427
+cell = 0x7D7F0021
+at = [102.2, 1.9, 94.7857]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x77D7FD02
+class = 2500428
+cell = 0x7D7F0027
+at = [117.0, 152.85, 98.3924]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x77D7FD03
+class = 2500429
+cell = 0x7D7F0038
+at = [146.7667, 181.1333, 98.292]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x77D7FD04
+class = 2500431
+cell = 0x7D7F0036
+at = [150.0, 130.35, 95.9017]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 2
+guid = 0x77D7FD05
+class = 2500432
+cell = 0x7D7F0031
+at = [165.1, 12.55, 163.0473]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 3
+guid = 0x77D7FD06
+class = 2500506
+cell = 0x7D7F0016
+at = [70.6, 139.2, 100.8835]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel camp, band 3
+guid = 0x77D7FD07
+class = 2500506
+cell = 0x7D7F0036
+at = [151.1, 133.6, 95.8737]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

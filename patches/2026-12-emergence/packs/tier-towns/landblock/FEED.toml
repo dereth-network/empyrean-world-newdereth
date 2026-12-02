@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal mys-mine-exit@06C8
+guid = 0x7FEEDA00
+class = 2700459
+cell = 0xFEED0102
+at = [-234.1000, 30.8500, 272.6200]
+rotation = [0.000000, 0.000000, 0.000000, 1.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

@@ -1,0 +1,102 @@
+[[weenie]]
+class = 2519140
+class_name = "ndc-cunning-kallikan-b4-140"
+type = "Creature"
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[weenie.int]
+ItemType = 16
+CreatureType = 33
+PaletteTemplate = 8
+ItemsCapacity = -1
+ContainersCapacity = -1
+ItemUseable = 1
+Level = 62
+TargetingTactic = 5
+PhysicsState = 1032
+AiAllowedCombatStyle = 1
+ShowableOnRadar = 2
+XpOverride = 17500
+
+[weenie.bool]
+Stuck = true
+IgnoreCollisions = false
+ReportCollisions = true
+Ethereal = false
+GravityStatus = true
+Attackable = true
+
+[weenie.float]
+HeartbeatInterval = 5.0
+HeartbeatTimestamp = 0.0
+HealthRate = 0.5
+StaminaRate = 5.0
+ManaRate = 1.0
+VisualAwarenessRange = 20.0
+PowerupTime = 1.0
+ChargeSpeed = 1.0
+DefaultScale = 1.2
+ArmorModVsSlash = 0.65
+ArmorModVsPierce = 1.0
+ArmorModVsBludgeon = 0.65
+ArmorModVsCold = 0.65
+ArmorModVsFire = 0.65
+ArmorModVsAcid = 0.85
+ArmorModVsElectric = 0.65
+ResistSlash = 0.6
+ResistPierce = 1.0
+ResistBludgeon = 0.5
+ResistFire = 0.65
+ResistCold = 0.7
+ResistAcid = 1.0
+ResistElectric = 0.65
+ResistHealthBoost = 1.0
+ResistStaminaDrain = 1.0
+ResistStaminaBoost = 1.0
+ResistManaDrain = 1.0
+ResistManaBoost = 1.0
+ResistHealthDrain = 1.0
+
+[weenie.string]
+Name = "Cunning Kallikan"
+
+[weenie.did]
+Setup = 0x02000E66
+MotionTable = 0x09000079
+SoundTable = 0x20000046
+CombatTable = 0x30000022
+PaletteBase = 0x04001442
+ClothingBase = 0x10000423
+Icon = 0x060016BB
+PhysicsEffectTable = 0x34000068
+DeathTreasureType = 0x00000A2C
+
+[weenie.attribute]
+Strength = { init_level = 175 }
+Endurance = { init_level = 178 }
+Quickness = { init_level = 145 }
+Coordination = { init_level = 140 }
+Focus = { init_level = 125 }
+Self = { init_level = 130 }
+
+[weenie.vital]
+MaxHealth = { init_level = 110, current_level = 199 }
+MaxStamina = { init_level = 170, current_level = 348 }
+MaxMana = { init_level = 80, current_level = 210 }
+
+[weenie.skill]
+MeleeDefense = { sac = 3, init_level = 173 }
+MissileDefense = { sac = 3, init_level = 290 }
+MagicDefense = { sac = 3, init_level = 174 }
+Run = { sac = 3, init_level = 80 }
+UnarmedCombat = { sac = 3, init_level = 150 }
+HeavyWeapons = { sac = 3, init_level = 150 }
+LightWeapons = { sac = 3, init_level = 150 }
+FinesseWeapons = { sac = 3, init_level = 150 }
+
+[weenie.body_part]
+Head = { d_type = 1, d_val = 40, d_var = 0.75, base_armor = 150, armor_vs_slash = 98, armor_vs_pierce = 150, armor_vs_bludgeon = 98, armor_vs_cold = 98, armor_vs_fire = 98, armor_vs_acid = 128, armor_vs_electric = 98, bh = 1, hlf = 0.7, mlf = 0.34, hrf = 0.7, mrf = 0.34 }
+Horn = { d_type = 1, d_val = 40, d_var = 0.75, base_armor = 150, armor_vs_slash = 98, armor_vs_pierce = 150, armor_vs_bludgeon = 98, armor_vs_cold = 98, armor_vs_fire = 98, armor_vs_acid = 128, armor_vs_electric = 98, bh = 1, hlf = 0.3, mlf = 0.33, hrf = 0.3, mrf = 0.33 }
+Torso = { d_type = 1, d_val = 40, d_var = 0.5, base_armor = 150, armor_vs_slash = 98, armor_vs_pierce = 150, armor_vs_bludgeon = 98, armor_vs_cold = 98, armor_vs_fire = 98, armor_vs_acid = 128, armor_vs_electric = 98, bh = 2, mlf = 0.33, llf = 0.3, mrf = 0.33, lrf = 0.3, hlb = 0.5, mlb = 0.34, llb = 0.3, hrb = 0.5, mrb = 0.34, lrb = 0.3 }
+Tail = { d_type = 2, d_val = 40, d_var = 0.75, base_armor = 150, armor_vs_slash = 98, armor_vs_pierce = 150, armor_vs_bludgeon = 98, armor_vs_cold = 98, armor_vs_fire = 98, armor_vs_acid = 128, armor_vs_electric = 98, bh = 2, hlb = 0.5, mlb = 0.33, hrb = 0.5, mrb = 0.33 }
+Leg = { d_type = 4, base_armor = 150, armor_vs_slash = 98, armor_vs_pierce = 150, armor_vs_bludgeon = 98, armor_vs_cold = 98, armor_vs_fire = 98, armor_vs_acid = 128, armor_vs_electric = 98, bh = 3, llf = 0.7, lrf = 0.7, mlb = 0.33, llb = 0.7, mrb = 0.33, lrb = 0.7 }

@@ -1,0 +1,6 @@
+# The splitting tool used on a pyreal pea.
+[[cook_book]]
+recipe = 1724
+source = 8283
+target = 8330
+prov = { from = "source", source = "ACE-World-Database", revision = "v0.9.296", note = "splits a scarab pea the loot drops" }

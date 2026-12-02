@@ -1,0 +1,17 @@
+[[placement]]
+# AC2 portal ikeras-curiosity-exit@FCFA
+guid = 0x7FD9EA00
+class = 2700695
+cell = 0xFD9E0100
+at = [-121.5210, 114.5670, -82.1090]
+rotation = [0.047980, 0.000000, 0.000000, 0.998850]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: AC2's door, where AC2 has it, owner #1531" }
+
+[[placement]]
+# Niall the Archmage, Ikeras
+guid = 0x7FD9EA01
+class = 2720163
+cell = 0xFD9E0100
+at = [-118.9470, 114.7570, -82.0200]
+rotation = [0.382683, 0.000000, 0.000000, 0.923880]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275: keeps its shop, owner #1517" }

@@ -1,0 +1,62 @@
+[[placement]]
+# Drudge Citadel Vault Dungeon, band 2
+guid = 0x7FE40D00
+class = 2540876
+cell = 0xFE40011B
+at = [2.200, 30.200, 7.569]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Dungeon, band 2
+guid = 0x7FE40D01
+class = 2540877
+cell = 0xFE400119
+at = [26.7, -0.9, 3.35]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Dungeon, band 2
+guid = 0x7FE40D02
+class = 2540878
+cell = 0xFE400150
+at = [60.4, -0.3, -15.25]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Dungeon, band 2
+guid = 0x7FE40D03
+class = 2540879
+cell = 0xFE40014F
+at = [80.9, 1.0, -11.60]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Dungeon, band 2
+guid = 0x7FE40D04
+class = 2540880
+cell = 0xFE400119
+at = [19.400, -8.600, 2.781]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Dungeon, band 2
+guid = 0x7FE40D05
+class = 2540881
+cell = 0xFE400122
+at = [-37.3, 38.2, 11.39]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# Drudge Citadel Vault Dungeon boss, band 2
+guid = 0x7FE40D06
+class = 2540882
+cell = 0xFE400122
+at = [-37.3, 38.2, 11.39]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

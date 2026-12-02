@@ -1,0 +1,9 @@
+[[placement]]
+# AC2 portal drifthaven-exit@06E6
+guid = 0x7FEF8A00
+class = 2700511
+cell = 0xFEF8014B
+at = [138.8500, 136.6600, 74.5500]
+rotation = [0.378649, 0.000000, 0.000000, 0.925540]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+

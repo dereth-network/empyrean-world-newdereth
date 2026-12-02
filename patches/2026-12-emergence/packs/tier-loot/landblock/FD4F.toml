@@ -1,0 +1,8 @@
+[[placement]]
+# Shield Wall Tunnel: band 8 chest, on the floor of a room its creatures leave free
+guid = 0x7FD4FB00
+class = 2610008
+cell = 0xFD4F0101
+at = [49.413, 24.563, -36.582]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

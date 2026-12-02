@@ -1,0 +1,8 @@
+[[placement]]
+# Illuminated Drudge Cave: band 2 chest, on the floor of a room its creatures leave free
+guid = 0x7FD32B00
+class = 2610002
+cell = 0xFD320117
+at = [189.502, -103.93, -73.925]
+rotation = [1.0, 0.0, 0.0, 0.0]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }

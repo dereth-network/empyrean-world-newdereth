@@ -1,0 +1,99 @@
+[[placement]]
+# AC2 portal way-out@02BB
+guid = 0x7FE5BA00
+class = 2700522
+cell = 0xFE5B0100
+at = [6.8700, 10.9300, 54.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal conduit-portal-a@02BB
+guid = 0x7FE5BA01
+class = 2700523
+cell = 0xFE5B0207
+at = [-224.1600, 37.7800, 72.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal conduit-portal-b@02BB
+guid = 0x7FE5BA02
+class = 2700524
+cell = 0xFE5B0392
+at = [-89.3900, -20.0200, 61.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal conduit-portal-c@02BB
+guid = 0x7FE5BA03
+class = 2700525
+cell = 0xFE5B021A
+at = [-203.6700, -82.8300, 73.7500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal conduit-way-on-a@02BB
+guid = 0x7FE5BA04
+class = 2700526
+cell = 0xFE5B0238
+at = [-56.4300, 150.7100, 71.1500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal conduit-way-on-b@02BB
+guid = 0x7FE5BA05
+class = 2700526
+cell = 0xFE5B02A9
+at = [-30.8700, 257.7300, 107.7500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal conduit-way-on-c@02BB
+guid = 0x7FE5BA06
+class = 2700526
+cell = 0xFE5B02F1
+at = [-26.8700, 128.7200, 144.3500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal convergence-way-back@02BB
+guid = 0x7FE5BA07
+class = 2700527
+cell = 0xFE5B0341
+at = [-216.0100, 257.7700, 110.9500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal convergence-to-archon@02BB
+guid = 0x7FE5BA08
+class = 2700528
+cell = 0xFE5B035E
+at = [-195.8900, 186.6000, 92.6500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal menhir-portal@02BB
+guid = 0x7FE5BA09
+class = 2700529
+cell = 0xFE5B02FB
+at = [-204.8600, 123.9800, 158.0500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
+[[placement]]
+# AC2 portal menhir-way-out@02BB
+guid = 0x7FE5BA0A
+class = 2700522
+cell = 0xFE5B0394
+at = [-90.1400, 234.1100, 253.8500]
+rotation = [1.000000, 0.000000, 0.000000, 0.000000]
+prov = { from = "authored", by = "Dereth Network", note = "New Dereth, levels 1 to 275" }
+
