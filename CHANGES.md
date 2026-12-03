@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Shop exits in Cragstone and Cavendo no longer drop you against the door.
+
 ## 0.1.3 (2026-12-03)
 
 - Arwic's contracts and the tier quests now show in the Journal on a hosted world.

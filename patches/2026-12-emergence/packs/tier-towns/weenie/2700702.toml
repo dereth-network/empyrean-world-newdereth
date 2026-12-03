@@ -29,4 +29,4 @@ Setup = 0x0200BF00
 Icon = 0x0600106B
 
 [weenie.position]
-Destination = { cell = 0x897B0006, at = [16.494, 128.656, 17.304], rotation = [0.707107, 0.000000, 0.000000, 0.707107] }
+Destination = { cell = 0x897B0006, at = [13.000, 127.100, 18.300], rotation = [0.707107, 0.000000, 0.000000, 0.707107] }
