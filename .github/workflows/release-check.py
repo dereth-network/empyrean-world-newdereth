@@ -26,8 +26,9 @@ release-check.py notes <previous manifest.json, or -> <manifest.json>
 release-check.py versions <previous manifest.json, or -> <manifest.json>
     Refuses a release whose version isn't the rule's after the previous (the first is 0.1.0; the
     world's format_version grew: the major number; a layer added, taken away, moved, or newly
-    written or unwritten: the minor; any other layer's digest or the land's: the patch; nothing
-    changed: no release), and a layer whose pack or digest changed but whose version didn't move.
+    written or unwritten: the minor; any other layer's digest, the table rows its pack carries, or
+    the land's digest: the patch; nothing changed: no release), and a layer whose pack or digest
+    changed but whose version didn't move.
 """
 import datetime, hashlib, json, os, re, subprocess, sys, tomllib
 from pathlib import Path
@@ -129,13 +130,22 @@ def layer_version(m, layer):
     return layer.get("version") or version_of(m)
 
 
+def with_table_rows(layer):
+    """What the version rule compares of a layer: its files' digest, and the digest of the world's own
+    table rows its pack carries when it carries any, as the builder's rule does. A pack that comes to
+    carry the rows its files already had is a change of its own."""
+    digest = layer.get("digest")
+    rows = (layer.get("pack") or {}).get("table_rows")
+    return digest if digest is None or not rows else f"{digest} table rows {rows}"
+
+
 def shape(m):
     """What the version rule reads of a manifest: its format, each layer's id, whether it is written
-    and its digest, and the land's digest."""
+    and its digest with its pack's table rows (`with_table_rows`), and the land's digest."""
     land = m.get("land") or {}
     return (
         m.get("format_version") or 1,
-        [(l["id"], bool(l.get("written")), l.get("digest")) for l in m["layers"]],
+        [(l["id"], bool(l.get("written")), with_table_rows(l)) for l in m["layers"]],
         land.get("digest"),
     )
 

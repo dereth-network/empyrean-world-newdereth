@@ -48,6 +48,18 @@ class Rule(unittest.TestCase):
         self.assertEqual(with_(lambda m: m["layers"][1].update(written=True)), "0.2.0")
         self.assertEqual(with_(lambda m: m["layers"][1].update(digest="B")), "0.1.1")
         self.assertEqual(with_(lambda m: m.update(land={"digest": "l"})), "0.1.1")
+        rows = lambda r: lambda m: m["layers"][0]["pack"].update(table_rows=r)
+        self.assertEqual(with_(rows("t")), "0.1.1", "its pack comes to carry table rows")
+
+    def test_a_packs_table_rows_count_as_the_builder_counts_them(self):
+        with_rows = copy.deepcopy(V1)
+        with_rows["layers"][0]["pack"]["table_rows"] = "t"
+        same = copy.deepcopy(with_rows)
+        self.assertIsNone(rc.next_version(with_rows, same)[0], "the same rows: nothing changed")
+        same["layers"][0]["pack"]["table_rows"] = "u"
+        self.assertEqual(rc.next_version(with_rows, same)[0], "0.1.1", "other rows")
+        self.assertEqual(rc.with_table_rows(with_rows["layers"][0]), "a table rows t")
+        self.assertEqual(rc.with_table_rows(V1["layers"][1]), "b", "no pack, no rows")
 
     def test_a_manifest_before_digests_moves_every_layer(self):
         old = copy.deepcopy(V1)
