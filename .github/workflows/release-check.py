@@ -1,5 +1,11 @@
 """What release.yml checks, in one place it can be tried without a run.
 
+release-check.py published <tag> <what `gh release view <tag> --json tagName,isDraft` said, or nothing>
+    Whether the tag's release is published already, so that a second run of one tag has nothing to
+    do: `done=true` when what GitHub said is that tag's release and not a draft; `done=false` for a
+    draft, for no release, and for anything it can't read, which builds as a first run does. Writes
+    it to GITHUB_OUTPUT when set, else prints it. Never refuses.
+
 release-check.py pin
     Reads release.toml's builder, and the tag: it names the version, `v<x.y.z>`, and its message
     holds the line `manifest.json sha256 <hex>`, the manifest the release must make. A run without a
@@ -75,6 +81,30 @@ def manifest_of(message):
     """The manifest's SHA-256 a tag's message states, or None."""
     found = MANIFEST_LINE.search(message)
     return found.group(1) if found else None
+
+
+def published_already(tag, said):
+    """Whether `said`, what `gh release view <tag> --json tagName,isDraft` printed, is the published
+    release of `tag`. Anything else (a draft, no release, an error, nothing at all) is not."""
+    try:
+        release = json.loads(said)
+    except ValueError:
+        return False
+    return isinstance(release, dict) and release.get("tagName") == tag and release.get("isDraft") is False
+
+
+def published(tag, said):
+    done = published_already(tag, said)
+    if done:
+        print(f"::notice::{tag} is published already: nothing to do")
+    else:
+        print(f"{tag} has no published release yet: it is built")
+    text = f"done={'true' if done else 'false'}\n"
+    if "GITHUB_OUTPUT" in os.environ:
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(text)
+    else:
+        print(text, end="")
 
 
 def pin():
@@ -402,7 +432,9 @@ def verify(builder, release, rustc_said, manifest_sha=""):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["pin"]:
+    if sys.argv[1:2] == ["published"] and len(sys.argv) == 4:
+        published(*sys.argv[2:])
+    elif sys.argv[1:2] == ["pin"]:
         pin()
     elif sys.argv[1:2] == ["verify"] and len(sys.argv) in (5, 6):
         verify(*sys.argv[2:])

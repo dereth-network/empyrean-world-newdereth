@@ -19,6 +19,10 @@
 # release isn't there with its hash. Running it by hand on main is a dry run of the next version: the same
 # builds and checks, the files kept as a workflow artifact for 7 days, nothing published. Old releases are
 # never deleted: later manifests name their packs.
+#
+# A tag can reach GitHub twice, each push starting a run. A run whose tag's release is published
+# already ends green with nothing to do, before it fetches or builds anything; a draft or no release
+# builds as a first run does.
 name: Release
 
 on:
@@ -43,27 +47,41 @@ jobs:
     timeout-minutes: 120
     outputs:
       tag: ${{ steps.pin.outputs.tag }}
+      published: ${{ steps.published.outputs.done }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
           fetch-depth: 0
 
-      - name: The tag as it was made, with its message
+      # Read only. A draft can't be read with this token, so it reads as no release, and is built.
+      - name: A release published already leaves nothing to do
+        id: published
         if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          said=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft 2>/dev/null || true)
+          python3 -B .github/workflows/release-check.py published "$TAG" "$said"
+
+      - name: The tag as it was made, with its message
+        if: github.ref_type == 'tag' && steps.published.outputs.done != 'true'
         env:
           TAG: ${{ github.ref_name }}
         run: git fetch --force origin "+refs/tags/$TAG:refs/tags/$TAG"
 
       - name: Read release.toml and the tag
         id: pin
+        if: steps.published.outputs.done != 'true'
         run: python3 -B .github/workflows/release-check.py pin
 
       - name: The tag is on main
-        if: github.ref_type == 'tag'
+        if: github.ref_type == 'tag' && steps.published.outputs.done != 'true'
         run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: steps.published.outputs.done != 'true'
         with:
           repository: dereth-network/dereth
           ref: ${{ steps.pin.outputs.commit }}
@@ -71,6 +89,7 @@ jobs:
           persist-credentials: false
 
       - name: Build the builder
+        if: steps.published.outputs.done != 'true'
         env:
           TOOLCHAIN: ${{ steps.pin.outputs.toolchain }}
         working-directory: builder
@@ -79,6 +98,7 @@ jobs:
           cargo "+$TOOLCHAIN" build --release --locked -p empyrean-import
 
       - name: Fetch the dumps the checkpoints pin
+        if: steps.published.outputs.done != 'true'
         env:
           DUMPS: ${{ steps.pin.outputs.dumps }}
         run: |
@@ -88,6 +108,7 @@ jobs:
           done
 
       - name: The manifest of the newest release, the one before this
+        if: steps.published.outputs.done != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -97,6 +118,7 @@ jobs:
           fi
 
       - name: Build the release
+        if: steps.published.outputs.done != 'true'
         env:
           VERSION: ${{ steps.pin.outputs.version }}
           COMMIT: ${{ steps.pin.outputs.commit }}
@@ -107,6 +129,7 @@ jobs:
             --version "$VERSION" --out release --dumps dumps --builder "$COMMIT" "${previous[@]}"
 
       - name: Refuse anything but what release.toml and the tag state
+        if: steps.published.outputs.done != 'true'
         env:
           TOOLCHAIN: ${{ steps.pin.outputs.toolchain }}
           MANIFEST: ${{ steps.pin.outputs.manifest }}
@@ -118,6 +141,7 @@ jobs:
           (cd release && sha256sum -c SHA256SUMS)
 
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        if: steps.published.outputs.done != 'true'
         with:
           name: world-release
           path: release
@@ -127,7 +151,7 @@ jobs:
   publish:
     name: publish
     needs: build
-    if: github.ref_type == 'tag'
+    if: github.ref_type == 'tag' && needs.build.outputs.published != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:

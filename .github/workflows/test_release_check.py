@@ -1,9 +1,9 @@
 """Tests of release-check.py: the version rule, a changed pack that must move its version, the tag's
-manifest line, the notes, and the files a release holds.
+manifest line, a release published already, the notes, and the files a release holds.
 
     python3 -B -m unittest discover -s .github/workflows
 """
-import copy, importlib.util, json, os, shutil, subprocess, tempfile, unittest
+import copy, importlib.util, json, os, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -124,6 +124,33 @@ class Tag(unittest.TestCase):
             self.assertEqual(rc.tag_message("v0.1.1"), "")
         finally:
             os.chdir(was)
+            shutil.rmtree(root, ignore_errors=True)
+
+
+class Published(unittest.TestCase):
+    def test_only_the_tags_published_release_leaves_nothing_to_do(self):
+        said = lambda tag, draft: json.dumps({"tagName": tag, "isDraft": draft})
+        self.assertTrue(rc.published_already("v0.1.1", said("v0.1.1", False)))
+        self.assertFalse(rc.published_already("v0.1.1", said("v0.1.1", True)), "a draft is built")
+        self.assertFalse(rc.published_already("v0.1.1", said("v0.1.0", False)), "another tag's")
+
+    def test_no_release_and_anything_unreadable_are_built(self):
+        for said in ["", "release not found", "HTTP 502: Bad Gateway", "null", "[]",
+                     json.dumps({"tagName": "v0.1.1"}), json.dumps({"tagName": "v0.1.1", "isDraft": "false"})]:
+            self.assertFalse(rc.published_already("v0.1.1", said), said)
+
+    def test_the_answer_is_written_to_the_workflows_output(self):
+        root = Path(tempfile.mkdtemp(prefix="release-check-"))
+        out = root / "output"
+        try:
+            for said, want in [(json.dumps({"tagName": "v0.1.1", "isDraft": False}), "done=true\n"),
+                               ("", "done=false\n")]:
+                out.write_text("", encoding="utf-8")
+                r = subprocess.run([sys.executable, "-B", str(HERE / "release-check.py"), "published", "v0.1.1", said],
+                                   env={**os.environ, "GITHUB_OUTPUT": str(out)}, capture_output=True, text=True)
+                self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+                self.assertEqual(out.read_text(encoding="utf-8"), want)
+        finally:
             shutil.rmtree(root, ignore_errors=True)
 
 
