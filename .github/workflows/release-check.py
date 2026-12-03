@@ -14,13 +14,22 @@ release-check.py verify <builder checkout> <release folder> <what rustc -V said>
     folder, each pack with the hash the manifest gives. Writes release-notes.md into the release
     folder.
 
+release-check.py roll <version> [<date>]
+    Dates CHANGES.md's `## Unreleased` as the release's own section, `## <version> (<date>)` (today's,
+    in UTC, when none is given), under a new empty `## Unreleased`, as a product's release does. A
+    CHANGES.md that has the version's section already is left as it is. The release's notes carry
+    that section.
+
+release-check.py notes <previous manifest.json, or -> <manifest.json>
+    Prints the notes `verify` writes for the release, from this checkout's CHANGES.md and history.
+
 release-check.py versions <previous manifest.json, or -> <manifest.json>
     Refuses a release whose version isn't the rule's after the previous (the first is 0.1.0; the
     world's format_version grew: the major number; a layer added, taken away, moved, or newly
     written or unwritten: the minor; any other layer's digest or the land's: the patch; nothing
     changed: no release), and a layer whose pack or digest changed but whose version didn't move.
 """
-import hashlib, json, os, re, subprocess, sys, tomllib
+import datetime, hashlib, json, os, re, subprocess, sys, tomllib
 from pathlib import Path
 
 VERSION = re.compile(r"v(\d+)\.(\d+)\.(\d+)")
@@ -198,9 +207,64 @@ def versions(previous_path, manifest_path):
     print(f"{now['release']} is numbered by the rule, and every layer that changed moved its version")
 
 
-def notes_for(m, previous, changes_text=None, log=None):
-    """The release's notes: CHANGES.md's section for its version when it has one, the layers that
-    changed and the packs it holds, and the commits since the release before."""
+UNRELEASED = re.compile(r"^## Unreleased[ \t]*\n", re.M)
+
+
+def roll(version, date, text):
+    """`text`, a CHANGES.md, with its `## Unreleased` section dated as release `version`'s own,
+    `## <version> (<date>)`, under a new empty `## Unreleased`; as it is when the version has its
+    section already."""
+    if re.search(rf"^## {re.escape(version)}\b", text, re.M):
+        return text
+    found = UNRELEASED.search(text)
+    if not found:
+        refuse("CHANGES.md has no `## Unreleased` section to date")
+    return text[: found.start()] + f"## Unreleased\n\n## {version} ({date})\n" + text[found.end():]
+
+
+def roll_file(version, date=None):
+    date = date or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    path = Path("CHANGES.md")
+    before = path.read_text(encoding="utf-8")
+    after = roll(version.lstrip("v"), date, before)
+    if after == before:
+        print(f"CHANGES.md has {version}'s section already")
+        return
+    path.write_text(after, encoding="utf-8")
+    print(f"CHANGES.md: `## Unreleased` dated as {version.lstrip('v')} ({date})")
+
+
+def layer_of(path, base_packs):
+    """The layer whose own files `path` (from the world's folder) is one of: a patch's folder is the
+    patch's, the base's packs and the world's own files the base's; `None` for a file no layer's
+    digest reads (the notes, the workflow)."""
+    parts = path.split("/")
+    if parts[0] == "patches" and len(parts) > 2:
+        return parts[1]
+    if path in ("world.toml", "world.lock", "FEATURES.toml"):
+        return "base"
+    if any(path == p or path.startswith(p.rstrip("/") + "/") for p in base_packs):
+        return "base"
+    return None
+
+
+def changed_files(previous):
+    """The files changed since the release before's tag, or `None` when its tag isn't here."""
+    if not previous:
+        return None
+    r = subprocess.run(["git", "diff", "--name-only", "--no-renames", f"{previous['release']}..HEAD"],
+                       capture_output=True, text=True)
+    return r.stdout.splitlines() if r.returncode == 0 else None
+
+
+def more(n):
+    return f"{n} more layer" + ("" if n == 1 else "s")
+
+
+def notes_for(m, previous, changes_text=None, log=None, files=None, base_packs=None):
+    """The release's notes: CHANGES.md's section for its version when it has one; the layers whose
+    packs this release makes, the other layers whose own files changed, and how many more moved
+    only because a layer below them changed; and the commits since the release before."""
     tag = m["release"]
     parts = []
     if changes_text is None:
@@ -209,16 +273,43 @@ def notes_for(m, previous, changes_text=None, log=None):
     if found and found.group(1).strip():
         parts.append(found.group(1).strip())
     was = {l["id"]: l for l in (previous or {}).get("layers", [])}
-    changed = [l["id"] for l in m["layers"]
-               if l["id"] not in was or was[l["id"]].get("digest") is None
-               or was[l["id"]].get("digest") != l.get("digest")]
-    new = sorted({l["pack"]["asset"] for l in m["layers"] if l["pack"] and l["pack"]["release"] == tag})
-    shown = changed[:12] + ([f"and {len(changed) - 12} more"] if len(changed) > 12 else [])
-    parts.append(
-        (f"Layers changed: {', '.join(shown)}. " if changed else "")
-        + (f"Packs in this release: {', '.join(new)}. " if new else "No new packs in this release. ")
-        + "`manifest.json` names every layer of the world, its digest, its version and the release holding its pack."
-    )
+    moved = [l for l in m["layers"]
+             if l["id"] not in was or was[l["id"]].get("digest") is None
+             or was[l["id"]].get("digest") != l.get("digest")]
+    packed = [l for l in m["layers"] if l["pack"] and l["pack"]["release"] == tag]
+    lines = []
+    if packed:
+        lines.append("Packs in this release: "
+                     + ", ".join(f"{l['pack']['asset']} ({l['id']})" for l in packed) + ".")
+    else:
+        lines.append("No new packs in this release.")
+    if previous:
+        if files is None:
+            files = changed_files(previous)
+        if base_packs is None:
+            world = Path("world.toml")
+            base_packs = tomllib.load(open(world, "rb")).get("packs", []) if world.is_file() else []
+        named = {l["id"] for l in packed}
+        rest = [l for l in moved if l["id"] not in named]
+        if files is None:
+            if rest:
+                lines.append(f"{more(len(rest))} changed, in {'its' if len(rest) == 1 else 'their'} own files "
+                             f"or a layer's below {'it' if len(rest) == 1 else 'them'}.")
+        else:
+            own = {layer_of(f, base_packs) for f in files}
+            mine = [l["id"] for l in rest if l["id"] in own or l["id"] not in was]
+            if mine:
+                shown = mine[:12] + ([f"and {len(mine) - 12} more"] if len(mine) > 12 else [])
+                lines.append(f"Changed in their own files: {', '.join(shown)}.")
+            below = len(rest) - len(mine)
+            if below:
+                lines.append(f"{more(below)} changed only because a layer below "
+                             f"{'it' if below == 1 else 'them'} did.")
+    if previous and (m.get("land") or {}).get("digest") != (previous.get("land") or {}).get("digest"):
+        lines.append("The land's recipe changed: a host builds its land again.")
+    lines.append("`manifest.json` names every layer of the world, its digest, its version and the release "
+                 "holding its pack.")
+    parts.append(" ".join(lines))
     if log is None and previous:
         log = subprocess.run(
             ["git", "log", "--no-merges", "--format=- %s", f"{previous['release']}..HEAD"],
@@ -228,6 +319,10 @@ def notes_for(m, previous, changes_text=None, log=None):
         parts.append("Changes:\n" + "\n".join(log[:40]) + (f"\n- and {len(log) - 40} more" if len(log) > 40 else ""))
     return "\n\n".join(parts) + "\n"
 
+
+def notes(previous_path, manifest_path):
+    previous = None if previous_path == "-" else json.loads(Path(previous_path).read_text(encoding="utf-8"))
+    print(notes_for(json.loads(Path(manifest_path).read_text(encoding="utf-8")), previous), end="")
 
 def release_files(m, release):
     """Every file the manifest `m` says this release holds is in the folder `release`, and nothing
@@ -303,5 +398,9 @@ if __name__ == "__main__":
         verify(*sys.argv[2:])
     elif sys.argv[1:2] == ["versions"] and len(sys.argv) == 4:
         versions(*sys.argv[2:])
+    elif sys.argv[1:2] == ["roll"] and len(sys.argv) in (3, 4):
+        roll_file(*sys.argv[2:])
+    elif sys.argv[1:2] == ["notes"] and len(sys.argv) == 4:
+        notes(*sys.argv[2:])
     else:
         sys.exit(__doc__)

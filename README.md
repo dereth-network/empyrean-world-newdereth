@@ -107,3 +107,8 @@ layer added, taken away, moved, or newly written or unwritten, the minor; any ot
 layer's files (a comment alone changes nothing), or to the land's recipe, the patch. A release whose version
 isn't the rule's, or whose changed pack kept its version, is refused. Dereth's
 `docs/formats/51-world-release.md` is the manifest's format.
+
+`CHANGES.md` says what each release brings, in a line or two a player reads. A change goes under `## Unreleased`;
+the release dates that section as its own, `## <version> (<date>)`, in a commit on `main` before its tag
+(`.github/workflows/release-check.py roll`). The release's notes carry that section, then name the layers it
+re-packs and the others whose own files changed, and count those that moved only because a layer below them did.

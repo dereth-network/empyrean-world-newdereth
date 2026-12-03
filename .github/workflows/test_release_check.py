@@ -121,12 +121,84 @@ class Notes(unittest.TestCase):
         m.update(release="v0.1.1", version="0.1.1")
         m["layers"][1].update(digest="B", version="0.1.1", pack=pack("v0.1.1", "2000-01-x.pack", "s3"))
         text = rc.notes_for(m, V1, changes_text="## 0.1.1\n\n- Fixed a door.\n\n## 0.1.0\n\n- First.\n",
-                            log=["- rows: a door"])
+                            log=["- rows: a door"], files=["patches/2000-01-x/rows/door.toml"], base_packs=["base"])
         self.assertIn("- Fixed a door.", text)
         self.assertNotIn("First.", text)
-        self.assertIn("Layers changed: 2000-01-x.", text)
-        self.assertIn("Packs in this release: 2000-01-x.pack.", text)
+        self.assertIn("Packs in this release: 2000-01-x.pack (2000-01-x).", text)
+        self.assertNotIn("Changed in their own files", text, "a re-packed layer is named once")
         self.assertIn("Changes:\n- rows: a door", text)
+
+    def test_a_new_base_names_its_pack_and_counts_the_layers_it_moved(self):
+        """A change to the base moves every digest above it; the notes name the one pack made and the
+        layer whose own files changed, and count the rest."""
+        before = manifest("v0.1.0", [layer("base", "a", "0.1.0", True, pack("v0.1.0", "base.pack", "s1"))]
+                          + [layer(f"2000-0{n}-x", f"b{n}", "0.1.0") for n in range(1, 5)]
+                          + [layer("2005-02-c", "c", "0.1.0", True, pack("v0.1.0", "2005-02-c.pack", "s2"))])
+        after = copy.deepcopy(before)
+        after.update(release="v0.1.1", version="0.1.1")
+        for l in after["layers"]:
+            l.update(digest=l["digest"].upper(), version="0.1.1")
+        after["layers"][0]["pack"] = pack("v0.1.1", "base.pack", "s3")
+        text = rc.notes_for(after, before, changes_text="## Unreleased\n\n## 0.1.1 (2026-12-03)\n\n- Heavier maces.\n",
+                            log=[], files=["base/weenie/00331.toml", "patches/2000-03-x/NOTES.md", "CHANGES.md"],
+                            base_packs=["base"])
+        self.assertIn("- Heavier maces.", text)
+        self.assertIn("Packs in this release: base.pack (base).", text)
+        self.assertIn("Changed in their own files: 2000-03-x.", text)
+        self.assertIn("4 more layers changed only because a layer below them did.", text)
+        self.assertNotIn("2005-02-c", text, "a checkpoint whose pack stands is only counted")
+        self.assertNotIn("land", text)
+
+    def test_without_the_release_befores_tag_the_moved_layers_are_counted(self):
+        after = copy.deepcopy(V1)
+        after.update(release="v0.1.1", version="0.1.1", land={"digest": "l2"})
+        after["layers"][1].update(digest="B", version="0.1.1")
+        before = copy.deepcopy(V1)
+        before.update(release="v0.0.9-not-here", land={"digest": "l1"})
+        text = rc.notes_for(after, before, changes_text="", log=[], base_packs=[])
+        self.assertIn("No new packs in this release.", text)
+        self.assertIn("1 more layer changed, in its own files or a layer's below it.", text)
+        self.assertIn("The land's recipe changed", text)
+
+    def test_a_file_is_its_layers_by_where_it_is(self):
+        packs = ["base/library"]
+        self.assertEqual(rc.layer_of("patches/2026-12-x/packs/q/rows.toml", packs), "2026-12-x")
+        self.assertEqual(rc.layer_of("base/library/weenie/1.toml", packs), "base")
+        self.assertEqual(rc.layer_of("world.toml", packs), "base")
+        self.assertIsNone(rc.layer_of("CHANGES.md", packs))
+        self.assertIsNone(rc.layer_of("base/README.md", packs), "not in the base's pack")
+        self.assertIsNone(rc.layer_of("patches/README.md", packs))
+
+
+class Roll(unittest.TestCase):
+    """CHANGES.md's `## Unreleased` becomes the release's own dated section, as a product's release
+    does, and a new empty one opens above it."""
+
+    TEXT = "# Changes\n\n## Unreleased\n\n- Heavier maces.\n\n## 0.1.0\n\n- First.\n"
+
+    def test_unreleased_is_dated_as_the_release(self):
+        self.assertEqual(rc.roll("0.1.1", "2026-12-03", self.TEXT),
+                         "# Changes\n\n## Unreleased\n\n## 0.1.1 (2026-12-03)\n\n- Heavier maces.\n\n## 0.1.0\n\n- First.\n")
+
+    def test_a_version_with_its_section_is_left_and_no_unreleased_is_refused(self):
+        rolled = rc.roll("0.1.1", "2026-12-03", self.TEXT)
+        self.assertEqual(rc.roll("0.1.1", "2026-12-04", rolled), rolled)
+        with self.assertRaises(SystemExit):
+            rc.roll("0.1.1", "2026-12-03", "# Changes\n\n## 0.1.0\n\n- First.\n")
+
+    def test_the_rolled_file_gives_the_notes_their_section(self):
+        d = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, d)
+        (d / "CHANGES.md").write_text(self.TEXT, encoding="utf-8")
+        cwd = os.getcwd()
+        os.chdir(d)
+        self.addCleanup(os.chdir, cwd)
+        rc.roll_file("v0.1.1", "2026-12-03")
+        m = copy.deepcopy(V1)
+        m.update(release="v0.1.1", version="0.1.1")
+        text = rc.notes_for(m, None, log=[])
+        self.assertTrue(text.startswith("- Heavier maces.\n"), text)
+        self.assertNotIn("First.", text)
 
 
 class Files(unittest.TestCase):
