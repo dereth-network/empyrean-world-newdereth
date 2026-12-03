@@ -74,7 +74,12 @@ format 2 (`format_version = 2`), `world.toml`'s `[land]` names the land by what 
 - **Changing the recipe** (an argument, or a file it names) is a commit that changes `[land]`'s arguments or
   files and adds the recipe's line, which its author's build with `--new-land` writes. A world has at most 999.
 - **What a server serves** is the land with the world's records at a layer over it, built by `lyceum publish`,
-  and numbered on that host alone, past the land's own iteration: nothing goes into this repository.
+  and numbered on that host alone, past the land's own iteration: nothing goes into this repository. A server
+  serving a release instead (its layer's pack over a land it built, as the launcher's hosted world does) makes
+  the records the pack speaks for itself and lays them over the land the same way: the contract table, from
+  the `[[contract]]` rows of the packs' `records/` (the pack carries them), the creation table listing the
+  starting areas, and the AC1 dungeons the world places things in. So a released world's contracts reach its
+  players with no publish.
 - **The base's rows are AC1 positions on this land.** A cell a row names is a cell of the converted
   landblocks, or one of AC1's dungeon rooms the conversion keeps under them.
 - **Checking a world on its land.** `empyrean-import world check --world world.toml --dats <AC1 install>
