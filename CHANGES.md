@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Arwic's contracts and the tier quests now show in the Journal on a hosted world.
+
 ## 0.1.2 (2026-12-02)
 
 - A content tier for levels 1 to 275: creatures, loot, towns, quests and portal loops.
