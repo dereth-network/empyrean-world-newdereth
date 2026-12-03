@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Cragstone's armor shop exit no longer leaves you stuck under the plaza's edge.
+
 ## 0.1.4 (2026-12-03)
 
 - Shop exits in Cragstone and Cavendo no longer drop you against the door.
