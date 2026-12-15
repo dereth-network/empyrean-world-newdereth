@@ -169,4 +169,8 @@ empyrean-import world build --world world.toml [--layer <id>] --out world.pack [
 - `patch.toml`: its id, title, date, the layer before it, its packs and its client data's iterations.
 - `NOTES.md`: the patch notes, as a player reads them.
 - `packs/`: its rows.
-- `migrations/`, when a patch renames or removes things characters may hold: what becomes of them.
+- `migrations.toml`, when a patch removes or renames a weenie characters may carry or a spell: what each
+  becomes. Each `[[migrate]]` names its `item` (`weenie <class>` or `spell <id>`), then `to`, another of the
+  same kind, or `remove = true` with an optional `refund = { pyreals = N }` for each one of a stack, and a
+  `reason` the player is told. The check makes a removal of such a thing with no entry an error once the
+  layer is written; the pack carries every layer's, and a character entering the world has each applied once.
