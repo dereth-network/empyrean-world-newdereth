@@ -1,0 +1,136 @@
+# Checks a pull request to this world, and says what it changes, for whoever reviews it. Nothing here is
+# secret or writes anywhere: it runs with a read-only token, on GitHub only, and its findings are the job's
+# summary and an artifact. The pull request is never merged here: a change that is taken lands on Forgejo,
+# and the mirror brings it back (CONTRIBUTING.md).
+#
+# What it runs, with the builder release.toml pins on the base branch (never one the pull request names):
+# - the world check over every layer of the change;
+# - when the change moves a version, the release the next tag would make, as a dry run: its packs, their
+#   world SQL and the manifest, built and checked as release.yml checks them, kept as an artifact for 7 days;
+# - `world diff`: each layer whose own files change, new or removed, and what its folded world adds,
+#   removes and changes against the base's, written to the summary.
+# The checks the release script runs that need the game's data files (closure) or the private privacy
+# rules run before the change lands, not here.
+#
+# The change's files are only read: the scripts and the builder come from the base branch and
+# dereth-network/dereth.
+name: Pull request
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pull-request-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: check and diff
+    # A forge that also reads this folder has no builder to build.
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        # -eo pipefail: a step fails when any command of a pipe does.
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: change
+          persist-credentials: false
+
+      # The base's builder; the change's checkpoints, for the dumps they pin.
+      - name: Read release.toml and the checkpoints
+        id: pin
+        run: |
+          (cd base && python3 -B .github/workflows/release-check.py pin)
+          # Printed, not written to the step's outputs: only its dumps are taken.
+          dumps=$(cd change && env -u GITHUB_OUTPUT python3 -B "$GITHUB_WORKSPACE/base/.github/workflows/release-check.py" pin | sed -n 's/^dumps=//p')
+          echo "change_dumps=$dumps" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: dereth-network/dereth
+          ref: ${{ steps.pin.outputs.commit }}
+          path: builder
+          persist-credentials: false
+
+      - name: Build the builder
+        env:
+          TOOLCHAIN: ${{ steps.pin.outputs.toolchain }}
+        working-directory: builder
+        run: |
+          rustup toolchain install "$TOOLCHAIN" --profile minimal
+          cargo "+$TOOLCHAIN" build --release --locked -p empyrean-import
+
+      - name: Fetch the dumps the checkpoints pin
+        env:
+          DUMPS: ${{ steps.pin.outputs.dumps }} ${{ steps.pin.outputs.change_dumps }}
+        run: |
+          mkdir -p dumps
+          for pin in $(printf '%s\n' $DUMPS | sort -u); do
+            builder/target/release/empyrean-import fetch --world "${pin%@*}" --version "${pin#*@}" --dir dumps
+          done
+
+      - name: The manifest of the newest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p previous
+          if gh release view --repo "$GITHUB_REPOSITORY" --json tagName > /dev/null 2>&1; then
+            gh release download --repo "$GITHUB_REPOSITORY" --pattern manifest.json --dir previous
+          fi
+
+      - name: What the change does to each layer
+        run: |
+          builder/target/release/empyrean-import world diff --world change/world.toml \
+            --against base/world.toml --dumps dumps | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Check every layer
+        run: builder/target/release/empyrean-import world check --world change/world.toml --dumps dumps
+
+      - name: The version the change moves
+        id: plan
+        run: |
+          previous=()
+          if [ -f previous/manifest.json ]; then previous=(--previous previous/manifest.json); fi
+          builder/target/release/empyrean-import world plan --world change/world.toml "${previous[@]}" > plan.json
+          version=$(python3 -c 'import json; v = json.load(open("plan.json")).get("version"); print(v or "")')
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [ -n "$version" ]; then
+            echo "Released, the change would make v$version." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Released, the change would make no new version." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: The release it would make, as a dry run
+        if: steps.plan.outputs.version != ''
+        env:
+          COMMIT: ${{ steps.pin.outputs.commit }}
+        run: |
+          previous=()
+          if [ -f previous/manifest.json ]; then previous=(--previous previous/manifest.json); fi
+          builder/target/release/empyrean-import world release --world change/world.toml \
+            --version next --out release --dumps dumps --builder "$COMMIT" "${previous[@]}"
+          if [ -f previous/manifest.json ]; then before=previous/manifest.json; else before=-; fi
+          python3 -B base/.github/workflows/release-check.py versions "$before" release/manifest.json
+          (cd release && sha256sum -c SHA256SUMS)
+
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        if: steps.plan.outputs.version != ''
+        with:
+          name: world-release-dry-run
+          path: release
+          if-no-files-found: error
+          retention-days: 7
