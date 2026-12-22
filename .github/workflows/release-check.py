@@ -31,7 +31,7 @@ release-check.py notes <previous manifest.json, or -> <manifest.json>
 
 release-check.py versions <previous manifest.json, or -> <manifest.json>
     Refuses a release whose version isn't the rule's after the previous (the first is 0.1.0; the
-    world's format_version grew: the major number; a layer added, taken away, moved, or newly
+    world's format_version grew: the major number, or before 1.0 the minor; a layer added, taken away, moved, or newly
     written or unwritten: the minor; any other layer's digest, the table rows its pack carries, or
     the land's digest: the patch; nothing changed: no release), and a layer whose pack or digest
     changed but whose version didn't move.
@@ -193,7 +193,7 @@ def next_version(previous, now):
     if nf < pf:
         refuse(f"the world's format_version went back from {pf} to {nf}")
     if nf > pf:
-        return f"{a + 1}.0.0", f"major: format_version {pf} to {nf}"
+        return f"{a + 1}.0.0" if a else f"0.{b + 1}.0", f"a new format: format_version {pf} to {nf}"
     if [l[0] for l in pl] != [l[0] for l in nl]:
         return f"{a}.{b + 1}.0", "minor: the layers changed"
     flipped = [n[0] for p, n in zip(pl, nl) if p[1] != n[1]]

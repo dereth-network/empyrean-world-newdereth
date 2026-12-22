@@ -131,7 +131,7 @@ FORMAT.md says what each command finds.
 - **What makes a release.** A change on `main` to a layer's world or to the land's recipe gets one,
   `v<major>.<minor>.<patch>`. Comments, notes and this README change neither, so they make none.
 - **The version rule**, from the release before:
-  - major: the world's `format_version` grew;
+  - major: the world's `format_version` grew (before 1.0, minor);
   - minor: a layer added, taken away, renamed or moved, or newly written or unwritten;
   - patch: any other change to a value a layer serves, to the land's recipe, or to the table rows a pack
     carries.

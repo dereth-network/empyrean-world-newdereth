@@ -42,7 +42,11 @@ class Rule(unittest.TestCase):
             f(m)
             return rc.next_version(V1, m)[0]
         self.assertIsNone(with_(lambda m: None), "nothing changed")
-        self.assertEqual(with_(lambda m: m.update(format_version=2)), "1.0.0")
+        self.assertEqual(with_(lambda m: m.update(format_version=2)), "0.2.0", "before 1.0")
+        later, grown = copy.deepcopy(V1), copy.deepcopy(V1)
+        later.update(release="v1.4.2", version="1.4.2")
+        grown.update(format_version=2)
+        self.assertEqual(rc.next_version(later, grown)[0], "2.0.0", "from 1.0 on")
         self.assertEqual(with_(lambda m: m["layers"].append(layer("2000-02-y", "c", "0.2.0"))), "0.2.0")
         self.assertEqual(with_(lambda m: m["layers"].pop()), "0.2.0")
         self.assertEqual(with_(lambda m: m["layers"][1].update(written=True)), "0.2.0")
