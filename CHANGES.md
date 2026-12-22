@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stamina and Mana Drain I to III take 25%, as on retail.
+
 ## 0.1.5 (2026-12-03)
 
 - Cragstone's armor shop exit no longer leaves you stuck under the plaza's edge.
