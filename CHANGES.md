@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.6 (2026-12-24)
+
 - Stamina and Mana Drain I to III take 25%, as on retail.
 
 ## 0.1.5 (2026-12-03)
