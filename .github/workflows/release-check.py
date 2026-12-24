@@ -16,8 +16,9 @@ release-check.py pin
 release-check.py verify <builder checkout> <release folder> <what rustc -V said> [<manifest sha256>]
     Refuses unless the builder, its Cargo.lock and the compiler are the ones release.toml pins; the
     manifest is the one the tag states (when one is given), of this world, built by the builder;
-    and every file the manifest says this release holds (each new pack and its SQL) is in the
-    folder, each pack with the hash the manifest gives. Writes release-notes.md into the release
+    and every file the manifest says this release holds (each new pack and its SQL, and each world
+    SQL zip) is in the folder, each pack with the hash the manifest gives and each zip holding the
+    SQL it names. Writes release-notes.md into the release
     folder.
 
 release-check.py roll <version> [<date>]
@@ -32,11 +33,12 @@ release-check.py notes <previous manifest.json, or -> <manifest.json>
 release-check.py versions <previous manifest.json, or -> <manifest.json>
     Refuses a release whose version isn't the rule's after the previous (the first is 0.1.0; the
     world's format_version grew: the major number, or before 1.0 the minor; a layer added, taken away, moved, or newly
-    written or unwritten: the minor; any other layer's digest, the table rows its pack carries, or
-    the land's digest: the patch; nothing changed: no release), and a layer whose pack or digest
+    written or unwritten: the minor; any other layer's digest, the table rows its pack carries, the
+    land's digest, or the packs' world SQL zipped for the first time: the patch; nothing changed: no
+    release), and a layer whose pack or digest
     changed but whose version didn't move.
 """
-import datetime, hashlib, json, os, re, subprocess, sys, tomllib
+import datetime, hashlib, json, os, re, subprocess, sys, tomllib, zipfile
 from pathlib import Path
 
 VERSION = re.compile(r"v(\d+)\.(\d+)\.(\d+)")
@@ -180,6 +182,13 @@ def shape(m):
     )
 
 
+def sql_zipped(m):
+    """Whether every pack `m` names has its world SQL zipped (`world_sql`), as the builder's rule
+    asks: a release whose packs are zipped for the first time is a patch, and moves no layer's
+    version."""
+    return all((l.get("pack") or {}).get("world_sql") for l in m["layers"] if l.get("pack"))
+
+
 def next_version(previous, now):
     """The version the rule gives the release `now` after `previous` (None: the first), and why;
     (None, why) when nothing changed."""
@@ -202,6 +211,8 @@ def next_version(previous, now):
     changed = [n[0] for p, n in zip(pl, nl) if p[2] is None or p[2] != n[2]]
     if changed or pland != nland:
         return f"{a}.{b}.{c + 1}", "patch: layers or the land changed"
+    if sql_zipped(now) and not sql_zipped(previous):
+        return f"{a}.{b}.{c + 1}", "patch: the packs' world SQL zipped"
     return None, "nothing changed"
 
 
@@ -323,6 +334,17 @@ def notes_for(m, previous, changes_text=None, log=None, files=None, base_packs=N
                      + ", ".join(f"{l['pack']['asset']} ({l['id']})" for l in packed) + ".")
     else:
         lines.append("No new packs in this release.")
+    # Packs of earlier releases whose world SQL this one zips, each zip once.
+    zipped, seen = [], set()
+    for l in m["layers"]:
+        p = l["pack"] or {}
+        z = p.get("world_sql") or {}
+        if z.get("release") == tag and p["release"] != tag and z["asset"] not in seen:
+            seen.add(z["asset"])
+            zipped.append(l)
+    if zipped:
+        lines.append("World SQL zipped in this release for packs of earlier ones: "
+                     + ", ".join(f"{l['pack']['world_sql']['asset']} ({l['id']})" for l in zipped) + ".")
     if previous:
         if files is None:
             files = changed_files(previous)
@@ -364,12 +386,30 @@ def notes(previous_path, manifest_path):
     previous = None if previous_path == "-" else json.loads(Path(previous_path).read_text(encoding="utf-8"))
     print(notes_for(json.loads(Path(manifest_path).read_text(encoding="utf-8")), previous), end="")
 
+def zipped_sql(zip_path, layer_id):
+    """The SHA-256 and size of the world SQL `<layer>.world.sql` the zip at `zip_path` holds, read as
+    it is unzipped; None when it holds no such file."""
+    want = f"{layer_id}.world.sql"
+    with zipfile.ZipFile(zip_path) as z:
+        names = [n for n in z.namelist() if n.rsplit("/", 1)[-1] == want]
+        if not names:
+            return None
+        h, size = hashlib.sha256(), 0
+        with z.open(names[0]) as f:
+            for block in iter(lambda: f.read(1 << 20), b""):
+                h.update(block)
+                size += len(block)
+    return h.hexdigest(), size
+
+
 def release_files(m, release):
     """Every file the manifest `m` says this release holds is in the folder `release`, and nothing
-    else: each pack as the manifest hashes it, its SQL, and the land's recipe as the manifest hashes
-    it, when the release carries one."""
+    else: each pack as the manifest hashes it, its SQL beside it, each world SQL zip holding the SQL
+    the manifest names (the zip's own bytes depend on the compressor, so the SQL is checked), and the
+    land's recipe as the manifest hashes it, when the release carries one."""
     tag = m["release"]
     expected = {"manifest.json", "SHA256SUMS"}
+    zips = set()
 
     def hashed(asset, sha, what):
         if not asset or "/" in asset or "\\" in asset:
@@ -383,10 +423,20 @@ def release_files(m, release):
 
     for layer in m["layers"]:
         p = layer["pack"]
-        if p is None or p["release"] != tag:
+        if p is None:
             continue
-        hashed(p["asset"], p["sha256"], "pack")
-        expected.update(p["sql"])
+        if p["release"] == tag:
+            hashed(p["asset"], p["sha256"], "pack")
+            expected.update(p["sql"])
+        z = p.get("world_sql")
+        if z and z["release"] == tag and z["asset"] not in zips:
+            zips.add(z["asset"])
+            path = release / z["asset"]
+            if not path.is_file():
+                refuse(f"the manifest names {z['asset']} in {tag}, and it wasn't made")
+            if zipped_sql(path, layer["id"]) != (z["sha256"], z["size"]):
+                refuse(f"{z['asset']} doesn't hold the world SQL the manifest names")
+            expected.add(z["asset"])
     recipe = (m.get("land") or {}).get("recipe")
     if recipe:
         hashed(recipe["asset"], recipe["sha256"], "land recipe")

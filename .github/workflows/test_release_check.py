@@ -3,7 +3,7 @@ manifest line, a release published already, the notes, and the files a release h
 
     python3 -B -m unittest discover -s .github/workflows
 """
-import copy, importlib.util, json, os, shutil, subprocess, sys, tempfile, unittest
+import copy, hashlib, importlib.util, json, os, shutil, subprocess, sys, tempfile, unittest, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -65,6 +65,16 @@ class Rule(unittest.TestCase):
         self.assertEqual(rc.with_table_rows(with_rows["layers"][0]), "a table rows t")
         self.assertEqual(rc.with_table_rows(V1["layers"][1]), "b", "no pack, no rows")
 
+    def test_packs_zipped_for_the_first_time_are_a_patch_that_moves_no_layers_version(self):
+        zipped = copy.deepcopy(V1)
+        zipped["release"], zipped["version"] = "v0.1.1", "0.1.1"
+        zipped["layers"][0]["pack"]["world_sql"] = {
+            "release": "v0.1.1", "asset": "base.world.sql.zip", "sha256": "z", "size": 1}
+        self.assertEqual(rc.next_version(V1, zipped), ("0.1.1", "patch: the packs' world SQL zipped"))
+        self.assertEqual(rc.version_faults(V1, zipped), [], "no layer's version moves")
+        self.assertIsNone(rc.next_version(zipped, copy.deepcopy(zipped))[0], "zipped before: nothing")
+        self.assertTrue(rc.sql_zipped(manifest("v0.1.0", [layer("base", "a", "0.1.0")])), "no packs")
+
     def test_a_manifest_before_digests_moves_every_layer(self):
         old = copy.deepcopy(V1)
         for l in old["layers"]:
@@ -102,6 +112,41 @@ class Faults(unittest.TestCase):
         m = self.next()
         m["layers"][0]["version"] = "0.3.0"
         self.assertTrue(any(f.startswith("base: version 0.3.0") for f in rc.version_faults(V1, m)))
+
+
+class Files(unittest.TestCase):
+    """The files a release holds: each pack it makes with its SQL, and each world SQL zip it makes,
+    holding the SQL the manifest names; nothing else."""
+
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.dir)
+        self.sql = b"-- the world\n"
+        with zipfile.ZipFile(self.dir / "base.world.sql.zip", "w", zipfile.ZIP_DEFLATED) as z:
+            z.writestr("base.world.sql", self.sql)
+        for name in ("manifest.json", "SHA256SUMS"):
+            (self.dir / name).write_text("x")
+        self.m = copy.deepcopy(V1)
+        self.m["release"] = "v0.1.1"
+        self.m["layers"][0]["pack"]["world_sql"] = {
+            "release": "v0.1.1", "asset": "base.world.sql.zip",
+            "sha256": hashlib.sha256(self.sql).hexdigest(), "size": len(self.sql)}
+
+    def test_a_zip_holding_the_sql_named_is_the_releases_only_file(self):
+        rc.release_files(self.m, self.dir)
+
+    def test_a_zip_holding_other_sql_or_a_file_not_named_is_refused(self):
+        self.m["layers"][0]["pack"]["world_sql"]["sha256"] = "0" * 64
+        with self.assertRaises(SystemExit):
+            rc.release_files(self.m, self.dir)
+        self.setUp()
+        (self.dir / "stray.txt").write_text("x")
+        with self.assertRaises(SystemExit):
+            rc.release_files(self.m, self.dir)
+
+    def test_the_notes_name_the_zips_made_for_earlier_packs(self):
+        notes = rc.notes_for(self.m, V1, changes_text="", log="", files=[], base_packs=set())
+        self.assertIn("World SQL zipped in this release for packs of earlier ones: base.world.sql.zip (base).", notes)
 
 
 class Tag(unittest.TestCase):
@@ -244,7 +289,7 @@ class Roll(unittest.TestCase):
         self.assertNotIn("First.", text)
 
 
-class Files(unittest.TestCase):
+class LandRecipe(unittest.TestCase):
     """A release folder holds the files its manifest names, each as it hashes them: the packs, their
     SQL and the land's recipe, and nothing else."""
 
@@ -260,7 +305,7 @@ class Files(unittest.TestCase):
             rc.release_files(m, d)
 
     def test_a_release_carrying_its_land_recipe_names_and_hashes_it(self):
-        sha = lambda b: __import__("hashlib").sha256(b).hexdigest()
+        sha = lambda b: hashlib.sha256(b).hexdigest()
         files = {"manifest.json": b"{}", "SHA256SUMS": b"", "base.pack": b"p", "land-recipe.json": b"r"}
         m = manifest("v0.1.1", [layer("base", "a", "0.1.1", True, pack("v0.1.1", "base.pack", sha(b"p")))],
                      land={"digest": "l", "recipe": {"asset": "land-recipe.json", "sha256": sha(b"r")}})
